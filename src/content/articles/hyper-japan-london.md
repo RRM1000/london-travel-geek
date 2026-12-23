@@ -1,10 +1,10 @@
 ---
 title: "HYPER JAPAN Festival at Olympia: Tickets, Dates, Cosplay Rules and Getting There"
 seoTitle: "HYPER JAPAN Festival 2027: Dates, Tickets, Olympia"
-description: "HYPER JAPAN Festival at Olympia: ticket prices and what each includes, the food and sake market, cosplay rules, the quietest session, getting to Kensington (Olympia), and where 2027 dates stand."
+description: "HYPER JAPAN Festival at Olympia: ticket prices and what each includes, the food and sake market, cosplay rules, the quietest session, getting to Kensington (Olympia), and the 2027 dates, 23 to 25 July."
 publishedAt: 2026-06-18
-updatedAt: 2026-10-26
-reviewBy: 2026-12-15
+updatedAt: 2026-12-23
+reviewBy: 2027-02-28
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -12,7 +12,7 @@ tags: [HYPER JAPAN, Olympia, Kensington, cosplay, anime, J-culture, conventions,
 draft: false
 faq:
   - q: "When is HYPER JAPAN Festival 2027?"
-    a: "Not announced yet. The 2026 festival ran Friday 24 to Sunday 26 July at Olympia."
+    a: "Friday 23 to Sunday 25 July 2027, at Olympia London. Tickets are not on sale yet; the organiser is taking sign-ups for the release date."
   - q: "What does a HYPER JAPAN ticket actually include?"
     a: "General Admission for one day: entry to the halls and the free stage programme. Workshops such as the Awaodori dance class or Japanese mask-making cost extra as an \"add-on\" ticket, bookable only alongside an entry ticket for the same day, and meet-and-greets with performers work the same way. Children aged 10 and under go in free, up to three per full-price adult ticket, but their place still has to be reserved."
   - q: "Can you cosplay at HYPER JAPAN, and what's banned?"
@@ -22,7 +22,7 @@ faq:
   - q: "How do you get to Olympia for HYPER JAPAN?"
     a: "Kensington (Olympia) station, on Olympia Way, sits at the venue's own entrance. London Overground's Mildmay line calls roughly every 15 minutes, running to Clapham Junction one way and Stratford (via Willesden Junction) the other, every day. The District line only runs a direct shuttle to Kensington (Olympia) from Earl's Court at weekends; on a weekday, change at West Brompton onto the Overground instead, or check TfL in case an event extension is running that day."
   - q: "Is there a HYPER JAPAN Christmas market?"
-    a: "No. There is no HYPER JAPAN winter edition or Christmas market in London in 2026. Olympia's own Christmas events, the Spirit of Christmas Fair and the Ideal Christmas Show, are separate events."
+    a: "No. The festival runs once a year, in July. Olympia's own Christmas events, the Spirit of Christmas Fair and the Ideal Christmas Show, are separate events."
 heroImage: "../../assets/articles/hyper-japan-london/hyper-japan-festival-grand-hall.jpg"
 heroImageAlt: "The vaulted glass roof of Olympia's Grand Hall seen from a gallery above, market stalls and a HYPER JAPAN Festival banner filling the hall floor below"
 heroImageCredit: "Lee Vilenski"
@@ -31,9 +31,9 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 ---
 
-HYPER JAPAN calls itself the UK's biggest Japanese culture event. For three days a year it takes over Olympia's Grand Hall with a food market, a stage running idol pop to taiko drumming, and a lot of cosplay. The 2026 festival ran Friday 24 to Sunday 26 July; 2027 dates haven't been announced.
+HYPER JAPAN calls itself the UK's biggest Japanese culture event. For three days a year it takes over Olympia's Grand Hall with a food market, a stage running idol pop to taiko drumming, and a lot of cosplay. The next one is **Friday 23 to Sunday 25 July 2027**.
 
-> 💡 **The Short Version:** A single day starts at **£28.35** for Friday, rising to **£41.55** for Saturday and **£31.50** for Sunday, all including booking fees. A **3 Day Pass** covering the whole run is **£78.75**. **Friday**, the shortest and cheapest day, is the likeliest to be quiet; **Saturday** carries the Cosplay Masquerade, most of the headline music and the highest price. Cosplay is welcome, but metal blades, gun-shaped props and anything over 1.5m wide are banned. The nearest station is **Kensington (Olympia)**, on the Overground's Mildmay line every day; the District line's direct shuttle from Earl's Court only runs at weekends.
+> 💡 **The Short Version:** HYPER JAPAN Festival 2027 is **23 to 25 July at Olympia London**, and tickets are not on sale yet. In 2026 a single day was **£28.35** for Friday, **£41.55** for Saturday and **£31.50** for Sunday, all including booking fees, and a **3 Day Pass** was **£78.75**. **Friday**, the shortest and cheapest day, is the likeliest to be quiet; **Saturday** carries the Cosplay Masquerade, most of the headline music and the highest price. Cosplay is welcome, but metal blades, gun-shaped props and anything over 1.5m wide are banned. The nearest station is **Kensington (Olympia)**, on the Overground's Mildmay line every day; the District line's direct shuttle from Earl's Court only runs at weekends.
 
 ## Tickets: what each one gets you
 
@@ -105,11 +105,13 @@ For the shortest walk, **[Hyatt Regency London Olympia](hotel:hyatt-regency-lond
 
 ## Other anime and J-culture events in London
 
-- **AnimeCon London**, also at Olympia: a two-day anime and manga convention with a Cosplay Catwalk and Artist Alley. The 2026 edition ran on 3–4 October and the organiser says it returns in 2027.
+- **AnimeCon London**, also at Olympia: a two-day anime and manga convention with a Cosplay Catwalk and Artist Alley. The next is on 2–3 October 2027.
 - **[MCM Comic Con London](/articles/mcm-comic-con-london/)**, 28–30 May 2027 at ExCeL: wider than anime alone, spanning comics, gaming and film and TV guests.
 
 Our [exhibitions and conventions calendar](/articles/exhibitions-conventions-london/) tracks these and the rest of London's convention year. **[The Ideal Home Show](/articles/ideal-home-show-london/)** takes over the same halls at Olympia 2–11 April 2027.
 
-## 2027 dates and a winter edition
+## 2027 dates
 
-HYPER JAPAN hasn't announced 2027 dates. The 2026 festival ran Friday 24 to Sunday 26 July. There is no HYPER JAPAN Christmas market or winter edition in London in 2026: Olympia's own festive events, the Spirit of Christmas Fair and the Ideal Christmas Show, run independently of HYPER JAPAN.
+The 2027 festival is **Friday 23, Saturday 24 and Sunday 25 July at Olympia London**. The [festival page](https://hyperjapan.co.uk/festival/) has a sign-up for the ticket release. It runs once a year: there is no winter edition or Christmas market.
+
+HYPER JAPAN's organiser also runs the **Maison Ghibli pop-up shop** at 36 Eastcastle Street, five minutes' walk from Oxford Circus, until 10 January 2027. It opens 11am to 7.30pm Monday to Friday 10am to 8pm on Saturday and 11am to 6pm on Sunday, closes at 4pm on 31 December, and is shut on 24, 25 and 28 December and 1 January. {until=2027-01-10}

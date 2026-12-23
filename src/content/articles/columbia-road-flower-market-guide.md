@@ -3,8 +3,8 @@ title: "Columbia Road Flower Market Guide: Sunday Hours, the Shops and When to G
 seoTitle: "Columbia Road Flower Market: hours, shops and tips"
 description: "Columbia Road Flower Market explained: Sunday hours, when to go for bargains and when for room to move, the shops and cafés along the road and in Ezra Street, getting there, and how to pair it with Brick Lane and Spitalfields."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-09
-reviewBy: 2026-12-17
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -16,7 +16,7 @@ faq:
   - q: "What is the best time to go to Columbia Road Flower Market?"
     a: "8am to 9am for the widest choice and room to move, or from about 2pm for the cheapest prices, when traders cut them rather than load unsold stock back on the van. Between about 10.30am and 1.30pm the street is packed."
   - q: "Is Columbia Road Flower Market open at Christmas?"
-    a: "The market trades every Sunday, and in December the stalls sell Christmas trees. On the Wednesdays before Christmas the shops also open late, 5pm to 9pm, with mulled wine."
+    a: "Yes, on the Sundays either side of it. In December the stalls sell Christmas trees, and on four Wednesdays from late November the shops open late, 5pm to 9pm, with mulled wine. The market on the Sunday after Christmas is a smaller one, with some stalls and shops missing."
   - q: "Do Columbia Road flower stalls take cards?"
     a: "Some do, but some stalls are cash only, so bring notes as well as a card."
   - q: "Which station is nearest to Columbia Road Flower Market?"
@@ -29,13 +29,11 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** Columbia Road Flower Market is **Sunday only**. The flower stalls and the shops along the street trade **from 8am to about 3pm**. Come **at 8am** for the pick of the stock and room to move, or **from about 2pm**, as the stalls start to pack up, for the lowest prices; between about 10.30am and 1.30pm you shuffle rather than walk. Duck into **[Ezra Street](#ezra-street-and-the-courtyard)** for coffee, cake and lunch, bring some cash, and walk **15 minutes south to [Brick Lane](#brick-lane-and-spitalfields)**, whose Sunday street market runs until 3pm. In December the stalls sell Christmas trees.
->
-> The shops also open late, 5pm to 9pm, on **Wednesday 9 and 16 December 2026**. {until=2026-12-16}
+> 💡 **The Short Version:** Columbia Road Flower Market is **Sunday only**. The flower stalls and the shops along the street trade **from 8am to about 3pm**. Come **at 8am** for the pick of the stock and room to move, or **from about 2pm**, as the stalls start to pack up, for the lowest prices; between about 10.30am and 1.30pm you shuffle rather than walk. Duck into **[Ezra Street](#ezra-street-and-the-courtyard)** for coffee, cake and lunch, bring some cash, and walk **15 minutes south to [Brick Lane](#brick-lane-and-spitalfields)**, whose Sunday street market runs until 3pm. >
+> **Open on Sunday 27 December and Sunday 3 January**, 8am to about 3pm, with fewer stalls and shops than usual. {until=2027-01-03}
 
 How Columbia Road compares with Borough, Portobello and London's other markets is in our [London markets guide](/articles/best-london-markets/). For the rest of the neighbourhood, see our [Shoreditch area guide](/articles/shoreditch-area-guide/).
 
-*Updated December 2026.*
 
 ## The street and how to find your way
 
@@ -170,11 +168,11 @@ An independent pub just off Columbia Road, a pub since 1825, with a Sunday roast
 - **10.30am to 1.30pm**: the peak. The street is shoulder to shoulder and too crowded to carry a large plant.
 - **From about 2pm**: the cheapest, as traders start to pack up and cut prices rather than take stock home. Choice is thinner, and some stalls sell out.
 
-### Christmas 2026
+### At Christmas
 
-In December the stalls fill with **Christmas trees and wreaths**, and the market trades every Sunday. For the rest of the season, see our [Christmas markets guide](/articles/christmas-markets-london/).
+In December the stalls fill with **Christmas trees and wreaths**. On **Christmas Wednesdays**, four of them from late November in 2026, the shops on Columbia Road and in the Ezra Street courtyard open from **5pm to 9pm** with mulled wine. The road is closed for them, and the flower stalls do not trade. For the rest of the season, see our [Christmas markets guide](/articles/christmas-markets-london/).
 
-On **Christmas Wednesdays** the shops on Columbia Road and in the Ezra Street courtyard open from **5pm to 9pm** with mulled wine; the last two of 2026 are **Wednesday 9 and 16 December**. The road is closed for them, and there are no carols or entertainment. The flower stalls do not trade on Wednesdays. {until=2026-12-16}
+**The market is open on Sunday 27 December 2026 and Sunday 3 January 2027**, 8am to about 3pm. Not every stall or shop takes part, so check a shop's own site before a special trip. {until=2027-01-03}
 
 ## Getting there
 

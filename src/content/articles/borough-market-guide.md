@@ -1,10 +1,10 @@
 ---
 title: "Borough Market Guide: The Stalls to Queue For, Opening Days and How to Find Your Way"
 seoTitle: "Borough Market guide: best stalls, hours and Mondays"
-description: "Borough Market explained: Borough Market Kitchen, Three Crown Square and the Green Market, the stalls to queue for and what to order, which days they trade, Mondays, December 2026 hours, toilets and quiet times."
+description: "Borough Market explained: Borough Market Kitchen, Three Crown Square and the Green Market, the stalls to queue for and what to order, which days they trade, Mondays, opening hours, toilets and quiet times."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-09
-reviewBy: 2026-12-24
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -31,11 +31,10 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** Borough Market, beside London Bridge station, is **free to enter** and open **Tuesday to Sunday** (closed on Mondays, except through December 2026). The hot food is in **Borough Market Kitchen**, at the west end; the produce traders fill **Three Crown Square** and the **Green Market**. Queue first for **[Kappacasein](#kappacasein)**'s cheese toastie, named by six sources, more than any other market stall in London, which **trades only Thursday to Saturday**, then **[JUMA](#juma)**'s Iraqi kubba. Come **before noon, ideally on a Thursday or Friday**; Saturday afternoon is the market's peak.
+> 💡 **The Short Version:** Borough Market, beside London Bridge station, is **free to enter** and open **Tuesday to Sunday** (closed on Mondays, except in December). The hot food is in **Borough Market Kitchen**, at the west end; the produce traders fill **Three Crown Square** and the **Green Market**. Queue first for **[Kappacasein](#kappacasein)**'s cheese toastie, named by six sources, more than any other market stall in London, which **trades only Thursday to Saturday**, then **[JUMA](#juma)**'s Iraqi kubba. Come **before noon, ideally on a Thursday or Friday**; Saturday afternoon is the market's peak.
 
 To eat round it with a guide instead, our [Borough Market food tours guide](/articles/borough-market-tours/) compares every tour with prices and ratings. For the streets around it, from Southwark Cathedral to Shakespeare's Bankside, see our [South Bank area guide](/articles/south-bank-area-guide/#borough-and-southwark).
 
-*Updated December 2026.*
 
 ## The market's parts, and how to find your way
 
@@ -81,7 +80,7 @@ Toasted ciabatta filled with slow-roast pork and finished over coals on a cerami
 
 *Borough Market Kitchen · Monday to Sunday, 9am to 5pm · named by three sources · [Borough Market listing](https://boroughmarket.org.uk/traders/gujarati-rasoi/)*
 
-Vegetarian street food and curries from a mother and son, Lalita and Urvesh, cooking family recipes from Gujarat: samosas, a thali of the day's curries and papdi chaat. Its listing gives Monday hours, which makes it one of the few named stalls to try on a December Monday.
+Vegetarian street food and curries from a mother and son, Lalita and Urvesh, cooking family recipes from Gujarat: samosas, a thali of the day's curries and papdi chaat. Its listing gives Monday hours, for the December weeks when the market opens on Mondays.
 
 #### Horn OK Please
 
@@ -208,16 +207,17 @@ For more traders across London, see our guides to [the best market stalls](/arti
 
 Borough Market is **closed on Mondays for most of the year**. In December it opens seven days a week, but the traders set their own days: on their listings, **Gujarati Rasoi, Shuk, Monmouth Coffee, Neal's Yard Dairy and Gelateria 3Bis** give Monday hours, and Padella opens every day. Most of the others list Monday as closed.
 
-### Christmas and New Year 2026
+### Christmas and bank holidays
 
-- **From Monday 30 November** the market opens seven days a week through December: Monday to Friday 10am to 5pm, Saturday 9am to 5pm, Sunday 10am to 4pm. {until=2027-01-01}
+The market shuts on Christmas Day, Boxing Day and New Year's Day. Its [bank holiday opening page](https://boroughmarket.org.uk/events/bank-holiday-opening-times/) has the hours for each holiday.
+
+- **Monday 28 to Wednesday 30 December 2026**: 10am to 5pm. {until=2026-12-30}
 - **Wednesday 23 December**: 10am to 6pm. {until=2026-12-23}
 - **Christmas Eve, Thursday 24 December**: 8am to 3pm. {until=2026-12-24}
 - **Closed on Christmas Day, Boxing Day and Sunday 27 December.** {until=2026-12-27}
 - **Thursday 31 December**: 10am to 3pm. {until=2026-12-31}
 - **Closed on New Year's Day 2027**, and normal hours return on **Saturday 2 January 2027**. {until=2027-01-01}
 
-The market's [festive opening page](https://boroughmarket.org.uk/events/bank-holiday-opening-times/) carries any late change.
 
 ## Getting there
 

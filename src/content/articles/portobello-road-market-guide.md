@@ -1,10 +1,10 @@
 ---
 title: "Portobello Road Market Guide: What Trades on Which Day, the Antiques and the Food"
 seoTitle: "Portobello Road Market: days, antiques and food"
-description: "Portobello Road Market day by day: when the antique arcades open, the fruit and veg, Portobello Green under the Westway and Golborne Road, the stalls and shops to find, the food, Christmas 2026 hours and the walk down from Notting Hill Gate."
+description: "Portobello Road Market day by day: when the antique arcades open, the fruit and veg, Portobello Green under the Westway and Golborne Road, the stalls and shops to find, the food, the winter hours and the walk down from Notting Hill Gate."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-09
-reviewBy: 2026-12-23
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -33,7 +33,6 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 
 For the rest of the neighbourhood, from the pubs to Holland Park and Carnival, see our [Notting Hill area guide](/articles/notting-hill-area-guide/).
 
-*Updated December 2026.*
 
 ## Which day, and what trades
 
@@ -50,9 +49,7 @@ The market has traded here since at least 1870, selling food at first; the antiq
 
 **Bank holidays:** the street market closes on every bank holiday except Good Friday, when it trades until 5pm.
 
-### Christmas and New Year 2026
-
-The council's timetable for the street market: {until=2027-01-01}
+**Over Christmas and New Year 2026:** {until=2027-01-01}
 
 - **Thursday 24 December**: 8am to 4pm. {until=2026-12-24}
 - **Closed from Friday 25 to Monday 28 December**, which is Christmas Day, Boxing Day, Sunday and the substitute bank holiday. {until=2026-12-28}
@@ -151,7 +148,8 @@ From Monday to Saturday the stalls between Elgin Crescent and the Westway sell *
 
 *248–250 Portobello Road · Tuesday to Saturday 9am to 6pm, Sunday and Monday 10am to 6pm · [rgarciaandsons.com](https://www.rgarciaandsons.com/)*
 
-A **Spanish deli** trading since 1957, from when Spanish and Portuguese families settled around the road: chorizo and charcuterie, olive oil, olives, tinned seafood, rice, turrón and Spanish biscuits. **Roscón de Reyes**, the ring cake for the Epiphany, is sold here first come, first served from Monday 4 January 2027 (from 11am) to Thursday 7 January 2027, with no pre-orders. {until=2027-01-07}
+A **Spanish deli** trading since 1957, from when Spanish and Portuguese families settled around the road: chorizo and charcuterie, olive oil, olives, tinned seafood, rice, turrón and Spanish biscuits. 
+**Roscón de Reyes**, the ring cake for the Epiphany, is sold here first come, first served from Monday 4 January 2027 (from 11am) to Thursday 7 January 2027, with no pre-orders. {until=2027-01-07}
 
 ### Books for Cooks
 
@@ -230,7 +228,7 @@ Home-style **Palestinian food** since 2005: falafel made to order, and a Palesti
 - **It is free** to walk the market.
 - **Step-free**: the road has no steep slopes, but some of the old shops, such as Chloe Alberry, are not step-free.
 - **A place to sit**: Tavistock Gardens, reached through Tavistock Crescent off the road, has space to sit and a children's play area. The Electric Cinema and Maramia are the indoor stops.
-- **Farmers' market**: on Saturdays the Notting Hill Farmers' Market trades from 10am to 2pm at Fox Primary School on Edge Street, W8, a few minutes from Notting Hill Gate station, and most of its stalls take cards. It is run by [London Farmers' Markets](https://www.lfm.org.uk/markets/notting-hill/), separately from Portobello. It adds a pre-Christmas market on Tuesday 22 December 2026, 10am to 1pm. {until=2026-12-22}
+- **Farmers' market**: on Saturdays the Notting Hill Farmers' Market trades from 10am to 2pm at Fox Primary School on Edge Street, W8, a few minutes from Notting Hill Gate station, and most of its stalls take cards. It is run by [London Farmers' Markets](https://www.lfm.org.uk/markets/notting-hill/), separately from Portobello.
 
 ## Tours that include Portobello Road
 

@@ -5,8 +5,8 @@ description: "A banana-ripening warehouse full of food traders, a flower market 
 heroImage: "../../assets/articles/best-london-markets/canopy-market-kings-cross.jpg"
 heroImageAlt: "Traders and long picnic benches under the glass roof of Canopy Market in King's Cross"
 publishedAt: 2026-06-01
-updatedAt: 2026-11-28
-reviewBy: 2026-12-13
+updatedAt: 2026-12-23
+reviewBy: 2027-02-15
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -16,7 +16,7 @@ faq:
   - q: "What is the best market in London?"
     a: "Borough Market for food, Columbia Road for flowers, Portobello for antiques and Broadway Market for a weekend. Several trade only one or two days a week, so pick by day."
   - q: "Which London markets are open every day?"
-    a: "Camden, Greenwich and Old Spitalfields are open seven days a week, Borough is open every day except Monday, and Leadenhall is open to walk through every day with its shops on City hours. Columbia Road is Sunday only and Broadway Market is Saturday and Sunday."
+    a: "Camden, Greenwich and Old Spitalfields are open seven days a week, Borough is open every day except Monday (seven days a week in December), and Leadenhall is open to walk through every day with its shops on City hours. Columbia Road is Sunday only and Broadway Market is Saturday and Sunday."
   - q: "Where can I eat at a London market?"
     a: "Maltby Street is built around hot food. Borough has both traders and produce. Columbia Road and Portobello are shopping markets where the food is incidental — good, but not the reason to go."
   - q: "Is Camden Market worth visiting?"
@@ -38,6 +38,7 @@ Several markets are also streets worth walking for their own sake: our [best str
 > - **Antiques:** **Portobello Road** on Saturday. Friday is a smaller antiques day and better if you want to buy.
 > - **Every day:** **Camden Market**, about 1,000 traders, with most open 10am to 6pm.
 > - **Before dawn:** **Billingsgate** trades early and closes at 8:30am.
+> - **Between Christmas and New Year:** **Borough** is open from 28 to 31 December, **Columbia Road** on Sunday 27 December, **Portobello Road** from 29 to 31 December, **Old Spitalfields** daily from 27 December, and **Greenwich** every day but Christmas Day. **Maltby Street** is shut until 9 January. {until=2026-12-31}
 
 ## Where they are
 
@@ -189,7 +190,7 @@ There is room to move at 8am, and after 2pm a bunch that was £15 goes for £5. 
 
 **Do not drive or bring a pushchair.** The street is narrow and closed to traffic.
 
-Bethnal Green and Old Street are both around fifteen minutes' walk. The shops to find, Ezra Street's cafés and the Christmas late openings are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
+Bethnal Green and Old Street are both around fifteen minutes' walk. The shops to find, and Ezra Street's cafés are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
 
 ### Mercato Battersea, Nine Elms
 
@@ -319,7 +320,7 @@ Button: Visit the website | https://www.greenwichmarket.london/
 
 A small covered hall of designer-makers, antiques and food stalls, inside the Maritime Greenwich World Heritage Site. The market dates to 1737.
 
-**It is closed on Christmas Day and the first six Mondays of the year.** The stalls change by day: arts and crafts on Mondays, Wednesdays, Fridays and weekends, antiques and collectables on Tuesdays, Thursdays and Fridays.
+**The stalls are closed on Christmas Day and on Mondays from 4 January to 8 February 2027**, back on Monday 15 February. The shops, pubs and cafés round them stay open on those Mondays. The stalls change by day: arts and crafts on Mondays, Wednesdays, Fridays and weekends, antiques and collectables on Tuesdays, Thursdays and Fridays.
 
 The Old Royal Naval College, the Cutty Sark and the park viewpoint are all within ten minutes.
 
@@ -361,6 +362,8 @@ Where: Church Street · 8 min from Edgware Road or Marylebone
 ```
 
 Alfies calls itself **London's largest indoor antiques market**: nearly a hundred dealers over four floors of a former department store on Church Street.
+
+**Alfies closes at 4pm on Christmas Eve** and reopens on Tuesday 5 January 2027. {until=2027-01-04}
 
 Do not expect antiques in the auction-house sense. Each dealer keeps their own unit.
 
