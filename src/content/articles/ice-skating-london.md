@@ -16,7 +16,7 @@ faq:
   - q: "When do the London Christmas ice rinks open in 2026?"
     a: "Skate Leicester Square opened first, on Saturday 31 October 2026. Glide at Battersea Power Station opened on Friday 6 November, Somerset House on Wednesday 11 November, the Queen's House in Greenwich on 18 November, Hyde Park Winter Wonderland on 19 November and Hampton Court Palace on 20 November. Somerset House runs longest, to 10 January 2027; the others close on 3 January. All six outdoor rinks are closed on Christmas Day."
   - q: "How much does ice skating cost in London?"
-    a: "For an adult at an outdoor Christmas rink, between £12.65 and £28.50 a session in 2026, before fees. Somerset House runs from £13 to £28.50 plus a £1.50 fee per ticket, Hampton Court £21.50 (every session is peak from 12 December), and Winter Wonderland £12.65 to £19.25 plus a separate entry ticket from £1. Skate hire is included at all of them. The indoor rink at Alexandra Palace is £18 during Festive Skate, to 4 January."
+    a: "For an adult at an outdoor Christmas rink, between £12.65 and £28.50 a session in 2026, before fees. Somerset House runs from £13 to £28.50 plus a £1.50 fee per ticket, Hampton Court £21.50 (every session is peak from 12 December), and Winter Wonderland £12.65 to £19.25 plus a separate entry ticket, £5.50 or £8.25 in December. Skate hire is included at all of them. The indoor rink at Alexandra Palace is £18 during Festive Skate, to 4 January."
   - q: "When do Somerset House skating tickets go on sale?"
     a: "They went on public sale at 10am on Friday 25 September 2026, after a pre-sale for newsletter subscribers. Adult tickets are £13 to £28.50 and children's £11 to £18.75, plus a £1.50 fee per ticket. Somerset House says prices vary through the run and early booking gets the lowest price."
   - q: "Is the Natural History Museum ice rink open in 2026?"
@@ -43,7 +43,7 @@ London's outdoor rinks open between the end of October and the third week of Nov
 | **Hampton Court Palace** | East Molesey, Surrey | 20 Nov – 3 Jan | £21.50; every session peak from 12 Dec | 35 minutes by train from Waterloo |
 | **Glide, Battersea Power Station** | Battersea, SW11 | 6 Nov – 3 Jan | Adult, child, family and student tickets | Sold out online means sold out on the door |
 | **The Queen's House** | Greenwich, SE10 | 18 Nov – 3 Jan | £16.80–£26.88 with booking fee | Peak and super-peak prices at weekends and holidays |
-| **Winter Wonderland** | Hyde Park, W2 | 19 Nov – 3 Jan | £12.65–£19.25 | A separate entry ticket, from £1, as well |
+| **Winter Wonderland** | Hyde Park, W2 | 19 Nov – 3 Jan | £12.65–£19.25 | A separate entry ticket, £5.50 or £8.25, as well |
 | **Alexandra Palace** (indoor) | Wood Green, N22 | Open all year; Festive Skate 9 Dec – 4 Jan | Festive Skate £18, under-12s £15 | Up a steep hill, and indoors |
 | **Leicester Square** | West End, WC2 | 31 Oct – 3 Jan | From £10, no booking fee | Sessions last 45 minutes; under-3s are not allowed on the ice |
 
@@ -163,7 +163,7 @@ The site is cashless; cloakroom £2.50 an item.
 | Child | £9.35 | £11.55 | £13.75 |
 | Family | £37.40 | £46.20 | £55.00 |
 
-**You need an entry ticket.** Everyone needs one to get through the gate, from £1 off-peak, unless you spend £25 online in one transaction, which makes entry free. The rink's price tier can differ from your entry slot's. Age 3 and up; bags go in a compulsory £2 cloakroom. Blue Gate, by Hyde Park Corner station, is nearest the rink.
+**You need an entry ticket.** Everyone needs one to get through the gate, £5.50 or £8.25 in December, unless you spend £25 online in one transaction, which makes entry free. The rink's price tier can differ from your entry slot's. Age 3 and up; bags go in a compulsory £2 cloakroom. Blue Gate, by Hyde Park Corner station, is nearest the rink.
 
 Every price, gate and quiet time is in our **[Hyde Park Winter Wonderland guide](/articles/hyde-park-winter-wonderland/)**.
 
