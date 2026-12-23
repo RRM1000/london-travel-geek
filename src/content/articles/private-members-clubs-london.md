@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:View_of_a_Christmas_tr
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-10-03
-updatedAt: 2026-10-26
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -244,7 +244,7 @@ Members come mostly from publishing, media, film, music and the arts. There are 
 
 ```venue-card
 Price: £1,500 a year; not-for-profit staff £1,250
-Opening times: From 7am Mon–Fri, 10am Sat
+Opening times: From 7am Mon–Fri, 11am Sat
 Closes: 11pm, midnight on Friday
 Closed: Sunday
 Guests: Two in the day, plus two at evening events
