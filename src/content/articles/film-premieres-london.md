@@ -43,7 +43,7 @@ faq:
 
 **Most London film premieres are invitation only, and a few are not.**
 
-> 💡 **The Short Version:** The free route in is **Applause Store**, which posts **fan-pen invitations beside the red carpet**. Register interest there and follow each film's official accounts, where a studio ballot would be announced. **Photo ID** is usually checked for **everyone in the party**, and the London examples were **16+ or 18+**. To see the film too, the **Royal Film Performance** (from **£150**) and the **London Film Festival galas** (**£21 to £30**) sell tickets. The first big red carpet of 2027 is the **BAFTA Film Awards**, and **Applause Store is taking registrations of interest** for its fan pens.
+> 💡 **The Short Version:** The free route in is **Applause Store**, which posts **fan-pen invitations beside the red carpet**. Register interest there and follow each film's official accounts, where a studio ballot would be announced. **Photo ID** is usually checked for **everyone in the party**, and the London examples were **16+ or 18+**. To see the film too, the **Royal Film Performance** (from **£150**) and the **London Film Festival galas** (**£21 to £30**) sell tickets. For the **2027 BAFTA Film Awards**, Applause Store is **taking registrations of interest** in the red carpet fan pens.
 
 *Prices, ages and ID rules are the 2026 figures.*
 
@@ -53,7 +53,7 @@ faq:
 
 **The 2027 EE BAFTA Film Awards.** Applause Store has the [fan-pen listing](https://www.applausestore.com/book-2027-ee-bafta-film-awards-red-carpet) up: register your interest and it emails you when the event date is released. The [BAFTA red carpet guide](/articles/bafta-red-carpet/) has the age rule and what to bring.
 
-Film premieres are often listed only a few weeks ahead. Registering interest on any Applause Store premiere listing puts you on the email list for more.
+For film premieres, register interest on any Applause Store premiere listing and it emails you when more red carpet events are released.
 
 ### London premieres at the end of 2026
 
