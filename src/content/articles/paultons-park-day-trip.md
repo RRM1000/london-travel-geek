@@ -20,7 +20,7 @@ faq:
   - q: "How much are Paultons Park tickets?"
     a: "£41 a person booked online ahead for the Christmas event days (5 December 2026 to 3 January 2027), or £55 on the day; two consecutive days are £61.50 ahead. The October 2026 Halloween dates were £46.75 ahead and £61.50 on the day. Adults and children pay the same; children under 1 metre, measured in shoes, are free and need no ticket."
   - q: "How do you get to Paultons Park from London by train?"
-    a: "Direct train from Waterloo to Southampton Central, about 1 hour 20 minutes on the fastest trains, then the X7 bus towards Salisbury from stop SB on Wyndham Place, about 20 to 25 minutes, £3 single. The X7 runs roughly hourly Monday to Saturday and not at all on Sundays or bank holidays; Radio Taxis charge a set £20 from the station if you pre-book."
+    a: "Direct train from Waterloo to Southampton Central, about 1 hour 20 minutes on the fastest trains, then the X7 bus towards Salisbury from stop SB on Wyndham Place, about 20 to 25 minutes, £2 single in 2027. The X7 runs roughly hourly Monday to Saturday and not at all on Sundays or bank holidays; Radio Taxis charge a set £20 from the station if you pre-book."
   - q: "Is Peppa Pig World included in the Paultons Park ticket?"
     a: "Yes. Peppa Pig World is one of six themed areas inside Paultons Park and every park ticket includes it. There is no separate Peppa Pig World ticket."
   - q: "Is Paultons Park worth it for older children?"
@@ -35,7 +35,7 @@ faq:
 
 It is a family-run park of more than 70 rides and attractions on 140 acres at the edge of the New Forest, near Romsey, and it is home to Peppa Pig World. It is not owned by Merlin, so a Merlin Annual Pass does not get you in.
 
-> 💡 **The Short Version:** **Built for families with children under 14**: Peppa Pig World is aimed at ages 1 to 6, and the new **Valgard** coasters give older children something bigger. **Christmas-day tickets £41 online in advance, £55 booked on the day; under 1m free.** By **train from Waterloo to Southampton Central (about 1 hour 20) and the X7 bus (£3)**, or a **£20 pre-booked taxi**. **Parking is free.** **The traps: the X7 does not run on Sundays**, and the park is shut on the days between its Christmas dates, from **4 January to 5 February 2027**, and on most term-time weekdays in February and March.
+> 💡 **The Short Version:** **Built for families with children under 14**: Peppa Pig World is aimed at ages 1 to 6, and the new **Valgard** coasters give older children something bigger. **Christmas-day tickets £41 online in advance, £55 booked on the day; under 1m free.** By **train from Waterloo to Southampton Central (about 1 hour 20) and the X7 bus (£2 in 2027)**, or a **£20 pre-booked taxi**. **Parking is free.** **The traps: the X7 does not run on Sundays**, and the park is shut on the days between its Christmas dates, from **4 January to 5 February 2027**, and on most term-time weekdays in February and March.
 
 ## What tickets cost
 
@@ -71,7 +71,7 @@ Book direct on [paultonspark.co.uk](https://paultonspark.co.uk/tickets/).
 
 **London Waterloo to Southampton Central is direct, about 1 hour 20 minutes on the fastest trains**, on South Western Railway, with direct trains from Clapham Junction too.
 
-From Southampton Central, leave by platform 1, cross the road, and take the **X7 or X7R towards Salisbury from stop SB on Wyndham Place**, about 100 metres from the station exit. The bus takes **about 20 to 25 minutes**, single fares are **£3** on Salisbury Reds, and it runs **roughly hourly, Monday to Saturday only**. Some journeys go right into the park grounds to the main entrance; the others stop at **Ower, The Mortimer Arms**, at the end of the drive, a 5 to 10 minute walk from the gate.
+From Southampton Central, leave by platform 1, cross the road, and take the **X7 or X7R towards Salisbury from stop SB on Wyndham Place**, about 100 metres from the station exit. The bus takes **about 20 to 25 minutes**, single fares are **£2** in 2027 on Salisbury Reds, and it runs **roughly hourly, Monday to Saturday only**. Some journeys go right into the park grounds to the main entrance; the others stop at **Ower, The Mortimer Arms**, at the end of the drive, a 5 to 10 minute walk from the gate.
 
 | X7 buses that use the main entrance | Monday to Friday | Saturday |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ Paultons works with **Radio Taxis**, which charge set fares to the park if you *
 | Totton | £18 | £20 |
 | Romsey | £18.50 | £20 |
 
-For four people, a taxi each way from Southampton Central is £40 against £24 for eight £3 adult bus fares, and it runs on Sundays.
+For four people, a taxi each way from Southampton Central is £40 against £16 for eight £2 adult bus fares, and it runs on Sundays.
 
 ### Driving
 

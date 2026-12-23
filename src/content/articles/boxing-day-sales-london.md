@@ -133,7 +133,7 @@ Covent Garden's Piazza has its snowfall on the hour from noon to 9pm until 31 De
 
 **National Rail runs almost nothing in England on Boxing Day.** Its [Christmas page](https://www.nationalrail.co.uk/travel-information/christmas/) lists a limited service only from Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express. Trains return on Sunday 27 December, with major engineering work on some lines until Sunday 3 January 2027:
 
-- **London Paddington:** no Elizabeth line, Heathrow Express or GWR trains between Paddington and Heathrow or Reading from 27 to 30 December (use the Piccadilly line for Heathrow), then no Elizabeth line west of West Drayton until 3 January, with disruption to the west of England and South Wales until then. {until=2027-01-03}
+- **London Paddington:** no Elizabeth line, Heathrow Express or GWR trains between Paddington and Heathrow or Reading from 26 to 30 December (use the Piccadilly line for Heathrow), then no Elizabeth line west of West Drayton until 3 January, with disruption to the west of England and South Wales until then. {until=2027-01-03}
 - **London Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Liverpool Street and Romford, from 27 December to 3 January. {until=2027-01-03}
 - **London Waterloo:** a reduced timetable on 27 and 28 December. {until=2026-12-28}
 

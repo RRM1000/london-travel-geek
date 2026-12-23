@@ -42,6 +42,14 @@ export default function remarkUntil() {
           }
         }
         visit(child);
+        // A callout whose every line has a date goes with its last line, or an empty box stays on the page.
+        if (child.type === "blockquote") {
+          if (!child.children.length) { node.children.splice(i, 1); continue; }
+          const dates = child.children.map((c) => c.data?.hProperties?.dataUntil);
+          if (dates.every(Boolean)) {
+            child.data = { ...child.data, hProperties: { ...(child.data?.hProperties ?? {}), dataUntil: dates.sort().at(-1) } };
+          }
+        }
       }
     };
     visit(tree);

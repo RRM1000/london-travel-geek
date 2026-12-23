@@ -169,7 +169,7 @@ Ayllu, beneath Smith's in Sheldon Square, is a Japanese-Peruvian restaurant with
 
 **From Heathrow.** The Elizabeth line takes about 30 minutes; Heathrow Express takes 15 minutes non-stop at a premium fare. Full comparison in the [Heathrow Airport transport guide](/articles/heathrow-airport-to-london/).
 
-**Paddington station is closed from Christmas Day.** Elizabeth line and Heathrow Express trains return on New Year's Eve, and Great Western trains cannot use the station until Monday 4 January. From Sunday 27 to Wednesday 30 December no Elizabeth line or Heathrow Express trains run to or from Heathrow, and the Piccadilly line is the only train between central London and the airport.
+**Paddington station is closed from Christmas Day.** Elizabeth line and Heathrow Express trains return on New Year's Eve, and Great Western trains cannot use the station until Monday 4 January. From Christmas Day to Wednesday 30 December no Elizabeth line or Heathrow Express trains run to or from Heathrow, and the Piccadilly line is the only train between central London and the airport.
 
 **Best exit.** Follow signs for **"Paddington Basin"** for the canal and modern waterfront, or leave via **Praed Street** for the hotels and Bayswater.
 

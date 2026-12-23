@@ -94,7 +94,7 @@ The two-hour tour is the cheapest way to get a private cab and a guide, and it s
 | 4 | £80 | about £25–£35 |
 | 6 | £53 | about £25–£35 |
 
-For a family or a group of four to six, a cab costs about twice the bus and brings hotel pick-up, a private guide, a seat out of the rain and stops where you choose. For one or two people, a [hop-on hop-off bus](/articles/london-tour-buses-compared/) or the £1.85 [route 11 bus](/articles/how-to-use-london-buses-and-trams/) covers the same landmarks. Every black cab has a wheelchair ramp; our [step-free London guide](/articles/step-free-london/) covers the rest of the network.
+For a family or a group of four to six, a cab costs about twice the bus and brings hotel pick-up, a private guide, a seat out of the rain and stops where you choose. For one or two people, a [hop-on hop-off bus](/articles/london-tour-buses-compared/) or the £1.85 [route 26 bus](/articles/how-to-use-london-buses-and-trams/) covers the same landmarks. Every black cab has a wheelchair ramp; our [step-free London guide](/articles/step-free-london/) covers the rest of the network.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-black-cab-tours-themes" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="670329,697632,1443964"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

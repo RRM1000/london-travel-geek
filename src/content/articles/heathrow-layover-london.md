@@ -87,7 +87,7 @@ Heathrow Express prices are from [heathrowexpress.com](https://www.heathrowexpre
 
 *The Elizabeth line platform at Tottenham Court Road. Photo: [Sunil060902](https://commons.wikimedia.org/wiki/File:Tottenham_Court_Road_stn_Elizabeth_Line_26th_May_2022_07.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-> ⚠️ **Check the trains for your dates.** No Elizabeth line or Heathrow Express trains run to or from Heathrow on Saturday 28 and Sunday 29 November, or from Sunday 27 to Wednesday 30 December 2026; the Piccadilly line is then the only rail link. The [Heathrow to London guide](/articles/heathrow-airport-to-london/) carries the current closures.
+> ⚠️ **Check the trains for your dates.** No Elizabeth line or Heathrow Express trains run to or from Heathrow from Christmas Day to Wednesday 30 December 2026; the Piccadilly line is then the only rail link. The [Heathrow to London guide](/articles/heathrow-airport-to-london/) carries the current closures.
 
 ## Leaving your bags
 
