@@ -78,7 +78,9 @@ Everything else is unticketed: the Blessing of the Crib with the lighting of the
 
 ### Westminster Abbey
 
-**Free tickets for the Abbey's Advent and Christmas services were released on Monday 16 and Wednesday 18 November**, and the services' page shows what is left. The choir's ticketed concert, **Christmas with the Choir of Westminster Abbey**, is on Saturday 19 December at 7pm, with doors at 6.15pm: £51 in the front nave down to £16 for an unreserved Quire seat with no view, plus a booking fee. {until=2026-12-19} The Abbey's services and times are on its [Advent and Christmas page](https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/); our [Westminster Abbey guide](/articles/westminster-abbey-guide/) covers a daytime visit.
+**Free tickets for the Abbey's Advent and Christmas services were released on Monday 16 and Wednesday 18 November**, and the services' page shows what is left. The choir's ticketed concert, **Christmas with the Choir of Westminster Abbey**, is on Saturday 19 December at 7pm, with doors at 6.15pm: £51 in the front nave down to £16 for an unreserved Quire seat with no view, plus a booking fee. {until=2026-12-19}
+
+The Abbey's services and times are on its [Advent and Christmas page](https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/); our [Westminster Abbey guide](/articles/westminster-abbey-guide/) covers a daytime visit.
 
 ### The Tower of London
 

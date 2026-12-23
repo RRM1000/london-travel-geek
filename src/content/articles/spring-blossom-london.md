@@ -36,7 +36,7 @@ faq:
 > - **Streets:** [Notting Hill](#notting-hill-and-its-streets) has terraces of cherry blossom in front of white stucco. Late March to mid April, one to two weeks. Go early on a weekday.
 > - **Azaleas:** [Richmond Park's Isabella Plantation](#isabella-plantation-richmond-park), late April and early May. Free.
 > - **Bluebells:** April to May in Richmond Park, Bushy Park and Greenwich Park. Stay on the paths.
-> - **Wisteria:** [Hampstead's Hill Garden and Pergola](#hill-garden-and-pergola-hampstead) and a few City and Islington gardens, April into May.
+> - **Wisteria:** [Hampstead's Hill Garden and Pergola](#wisteria) and a few City and Islington gardens, April into May.
 
 *Flowering times are the Royal Parks' own, from its spring guides published in 2026. Peaks move by a fortnight either way with the winter, so the dates give a window, not a day.*
 

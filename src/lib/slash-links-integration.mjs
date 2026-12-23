@@ -23,7 +23,7 @@ const LINK = /href="(\/(?!\/)[^"#?]*?)([#?][^"]*)?"/g;
 export function slashHref(html) {
   let changed = 0;
   const out = html.replace(LINK, (whole, p, rest = "") => {
-    if (p === "/" || p.endsWith("/") || /\.[a-z0-9]{1,6}$/i.test(p)) return whole;
+    if (p === "/" || p.endsWith("/") || /\.[a-z0-9]{1,12}$/i.test(p)) return whole;
     changed++;
     return `href="${p}/${rest}"`;
   });

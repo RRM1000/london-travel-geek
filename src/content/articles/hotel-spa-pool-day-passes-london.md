@@ -34,7 +34,7 @@ Of the seven hotel spas below, four sell access on its own, two bundle it with a
 > - **The Landmark:** **[The Landmark](#the-landmark-london)** is £75 an hour, £150 for two, and requires booking ahead.
 > - **The thermal circuit:** **[Corinthia](#corinthia-london)**, £175 on weekdays and £200 at weekends.
 > - **The infinity pool:** **[Pan Pacific London](#pan-pacific-london)**, £120 for six hours with its 18.5m pool, or £157.50 for a Sunday roast and four hours. The voucher takes 7 days to activate.
-> - **With a treatment:** **[Rena Spa at Leonardo Royal St Paul's](#rena-spa-leonardo-royal-london-st-pauls)**, spa days from £125.
+> - **With a treatment:** **[Rena Spa at Leonardo Royal St Paul's](#rena-spa-at-leonardo-royal-london-st-pauls)**, spa days from £125.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 

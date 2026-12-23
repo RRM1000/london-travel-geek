@@ -89,7 +89,7 @@ Three West End shows run their own schemes as well:
 
 - **[Wicked](https://www.wickedthemusical.co.uk/faq/):** students can buy £35 tickets in person at the Apollo Victoria box office on the day of the performance, two per student ID.
 - **[Into the Woods](https://www.noelcowardtheatre.co.uk/whats-on/into-the-woods):** £25 seats for anyone 29 or under at the Noël Coward Theatre, Monday to Thursday, with photo ID.
-- **[Witness for the Prosecution](https://witnesscountyhall.com/tickets/ticket-information):** £29.50 tickets for under-26s on Thursday matinees and Tuesday to Thursday evenings, until 28 January 2027 {until=2027-01-28}.
+- **[Witness for the Prosecution](https://witnesscountyhall.com/tickets/ticket-information):** £29.50 tickets for under-26s on Thursday matinees and Tuesday to Thursday evenings, until 28 January 2027. {until=2027-01-28}
 
 **[ABBA Voyage](https://abbavoyage.com/ticketing-information/sixteen-to-twentyfive/) sells £35 Dance Floor tickets to 16 to 25s**, general admission and released in batches.
 

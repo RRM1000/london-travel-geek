@@ -150,8 +150,13 @@ if (mapPinCount >= 3 && area) {
     text: `Map of ${area.name}`,
   });
 }
+// Same rule as AreaEvents: a finished run draws no card, so it must not put a dead link in the contents.
+type RunDates = { endsOn?: string; annual?: boolean };
+const isoToday = new Date().toISOString().slice(0, 10);
+const stillOn = (e: RunDates) => !e.endsOn || !!e.annual || e.endsOn >= isoToday;
 const hasEvents =
-  !!area && (eventData.events as { guide?: string }[]).some((e) => e.guide === articleId);
+  !!area &&
+  (eventData.events as ({ guide?: string } & RunDates)[]).some((e) => e.guide === articleId && stillOn(e));
 if (hasEvents && area) {
   contentsHeadings.push({
     depth: 2,
@@ -164,8 +169,8 @@ if (hasEvents && area) {
 const venueSlug = venueEvents?.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const hasVenueEvents =
   !!venueEvents &&
-  (eventData.events as { venue?: string }[]).some(
-    (e) => e.venue === venueEvents || e.venue?.startsWith(`${venueEvents} (`),
+  (eventData.events as ({ venue?: string } & RunDates)[]).some(
+    (e) => stillOn(e) && (e.venue === venueEvents || e.venue?.startsWith(`${venueEvents} (`)),
   );
 if (hasVenueEvents) {
   contentsHeadings.push({

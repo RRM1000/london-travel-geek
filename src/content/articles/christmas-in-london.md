@@ -294,12 +294,6 @@ Beyond the free ones above, several concert halls run ticketed carol and candlel
 
 ---
 
-## Smaller December events {until=2026-12-22}
-
-**Festive Tunnel Walks, The Postal Museum, Mount Pleasant: selected dates until Tuesday 22 December 2026, 6.30pm and 7pm.** A guide walks you about 1.2km through the disused Mail Rail tunnels, along the tracks and platforms, in a hard hat and high-visibility jacket, with a detour to a festive scene from the railway's past. It takes about 1 hour 15 minutes over uneven ground in low light. **£58 a person, ages 12 and over, booking required**, on the [museum's tunnel walks page](https://www.postalmuseum.org/event/tunnel-walks/). {until=2026-12-22}
-
----
-
 ## Afternoon tea at Christmas
 
 Hotels run festive tea menus, usually from early November to the first week of January — chestnut, clementine, spiced pear, a mince pie in place of a scone. **The prices go up with it**, so a festive sitting costs more than the same tea in February.

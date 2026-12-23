@@ -77,7 +77,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 ### Winter: December to February
 
-**December** has 53 hours of sunshine and under 8 hours of daylight, and packs in the most events: the Christmas lights and markets, pantomimes, and **Hyde Park Winter Wonderland**, which runs from mid-November to early January (this season's closes on 3 January 2027). Schools break up a few days before Christmas, and on Christmas Day itself no trains, Tubes or TfL buses run. The Thames fireworks on **31 December** are ticketed rather than free to watch from the riverside enclosures, and have sold out in past years. Our [December guide](/articles/things-to-do-in-london-in-december/) has the dates, closures and transport plan.
+**December** has 53 hours of sunshine and under 8 hours of daylight, and packs in the most events: the Christmas lights and markets, pantomimes, and **Hyde Park Winter Wonderland**, which runs from mid-November to early January (the 2026/27 season closes on 3 January 2027). Schools break up a few days before Christmas, and on Christmas Day itself no trains, Tubes or TfL buses run. The Thames fireworks on **31 December** are ticketed rather than free to watch from the riverside enclosures, and have sold out in past years. Our [December guide](/articles/things-to-do-in-london-in-december/) has the dates, closures and transport plan.
 
 ![People in winter coats walking past snow-topped wooden food chalets lit up at dusk at Hyde Park Winter Wonderland](../../assets/articles/best-time-to-visit-london/winter-wonderland-food-stalls.jpg)
 *Hyde Park Winter Wonderland at dusk.*
