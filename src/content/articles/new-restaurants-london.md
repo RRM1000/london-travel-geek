@@ -3,8 +3,8 @@ title: "New Restaurants in London: What Opened from October to December 2026, an
 seoTitle: "New Restaurants in London: December 2026 Openings"
 description: "London's new restaurants, bars and cafés: Tom Booton's Ralphie's, Lenny's New Haven pizza, Dishoom Borough, Wright Brothers Covent Garden, Din Tai Fung King's Cross, and the closures."
 publishedAt: 2026-11-24
-updatedAt: 2026-12-11
-reviewBy: 2026-12-18
+updatedAt: 2026-12-23
+reviewBy: 2027-01-08
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -14,20 +14,22 @@ heroImage: "../../assets/articles/new-restaurants-london/old-compton-street-soho
 heroImageAlt: "Diners at pavement tables under the flower-covered blue awnings of Old Compton Brasserie on Old Compton Street in Soho, early evening"
 faq:
   - q: "What are the new restaurants in London for December 2026?"
-    a: "Din Tai Fung opened its King's Cross dumpling restaurant on 1 December 2026, and Caravan opened at the Southbank Centre and Big Has opened Liman, a Turkish Cypriot grill on Green Lanes, on 3 December. Tiernan & Sons, an Irish pub in the old Black Axe Mangal, and Alley Cats' Battersea Rise pizzeria followed on 5 December, and Santo Cielo's Holborn sandwich shop on 8 December. Chez Wan, a Chinese and Vietnamese wine bar in Dalston, and The Hero's Return pub at Battersea Power Station are new in December 2026 too, and Digby's Bar in Marylebone is due before the end of the month."
+    a: "Din Tai Fung opened its King's Cross dumpling restaurant on 1 December 2026, and Caravan opened at the Southbank Centre and Big Has opened Liman, a Turkish Cypriot grill on Green Lanes, on 3 December. Tiernan & Sons, an Irish pub in the old Black Axe Mangal, and Alley Cats' Battersea Rise pizzeria followed on 5 December, and Santo Cielo's Holborn sandwich shop on 8 December. Bancone's Oxford Street pasta restaurant opened on 8 December, Mr Dumpling in Chinatown on 14 December and The Hero's Return, a riverside pub at Battersea Power Station, on 16 December. Chez Wan, a Chinese and Vietnamese wine bar in Dalston, is new in December 2026 too."
+  - q: "Which new restaurants open in London in January 2027?"
+    a: "Kuchisabi at The Marquee Moon in Dalston opens on 8 January 2027, Homer Lobster in Soho on 11 January, Land's chocolate café in Hoxton on 14 January, Lucca in Chelsea on 15 January and Akoko, in its new home on Wells Street, on 21 January. Adelia in Clapham and Digby's Bar in Marylebone are due in January 2027 too."
   - q: "Which new London restaurants opened in November 2026?"
     a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
-    a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, and Brooklands by Claude Bosi at The Peninsula closes in January 2027."
+    a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, Planque in Haggerston served its last dinner on 19 December and e5 Bakehouse in London Fields traded for the last time on 20 December. Three more go in January 2027: Dinner by Heston Blumenthal on 9 January, Mambow in Clapton at the end of the month and Brooklands by Claude Bosi at The Peninsula."
 ---
 
-<!-- Monthly page: refreshed near the end of each month. This edition (11 December 2026) covers openings from mid-October to mid-December 2026, plus the rest of December 2026 and January 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
+<!-- Monthly page: refreshed near the end of each month. This edition (23 December 2026) covers openings from mid-October to December 2026, plus January and early 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
 
-**December 2026.** London's new restaurants, bars and cafés from mid-October to mid-December 2026, the openings dated for the rest of December and for January, and the notable closures. Each entry says what to order and whether you can book.
+**December 2026.** London's new restaurants, bars and cafés from mid-October to December 2026, the openings due in January and early 2027, and the notable closures. Each entry says what to order and whether you can book.
 
-> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** opened its soup dumpling restaurant at King's Cross on 1 December. **[Tiernan & Sons](#tiernan--sons-highbury)** has turned the old Black Axe Mangal into an Irish pub, and **[Chez Wan](#chez-wan-dalston)** is a new Chinese and Vietnamese wine bar in Dalston. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
+> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** opened its soup dumpling restaurant at King's Cross on 1 December. **[Tiernan & Sons](#tiernan--sons-highbury)** has turned the old Black Axe Mangal into an Irish pub, and **[The Hero's Return](#the-heros-return-battersea-power-station)** is a new riverside pub at Battersea Power Station. In January, **[Homer Lobster](#homer-lobster-soho)** opens in Soho on the 11th and **[Lucca](#lucca-chelsea)** in Chelsea on the 15th. **[Dinner by Heston Blumenthal](#dinner-by-heston-blumenthal-knightsbridge)** serves its last meal on 9 January.
 
-*Opening dates as announced by the restaurants and the trade press up to 11 December 2026. The page is refreshed at the end of each month.*
+*Opening dates as announced by the restaurants and the trade press up to 23 December 2026. The page is refreshed at the end of each month.*
 
 ---
 
@@ -47,7 +49,7 @@ Good to know: Cocoa Rooms café open 24 hours, Thu–Sun
 Button: Visit the website | https://www.londonmuseum.org.uk/smithfield/
 ```
 
-The London Museum opened in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks.
+The London Museum opened in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks. The museum is closed from 24 to 26 December. {until=2026-12-26}
 
 ### Wright Brothers, Covent Garden
 
@@ -299,7 +301,7 @@ Bubala's fourth restaurant, and its largest, at about 90 seats with 30 more outs
 
 ---
 
-## Opened and opening in December 2026
+## Opened in December 2026
 
 ### The Poet, Smithfield
 
@@ -415,7 +417,36 @@ Where: Unit 2, Sicilian Avenue, WC1A 2QD · Holborn
 Button: Visit the website | https://santocielo.co.uk/
 ```
 
-The Exmouth Market sandwich shop has opened a second counter, with the bread baked behind it. The sandwiches are made on schiacciata, a flat Tuscan bread softer than focaccia: the Santo Special has prosciutto crudo, burrata, basil pesto, truffle honey and pecorino, and the Pronto Pistachio mortadella, stracciatella and pistachio pesto ([Hot Dinners](https://www.hot-dinners.com/2026111815534/Gastroblog/Latest-news/santo-cielo-italian-sandwiches-holborn-london-opening)).
+The sandwich maker known from Exmouth Market now has a shop on Sicilian Avenue, with the bread baked there every morning. It opens 11am to 6pm Monday to Friday and 11am to 3pm on Saturday, and is closed on Sunday. The sandwiches are made on schiacciata, a flat Tuscan bread softer than focaccia: the Santo Special has prosciutto crudo, burrata, basil pesto, truffle honey and pecorino, and the Pronto Pistachio mortadella, stracciatella and pistachio pesto ([Hot Dinners](https://www.hot-dinners.com/2026111815534/Gastroblog/Latest-news/santo-cielo-italian-sandwiches-holborn-london-opening)).
+
+### Bancone, Oxford Street
+
+*Marylebone · 10 Henrietta Place, off Oxford Street, W1G · Bond Street or Oxford Circus · opened 8 December 2026 · [website](https://www.bancone.co.uk/oxford-street)*
+
+```venue-card
+What to order: Silk handkerchiefs with walnut butter and egg yolk
+Opened: 8 December 2026
+Opening times: Daily from 11.30am, to 10pm or 10.30pm; Sun to 9.30pm
+Where: 10 Henrietta Place, off Oxford Street · Bond Street or Oxford Circus
+Booking: easy | Through its site
+Button: Visit the website | https://www.bancone.co.uk/oxford-street
+```
+
+The pasta group's seventh restaurant is on the ground floor of the old Debenhams on Oxford Street, now called The M Building, and is the first to open there. The menu is Bancone's usual fresh pasta, led by the silk handkerchiefs, wide sheets in walnut butter with a confit egg yolk, plus a dish only this branch has: ravioles du Dauphiné with taleggio, pumpkin and soft herbs, served as one uncut sheet ([Hot Dinners](https://www.hot-dinners.com/2026102615472/Gastroblog/Latest-news/bancone-oxford-street-pasta-restaurant-opening)). More are in [the best Italian restaurants in London](/articles/best-italian-restaurants-london/).
+
+### Mr Dumpling, Chinatown
+
+*Chinatown · 10 Gerrard Street, W1D 5PW · Leicester Square or Piccadilly Circus · opened 14 December 2026 · [Instagram](https://www.instagram.com/mr.dumpling_chinatown/)*
+
+```venue-card
+What to order: Pork and chive or pickled cabbage dumplings
+Opened: 14 December 2026
+Seating: Room for 100
+Where: 10 Gerrard Street, W1D 5PW · Leicester Square or Piccadilly Circus
+Button: See its Instagram | https://www.instagram.com/mr.dumpling_chinatown/
+```
+
+The Goldhawk Road dumpling house has taken over the old Shu Xiang Ge hot pot restaurant for its second branch. The dumplings are the north-eastern Chinese kind, filled with prawn, pork and chive or pork and pickled cabbage, alongside potstickers, noodle soups, xiao long bao and steamed buns ([Hot Dinners](https://www.hot-dinners.com/2026120815586/Gastroblog/Latest-news/mr-dumpling-opening-london-chinatown)). For the rest of the neighbourhood, see [the best food in Chinatown](/articles/best-food-chinatown-london/).
 
 ### Chez Wan, Dalston
 
@@ -434,11 +465,11 @@ Eric Wan and Dan Long, who run Tempo together, run this 20-seat Chinese and Viet
 
 ### The Hero's Return, Battersea Power Station
 
-*Battersea · Unit 29, Circus West, Battersea Power Station, SW8 4NN · Battersea Power Station · new in December 2026 · [website](https://www.theherosreturn.pub/)*
+*Battersea · Unit 29, Circus West, Battersea Power Station, SW8 4NN · Battersea Power Station · opened 16 December 2026 · [website](https://www.theherosreturn.pub/)*
 
 ```venue-card
 What to order: Ox heart with hand-cut chips
-Opened: December 2026
+Opened: 16 December 2026
 Where: Unit 29, Circus West, SW8 4NN · Battersea Power Station
 Seating: A riverside terrace for 40
 Booking: easy | Through its website
@@ -447,22 +478,25 @@ Button: Visit the website | https://www.theherosreturn.pub/
 
 The group behind the pasta restaurant Bancone runs this riverside pub in the old No 29 bar, next to Wright Brothers. The executive chef is Jonathan Woolway, chef-patron of The Shed in Swansea after 17 years at St John, and the menu includes ox heart with hand-cut chips and peppercorn sauce, and cold roast Gower lamb with celeriac remoulade and pickled walnut ([Hot Dinners](https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station)).
 
-### Digby's Bar, Marylebone
-
-*Marylebone · 2 Seymour Place, W1H 5AZ · Marble Arch · opens December 2026 · [Instagram](https://www.instagram.com/digbysbar/)*
-
-```venue-card
-What to drink: English sparkling wine, by the glass
-Opens: December 2026
-Where: 2 Seymour Place, W1H 5AZ · Marble Arch
-Button: See its Instagram | https://www.instagram.com/digbysbar/
-```
-
-Digby Fine English, the Sussex sparkling wine house whose wine is poured on British Airways and in the House of Commons, opens its London flagship over two floors, with a private tasting room downstairs. Every Digby wine is poured by the glass and the bottle, alongside oysters, caviar and lobster rolls; the seafood comes with the team behind Faber in Hammersmith ([Hot Dinners](https://www.hot-dinners.com/2026120215572/Gastroblog/Latest-news/digbys-english-wine-bar-marylebone-london)). No menu has been published yet; its Instagram will announce the opening day.
+On New Year's Eve there is an early family feast with a countdown at 7pm (£75, or £20 for children aged 4 to 12) and an evening feast at £130. {until=2026-12-31}
 
 ---
 
-## Opening in January 2027
+## Opening in January and early 2027
+
+### Kuchisabi at The Marquee Moon, Dalston
+
+*Dalston · 48 Stoke Newington Road, N16 7XJ · Dalston Kingsland · opens 8 January 2027 · [book a table](https://themarqueemoon.uk/book)*
+
+```venue-card
+What to order: French onion soup with Suntory whisky
+Opens: 8 January 2027
+Seating: 20 covers in the back room
+Where: 48 Stoke Newington Road, N16 7XJ · Dalston Kingsland
+Button: Book a table | https://themarqueemoon.uk/book
+```
+
+Lana Matsuyama, a Japanese-American chef from Portland, Oregon, who has cooked at Brutto, Moro and Sessions Arts Club, takes over the kitchen of this Dalston pub and music venue. She cooks American bistro dishes with Japanese ingredients: French onion soup with whisky, kombu and sake, crab toast on Asahi beer bread, lamb chops with sesame butter ([London x London](https://www.londonxlondon.com/kuchisabi-marquee-moon-dalston-residency/)). The front bar has its own menu of snacks.
 
 ### Homer Lobster, Soho
 
@@ -481,26 +515,67 @@ Button: Visit the website | https://homerfoodgroup.com/homer-lobster
 
 Homer Lobster started in Paris and ran a two-week pop-up on the South Bank in 2025 before taking this Soho shop, next door to Crème. Besides the lobster and crayfish roll, the sandwiches include a crab roll, a tuna melt made with belly tuna, salmon pastrami and a lobster grilled cheese, and any of them can be topped with caviar ([Hot Dinners](https://www.hot-dinners.com/2026062615156/Gastroblog/Latest-news/homer-lobster-opening-london-soho)). More are in [the best sandwiches in London](/articles/best-sandwiches-london/).
 
+### Land, Hoxton
+
+*Hoxton · 386 Geffrye Street, E2 8EA · Hoxton · opens 14 January 2027 · [website](https://landchocolate.com/)*
+
+```venue-card
+What to order: Hot chocolate and a chocolate bake
+Opens: 14 January 2027
+Seating: Eight seats, 12 in warm weather
+Where: 386 Geffrye Street, E2 8EA · Hoxton
+Button: Visit the website | https://landchocolate.com/
+```
+
+Phil Landers makes his Land chocolate bars from the bean in Bethnal Green, and is moving the factory to a unit beside Hoxton station with a small café attached. Marble Bakery bakes there with Land's chocolate, the coffee is from Origin, and a floor-to-ceiling window looks on to the chocolate being made ([Hot Dinners](https://www.hot-dinners.com/2026120915587/Gastroblog/Latest-news/land-chocolate-factory-cafe-hoxton-station)). More are in [the best hot chocolate in London](/articles/best-hot-chocolate-london/).
+
 ### Lucca, Chelsea
 
 *Chelsea · 27 Cale Street, SW3 3QP · South Kensington or Sloane Square · opens 15 January 2027 · [book a table](https://www.sevenrooms.com/explore/luccalondon/reservations/create/search/)*
 
 ```venue-card
-Known for: Lemon sea bass at the Istanbul original
+What to order: Sea bass with lemon and yuzu
 Opens: 15 January 2027
 Where: 27 Cale Street, SW3 3QP · South Kensington or Sloane Square
 Button: Book a table | https://www.sevenrooms.com/explore/luccalondon/reservations/create/search/
 ```
 
-Lucca has run in Istanbul since 2004, and its London branch takes the Chelsea site Beefbar left for Soho. The Istanbul menu runs from pasta and pizzettas to poke bowls, with lemon sea bass and mint risotto as a signature, though [Hot Dinners notes](https://www.hot-dinners.com/2026110915512/Gastroblog/Latest-news/lucca-restaurant-mediterranean-chelsea-london) the London menu has not been published. Bookings are open from 15 January.
+Lucca has run in Istanbul since 2004, and its London branch takes the Chelsea site Beefbar left for Soho. Max Wilson, previously of Lita and La Trompette, runs the kitchen, with red shrimp carpaccio with kumquat, sea bass with lemon and yuzu, and rib-eye with chimichurri and yoghurt among the dishes announced ([Hot Dinners](https://www.hot-dinners.com/2026110915512/Gastroblog/Latest-news/lucca-restaurant-mediterranean-chelsea-london)). The bar has a listening lounge. Bookings are open from 15 January.
+
+### Akoko, Fitzrovia
+
+*Fitzrovia · 14 Wells Street, W1T 3PG · Oxford Circus or Tottenham Court Road · reopens 21 January 2027 · [book a table](https://www.sevenrooms.com/reservations/akoko)*
+
+```venue-card
+What to order: The West African tasting menu
+Opens: 21 January 2027, in its new home
+Seating: 40, plus a 10-seat chef's table
+Where: 14 Wells Street, W1T 3PG · Oxford Circus or Tottenham Court Road
+Button: Book a table | https://www.sevenrooms.com/reservations/akoko
+```
+
+Akoko, which holds a Michelin star for its West African tasting menu, has left Berners Street after six years and reopens around the corner on Wells Street with more seats. New dishes include goat fataya, a fried pastry, with black truffle, and a Gambian-inspired stew with scallops ([Hot Dinners](https://www.hot-dinners.com/2026121615619/Gastroblog/Latest-news/akoko-moving-fitzrovia-london-west-african)). See [the best West African restaurants in London](/articles/best-west-african-restaurants-london/) for others.
+
+### Digby's Bar, Marylebone
+
+*Marylebone · 2 Seymour Place, W1H 5AZ · Marble Arch · opens January 2027 · [Instagram](https://www.instagram.com/digbysbar/)*
+
+```venue-card
+What to drink: English sparkling wine, by the glass
+Opens: January 2027
+Where: 2 Seymour Place, W1H 5AZ · Marble Arch
+Button: See its Instagram | https://www.instagram.com/digbysbar/
+```
+
+Digby Fine English, the Sussex sparkling wine house whose wine is poured on British Airways and in the House of Commons, opens its London flagship over two floors, with a private tasting room downstairs. Every Digby wine is poured by the glass and the bottle, alongside oysters, caviar and lobster rolls; the seafood comes with the team behind Faber in Hammersmith ([Hot Dinners](https://www.hot-dinners.com/2026120215572/Gastroblog/Latest-news/digbys-english-wine-bar-marylebone-london)). Its Instagram will announce the opening day.
 
 ### Kong, Spitalfields
 
-*Spitalfields · 9–11 Folgate Street, E1 6BX · Liverpool Street or Shoreditch High Street · opens January 2027 · [website](https://www.kongiskong.com/)*
+*Spitalfields · 9–11 Folgate Street, E1 6BX · Liverpool Street or Shoreditch High Street · opens early 2027 · [website](https://www.kongiskong.com/)*
 
 ```venue-card
 What it is: Part pub, part all-day Chinese kitchen
-Opens: January 2027
+Opens: Early 2027
 Where: 9–11 Folgate Street, E1 6BX · Liverpool Street or Shoreditch High Street
 Button: Visit the website | https://www.kongiskong.com/
 ```
@@ -509,11 +584,11 @@ Andrew Wong, whose A. Wong in Pimlico holds two Michelin stars, and Dishoom co-f
 
 ### Mirrors at the ICA, St James's
 
-*St James's · The ICA, The Mall, SW1Y 5AH · Charing Cross or Piccadilly Circus · opens January 2027 · [Instagram](https://www.instagram.com/mirrorslondon/)*
+*St James's · The ICA, The Mall, SW1Y 5AH · Charing Cross or Piccadilly Circus · opens early 2027 · [Instagram](https://www.instagram.com/mirrorslondon/)*
 
 ```venue-card
 What to order: Tuna fricassée, or prawn cappelletti
-Opens: January 2027
+Opens: Early 2027
 Where: The ICA, The Mall, SW1Y 5AH · Charing Cross or Piccadilly Circus
 Good for: A café by day, a wine bar by night
 Button: See its Instagram | https://www.instagram.com/mirrorslondon/
@@ -533,11 +608,27 @@ Seating: Counter seats for a quick bowl
 Button: Visit the website | https://adeliarestaurant.com/
 ```
 
-Thomas Texido, formerly in operations at Big Mamma and MJMK, opens a pasta bar in the old Bistro Union space, with pasta shipped from Gragnano. [Hot Dinners lists](https://www.hot-dinners.com/2026111015515/Gastroblog/Latest-news/adelia-fresh-pasta-restaurant-abbeville-clapham) spaghetti al limone with butter, Parmigiano and basil, ziti alla genovese with slow-cooked beef shin and wild boar pappardelle, with meat from The Ginger Pig nearby. It is meant as a drop-in neighbourhood place. Its site has a mailing list that announces when bookings open.
+Thomas Texido, formerly in operations at Big Mamma and MJMK, opens a pasta bar in the old Bistro Union space, with pasta shipped from Gragnano. [Hot Dinners lists](https://www.hot-dinners.com/2026111015515/Gastroblog/Latest-news/adelia-fresh-pasta-restaurant-abbeville-clapham) spaghetti al limone with butter, Parmigiano and basil, ziti alla genovese with slow-cooked beef shin and wild boar pappardelle, with meat from The Ginger Pig nearby. It is meant as a drop-in neighbourhood place, open from noon to 11pm and closed on Mondays and Tuesdays. Its site has a mailing list that announces when bookings open.
 
 ---
 
 ## Closed and closing
+
+### Planque, Haggerston
+
+The restaurant and wine cellar under two railway arches on Acton Mews served its last dinner on 19 December 2026, after five years ([Hot Dinners](https://www.hot-dinners.com/2026121415613/Gastroblog/Latest-news/planque-restaurant-closing-hoxton)). Seb Myers' cooking there, pig's head and smoked eel pâté en croûte among it, put it second in SquareMeal's top 100 London restaurants for 2026.
+
+### e5 Bakehouse, London Fields
+
+The sourdough bakery under the arches on Mentmore Terrace traded for the last time on 20 December 2026 after 16 years, citing rents, and its cafés in Poplar and at the V&A East Storehouse are closing too ([Restaurant Online](https://www.restaurantonline.co.uk/Article/2026/12/21/e5-bakehouse-to-close-all-three-london-sites/)). [The best bakeries in London](/articles/best-bakeries-london/) has others.
+
+### Dinner by Heston Blumenthal, Knightsbridge
+
+Heston Blumenthal's two-Michelin-star restaurant of historic British dishes, meat fruit among them, holds its final service at the Mandarin Oriental Hyde Park on 9 January 2027 after sixteen years ([Mandarin Oriental](https://www.mandarinoriental.com/en/london/hyde-park/dine/dinner-by-heston-blumenthal)).
+
+### Mambow, Clapton
+
+Abby Lee and Vanessa Fernandes close their Malaysian restaurant at the end of January 2027 ([SquareMeal](https://www.squaremeal.co.uk/restaurants/news/london-restaurants-closed-2026_10675)).
 
 ### Café TPT, Chinatown
 
