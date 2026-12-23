@@ -3,9 +3,9 @@ title: "Dinner and a Show in London: Jazz Suppers, Cabaret Dinners, Drag Brunche
 seoTitle: "Dinner and a Show London 2027: Jazz, Cabaret & Brunch"
 description: "A free house band with a £16.95 prix fixe at Brasserie Zédel, jazz with dinner from £16 at the 606 Club, burlesque at The Maine and Basil Fawlty serving the soup. What the show costs on top of the food, which nights, and what to book."
 publishedAt: 2026-06-21
-updatedAt: 2026-12-04
+updatedAt: 2026-12-23
 fullCheckMonths: 12
-reviewBy: 2026-12-14
+reviewBy: 2027-02-03
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -15,13 +15,13 @@ heroImage: "../../assets/articles/dinner-and-a-show-london/quaglinos.jpg"
 heroImageAlt: "A singer and band perform on the stage at Quaglino's while diners eat at candlelit tables in front"
 faq:
   - q: "Where can I get dinner and a show in London?"
-    a: "It depends how much of a show you want. For a band playing while you eat, with no ticket at all, Brasserie Zédel's house band plays every day and the prix fixe is £16.95 for two courses. For a proper jazz gig with dinner at your table, the 606 Club in Chelsea charges £16 to £23 a head for the music and serves à la carte. For a full production with dinner, The London Cabaret Club's Gold tier includes three courses from £99.50, and 58th Street in Peckham is six courses and three sets of live jazz from £119.85."
+    a: "It depends how much of a show you want. For a band playing while you eat, with no ticket at all, Brasserie Zédel's house band plays every day and the prix fixe is £16.95 for two courses. For a proper jazz gig with dinner at your table, the 606 Club in Chelsea charges £16 to £23 a head for the music and serves à la carte. For a full production with dinner, The London Cabaret Club's Gold tier includes three courses from £99.50, and 58th Street in Peckham is six courses and three sets of live jazz from £124.85."
   - q: "Which London restaurants have live music every night?"
     a: "Brasserie Zédel has a house band every day of the week, lunchtimes at the weekend as well as evenings. The Blues Kitchen in Camden has a named music night every night with free entry from 9.45pm. PizzaExpress Live's Holborn and Chelsea rooms book an act every night of the week, and the 606 Club runs two sets every evening. Quaglino's has music Monday to Saturday."
   - q: "Do you pay extra for the music at London restaurants?"
     a: "Often, and it is added to the bill rather than sold as a ticket. Toulouse Lautrec adds £5 a head on Thursdays and £7 on Fridays and Saturdays; Oriole's cover runs £4 to £12; Mu's £8 is optional; The Ned's Parlour charges £20 unless you take its £80 set menu; the 606 Club's is £16 to £23. Brasserie Zédel, Quaglino's, Dishoom Kensington and The Blues Kitchen's nightly music carry no charge."
   - q: "Is there a gospel brunch in London?"
-    a: "The House Gospel Choir sang brunches at O2 Academy Islington in December 2026, and Ticketmaster sells its next dates. Amazing Grace near London Bridge is in a former church and is often called a gospel brunch, but its weekend brunch is live acoustic music, not a choir."
+    a: "The House Gospel Choir sings occasional brunches at O2 Academy Islington, sold by Ticketmaster; the last were in December 2026. Amazing Grace near London Bridge is in a former church and is often called a gospel brunch, but its weekend brunch is live acoustic music, not a choir."
   - q: "What is the cheapest dinner and a show in London?"
     a: "Dalston Superstore's drag brunch is £8 with a mimosa or soft drink, every Saturday and Sunday. The Blues Kitchen's live music is free and mains start around £13. Brasserie Zédel's house band costs nothing on top of a £16.95 two-course prix fixe. For a jazz club, the 606 Club's Sunday lunch music charge is £16."
 ---
@@ -121,7 +121,7 @@ The rooms are small and the tables close together, with the band a few feet away
 
 ```venue-card
 The show: Jazz, Latin or soul, from 8pm, 9pm at weekends
-What to order: Grilled sea bream with ratatouille, £23.95
+What to order: Grilled sea bass with ratatouille, £24.95
 Price: Music £18 Sun–Thu, £23 Fri–Sat, £16 Sunday lunch
 Dress code: Smart casual, no shorts
 Where: 90 Lots Road, SW10 · Chelsea
@@ -133,7 +133,7 @@ A basement club seating about 100. Sunday lunch has doors at 12.30pm and music f
 
 ![A pianist and a saxophonist play in front of the lit 606 sign, beside round tables laid with white cloths and candles](../../assets/articles/dinner-and-a-show-london/606-club.jpg)
 
-The kitchen is à la carte and cooked to order: a rib-eye with chips at £29.35, slow-cooked duck leg with a honey, soy and ginger glaze at £20.75. It is licensed as a restaurant, so non-members drink only if they eat. Book by phone; without your confirmation the table goes to the waiting list.
+The kitchen is à la carte and cooked to order: a rib-eye with chips at £29.95, slow-cooked duck leg with a honey, soy and ginger glaze at £21.75. It is licensed as a restaurant, so non-members drink only if they eat. Book by phone; without your confirmation the table goes to the waiting list.
 
 ### Jazz Cafe, Camden
 
@@ -150,7 +150,7 @@ Booking: ticket | The restaurant ticket is the table
 Button: Book a restaurant ticket | https://thejazzcafe.com/restaurant-bookings/
 ```
 
-A two-level music venue where the first-floor restaurant is a mezzanine looking down on the stage. You do not book a table separately: each gig sells **restaurant tickets** beside standing ones. Standing was £15 to £20 for the acts listed in late September 2026. The menu that month ran from a birria taco at £11.50 to a rib-eye with chimichurri at £34.
+A two-level music venue where the first-floor restaurant is a mezzanine looking down on the stage. You do not book a table separately: each gig sells **restaurant tickets** beside standing ones. Standing was £15 to £20 for most acts in autumn 2026. The menu runs from a birria taco at £11.50 to a rib-eye with chimichurri at £34.
 
 ![Diners eat on the first-floor mezzanine at the Jazz Cafe, looking down on a band playing on the stage below](../../assets/articles/dinner-and-a-show-london/jazz-cafe.jpg)
 
@@ -162,13 +162,13 @@ The music usually starts 60 to 90 minutes after doors. **The age limit is strict
 
 ```venue-card
 The show: Live music in the dining room, Thu–Sat from 7pm
-What to order: Cassoulet with confit duck, £26
+What to order: Cassoulet with confit duck, £28
 Price: ££, plus £5 a head Thu, £7 Fri–Sat
 Where: 140 Newington Butts, SE11 · Kennington
 Button: Book a table | https://toulouselautrec.co.uk/restaurant/#book
 ```
 
-A French brasserie with a separate jazz club upstairs with its own ticketed programme. In the restaurant you eat the full menu: seared foie gras with prune jam at £17, or a 32-day rib-eye at £36. The cassoulet has Toulouse sausage and pork belly too. The music charge goes on the bill at the end.
+A French brasserie with a separate jazz club upstairs with its own ticketed programme. In the restaurant you eat the full menu: seared foie gras at £18, or a 300g rib-eye at £36. The cassoulet has Toulouse sausage and pork belly too. The music charge goes on the bill at the end.
 
 ![A four-piece band plays on the stage of the Toulouse Lautrec jazz club, with people seated at small tables in front](../../assets/articles/dinner-and-a-show-london/toulouse-lautrec.jpg)
 
@@ -199,7 +199,7 @@ The cover charge goes on the bill and is paid to the band; each night's figure i
 
 ```venue-card
 The show: Jazz, Wed–Sun
-What to order: Seabass with miso garlic butter, £32
+What to order: Seabass with yuzu beurre blanc, £32
 Price: ££, plus an optional £8 music charge
 Closed: Monday and Tuesday
 Where: 432–434 Kingsland Road, E8 · Dalston
@@ -262,7 +262,7 @@ You book a table as normal, the music is background you can talk over, and it co
 
 ```venue-card
 The show: A house band every day, no music charge
-What to order: Vichyssoise, then steak haché
+What to order: Celeriac soup, then steak haché
 Price: £16.95 for two courses, £19.95 for three
 Where: 20 Sherwood Street, W1F · Piccadilly
 Booking: easy | Walk-ins are taken, but booking is advised
@@ -468,14 +468,14 @@ These sell a show first. You buy a ticket at a set time, and dinner is either in
 
 ```venue-card
 The show: 1930s speakeasy, live jazz and burlesque
-Price: £74.85, or from £119.85 with six courses
+Price: £74.85, or from £124.85 with six courses
 Takes: About three hours 45 minutes, from 6pm
 Dress code: "1930s luxe": black, white and metallics
 Where: 133 Rye Lane, SE15 · 3 min from Peckham Rye
 Button: Book tickets | https://58thstreet.co.uk/reservations/
 ```
 
-A New York speakeasy show with **three sets of live jazz** from The 58th Street Stompers, burlesque and a story told around you. **The cheaper ticket is experience-only, and the dining one is called "Park Avenue"**, so you can see the whole show without the dinner. The first evening course is at 6.30pm and there is no admission after 7pm, with matinees from noon.
+A New York speakeasy show with **three sets of live jazz** from The 58th Street Stompers, burlesque and a story told around you. **The cheaper ticket is a bar seat with no food**, so you can see the whole show without the dinner; with six courses it is £124.85 at the rail or £159.85 at a private table. The first evening course is at 6.30pm and there is no admission after 7pm, with matinees from noon.
 
 ![A singer in a feathered headdress and beaded 1920s dress performs at a vintage microphone, with diners at lamplit tables behind](../../assets/articles/dinner-and-a-show-london/58th-street.jpg)
 
@@ -495,7 +495,7 @@ Booking: ticket | Non-refundable
 Button: Book tickets | https://www.thelondoncabaretclub.com/book-tickets/
 ```
 
-A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. There is a Great Gatsby New Year's Eve party on 31 December. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
+A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. A Valentine's edition, Gatsby with Love, is on 13 February 2027, and La Notte Italiana, a show of Italian music and dance, takes over from 15 April to 28 August 2027. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
 
 ![Dancers in gold feathered headdresses and capes performing on stage](../../assets/articles/dinner-and-a-show-london/the-london-cabaret-club.jpg)
 
@@ -527,7 +527,7 @@ Tables are held for two hours, and groups of nine or more eat a set menu. Shorts
 
 ```venue-card
 The show: Jazz Tue–Sat, burlesque Thu–Sat
-What to order: Sticky short ribs, £30
+What to order: Sticky short ribs, £39
 Price: £££
 Opening times: Daily from 5.30pm
 Good to know: 18+, "smart elegant"
@@ -535,7 +535,7 @@ Where: 6 Medici Court, W1S · Mayfair
 Button: Book a table | https://www.sevenrooms.com/reservations/themainemayfair
 ```
 
-A Mayfair brasserie with a stage in the dining room, then DJs in the Powder Room from 11pm at weekends. The food is big-ticket: fried buttermilk chicken with Oscietra caviar at £75, an angry lobster pasta with a whole lobster at £80, a 1.2kg dry-aged tomahawk at £165. A 15% service charge is added. For less, weekday lunch in its tavern is £24 for two courses, without the show.
+A Mayfair brasserie with a stage in the dining room, then DJs in the Powder Room from 11pm at weekends. The food is big-ticket: truffle-roasted chicken at £55, crab cakes at £25, an angry lobster pasta with a whole lobster at £89. A 15% service charge is added. For less, weekday lunch in its tavern is £24 for two courses, without the show.
 
 ![A trumpeter performs on the brasserie stage at The Maine under a large crystal chandelier, with diners at nearby tables](../../assets/articles/dinner-and-a-show-london/the-maine-mayfair.jpg)
 
@@ -567,7 +567,7 @@ Where: 126 Drury Lane, WC2B · Covent Garden
 Button: Book a table | https://cloudeu01.avenista.net/SarastroRestaurant/Bookings/sarastro
 ```
 
-A theatrical Turkish-Mediterranean restaurant behind the Theatre Royal, with its tables in gilded opera boxes, and live acts **Thursday to Sunday evenings**: 70s and 80s nights, a Marilyn Monroe tribute and gypsy swing on Thursdays, Latin on Fridays, Rat Pack or ABBA tributes on Saturdays, and **opera with a string quartet on Sundays**. On music nights tables under six must order at least two courses from the menu, which runs up to rack of lamb at £37.50.
+A theatrical Turkish-Mediterranean restaurant behind the Theatre Royal, with its tables in gilded opera boxes, and live acts **Thursday to Sunday evenings**: 70s and 80s nights, a Marilyn Monroe tribute and gypsy swing on Thursdays, Latin on Fridays, Rat Pack or ABBA tributes on Saturdays, and **opera with a string quartet on Sundays**. On music nights tables under six must order at least two courses from the menu, which runs up to rack of lamb at £38.50.
 
 ![Sarastro's long dining room, with gilded opera-box balconies and a table laid down the centre](../../assets/articles/dinner-and-a-show-london/sarastro.jpg)
 
@@ -596,21 +596,22 @@ The set menu is served in a Bloomsbury hotel. You are a hotel guest, not an audi
 
 ![Manuel, in a white waiter's jacket, walks between diners at numbered tables in a hotel function room, with Sybil and Basil behind](../../assets/articles/dinner-and-a-show-london/faulty-towers.jpg)
 
-### The Murdér Express, Bethnal Green
+### The Murdér Express, London Bridge
 
 *££ · Bethnal Green · Arch 63, Pedley Street, E1 · Cited by 2 sources · [its site](https://themurderexpress.com/bethnalgreen/)*
 
 ```venue-card
-The show: Solve a murder in a 1937 dining car
-What to order: Three courses, included; drinks extra
+The show: Solve a murder in a 1920s dining car
+What to order: Five courses, served through the show
 Price: ££
-Takes: Two hours
-Good to know: Ages 5 to 14 only before 8pm
-Where: Arch 63, Pedley Street, E1 · 7 min from Bethnal Green
-Button: Visit the website | https://themurderexpress.com/bethnalgreen/
+Opens: 4 February 2027 at London Bridge
+Where: Crucifix Lane, SE1 · London Bridge
+Button: Visit the website | https://themurderexpress.com/
 ```
 
-The train is in a railway arch, and the current production, *Part Deux: The Jewel of the Empire*, puts a diamond on board and you solve the murder over three courses — the published example is asparagus velouté, chicken breast with peppercorn sauce and a chocolate brownie. The two hours start the moment the doors open. The producers want you in character, so dress for dinner. The age rule goes by the show's start time. There are three steps up into the train, with a ramp for most wheelchairs if you ask ahead.
+After eight years in a Bethnal Green railway arch, the show moves to a bigger train with 60 seats in the arches on Crucifix Lane. The first production there, ***Journey Into the Shadows***, is a new prequel that opens on **4 February 2027**: you meet the suspects, pick up clues and try to solve the murder over a five-course menu ([BroadwayWorld](https://www.broadwayworld.com/westend/article/THE-MURDR-EXPRESS-to-Move-to-Larger-London-Bridge-Venue-in-February-2027-20261123)). Tilly's Music Hall, a cocktail bar with live acts, is the waiting room. The producers want you in character, so dress for dinner.
+
+The last trains leave the old station, Arch 63 on Pedley Street, on 3 January 2027, with *Part Deux: The Jewel of the Empire* over three courses. {until=2027-01-03}
 
 ![A waiter in a waistcoat and bow tie serves a dish to diners in the train-carriage dining car, with a landscape projected in the windows](../../assets/articles/dinner-and-a-show-london/the-murder-express.jpg)
 
@@ -644,7 +645,7 @@ Booking: ticket
 Button: Book tickets | https://www.tastefilm.co.uk/get-tickets
 ```
 
-A film on screen and a multi-course menu cooked to match it, course by course, as the scenes arrive: burgers, shakes and "an adrenaline shot" for *Pulp Fiction* over five courses. The Christmas run includes *Home Alone*, *Elf*, *Love Actually* (seven courses) and *The Nightmare Before Christmas* (six). It runs at Parlour, Jesse Dunford Wood's gastropub in Kensal Green, and at The Refinery Citypoint opposite Moorgate station. There is no live cast. *Pulp Fiction* carries its film's 18 rating.
+A film on screen and a multi-course menu cooked to match it, course by course, as the scenes arrive: burgers, shakes and "an adrenaline shot" for *Pulp Fiction* over five courses. *Ratatouille* gets seven courses; *Back to the Future*, *Matilda* and *Finding Nemo* get five. It runs at Parlour, Jesse Dunford Wood's gastropub in Kensal Green, and at The Refinery Citypoint opposite Moorgate station. There is no live cast. *Pulp Fiction* carries its film's 18 rating.
 
 ![A table laid with themed cocktails and a starter in front of the screen during a Taste Film dinner](../../assets/articles/dinner-and-a-show-london/taste-film.jpg)
 
@@ -662,7 +663,7 @@ Where: The O2 · North Greenwich
 Button: Book tickets | https://mammamiatheparty.com/london/tickets/
 ```
 
-A Greek taverna set inside The O2, where a Sandi Toksvig story plays out around, above and below the tables over a four-course Greek sharing menu — mezze, lamb stifado and slow-cooked beef, a dessert plate with baklava and orange ravani — and then the room becomes an ABBA disco. **Tier C, with a view restricted by pillars, is £120 off-peak and £154 peak; Tier A is £213 to £246.** Tables are pre-allocated. Tickets are on sale to 4 April 2027.
+A Greek taverna set inside The O2, where a Sandi Toksvig story plays out around, above and below the tables over a four-course Greek sharing menu — mezze, lamb stifado and slow-cooked beef, a dessert plate with baklava and orange ravani — and then the room becomes an ABBA disco. **Tier C, with a view restricted by pillars, is £120 off-peak and £154 peak; Tier A is £213 to £246.** Tables are pre-allocated.
 
 ![Looking down on the Greek taverna set of Mamma Mia! The Party, with diners at long tables, balconies and a fountain](../../assets/articles/dinner-and-a-show-london/mamma-mia-the-party.jpg)
 
@@ -805,7 +806,7 @@ GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t5275?partn
 * **Check whether the music is on the bill.** Toulouse Lautrec (£5–£7), Oriole (£4–£12), Mu (£8, optional), The Parlour (£20 off the set menu), The Piano Works (£5 at 7.30pm) and the 606 Club (£16–£23) add it at the end. Zédel, Quaglino's, Dishoom Kensington and The Blues Kitchen do not.
 * **A dinner booking is not always a show booking.** At Boisdale the restaurant and the music are separate tickets; at Crazy Coqs the show and Brasserie Zédel's dinner are separate; at the Kit Kat Club, food is cleared before the curtain.
 * **The cheapest tier may have no food in it.** The London Cabaret Club's Silver and 58th Street's experience-only tickets are the show without dinner.
-* **Age limits vary widely.** Jazz Cafe, INCA, The Maine, The Piano Works and the drag brunches are 18+. Sarastro is over-14s from 7pm Thursday to Saturday, Boisdale's evening music 13+, the Thames cruises 13+. The London Cabaret Club takes children from 7, Mamma Mia! The Party and The Murdér Express from 5.
+* **Age limits vary widely.** Jazz Cafe, INCA, The Maine, The Piano Works and the drag brunches are 18+. Sarastro is over-14s from 7pm Thursday to Saturday, Boisdale's evening music 13+, the Thames cruises 13+. The London Cabaret Club takes children from 7, Mamma Mia! The Party from 5.
 * **Keep quiet in the jazz clubs.** Ronnie Scott's and the PizzaExpress rooms are listening rooms; to talk over the music, choose a restaurant from the second section.
 * **Dress up for the shows.** 58th Street asks for "1930s luxe", The London Cabaret Club for "smart elegance", INCA and The Maine for "smart elegant". The jazz clubs are smart casual, and the 606 turns away shorts.
 * **November is jazz month.** The EFG London Jazz Festival is held across the city every November; [our festival guide](/articles/london-jazz-festival/) has what is on where.
