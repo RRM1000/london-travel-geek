@@ -292,7 +292,7 @@ What to order: Escargots de Bourgogne, filet de bœuf
 Price: £35 and over a head
 Last night at Bank: New Year's Eve closing party, 31 December 2026
 Reopens: One Millennium Bridge, February 2027
-Where: Roof of 1 Poultry, Bank, until 31 December 2026
+Where: 1 Poultry, Bank, to 31 December 2026; closed until the move
 Booking: ahead | Groups of up to 12
 Button: Book a table | https://coqdargent.co.uk/book-a-table/
 ```

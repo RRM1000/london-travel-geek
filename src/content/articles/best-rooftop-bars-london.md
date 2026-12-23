@@ -199,7 +199,7 @@ The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls,
 What to drink: Cloud Nine or the White Gold Martini
 Last night at Bank: New Year's Eve closing party, 31 December 2026
 Reopens: One Millennium Bridge, February 2027
-Where: Roof of No. 1 Poultry, Bank, until 31 December 2026
+Where: No. 1 Poultry, Bank, to 31 December 2026; closed until the move
 Button: Visit the website | https://coqdargent.co.uk/
 ```
 
@@ -505,6 +505,7 @@ Bar: JOIA
 Opening times: Roof bar closed for the season
 Restaurant: Open, on the 15th floor
 Where: art'otel, Battersea Power Station
+Button: Visit the website | https://www.joiabattersea.co.uk/
 ```
 
 **Bussey** is a tropical-themed roof with pizza and an open shelter over the seats. **JOIA** is the roof of the art'otel at Battersea Power Station, looking at the chimneys. Henrique Sá Pessoa's Portuguese cooking in JOIA and the Perola cocktail bar stay open.
