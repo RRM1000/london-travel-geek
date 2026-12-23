@@ -3,8 +3,8 @@ title: "How to Get to Wembley Stadium and OVO Arena: Parking, Trains and Getting
 seoTitle: "Wembley Stadium Parking, Stations and Last Trains Home"
 description: "Event-day parking at Wembley Stadium and OVO Arena: £50 official, a £130 fine on the street, £3 a stop out. Which station to use and the last trains home."
 publishedAt: 2026-07-10
-updatedAt: 2026-11-15
-reviewBy: 2026-12-21
+updatedAt: 2026-12-23
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -58,8 +58,6 @@ Two stops from Baker Street on the Metropolitan, and on the Jubilee. You come ou
 ![Wembley Stadium's glass front and arch seen from the foot of the Olympic Steps, bollards across the plaza in the foreground](../../assets/articles/wembley-stadium-arena-guide/olympic-steps.jpg)
 
 *The Olympic Steps.*
-
-> ⚠️ **Lift works.** Until **autumn 2026** there is **no lift between the street and the ticket hall** on the Olympic Way side; step-free access is via the **Bridge Road entrance**. Lifts to the platforms are unaffected. Check TfL's station page on the day.
 
 ### Wembley Stadium station: an event station
 
@@ -416,7 +414,7 @@ Our [luggage storage guide](/articles/luggage-storage-london/) covers Stasher an
 
 **The free accessible shuttle** runs from **the lift entry at Wembley Park station, beside Olympic Way**, to Rutherford Way and Engineers Way, roughly **every 30 minutes**, from 30 minutes before gates open until an hour after the event. It takes up to ten people. There is also a pushing and chaperone service from the drop-off at every event, which cannot be booked.
 
-**By station:** Wembley Park is step-free from street to train (see the lift works above); the Jubilee needs a boarding ramp, which staff at your starting station will arrange. Wembley Central is step-free to the platform only. Wembley Stadium station's step-free route between platforms goes via the street, and Chiltern needs two hours' notice for assistance.
+**By station:** Wembley Park is step-free from street to train , and the Bridge Road entrance is the alternative if the Olympic Way lift is out (check TfL's station page on the day); the Jubilee needs a boarding ramp, which staff at your starting station will arrange. Wembley Central is step-free to the platform only. Wembley Stadium station's step-free route between platforms goes via the street, and Chiltern needs two hours' notice for assistance.
 
 **Inside the stadium:** four lifts from ground level to the concourse, lifts to every level, **147 accessible toilets** (RADAR key or ask a steward), wheelchairs to borrow, relief areas for assistance dogs by turnstiles B and M, and **free BSL interpretation at every concert**. Stadium access line **0800 093 0824**; arena accessible booking **020 8782 5629**.
 

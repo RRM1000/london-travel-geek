@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Odeon_Leicester_Square
 heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 publishedAt: 2026-10-03
-updatedAt: 2026-12-09
-reviewBy: 2026-12-17
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,11 +18,11 @@ tags: [film premieres, Leicester Square, red carpet, film, free London, things t
 draft: false
 faq:
   - q: "When was the Avengers: Doomsday London premiere?"
-    a: "Marvel's London stop on its Doomsday Global Tour was a UK fan event at Olympia London on Monday 7 December 2026, not a Leicester Square premiere. Robert Downey Jr, Florence Pugh, Pedro Pascal, Anthony Mackie, Vanessa Kirby, Channing Tatum and Simu Liu walked the carpet, with the directors Anthony and Joe Russo. No second London premiere has been announced. The film opens in UK cinemas on Wednesday 16 December 2026, two days before the US."
+    a: "Marvel's London stop on its Doomsday Global Tour was a UK fan event at Olympia London on Monday 7 December 2026, not a Leicester Square premiere. Robert Downey Jr, Florence Pugh, Pedro Pascal, Anthony Mackie, Vanessa Kirby, Channing Tatum and Simu Liu walked the carpet, with the directors Anthony and Joe Russo. The film opened in UK cinemas on Wednesday 16 December 2026, two days before the US."
   - q: "Can I still get tickets to the Avengers: Doomsday premiere in London?"
-    a: "No. The London event took place at Olympia on 7 December 2026 and no other London premiere has been announced. The way to see it first now is an opening-day screening on 16 December 2026. Resellers that advertise premiere access charge £1,999 to £4,000, and for Doomsday the London event has already happened."
+    a: "No. The London event took place at Olympia on 7 December 2026, and the film has been in UK cinemas since 16 December. For the next big premiere, register interest with Applause Store and follow the film's official accounts."
   - q: "When was the Dune: Part Three premiere in London?"
-    a: "The UK premiere was in Leicester Square on Tuesday 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy, Jason Momoa and the director Denis Villeneuve. The world premiere was at the TCL Chinese Theatre in Hollywood on 2 December. Dune: Part Three is in UK cinemas from 18 December 2026."
+    a: "The UK premiere was in Leicester Square on Tuesday 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy, Jason Momoa and the director Denis Villeneuve. The world premiere was at the TCL Chinese Theatre in Hollywood on 2 December. Dune: Part Three has been in UK cinemas since 18 December 2026."
   - q: "Can anyone go to a film premiere in London?"
     a: "Not by turning up. Most premieres are invitation only. The public can apply for free fan-pen places beside the red carpet through Applause Store, join a studio's fan-zone ballot where one is run, or buy a ticket to the few premieres that sell them: the Royal Film Performance, from £150 before fees in 2026, and the BFI London Film Festival galas, £21 to £30 in 2026."
   - q: "How do I get free tickets to a film premiere in London?"
@@ -43,21 +43,22 @@ faq:
 
 **Most London film premieres are invitation only, and a few are not.**
 
-> 💡 **The Short Version:** Both of December's big London red carpets have happened. **Avengers: Doomsday** held its **UK fan event at Olympia London on Monday 7 December**, Marvel's London stop on its Global Tour, and opens in UK cinemas on **16 December 2026**. **Dune: Part Three** had its **UK premiere in Leicester Square on Tuesday 8 December** and opens on **18 December**. The free route in is **Applause Store**, which posts **fan-pen invitations beside the red carpet**. Register interest there and follow each film's official accounts, where a studio ballot would be announced. **Photo ID** is usually checked for **everyone in the party**, and the London examples were **16+ or 18+**. To see the film too, the **Royal Film Performance** (from **£150**) and the **London Film Festival galas** (**£21 to £30**) sell tickets.
+> 💡 **The Short Version:** The free route in is **Applause Store**, which posts **fan-pen invitations beside the red carpet**. Register interest there and follow each film's official accounts, where a studio ballot would be announced. **Photo ID** is usually checked for **everyone in the party**, and the London examples were **16+ or 18+**. To see the film too, the **Royal Film Performance** (from **£150**) and the **London Film Festival galas** (**£21 to £30**) sell tickets. The first big red carpet of 2027 is the **BAFTA Film Awards**, and **Applause Store is taking registrations of interest** for its fan pens.
 
-*Updated 9 December 2026. Prices, ages and ID rules are the 2026 figures.*
+*Prices, ages and ID rules are the 2026 figures.*
 
 ---
 
-## Upcoming London premieres
+## The next red carpet
 
-Applause Store has no London premiere open as of 9 December. Register interest on its site and it emails you when the next red carpet goes up.
+**The 2027 EE BAFTA Film Awards.** Applause Store has the [fan-pen listing](https://www.applausestore.com/book-2027-ee-bafta-film-awards-red-carpet) up: register your interest and it emails you when the event date is released. The [BAFTA red carpet guide](/articles/bafta-red-carpet/) has the age rule and what to bring.
 
-### Just happened
+Film premieres are often listed only a few weeks ahead. Registering interest on any Applause Store premiere listing puts you on the email list for more.
 
-- **Dune: Part Three**: UK premiere in Leicester Square on 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy and Jason Momoa ([Evening Standard](https://www.standard.co.uk/culture/film/denis-villeneuve-timothee-chalamet-london-leicester-square-zendaya-b1308423.html)). It opens in UK cinemas on 18 December.
+### London premieres at the end of 2026
+
+- **Dune: Part Three**: UK premiere in Leicester Square on 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy and Jason Momoa ([Evening Standard](https://www.standard.co.uk/culture/film/denis-villeneuve-timothee-chalamet-london-leicester-square-zendaya-b1308423.html)).
 - **Avengers: Doomsday**: a UK fan event at Olympia London on 7 December 2026, the London stop of Marvel's nine-city Doomsday Global Tour, with Robert Downey Jr, Florence Pugh, Pedro Pascal, Anthony Mackie, Vanessa Kirby, Channing Tatum, Simu Liu and the Russo brothers ([The Argus, from PA](https://www.theargus.co.uk/leisure/national/26796897.florence-pugh-pedro-pascal-lead-stars-avengers-doomsday-fan-event/)). Disney moved the [UK release forward to 16 December](https://www.empireonline.com/movies/news/avengers-doomsday-officially-sets-earlier-uk-cinema-release/), two days before the US.
-
 - **Pride and Prejudice**: world premiere of the Netflix series at BFI Southbank on 1 December 2026, with free Applause Store fan-pen places and a screening of episode one for the winners.
 - **The Four: No One Fights Alone**: UK premiere of Funke Akindele's Nigerian film at Odeon Luxe Leicester Square on 29 November 2026. It was a ticketed premiere, and all 791 seats sold out, according to [Modern Ghana](https://www.modernghana.com/nollywood/37603/funke-akindele-sets-record-as-the-four-london.html).
 - **The Further Mis-Adventures of Cliff Booth**: European premiere at BFI IMAX on 23 November 2026. Brad Pitt missed it through illness, as reported by the [Evening Standard](https://www.standard.co.uk/culture/film/brad-pitt-london-premiere-flu-illness-b1306011.html).
@@ -145,7 +146,6 @@ For screenings you can simply book, such as 70mm prints, Q&As and live-music nig
 
 - **Applause Store**: register interest on every premiere listing, and on the BAFTA red carpet listing.
 - **The film's official accounts**: the place to catch a studio ballot.
-- **The big December releases**: both London events have happened. *Avengers: Doomsday* is in UK cinemas from 16 December 2026 and *Dune: Part Three* from 18 December.
 
 More London ceremonies and big nights, and which ones the public can get into, are in [award ceremonies in London](/articles/award-ceremonies-london/).
 

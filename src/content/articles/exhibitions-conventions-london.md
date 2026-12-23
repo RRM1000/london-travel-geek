@@ -99,7 +99,7 @@ Dates and prices come from each show's own organiser site. A show that sells tie
 | --- | --- | --- | --- |
 | **[London Tech Week](https://londontechweek.com/)** | Olympia and citywide | 7–11 Jun | A technology industry festival. |
 | **[Comic Con London](https://www.olympia.co.uk/events/london-film-comic-con)** | Olympia London | 3–4 Jul | Celebrity guests, cosplay, gaming and collectables. |
-| **[Hyper Japan](https://hyperjapan.co.uk/festival/)** | Check the organiser | 23–25 Jul | Anime, manga, cosplay, J-Pop and street food; billed by its organiser as the UK's biggest J-Culture celebration. |
+| **[Hyper Japan](https://hyperjapan.co.uk/festival/)** | Olympia London | 23–25 Jul | Anime, manga, cosplay, J-Pop and street food; billed by its organiser as the UK's biggest J-Culture celebration. |
 | **[London Design Festival](https://londondesignfestival.com/)** | Citywide | 18–26 Sep | The 25th edition; much of the programme is free. |
 | **[British Art Fair](https://www.britishartfair.co.uk/)** | Saatchi Gallery | 23–26 Sep | Billed by its organiser as the UK's only fair dedicated exclusively to Modern and Contemporary British art. |
 | **[Knit + Stitch](https://www.knitandstitchshow.co.uk/london/)** | Alexandra Palace | 7–10 Oct | Wool, fabric, workshops and textile art. |

@@ -3,8 +3,8 @@ title: "London Beer Festivals 2027: Dates, Prices and Which to Pick"
 seoTitle: "London beer festivals 2027: dates, prices, tickets"
 description: "London beer and cider festivals with dates: London Craft Beer Festival in Southwark Park, Dulwich in May, Ealing, Pig's Ear, plus CAMRA entry rules and prices."
 publishedAt: 2026-11-25
-updatedAt: 2026-12-15
-reviewBy: 2026-12-20
+updatedAt: 2026-12-23
+reviewBy: 2027-02-08
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -29,7 +29,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** Two London beer festivals have **2027 dates**: the **Dulwich Beer & Cider Festival** at Dulwich Hamlet FC (Thursday 27 – Saturday 29 May) and the **London Craft Beer Festival** in Southwark Park (Friday 16 – Saturday 17 July), where the ticket price covers all your beer. The rest have no 2027 dates yet: the **Ealing Beer Festival** (8–11 July in 2026), the **London Regional Cider Festival** (25 April in 2026), the **Kingston** and **Bromley** CAMRA festivals, and **Pig's Ear** in Clapton, which ran **1–5 December 2026**. **CAMRA's Great British Beer Festival at Olympia is taking a break** and has no 2027 edition. At CAMRA's real ale festivals, members get in free or pay only for a glass.
+> 💡 **The Short Version:** Two of London's big beer festivals have **2027 dates**: the **Dulwich Beer & Cider Festival** at Dulwich Hamlet FC (Thursday 27 – Saturday 29 May) and the **London Craft Beer Festival** in Southwark Park (Friday 16 – Saturday 17 July), where the ticket price covers all your beer. The rest have no 2027 dates yet: the **Ealing Beer Festival** (8–11 July in 2026), the **London Regional Cider Festival** (25 April in 2026), the **Kingston** and **Bromley** CAMRA festivals, and **Pig's Ear** in Clapton, which ran **1–5 December 2026**. **CAMRA's Great British Beer Festival at Olympia is taking a break** and has no 2027 edition. At CAMRA's real ale festivals, members get in free or pay only for a glass.
 
 Looking for permanent places to drink instead? See our guides to [craft beer pubs](/articles/best-craft-beer-pubs-london/) and [beer gardens](/articles/best-beer-gardens-london/).
 
@@ -38,8 +38,8 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 | Festival | Where | 2027 | Run by |
 |---|---|---|---|
 | Pig's Ear | Round Chapel, Clapton, E5 | 2027 to come; ran 1–5 December 2026 | East London & City CAMRA |
-| White Horse old ale festival | Parsons Green, SW6 | **11–17 January** | The pub |
-| Star & Garter | Bromley, BR1 | **4–7 February** | The pub |
+| White Horse old ale festival | Parsons Green, SW6 | **11–17 January** | The pub {until=2027-01-17} |
+| Star & Garter | Bromley, BR1 | **4–7 February** | The pub {until=2027-02-07} |
 | London Regional Cider Festival | Walworth, SE17 | 2027 to come; 25 April in 2026 | South East London CAMRA |
 | Dulwich Beer & Cider Festival | Dulwich Hamlet FC, SE22 | **27–29 May** | South East London CAMRA |
 | Ealing Beer Festival | Walpole Park, W5 | 2027 to come; 8–11 July in 2026 | CAMRA |
@@ -56,14 +56,6 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 ![The Round Chapel in Lower Clapton, a curved stone Victorian chapel with arched windows and steps up to its doors](../../assets/articles/london-beer-festivals-2027/round-chapel-clapton.jpg)
 
 *The Round Chapel in Lower Clapton, home of Pig's Ear. Photo: [Doyle of London](https://commons.wikimedia.org/wiki/File:West_Face_of_the_Round_Chapel,_Lower_Clapton_(01).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
-
-### Sultan, South Wimbledon
-
-**Friday 18 – Saturday 19 December 2026.** [CAMRA's London festival list](https://london.camra.org.uk/viewnode.php?id=1250) shows a pub festival at the Sultan, 78 Norman Road, South Wimbledon, on these dates.
-
-![The Sultan, a red-brick corner pub with tall chimneys and a Hop Back Brewery sign, in South Wimbledon](../../assets/articles/london-beer-festivals-2027/sultan-south-wimbledon.jpg)
-
-*The Sultan in South Wimbledon. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Sultan,_South_Wimbledon,_SW19.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ### White Horse old ale festival, Parsons Green
 
@@ -130,10 +122,10 @@ There are three sessions: **Friday night, 5.30pm to 10.30pm**, **Saturday aftern
 - ☀️ **[Best Beer Gardens in London](/articles/best-beer-gardens-london/)**
 - 🍽️ **[London Food Festivals 2027](/articles/london-food-festivals-2027/)**
 - 🎵 **[London Music Festivals 2027](/articles/london-music-festivals-2027/)**
-- 🎄 **[Things to Do in London in December](/articles/things-to-do-in-london-in-december/)**
+- 🗓️ **[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)**
 - 🎅 **[Christmas Pubs in London](/articles/christmas-pubs-london/)**
 - 🌳 **[Hackney Area Guide](/articles/hackney-area-guide/)**
 - 🍻 **[Bermondsey Area Guide](/articles/bermondsey-area-guide/)**
 - 🗓️ **[What's On in London](/whats-on/)**
 
-*Dates and prices as at 15 December 2026. Festival prices change by ticket tier, so check the booking page.*
+*Dates and prices as at December 2026. Festival prices change by ticket tier, so check the booking page.*

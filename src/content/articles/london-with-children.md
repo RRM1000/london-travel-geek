@@ -5,8 +5,8 @@ description: "The free museum built entirely around children, a zoo scaled for u
 heroImage: "../../assets/articles/london-with-children/granary-square-fountains.jpg"
 heroImageAlt: "Children running through the ground fountains at Granary Square in King's Cross on a summer afternoon"
 publishedAt: 2026-06-27
-updatedAt: 2026-12-10
-reviewBy: 2026-12-18
+updatedAt: 2026-12-23
+reviewBy: 2027-02-14
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -110,7 +110,7 @@ Next door to each other. The Natural History Museum has Hintze Hall with the blu
 Don't miss: Climbing into the old trains and buses
 Price: £27 for a year, under-18s free
 Opening times: Daily 10am–6pm, last entry 17.15
-Closed: 24 to 26 December 2026
+Closed: 24 to 26 December
 Where: Covent Garden
 Booking: ahead | Children's free tickets need booking too
 ```
@@ -133,7 +133,7 @@ Where: Regent's Park · Camden Town
 Booking: easy | Cheaper online than at the gate
 ```
 
-Opened in 1828 as the world's first scientific zoo, with listed Victorian and modernist buildings, including the old Snowdon Aviary, reworked as Monkey Valley. There is a long walk built into the day. **Under-3s need no ticket at all. The starting prices are for an off-peak weekday booked online, and rise to £24.10 for a child and £34.50 for an adult at peak**, and buying at the gate adds roughly two pounds a head. Last entry is an hour before closing and some animal houses shut half an hour before that, so a late-afternoon arrival is poor value. Children under 16 are not admitted without an adult. Our [London Zoo guide](/articles/london-zoo-guide/) has the full price table, the daily talks and the Christmas events.
+Opened in 1828 as the world's first scientific zoo, with listed Victorian and modernist buildings, including the old Snowdon Aviary, reworked as Monkey Valley. There is a long walk built into the day. **Under-3s need no ticket at all. The starting prices are for an off-peak weekday booked online, and rise to £24.10 for a child and £34.50 for an adult at peak**, and buying at the gate adds roughly two pounds a head. Last entry is an hour before closing and some animal houses shut half an hour before that, so a late-afternoon arrival is poor value. Children under 16 are not admitted without an adult. Our [London Zoo guide](/articles/london-zoo-guide/) has the full price table, the daily talks and the seasonal events.
 
 ### Battersea Park Children's Zoo
 
@@ -142,13 +142,13 @@ Opened in 1828 as the world's first scientific zoo, with listed Victorian and mo
 ```venue-card
 Don't miss: Meerkats, otters and lemurs
 Price: £17.50, ages 2 to 15 £13.95, family £53.95
-Opening times: 10am to 5.30pm, 4.30pm from late September
+Opening times: 10am to 4.30pm in winter, 5.30pm in summer
 Takes: An afternoon
 Where: Battersea Park
 Button: Visit the website | https://www.batterseaparkzoo.co.uk/
 ```
 
-A small zoo built around young children, with monkeys, a barnyard of sheep and goats to get close to, and two adventure playgrounds. **Under-2s go free, and the family ticket is for two adults and two children or one adult and three children**, about £9 less than buying the same tickets separately. Last entry is at 5pm until the hours shorten. Under-16s must be with an adult.
+A small zoo built around young children, with monkeys, a barnyard of sheep and goats to get close to, and two adventure playgrounds. **Under-2s go free, and the family ticket is for two adults and two children or one adult and three children**, about £9 less than buying the same tickets separately. Last entry is half an hour before closing. Under-16s must be with an adult.
 
 ### SEA LIFE London Aquarium, South Bank
 
@@ -164,7 +164,7 @@ Booking: ahead | Timed slots; queues build from mid-morning
 Button: Visit the website | https://www.visitsealife.com/london
 ```
 
-In the basement of County Hall beside the London Eye: fourteen zones over three floors, a walk-through tunnel with sharks and rays passing overhead, and a gentoo penguin colony. Walking up on the day costs meaningfully more. Under-16s must be with someone over 18. **There is no cloakroom for bags**; pushchairs can go round, with lifts throughout, and a free buggy bay opens at weekends and on peak dates such as 16 to 31 December. The hours are for late 2026, with last entry an hour before closing. Our [SEA LIFE London guide](/articles/sea-life-london-aquarium-guide/) goes through the zones, the combos and why winter penguin-spotting is a morning job.
+In the basement of County Hall beside the London Eye: fourteen zones over three floors, a walk-through tunnel with sharks and rays passing overhead, and a gentoo penguin colony. Walking up on the day costs meaningfully more. Under-16s must be with someone over 18. **There is no cloakroom for bags**; pushchairs can go round, with lifts throughout, and a free buggy bay opens at weekends and on peak dates. Closing times move with the season, and last entry is an hour before. Our [SEA LIFE London guide](/articles/sea-life-london-aquarium-guide/) goes through the zones, the combos and why winter penguin-spotting is a morning job.
 
 ### WWT London Wetland Centre, Barnes
 
@@ -387,7 +387,7 @@ Booking: ahead | £39 and £35 if you walk up
 Button: Visit the website | https://www.londoneye.com/
 ```
 
-One slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booking ahead saves a family of four around £38.**
+One slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booking ahead saves a family of four around £38.** The wheel is closed for maintenance from 11 to 23 January 2027.
 
 ### Westminster Abbey and Buckingham Palace
 
@@ -432,7 +432,7 @@ All free to walk into, and the best of them are things to do as much as shops. *
 | **[Disney Store](https://stores.disneystore.co.uk/london/london/D350/)** | 350–352 Oxford Street | Mon–Sat 9am–10pm, Sun 12–6pm | Marvel, Star Wars and Pixar areas, and a fan zone with life-size characters to photograph and lightsaber demonstrations |
 | **Build-A-Bear Workshop** | 493 Oxford Street | Weekdays 10am–8pm, Sun 11.30am–6pm | Choose, stuff and dress a bear to take away |
 | **[Paddington Bear Shop](https://www.thisispaddington.com/article/paddington-bear-shop)** | The Lawn, Paddington station | Daily | Two Paddington statues to pose with and a corner where small children watch the cartoons; the bronze statue is on the station concourse |
-| **[Moomin Shop](https://moomin.co.uk/pages/moomin-shop-covent-garden)** | First floor, Covent Garden Market | Mon–Sat 10am–8pm, Sun 10am–7pm | Moomin toys and books; through December Moomintroll visits four times a day between 12 and 6pm |
+| **[Moomin Shop](https://moomin.co.uk/pages/moomin-shop-covent-garden)** | First floor, Covent Garden Market | Mon–Sat 10am–8pm, Sun 10am–7pm | Moomin toys, books and homeware |
 | **[Benjamin Pollock's Toyshop](https://www.pollocks-coventgarden.co.uk/)** | 44 The Market, Covent Garden, first floor | Mon–Sat 10.30am–6pm, Sun 11am–6pm | Paper toy theatres and traditional toys |
 | **Harrods Toys** | Fourth floor, Harrods, Knightsbridge | Mon–Sat 10am–9pm, Sun 11.30am–6pm | The department store's toy floor, and the Jellycat Brunch, booked ahead, which sells Jellycat toys only to people with a booking |
 | **Forbidden Planet** | 179 Shaftesbury Avenue | Mon–Sat 10am–7pm, Sun 12–6pm | Comics, graphic novels and film and game figures, for older children |
@@ -479,51 +479,14 @@ Two of the five are narrow: the **Dungeon is 12+** and **Shrek's Adventure is pi
 
 ## Christmas with children
 
-### Wundrful World of Christmas, ExCeL
+London's family Christmas season runs from mid-November to the first weekend of January. Pantomimes, Nutcrackers and the shows at Little Angel and the Unicorn are in our [Christmas shows guide](/articles/christmas-shows-london/), and the big Disney shows in [Disney in London](/articles/disney-london/).
 
-*13 November to 24 December 2026 · adults £29.90–£34.90, children £24.90–£29.90 · ages 3 to 8 · Custom House*
-
-```venue-card
-When: 13 November to 24 December 2026
-Price: £29.90–£34.90, children £24.90–£29.90
-Ages: 3 to 8
-Takes: About 50 minutes, plus 30 in the playground
-Where: Immerse LDN, ExCeL · Custom House
-Button: See dates and tickets | https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas
-```
-
-A timed walk-through to Santa's grotto on ExCeL's waterfront. Children ride a lift to the North Pole, sort toys in the Elves' Workshop, meet Mrs Claus in her kitchen and then Santa, who gives each of them a small gift. **The Elves' Playground after the walk-through has light installations, gentle fairground rides and food stalls, and takes at least 30 minutes.** Every child needs a ticket, babies included, though under-12-month tickets are free, and pushchairs stay outside the walk-through. Rides and food are paid for on the day, by card only.
-
-### Scrooge: Cirque Extravaganza, ExCeL
-
-*23, 24, 27 and 28 December 2026 · seated · Prince Regent*
-
-```venue-card
-When: 23, 24, 27 and 28 December 2026
-What's on: A Christmas Carol with aerialists and acrobats
-Good to know: Strobe lights, loud noises and pyrotechnics
-Where: ExCeL · Prince Regent
-Button: See dates and tickets | https://scroogecirque.com/london
-```
-
-A circus version of *A Christmas Carol* with aerialists, acrobats and fire breathers, which the organiser describes as suitable for kids, teens and grandparents alike. It warns of water effects, loud noises, strobe lights and pyrotechnics, so it is not a first show for a nervous toddler. One seat number is drawn at each performance and wins £1,000 cash on stage.
-
-### Disney On Ice presents Discover the Magic, The O2
-
-*24 December 2026 to 3 January 2027 · North Greenwich*
-
-```venue-card
-When: 24 December 2026 to 3 January 2027
-What's on: Coco, Moana, Beauty and the Beast and Frozen
-Where: The O2 · North Greenwich
-Button: See dates and tickets | https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic
-```
-
-An ice show following the search for Tinker Bell through scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*, with Stitch causing trouble. The Lion King, Mundo Pixar and the other Disney shows are in [Disney in London](/articles/disney-london/). Doors open at 12pm and 3.30pm on Christmas Eve and at 9.30am and 1.30pm on 2 and 3 January.
-
-### Theatre for under-eights
-
-**Room on the Broom** (Lyric Theatre, 27 November 2026 to 3 January 2027, from £10, ages three and over, 60 minutes with no interval, [tickets](https://thelyrictheatre.co.uk/tickets/room-on-the-broom-live-on-stage/)), **Peppa Pig's Big Family Show!** (Theatre Royal Haymarket, 4 December 2026 to 3 January 2027, from £10, about 1 hour 20 minutes, [tickets](https://trh.co.uk/whatson/peppa-pigs-big-family-show/)) and **Pinocchio** ([Shakespeare's Globe](/articles/shakespeares-globe-guide/), 28 November 2026 to 3 January 2027, for ages five and over, half-price seats for under-16s, [tickets](https://www.shakespearesglobe.com/whats-on/pinocchio/)) are the three to book first. Pantomimes, Nutcrackers and the shows at Little Angel and the Unicorn are in our [Christmas shows guide](/articles/christmas-shows-london/).
+- **[Wundrful World of Christmas](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas)**, ExCeL, until 24 December 2026. A 50-minute timed walk-through to Santa's grotto for ages 3 to 8, then a playground with rides and food stalls. Adults £29.90 to £34.90, children £24.90 to £29.90. {until=2026-12-24}
+- **[Scrooge: Cirque Extravaganza](https://scroogecirque.com/london)**, ExCeL, on 23, 24, 27 and 28 December 2026. A circus version of *A Christmas Carol*, with strobe lights, loud noises and pyrotechnics, so it is not a first show for a nervous toddler. {until=2026-12-28}
+- **[Disney On Ice presents Discover the Magic](https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic)**, The O2, 24 December 2026 to 3 January 2027. Scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*. Doors open at 12pm and 3.30pm on Christmas Eve and at 9.30am and 1.30pm on 2 and 3 January. {until=2027-01-03}
+- **[Room on the Broom](https://thelyrictheatre.co.uk/tickets/room-on-the-broom-live-on-stage/)**, Lyric Theatre, until 3 January 2027. Ages three and over, 60 minutes with no interval, from £10. {until=2027-01-03}
+- **[Peppa Pig's Big Family Show!](https://trh.co.uk/whatson/peppa-pigs-big-family-show/)**, Theatre Royal Haymarket, until 3 January 2027. About 1 hour 20 minutes, from £10. {until=2027-01-03}
+- **[Pinocchio](https://www.shakespearesglobe.com/whats-on/pinocchio/)**, [Shakespeare's Globe](/articles/shakespeares-globe-guide/), until 3 January 2027. Ages five and over, with half-price seats for under-16s. {until=2027-01-03}
 
 ---
 

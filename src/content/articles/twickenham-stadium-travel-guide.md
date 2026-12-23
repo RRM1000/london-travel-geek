@@ -9,8 +9,8 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Aerial_view_of_Twickenh
 heroImageLicense: "CC BY 4.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/4.0
 publishedAt: 2026-07-23
-updatedAt: 2026-12-04
-reviewBy: 2026-12-28
+updatedAt: 2026-12-23
+reviewBy: 2027-02-14
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -34,7 +34,7 @@ faq:
   - q: "What size bag can you take into Twickenham Stadium?"
     a: "A4 or smaller, unless a bigger bag is needed for accessibility or small children. Anything larger goes in the bag drop at Webb Ellis House on Rugby Road (£10). Pushchairs, buggies, cans, glass and flagpoles of 1.5m or more aren't allowed in."
   - q: "What time do the gates open at Allianz Stadium?"
-    a: "Three and a half hours before an England men's international, so 10:40 for a 14:10 kick-off. Other fixtures, including the Nations Championship finals, vary, so check yours. Entry isn't guaranteed if you arrive less than 60 minutes before kick-off."
+    a: "Three and a half hours before an England men's international, so 10:40 for a 14:10 kick-off. Other fixtures vary, so check yours. Entry isn't guaranteed if you arrive less than 60 minutes before kick-off."
   - q: "Is Twickenham Stadium accessible for wheelchair users?"
     a: "Yes: 62 wheelchair bays on three raised covered terraces reached by lift, 214 accessible seats and bays pitch-side, 70 accessible toilets and a Changing Places room (bring your own sling). Accessible seating is booked with a Nimbus Disability Access Card, free if you only use it here. Twickenham and Richmond stations are step-free to every platform."
   - q: "Where do you eat and drink before a match at Twickenham?"
@@ -80,7 +80,7 @@ From **Waterloo** there are **four trains an hour** (about :03, :18, :33 and :48
 
 ## The RFU shuttle bus
 
-On **any event day with a crowd over 35,000** (every international, the Nations Championship finals and Harlequins' Big Game), the RFU runs [electric shuttle buses](https://help.englandrugby.com/support/solutions/articles/103000350104-event-day-shuttle-buses) on two routes.
+On **any event day with a crowd over 35,000** (every England men's international and Harlequins' Big Game), the RFU runs [electric shuttle buses](https://help.englandrugby.com/support/solutions/articles/103000350104-event-day-shuttle-buses) on two routes.
 
 | Route | Fare | Coming in from | Going home from |
 | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ On event days a one-day controlled parking zone, the **Twickenham Event (R) Zone
 | **Penalty** | **£160** in Hounslow; **£140 or £160** in Richmond. Halved if paid within **14 days** |
 | **Removal** | Possible, in some cases |
 
-Every England international in autumn 2026 is an 82,000 crowd, so the full zone applies. Blue Badge holders can park in the zone as usual.
+England men's internationals fill the ground, so the full zone applies. Blue Badge holders can park in the zone as usual.
 
 **The roads close too.** Whitton Road, Rugby Road and London Road (between King Street and Whitton Road) close about **90 minutes before kick-off** and for up to **two to three hours** afterwards. The car parks stay reachable, but the stadium asks you to be parked **90 minutes before kick-off**.
 
@@ -125,7 +125,7 @@ Every England international in autumn 2026 is an 82,000 crowd, so the full zone 
 
 ## Where to park
 
-Every RFU car park **must be booked in advance**, through the parking tab on the fixture's page at englandrugby.com. Prices vary by event. They **open five hours before kick-off and close five hours after it** (09:10 to 19:10 for the 14:10 kick-off on 21 November). No camper vans or overnight stays.
+Every RFU car park **must be booked in advance**, through the parking tab on the fixture's page at englandrugby.com. Prices vary by event. They **open five hours before kick-off and close five hours after it** (09:10 to 19:10 for a 14:10 kick-off). No camper vans or overnight stays.
 
 | Car park | Sat-nav | Surface | Walk | Takes |
 | --- | --- | --- | --- | --- |
@@ -177,15 +177,17 @@ Bike racks are in the **south-east corner by the ticket office**; bring a lock.
 
 Twickenham Stadium has been **Allianz Stadium** since September 2024. It hosts England's internationals, one Harlequins fixture a year and the occasional concert.
 
-| Date | Event | Kick-off | Crowd |
-| --- | --- | --- | --- |
-| Mon 28 Dec 2026 | Harlequins Big Game 18 | 14:00 & 17:00 | — |
-| **Sun 14 Feb 2027** | England v France, Six Nations | 15:10 | — |
-| **Sat 20 Feb 2027** | England v Italy, Six Nations | 16:40 | — |
-| **Sat 13 Mar 2027** | England v Scotland, Six Nations | 16:40 | — |
-| **Sat 1 May 2027** | Army v Navy, men's match, with the women's match at 16:45 | 14:00 | — |
+| Date | Event | Kick-off |
+| --- | --- | --- |
+| Mon 28 Dec 2026 | Harlequins Big Game: the women v Loughborough Lightning, then the men v Northampton Saints | 14:00 & 17:00 {until=2026-12-28} |
+| **Sun 14 Feb 2027** | England v France, Six Nations | 15:10 |
+| **Sat 20 Feb 2027** | England v Italy, Six Nations | 16:40 |
+| **Sat 13 Mar 2027** | England v Scotland, Six Nations | 16:40 |
+| **Sat 1 May 2027** | Army v Navy, men's match, with the women's match at 16:45 | 14:00 |
 
-*Crowd figures are Richmond Council's.* On a concert night everything here applies, but the crowd leaves later, closer to the last train. The big 2027 gigs elsewhere in London are in our [London concerts 2027](/articles/london-concerts-2027/) guide.
+**Trains on Monday 28 December.** Engineering work at Waterloo cuts South Western Railway's trains to a reduced and amended timetable on 27 and 28 December, and the railway expects trains around Twickenham to be busier than usual for the Big Game. Check [its engineering page](https://www.southwesternrailway.com/plan-my-journey/planned-improvements/planned-engineering-works) before you set off. {until=2026-12-28}
+
+On a concert night everything here applies, but the crowd leaves later, closer to the last train. The big 2027 gigs elsewhere in London are in our [London concerts 2027](/articles/london-concerts-2027/) guide.
 
 **Tickets.** Each match day has its own page on the stadium's site. The Six Nations games: [France](https://allianzstadiumtwickenham.com/england-v-france-guinness-mens-six-nations-2027), [Italy](https://allianzstadiumtwickenham.com/england-v-italy-guinness-mens-six-nations-2027) and [Scotland](https://allianzstadiumtwickenham.com/england-v-scotland-guinness-mens-six-nations-2027). Army v Navy has its [own page](https://allianzstadiumtwickenham.com/army-v-navy-2027).
 
