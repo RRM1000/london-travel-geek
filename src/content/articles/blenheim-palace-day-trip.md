@@ -1,10 +1,10 @@
 ---
 title: "Blenheim Palace Day Trip from London: Train, Tickets and Tours"
 seoTitle: "Blenheim Palace Day Trip from London: Train, Tickets"
-description: "Blenheim Palace tickets are £41 online for the Palace, Park and Gardens, valid for 12 months. The quickest route from London is Chiltern to Oxford Parkway and the S7 bus, or a coach tour from £69. Christmas dates and January closure."
+description: "Blenheim Palace tickets are £41 online for the Palace, Park and Gardens, valid for 12 months. The quickest route from London is Chiltern to Oxford Parkway and the S7 bus, or a coach tour from £69. Opening times and January closure."
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
-reviewBy: 2026-12-21
+updatedAt: 2026-12-23
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -12,7 +12,7 @@ tags: [day trips, Blenheim Palace, Oxfordshire, Woodstock, palaces, trains, coac
 draft: false
 faq:
   - q: "How much does Blenheim Palace cost?"
-    a: "A Palace, Park and Gardens ticket is £41 for an adult online and £44 on site, £24 for a child online and £110 for a family online. A Park and Gardens ticket without the Palace is £31 for an adult online and £34 on site. Both include free entry for 12 months. Christmas at Blenheim Palace, from 13 November 2026 to 3 January 2027, is sold separately through Ticketek and Park and Gardens day tickets are not available then."
+    a: "A Palace, Park and Gardens ticket is £41 for an adult online and £44 on site, £24 for a child online and £110 for a family online. A Park and Gardens ticket without the Palace is £31 for an adult online and £34 on site. Both include free entry for 12 months. The Christmas event, from mid-November to early January, has its own tickets instead."
   - q: "How do you get to Blenheim Palace from London by train?"
     a: "Blenheim names Chiltern from London Marylebone to Oxford Parkway, then the S7 bus, as the quickest route. Alternatives are GWR from Paddington to Oxford and the S3 bus, or GWR from Paddington to Hanborough and the S7 bus. Buses stop outside the main entrance, then it is a 10 to 15 minute walk through the park to the Palace."
   - q: "Can you visit Blenheim Palace on a day tour from London?"
@@ -22,7 +22,7 @@ faq:
   - q: "Is there a discount for arriving by train?"
     a: "Yes, 20% off Palace, Park and Gardens tickets for visitors arriving by train, bus or bike. Use the code GREEN20 when booking online and show proof of travel on arrival."
   - q: "Is parking free at Blenheim Palace?"
-    a: "Parking is free on site and included in the ticket, except during selected third-party events. During Christmas at Blenheim Palace, to 3 January 2027, parking charges apply to everyone arriving after 10:00."
+    a: "Parking is free on site and included in the ticket, except during selected third-party events. During the Christmas event, from mid-November to early January, everyone arriving after 10:00 pays."
 heroImage: "../../assets/articles/blenheim-palace-day-trip/blenheim-palace-facade.jpg"
 heroImageAlt: "The long golden-stone north front of Blenheim Palace, with a central portico and two corner towers across an open lawn"
 heroImageCredit: "DeFacto"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 **Blenheim Palace is at Woodstock in Oxfordshire, eight miles north-west of Oxford, and a Palace, Park and Gardens ticket is £41 booked online.** It has no station of its own. Blenheim's own advice is the Chiltern train from Marylebone to Oxford Parkway and then the S7 bus.
 
-> 💡 **The Short Version:** **Book a tour** and it saves the changes: GetYourGuide's **From London: Blenheim Palace Day Trip with Admission** is **from £69** and **The Cotswolds and Blenheim Palace** is **from £77 for 10 hours**, but you keep to the coach's timetable. **On your own,** take **Chiltern from Marylebone to Oxford Parkway**, then the **S7 bus**, which Blenheim calls the quickest route, and book a **Palace, Park and Gardens ticket at £41**, valid for 12 months. **Arriving by train, bus or bike takes 20% off** with the code GREEN20. **Until 3 January 2027 the Palace is a Christmas event** with timed tickets, and Park and Gardens day tickets are not sold.
+> 💡 **The Short Version:** **Book a tour** and it saves the changes: GetYourGuide's **From London: Blenheim Palace Day Trip with Admission** is **from £69** and **The Cotswolds and Blenheim Palace** is **from £77 for 10 hours**, but you keep to the coach's timetable. **On your own,** take **Chiltern from Marylebone to Oxford Parkway**, then the **S7 bus**, which Blenheim calls the quickest route, and book a **Palace, Park and Gardens ticket at £41**, valid for 12 months. **Arriving by train, bus or bike takes 20% off** with the code GREEN20. **The normal day tickets start again on 4 January 2027**, and the State Rooms reopen on 7 January.
 
 ```book-box
 Title: Ways to book Blenheim Palace
@@ -41,10 +41,13 @@ Option: Entry included | Blenheim Palace from London | From £69 | A day at Blen
 Option: Villages too | The Cotswolds and Blenheim | From £77 | 10 hours by coach. Check the option you pick includes palace entry. | Check dates | 2259
 Option: Churchill's story | War Rooms and Blenheim | From £79 | 11 hours. Check the option you pick includes both entries. | Check dates | 64189
 Option: On your own | Train, bus and palace ticket | £41 plus travel | Trains from £5.40 one way booked ahead, then the S7 bus. 20% off the ticket if you arrive by train. | See how it works | #by-train-then-a-bus
-Note: Prices are for one adult in November 2026. Until 3 January 2027 the Palace is a Christmas event with its own tickets.
+Note: Tour prices are for one adult in November 2026; palace ticket as at December 2026.
 ```
 
-> ⚠️ **Between 13 November 2026 and 3 January 2027 the normal day tickets are not on sale.** Christmas at Blenheim Palace is sold through Ticketek with timed Palace entry, and parking is charged after 10:00. The Palace State Rooms then close on 4, 5 and 6 January 2027 and reopen on Thursday 7 January.
+> ⚠️ **Check what is open before you book a train.** The park opens daily, but the Palace has closed days of its own.
+>
+> - **Until Sunday 3 January:** the normal day tickets are not on sale. Christmas at Blenheim Palace is sold through Ticketek with timed Palace entry, and parking is charged after 10:00. {until=2027-01-03}
+> - **Monday 4 to Wednesday 6 January:** the State Rooms are closed. They reopen on Thursday 7 January. {until=2027-01-06}
 
 ## Tickets
 
@@ -59,6 +62,8 @@ Note: Prices are for one adult in November 2026. Until 3 January 2027 the Palace
 | Palace, Park and Gardens plus Adventure Play, adult | £51 | £54 |
 
 **Every day ticket includes free entry for 12 months.** Blenheim says tickets must be bought in advance, which gives faster entry at the gates, and you can book online on the day of your visit. Annual Pass holders do not need to book. If you Gift Aid the admission, Blenheim converts a Palace, Park and Gardens ticket into an Annual Pass. The grounds are over 2,000 acres, with formal gardens, a maze and a butterfly house. The miniature Blenheim Railway runs between the Palace and the Walled Garden.
+
+**New in 2027:** the £12 million repair of the Palace roof is finished, and the **[Beyond the Silver Screen](https://www.blenheimpalace.com/whats-on/events/beyond-the-silver-screen/)** exhibition of film costumes runs from 26 March to 13 June.
 
 ![The south front of Blenheim Palace above a fountain and clipped box parterres in the water terraces](../../assets/articles/blenheim-palace-day-trip/water-terraces.jpg)
 *The water terraces below the Palace. Photo: [DeFacto](https://commons.wikimedia.org/wiki/File:Blenheim_Palace_from_the_Water_Terraces_October_2016.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
@@ -82,8 +87,9 @@ Blenheim names Evan Evans as a coach operator from central London. GetYourGuide 
 Blenheim lists three train routes, all ending on the Stagecoach S3 or S7 bus to the main gates:
 
 - **Chiltern from London Marylebone to Oxford Parkway, then the S7.** This is Blenheim's quickest route. Chiltern's Oxford Advance fares from Marylebone start at £5.40 one way, and the Marylebone to Oxford Parkway trains take just over an hour. The S7 runs every 30 minutes from Oxford Parkway and Kidlington.
-- **GWR from Paddington to Oxford, then the S3.** Oxford station is where the S3 and S7 both start, with pick-ups on Magdalen Street, and four buses an hour run to Woodstock every day.
+- **GWR from Paddington to Oxford, then the S3.** Oxford station is where the S3 and S7 both start, with pick-ups on Magdalen Street, and four buses an hour run to Woodstock every day. Stagecoach caps a single at £2 in 2027.
 - **GWR from Paddington to Hanborough, then the S7** to the Blenheim Palace gates.
+- **No Great Western trains run to or from Paddington** from 27 December to 3 January, so use Chiltern from Marylebone. {until=2027-01-03}
 - **From the gate** the buses stop outside the main entrance, then it is a 10 to 15 minute walk through the park to the Palace.
 - **By coach:** London Victoria coach station to Gloucester Green in Oxford, then the S3 or S7 from Magdalen Street.
 - **By car:** eight miles north-west of Oxford on the A44, from junctions 8 and 9 of the M40, postcode OX20 1UL. Parking is free and included in the ticket, except at events such as Christmas.
@@ -97,7 +103,7 @@ Blenheim lists three train routes, all ending on the Stagecoach S3 or S7 bus to 
 |---|---|
 | The Park | Daily 09:00 to 18:00 |
 | The Palace Shop | Daily 09:30 to 17:30 |
-| Palace State Rooms | Closed Monday 4 to Wednesday 6 January 2027, reopen Thursday 7 January |
+| Palace State Rooms, first week of January | Closed Monday 4 to Wednesday 6 January 2027, reopen Thursday 7 January {until=2027-01-06} |
 
 Blenheim reserves the right to change hours or restrict access at any time, and some areas close on cold days for frost, snow or wind. Tickets are non-refundable.
 
@@ -106,18 +112,20 @@ Blenheim reserves the right to change hours or restrict access at any time, and 
 
 ## Christmas at Blenheim Palace
 
-From **13 November 2026 to 3 January 2027** the Palace becomes a Cinderella-themed Christmas event, with a Great Hall tree and each State Room telling a chapter of the story. There is an Illuminated Trail with Father Christmas, The Great Skate, a covered ice rink in the Great Court, and an observation wheel. The events are run with Ticketek, and Blenheim says its discounts do not apply to Christmas tickets, including the 20% green-travel code. Buying a Cinderella in the Palace ticket turns it into an Annual Pass at no extra cost.
+From mid-November to early January the State Rooms are dressed to tell a story, with a light trail through the grounds and an ice rink in the Great Court. It has its own timed tickets, the 20% green-travel code does not apply, and the ordinary day tickets are not sold.
+
+**The 2026 story is Cinderella, and it runs until 3 January 2027.** Buying a Cinderella in the Palace ticket turns it into an Annual Pass at no extra cost. {until=2027-01-03}
 
 ![A room painted with tall columns and figures, with a gilded table, red chairs and a marble doorway opening onto a further room](../../assets/articles/blenheim-palace-day-trip/saloon.jpg)
 *The Saloon at Blenheim Palace. Photo: [Char](https://commons.wikimedia.org/wiki/File:Interior_of_Blenheim_Palace-9322394811.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## What people get wrong
 
-- **Turning up for a day ticket before 4 January.** Park and Gardens day tickets are not sold during the Christmas event.
+- **Turning up for a day ticket during the Christmas event.** Park and Gardens day tickets are not sold from mid-November to early January.
 - **Planning a bus from Bicester.** There is no direct bus from Bicester to Woodstock.
 - **Forgetting the walk.** The bus stops at the main entrance, and the Palace is a 10 to 15 minute walk through the park.
 - **Missing the train discount.** Use GREEN20 at online checkout and carry proof of travel; it does not apply to Christmas tickets.
-- **Going on 4 to 6 January 2027.** The State Rooms are closed.
+- **Going on 4 to 6 January 2027.** The State Rooms are closed. {until=2027-01-06}
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="blenheim-palace-day-trip-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="1116311,2259,64189"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

@@ -3,8 +3,8 @@ title: "Day Trips from London: What They Cost and How Long They Take"
 seoTitle: "Day Trips from London: Times, Fares and Costs"
 description: "Windsor, Oxford, Cambridge, Bath, Stonehenge, the Cotswolds and the Harry Potter Studio Tour compared, with real fares, journey times, entry prices and closure days."
 publishedAt: 2026-07-13
-updatedAt: 2026-12-07
-reviewBy: 2026-12-28
+updatedAt: 2026-12-23
+reviewBy: 2027-02-12
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -44,23 +44,28 @@ Title: Ways to book a day trip
 Option: Entry included | Stonehenge by coach | £66 | Transport and the ticket in one booking. There is no direct train. | Check dates | 219849
 Option: Small group | The Cotswolds | £89 | The villages have almost no transport between them. No entry tickets to add. | Check dates | 215430
 Option: Three stops | Leeds Castle, Canterbury and Dover | £105 | By coach, because Leeds Castle has no useful station. | Check dates | 1309
-Option: Cheapest | Windsor by train | £7.90 each way | 28 to 38 minutes from Paddington. Castle ticket £32 booked ahead, closed Tuesdays and Wednesdays. | Read the guide | /articles/windsor-day-trip/
+Option: Cheapest | Windsor by train | £7.90 each way | 28 to 38 minutes from Paddington. Castle ticket £33 booked ahead in 2027, closed Tuesdays and Wednesdays. | Read the guide | /articles/windsor-day-trip/
 Note: Prices are for one adult. Oxford, Cambridge and Bath have direct trains too.
 ```
 
-> ⚠️ **Paddington is closed to Great Western trains from Sunday 27 December 2026 to Sunday 3 January 2027, which cuts the Windsor, Oxford, Bath and Cotswolds trains.** The detail for each is on its guide, and on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
+> ⚠️ **Check the trains for your date before you book the attraction.** Engineering work closes whole lines in December, January and February:
+>
+> - **Christmas Day and Boxing Day:** no trains anywhere on 25 December, and almost none on the 26th. {until=2026-12-26}
+> - **Windsor, Oxford, Bath and the Cotswolds:** Paddington is closed to Great Western trains from Sunday 27 December to Sunday 3 January. Each guide has the way round it, and so does [National Rail](https://www.nationalrail.co.uk/dolphinjunction/). {until=2027-01-03}
+> - **Edinburgh:** no trains between King's Cross and Grantham on the weekends of 16–17, 23–24 and 30–31 January. {until=2027-01-31}
+> - **Brighton:** no trains between Three Bridges and Brighton from Saturday 13 to Sunday 21 February. Direct trains from Victoria go the long way round, by Horsham and Littlehampton. {until=2027-02-21}
 
 ## The day trips, compared
 
 | Destination | From | Journey | Return fare | The main ticket |
 | --- | --- | --- | --- | --- |
-| **[Windsor](/articles/windsor-day-trip/)** | Paddington via Slough | **28–38 min** | £7.90 off-peak each way | Castle **£32** advance, closed Tue and Wed |
+| **[Windsor](/articles/windsor-day-trip/)** | Paddington via Slough | **28–38 min** | £7.90 off-peak each way | Castle **£33** advance in 2027, closed Tue and Wed |
 | **[Oxford](/articles/oxford-day-trip/)** | Paddington or Marylebone | About 1 hour | Off-peak return £37.70; coach £28 | Colleges charge separately; museums free |
 | **[Cambridge](/articles/cambridge-day-trip/)** | King's Cross | **49 min** fast | Advance from £15.20 single | King's College **£15.75** booked early, punting from £28.50 |
-| **[Harry Potter Studio Tour](/articles/harry-potter-studio-tour/)** | Euston to Watford Junction | 18–21 min, then a free bus | £7.20 off-peak each way | **£58.50**, pre-booked only |
+| **[Harry Potter Studio Tour](/articles/harry-potter-studio-tour/)** | Euston to Watford Junction | 18–21 min, then a free bus | £7.20 off-peak each way | **£61** for 2027 dates, pre-booked only |
 | **[Bath](/articles/bath-day-trip/)** | Paddington | **1h15** direct | £47.60 return booked ahead, £75.90 walk-up | Roman Baths **£24.50** weekdays, £27.50 weekends from 4 January 2027 |
 | **[Canterbury and Dover](/articles/canterbury-dover-day-trip/)** | St Pancras high-speed | **54–58 min** to Canterbury, 1h06 to Dover | Super Off-Peak singles from £43 | Cathedral **£18–£19.50**; Dover Castle from £24.65 |
-| **[Brighton and the Seven Sisters](/articles/brighton-seven-sisters-day-trip/)** | Victoria or London Bridge | **58 min** direct to Brighton | Advance singles from £8 one way | Royal Pavilion **£21.50**; Seven Sisters bus £3 flat fare |
+| **[Brighton and the Seven Sisters](/articles/brighton-seven-sisters-day-trip/)** | Victoria or London Bridge | **58 min** direct to Brighton | Advance singles from £8 one way | Royal Pavilion **£21.50**; Seven Sisters bus £2 in 2027 |
 | **[Stonehenge](/articles/stonehenge-day-trip/)** | Waterloo to Salisbury, then a bus | About 3 hours each way | Advance from £16.40 single, bus £20.50 | Entry **£27.20–£32.30** booked ahead; tours from £66 with entry |
 | **[The Cotswolds](/articles/cotswolds-day-trip/)** | Paddington to Moreton-in-Marsh | **1h25**, then the 801 bus | £54 off-peak return | Villages are free; tours from £89 |
 | **[Bicester Village](/articles/bicester-village-day-trip/)** | Marylebone, or coach from Victoria | **56 min** by train, about 2 hours by coach | A ticket on Chiltern Railways, no Oyster; coach £45 return | Free to walk round; coach and private trips on GetYourGuide |
@@ -99,7 +104,7 @@ Some of these places are easy by train. Others — Stonehenge, the Cotswolds, Hi
 
 Paddington via Slough takes under 40 minutes; Waterloo runs direct but takes nearly an hour. **Contactless works, Oyster does not.**
 
-Windsor Castle is **£32 booked ahead, £36 on the day**, with no family ticket, and it is **closed every Tuesday and Wednesday**. The Changing of the Guard is Thursdays and Saturdays. Eton, the Long Walk and the Great Park are free, and Legoland is ten minutes away if the castle is not the point.
+Windsor Castle is **£33 booked ahead and £37 on the day** in 2027, with no family ticket, and it is **closed every Tuesday and Wednesday**. The Changing of the Guard is Thursdays and Saturdays. Eton, the Long Walk and the Great Park are free, and Legoland is ten minutes away if the castle is not the point.
 
 → **[The full Windsor guide](/articles/windsor-day-trip/)**
 
@@ -129,7 +134,7 @@ King's College is **£15.75** booked early and £17 otherwise, St John's £17 (o
 
 ## The Harry Potter Studio Tour
 
-**Nothing is sold on the door.** It is £58.50 an adult and £47 a child on 2026 dates.
+**Nothing is sold on the door.** It is £61 an adult and £48 a child on 2027 dates.
 
 Euston to Watford Junction is 18 minutes, and **the shuttle bus from there is free with your ticket**.
 
@@ -147,7 +152,7 @@ Most coach tours pair Bath with Stonehenge and give you two or three hours in th
 
 **58 minutes direct from Victoria or London Bridge**, with Advance singles from £8 one way — but the Seven Sisters chalk cliffs and Birling Gap are a separate leg again, by bus from Brighton or a second train to Seaford. **Neither Oyster nor contactless works this far out.**
 
-The Royal Pavilion is £21.50, Brighton Pier charges £1 admission from March to October, and the Seven Sisters bus is a flat £3 fare. The cliff edge is unfenced and erodes up to a metre a year, so the walking route needs care.
+The Royal Pavilion is £21.50, Brighton Pier charges £1 admission from March to October, and the Seven Sisters bus is £2 at most in 2027. The cliff edge is unfenced and erodes up to a metre a year, so the walking route needs care.
 
 → **[The full Brighton and the Seven Sisters guide](/articles/brighton-seven-sisters-day-trip/)**
 
@@ -173,7 +178,7 @@ More worth the day:
 
 - **Coast:** [Brighton and the Seven Sisters](/articles/brighton-seven-sisters-day-trip/); beyond that, [Whitstable](/articles/whitstable-day-trip/) for oysters, Margate for Dreamland and the Turner, Broadstairs, Hastings, and Eastbourne itself.
 - **History:** [Bletchley Park](/articles/bletchley-park-day-trip/), the codebreakers' site, is direct from Euston in 34 to 50 minutes and a five-minute walk from the station.
-- **Cities and towns:** [Canterbury and Dover](/articles/canterbury-dover-day-trip/) together on the high-speed line, Winchester, [Stratford-upon-Avon](/articles/stratford-upon-avon-day-trip/), [Rye](/articles/rye-day-trip/), St Albans and Rochester.
+- **Cities and towns:** [Canterbury and Dover](/articles/canterbury-dover-day-trip/) together on the high-speed line, Winchester, [Stratford-upon-Avon](/articles/stratford-upon-avon-day-trip/), which has a direct weekday train from Marylebone again, [Rye](/articles/rye-day-trip/), St Albans and Rochester.
 - **Castles and houses:** [Leeds Castle](/articles/leeds-castle-day-trip/) (no useful station, so most people go on a coach tour with Canterbury and Dover), plus [Hever Castle](/articles/hever-castle-day-trip/), Arundel, [Warwick Castle](/articles/warwick-castle-day-trip/), [Blenheim Palace](/articles/blenheim-palace-day-trip/), Hatfield House and [Highclere, better known as Downton Abbey](/articles/downton-abbey-highclere-castle-day-trip/), which opens on set dates only.
 - **Countryside:** the Chilterns, Box Hill and the South Downs — the places where [hiring a car](/articles/car-hire-driving-uk/) helps.
 - **Wine:** [English vineyard tours](/articles/vineyard-tours-from-london/) — guided days from £150 with lunch, or Denbies, 15 minutes' walk from Dorking station.

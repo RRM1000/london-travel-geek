@@ -3,8 +3,8 @@ title: "LEGOLAND Windsor from London: Tickets, Trains, Height Limits and Queues"
 seoTitle: "LEGOLAND Windsor Tickets and Travel from London"
 description: "LEGOLAND Windsor costs from £32 booked online at least a day ahead and £68 on the day. The train-and-bus route from Paddington or Waterloo, the 702 bus from Victoria, every height limit, Fastrack prices and the 2026–27 closed dates."
 publishedAt: 2026-10-03
-updatedAt: 2026-11-21
-reviewBy: 2026-12-18
+updatedAt: 2026-12-23
+reviewBy: 2027-02-11
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -20,7 +20,7 @@ faq:
   - q: "How much are LEGOLAND Windsor tickets?"
     a: "From £32 a person booked online at least a day ahead; the price rises on busier dates, and LEGOLAND's best online price needs at least five days' notice. Any ticket bought on the day of the visit, online or at the gate, costs £68. Adults and children pay the same, and children under 90cm get in free."
   - q: "How do you get to LEGOLAND Windsor from London?"
-    a: "Train from Paddington to Windsor & Eton Central, changing at Slough (28 to 38 minutes, £7.90 off-peak), or direct from Waterloo to Windsor & Eton Riverside (53 minutes, £8.90 off-peak). Then the 702 or 703 bus from Windsor Parish Church to the park gate, about 15 minutes, £3. The 702 also runs direct from Victoria to the gate hourly, in about two hours, for a £3 single."
+    a: "Train from Paddington to Windsor & Eton Central, changing at Slough (28 to 38 minutes, £7.90 off-peak), or direct from Waterloo to Windsor & Eton Riverside (53 minutes, £8.90 off-peak). Then the 702 or 703 bus from Windsor Parish Church to the park gate, about 15 minutes, £3 at most. The 702 also runs direct from Victoria to the gate hourly, in about two hours, for the same capped single."
   - q: "Can you buy LEGOLAND tickets at the gate?"
     a: "Yes, but every ticket bought on the day costs £68, against from £32 online a day or more ahead. LEGOLAND asks everyone, Annual Pass holders included, to pre-book, and on a busy day the park can reach capacity."
   - q: "Do under-3s go free at LEGOLAND Windsor?"
@@ -28,14 +28,14 @@ faq:
   - q: "Can you take a picnic into LEGOLAND Windsor?"
     a: "Yes. Food from outside is allowed. There is little covered seating, the lockers are too small for a cool box, and LEGOLAND suggests leaving it in the car and getting a hand stamp to go out and fetch it at lunch. No glass and no alcohol."
   - q: "When is LEGOLAND Windsor closed?"
-    a: "The park opens only on selected days: the Christmas dates from 21 November 2026 to 3 January 2027. It is closed 24 to 26 December, then from 4 January to 11 February 2027, and the main 2027 season starts on 12 March."
+    a: "From 4 January to 11 February 2027. It opens on selected days from 12 to 28 February for half term, and the main season starts on 12 March, with some term-time Wednesdays closed. In November and December it opens only for selected Christmas dates, and never on 24 to 26 December."
 ---
 
 **LEGOLAND Windsor costs from £32 a person booked online at least a day ahead, and £68 if you buy on the day.** LEGOLAND charges the same for adults and children, lets anyone under 90cm in free, and keeps its lowest prices for off-peak dates booked at least five days out.
 
 The park is built for children aged 2 to 12, with over 55 rides and attractions on a steep hillside two miles from Windsor town centre. From London it is a train and a short bus ride, or one direct bus from Victoria.
 
-> 💡 **The Short Version:** **Built for ages 2 to 12**; under-90cm children are free, and the fastest coaster tops out at 30mph. **Tickets from £32 online, booked at least a day ahead; £68 on the day.** Go by **train to Windsor and the 702 or 703 bus** (about 15 minutes, £3), or the **702 direct from Victoria**. Parking is **£13 online, £15 on the day**. Arriving by National Rail? The **Days Out Guide takes a third off**. **Would rather keep the option to cancel?** <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells the same ticket from £32</a> with free cancellation up to 24 hours ahead, which LEGOLAND's own tickets do not have. **The trap is the calendar:** the park is shut most weekdays from November to February, and closed outright from **4 January to 11 February 2027**.
+> 💡 **The Short Version:** **Built for ages 2 to 12**; under-90cm children are free, and the fastest coaster tops out at 30mph. **Tickets from £32 online, booked at least a day ahead; £68 on the day.** Go by **train to Windsor and the 702 or 703 bus** (about 15 minutes, £3 at most), or the **702 direct from Victoria**. Parking is **£13 online, £15 on the day**. Arriving by National Rail? The **Days Out Guide takes a third off**. **Would rather keep the option to cancel?** <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells the same ticket from £32</a> with free cancellation up to 24 hours ahead, which LEGOLAND's own tickets do not have. **The trap is the calendar:** the park is shut most weekdays from November to February, and closed outright from **4 January to 11 February 2027**.
 
 ```book-box
 Title: Ways to book LEGOLAND Windsor
@@ -45,7 +45,10 @@ Option: Cheapest by train | Days Out Guide offer | A third off | For up to six p
 Note: Adults and children pay the same, and under-90cm children go free. For a family, the ticket and the train cost less than the coach.
 ```
 
-> ⚠️ **Engineering work at Slough affects the Paddington route on LEGOLAND open days.** On 28 and 29 November 2026, buses replace trains between Ealing Broadway and Slough. Great Western trains do not run between Paddington and Slough from Sunday 27 to Wednesday 30 December, and from 31 December to 3 January the Elizabeth line stops at Hayes & Harlington, with replacement buses on to Slough. Allow extra time, or use Waterloo to Windsor & Eton Riverside: South Western Railway has engineering work over Christmas, and its trains will be extremely busy on 28 and 29 November because of the rugby at Twickenham ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
+> ⚠️ **LEGOLAND is closed from 4 January to 11 February 2027.** It reopens for February half term, then daily from 12 March, apart from some term-time Wednesdays.
+>
+> - **24 to 26 December:** the park is closed. {until=2026-12-26}
+> - **Going between 27 December and 3 January?** The Paddington route is cut: replacement buses cover part of the way to Slough every day. Allow extra time, or use Waterloo to Windsor & Eton Riverside ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). {until=2027-01-03}
 
 ## What tickets cost
 
@@ -55,9 +58,10 @@ Note: Adults and children pay the same, and under-90cm children go free. For a f
 | **Bought on the day**, online or at the gate | **£68** |
 | **Under 90cm**, measured in shoes | Free |
 | Adult and Pre-schooler, one adult and one child aged 4 or under | £29 online, term-time weekdays only |
+| February half term, 12–28 February 2027 | From £34 online, £68 on the day {until=2027-02-28} |
 | LEGOLAND at Christmas days | From £34 online, £68 on the day |
 
-*Prices for October 2026 onwards.*
+*Prices as at December 2026.*
 
 **There is no family ticket and no child rate.** Everyone over 90cm pays the same, adult or child, and LEGOLAND offers no senior or non-rider price. Children under 14 must be with someone aged 18 or over.
 
@@ -81,7 +85,7 @@ There is no two-for-one offer: the Days Out Guide discount is a third off.
 Two products:
 
 - **The <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND entrance ticket</a>, from £32**, sold by LEGOLAND itself and rated 4.4 from 488 reviews. The price is the same; the difference is **free cancellation up to 24 hours before**, where a ticket bought direct is non-refundable. Under-90cm tickets are collected free at the gate.
-- **The <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND Windsor Resort Express</a>, £85**, run by Evan Evans: park entry and a coach from Victoria Coach Station, about an hour each way, with about six hours in the park. It is rated 4.0 from 140 reviews. A £32 ticket, two £7.90 off-peak trains from Paddington and two £3 buses come to £53.80, so the coach costs an adult about £31 more.
+- **The <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND Windsor Resort Express</a>, £85**, run by Evan Evans: park entry and a coach from Victoria Coach Station, about an hour each way, with about six hours in the park. It is rated 4.0 from 140 reviews. A £32 ticket, two £7.90 off-peak trains from Paddington and two buses at £3 or less come to under £54, so the coach costs an adult at least £31 more.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="111115" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -98,11 +102,11 @@ Two products:
 
 *Single fares on contactless; our [Windsor guide](/articles/windsor-day-trip/) has the peak times and the Oyster rules for both stations.*
 
-**From either station, walk to the Windsor Parish Church stop and take the 702 or 703.** Between them they run about every half hour to LEGOLAND's main entrance, in about 15 minutes, and every single fare on Reading Buses' Windsor Express routes is **capped at £3**. The buses take cash, contactless and the Windsor Express app. LEGOLAND mentions a separate chargeable shuttle from near both stations, not run by the park.
+**From either station, walk to the Windsor Parish Church stop and take the 702 or 703.** Between them they run about every half hour to LEGOLAND's main entrance, in about 15 minutes, and every single fare on Reading Buses' Windsor Express routes is **capped at £3**. The national cap on bus fares in England is £2 for 2027. The buses take cash, contactless and the Windsor Express app. LEGOLAND mentions a separate chargeable shuttle from near both stations, not run by the park.
 
 ### The 702 direct from Victoria
 
-Reading Buses' **702** runs **hourly from Buckingham Palace Road, Victoria**, through Hyde Park Corner, the Royal Albert Hall, Kensington and Hammersmith to LEGOLAND's main entrance. It takes **about two hours**, for the same **£3 single** or a **£6 return** bought on the bus. It is cheap but slow next to the train, and easiest for anyone staying in west London.
+Reading Buses' **702** runs **hourly from Buckingham Palace Road, Victoria**, through Hyde Park Corner, the Royal Albert Hall, Kensington and Hammersmith to LEGOLAND's main entrance. It takes **about two hours**, for the same capped single. It is cheap but slow next to the train, and easiest for anyone staying in west London.
 
 ### Driving
 
@@ -120,13 +124,13 @@ The barriers read number plates, so add your registration when you book. Going h
 
 | Period | Days | Hours |
 | --- | --- | --- |
-| **LEGOLAND at Christmas** | 21 and 28–29 November, 5–6, 12–14 and 17–23 December 2026, 27 December to 3 January 2027 | 10:00 to 17:00 |
+| **LEGOLAND at Christmas** | Daily to 23 December 2026, then 27 December to 3 January 2027 | 10:00 to 17:00 {until=2027-01-03} |
 | **February 2027** | 12–13, 15–22 and 27–28 February | 10:00 to 16:30 or 17:00 |
 | **2027 main season** | Daily from 12 March 2027, apart from some term-time Wednesdays | 10:00 to 16:30–18:00 |
 
 **Last entry is an hour before closing**, and ride queues close up to 30 minutes before the park does. The 2027 term-time Wednesday closures are 17 March, 21 and 28 April, 12 and 19 May, 8, 15, 22 and 29 September and 6 October; check [LEGOLAND's opening calendar](https://www.legoland.co.uk/plan-your-day/before-you-visit/opening-hours/) before you book trains.
 
-> ⚠️ **LEGOLAND is closed 24 to 26 December 2026 and from 4 January to 11 February 2027.** Outside the event dates, November and January are shut. The water play areas, Splash Safari and Drench Towers, only open from May half-term to early September.
+> ⚠️ **The splash areas are summer only.** The water play areas, Splash Safari and Drench Towers, only open from May half-term to early September.
 
 ## Rides, and who they suit
 
@@ -193,7 +197,7 @@ For under-fives, **DUPLO Valley** has the gentlest rides: the DUPLO Express trai
 
 Fastrack does not include park entry. Each ticket is for one person, has no time slots, and scans once every three minutes; numbers are limited, so book ahead for a busy day.
 
-**Ride Access Pass** is LEGOLAND's queueing help for disabled guests, pre-booked through its app. LEGOLAND says it will move to virtual queuing from the end of 2026, with the same eligibility.
+**Ride Access Pass** is LEGOLAND's queueing help for disabled guests, pre-booked through its app. LEGOLAND says it is moving to virtual queuing, with the same eligibility.
 
 ## Food, bags and lockers
 
@@ -203,15 +207,17 @@ Fastrack does not include park entry. Each ticket is for one person, has no time
 - **Every bag is searched.** No glass, bottle openers, knives, alcohol, drones, or scooters and skateboards; the park sits on a hill, so scooters and children's tricycles are left at Guest Services.
 - **Re-entry is free with a hand stamp** from the entrance turnstiles.
 
-## Halloween and Christmas
+## February half term, Halloween and Christmas
+
+**LEGO NINJAGO Celebration** runs from 12 to 28 February 2027, with NINJAGO characters to meet, a building challenge, a dance party and a selection of the rides. Tickets are from £34 online. {until=2027-02-28}
 
 ![The Haunted House Monster Party building at LEGOLAND, a grey-green mansion with boarded windows, bunting and LEGO monster figures by the entrance](../../assets/articles/legoland-windsor-day-trip/haunted-house-monster-party.jpg)
 
 *Haunted House Monster Party. Photo: [Coz4836](https://commons.wikimedia.org/wiki/File:Haunted_House_Monster_Party.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Brick or Treat** ran on 10–11 October and from 17 October to 1 November 2026, with tickets from £37 online. It was Halloween for young children, not a scare event: Lord Vampyre's House Party show, a Monster Jam show, a disco on The Dragon, LEGO Monsters to meet, and the usual rides. Costumes are encouraged; full face masks and imitation weapons are not allowed. For scare mazes aimed at teenagers, our [Halloween in London guide](/articles/halloween-london/) covers Thorpe Park's Fright Nights.
+**Brick or Treat** runs in October and returns in 2027. The 2026 tickets started at £37 online. It is Halloween for young children, not a scare event: in 2026 there was Lord Vampyre's House Party show, a Monster Jam show, a disco on The Dragon and LEGO Monsters to meet, with the usual rides. Costumes are encouraged; full face masks and imitation weapons are not allowed. For scare mazes aimed at teenagers, our [Halloween in London guide](/articles/halloween-london/) covers Thorpe Park's Fright Nights.
 
-**LEGOLAND at Christmas** runs on the selected dates in the opening table, from 21 November 2026 to 3 January 2027, with tickets from £34 online and £68 on the day. Over 20 rides run, including The Dragon, NINJAGO and Driving School, alongside festive shows and LEGO Santa. Meeting Father Christmas in his grotto is **from £27.50 per child** extra, with a LEGO gift, and does not include entry. More festive days out are in our [Christmas in London guide](/articles/christmas-in-london/).
+**LEGOLAND at Christmas** runs on selected dates from late November to early January, and returns in November 2027. Tickets are from £34 online and £68 on the day. Over 20 rides run, including The Dragon, NINJAGO and Driving School, alongside festive shows and LEGO Santa. Meeting Father Christmas in his grotto is **from £27.50 per child** extra, with a LEGO gift, and does not include entry. More festive days out are in our [Christmas in London guide](/articles/christmas-in-london/).
 
 ## Staying over
 

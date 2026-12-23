@@ -3,8 +3,8 @@ title: "Edinburgh from London: The Trains, the Castle and the Case for a Night"
 seoTitle: "Edinburgh Day Trip from London: Trains and Fares"
 description: "King's Cross to Edinburgh Waverley is from 4h08 on LNER's fastest trains, Advance singles from £41.40; Lumo runs the same route from £31.90. Edinburgh Castle is £23.50 booked online, and a same-day return leaves too little time — one night works far better."
 publishedAt: 2026-06-20
-updatedAt: 2026-10-26
-reviewBy: 2026-12-13
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -26,12 +26,14 @@ faq:
   - q: "Is the GetYourGuide day trip to Edinburgh worth booking instead of doing it yourself?"
     a: "It depends what you're paying for. 'From London: Day Trip to Edinburgh by Rail with Castle Entry' bundles the train, a hop-on-hop-off bus tour and castle entry for £219 (3.8 stars, 87 reviews) — cheaper than pricing the same pieces separately once you add an LNER Advance return and a castle ticket, but you're locked into its 15-hour schedule. 'Edinburgh: The Royal City Tour from London' costs £239, rated higher at 4.4 stars but on only 35 reviews, and its own listing describes it as an unescorted rail trip rather than a guided day out — you're mostly paying for organised train tickets. Booking it yourself on LNER or Lumo, and the castle direct, costs less than either and lets you set your own timetable."
   - q: "Where's the best place to stay in Edinburgh for a one-night trip?"
-    a: "Old Town, or right by Waverley station — both put you within a few minutes' walk of the castle and the Royal Mile. The Balmoral sits directly above the station on Princes Street; Old Waverley Hotel is just across the road from it. Apex Grassmarket has castle-view rooms in the Old Town itself, and Motel One Edinburgh-Royal, on Market Street, is the budget pick closest to the station."
+    a: "Old Town, or right by Waverley station — both put you within a few minutes' walk of the castle and the Royal Mile. The Balmoral sits directly above the station on Princes Street; Old Waverley Hotel is just across the road from it. Apex Grassmarket has castle-view rooms in the Old Town itself, and Motel One Edinburgh-Royal, on Market Street, is the budget pick closest to the station. Edinburgh adds a 5% visitor levy to the room price."
 ---
 
 **King's Cross to Edinburgh Waverley is from 4 hours 8 minutes on LNER's fastest trains — though that pace runs on only around a quarter of weekday departures, so most trains take closer to 4 hours 30.** Advance singles start at £41.40 booked around three weeks out, and Lumo runs the same East Coast Main Line route from £31.90. Even on the fastest service, the round trip alone takes more than 8 hours.
 
 > 💡 **The Short Version:** **King's Cross to Edinburgh Waverley, roughly hourly, from 4h08** on LNER's fastest trains (most take nearer **4h30**). **Advance singles from £41.40** (**£27.55** with a railcard), booked about three weeks out; **Lumo runs the same route from £31.90**, calling at Stevenage, Newcastle and Morpeth. **Edinburgh Castle is £23.50 online, £26.00 at the gate** — book ahead, it sells out in summer. **A same-day return means 8 to 9 hours of travel alone**, so **one night beats a day trip**. **The Caledonian Sleeper**, from London Euston: board by 22:30, **vacate your room in Edinburgh by 08:00**, no travel day lost. **Or book it as one trip** — the <a href="https://www.getyourguide.com/activity/-t16135?partner_id=WWP7I0R&amp;cmp=edinburgh-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£219 rail day trip with castle entry</a> bundles the train, a bus tour and the castle ticket, though doing it yourself costs less. **Staying over?** Four hotels below, all Old Town or by Waverley.
+
+> ⚠️ **Avoid the last three weekends of January 2027.** The line between King's Cross and Grantham is closed on 16–17, 23–24 and 30–31 January, so no LNER train runs through from London. LNER is running trains from Bedford as far as Newcastle on those days, with a Thameslink connection from St Pancras ([RailAdvent](https://www.railadvent.co.uk/2026/12/lner-to-run-additional-diverted-trains-to-keep-customers-moving-smoothly-during-january-engineering-work.html)).
 
 ```book-box
 Title: Ways to book Edinburgh
@@ -151,7 +153,7 @@ Two GetYourGuide products cover the route as a single booking:
 
 **It's a 10-minute walk from Waverley station up to Edinburgh Castle**, and everything below sits along or just off that route.
 
-**The Royal Mile** runs from the castle esplanade down to the Palace of Holyroodhouse and is free to walk in either direction. **The Palace of Holyroodhouse**, the King's official residence in Scotland at the foot of the Mile, is £22.00 online for an adult (£26.00 at the door), £14.00 for a young person aged 18–24, and £11.00 for a child aged 5–17 or a disabled visitor — a family ticket is a flat £55.00.
+**The Royal Mile** runs from the castle esplanade down to the Palace of Holyroodhouse and is free to walk in either direction. **The Palace of Holyroodhouse**, the King's official residence in Scotland at the foot of the Mile, was £22.00 online for an adult in 2026 (£26.00 at the door), £14.00 for a young person aged 18–24, and £11.00 for a child aged 5–17 or a disabled visitor.
 
 ![Cobbled Royal Mile lined with tenement buildings, red telephone boxes and a church spire, with crowds of visitors walking its length](../../assets/articles/edinburgh-day-trip/royal-mile.jpg)
 
@@ -166,6 +168,8 @@ Two GetYourGuide products cover the route as a single booking:
 ![Arthur's Seat rising above gorse-covered slopes, with walkers on the path up and the city visible in the distance](../../assets/articles/edinburgh-day-trip/arthurs-seat.jpg)
 
 ## Where to stay: Old Town and around Waverley
+
+**Edinburgh charges a 5% visitor levy** on the price of the room, for the first five nights of a stay, so check whether the price you are quoted includes it.
 
 - **[The Balmoral](hotelscom:h9339)** — 1 Princes Street, directly above Waverley station, with the restaurant Number One downstairs. £££.
 - **[Old Waverley Hotel](hotelscom:h24919)** — on Princes Street, directly opposite Waverley station and the Scott Monument. Rooms look across to the castle. ££.

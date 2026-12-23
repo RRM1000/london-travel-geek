@@ -3,8 +3,8 @@ title: "London Tour Buses Compared: Routes, Stops and Prices"
 seoTitle: "London Hop-On Hop-Off Buses 2027: Online Saves 13–41%"
 description: "Every Big Bus stop and the Golden Tours, Tootbus and City Sightseeing routes, with what each really costs — Golden Tours from £24.78 online against £42 at the kerb — and the ordinary red bus that covers much of the same ground for £1.85."
 publishedAt: 2026-06-28
-updatedAt: 2026-10-26
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Getting around London"
@@ -18,7 +18,7 @@ faq:
   - q: "How many stops do London tour buses have?"
     a: "Big Bus has around 55 stops across three routes — a central and eastern Red Route, a western Blue Route, and a Green Link serving Bloomsbury, Euston, King's Cross and St Pancras. Golden Tours has over 60 stops across three routes, City Sightseeing 45 across three, and Tootbus runs four routes with six walking tours included."
   - q: "Which normal London bus is best for sightseeing?"
-    a: "Route 11 is the classic: Liverpool Street, St Paul's, Fleet Street, the Strand, Trafalgar Square, Whitehall, Westminster and on to Victoria. Route 24 runs Hampstead Heath through Camden to Trafalgar Square and Westminster. Both cost £1.85 and take contactless."
+    a: "Route 26 passes the most sights: Liverpool Street, St Paul's, Fleet Street, the Strand, Trafalgar Square, Whitehall, Westminster and on to Victoria. Route 24 runs Hampstead Heath through Camden to Trafalgar Square and Westminster. Both cost £1.85 and take contactless."
   - q: "Do London buses still use the old Routemaster?"
     a: "Not on a scheduled route: the heritage service on route 15 has gone, so the old open-platform Routemaster you could hop onto is no longer running. Golden Tours, TransporaBus and The Classic Tour run vintage Routemasters as paid tours with a live guide instead, from £19.50."
   - q: "How much does a London bus cost?"
@@ -40,14 +40,14 @@ This page lists **every Big Bus stop** and the routes of the other operators, th
 > - **The cheapest:** **Golden Tours** at £24.78.
 > - **A western route:** **Big Bus**, from £32, adds South Kensington and Notting Hill.
 > - **With walking tours:** **Tootbus** at £35.20 includes six of them.
-> - **The free alternative:** **route 11** or **route 24** for £1.85.
+> - **The cheap alternative:** **route 26** or **route 24** for £1.85.
 
 ```book-box
 Title: Ways to book a tour bus
 Option: With the London Eye | Big Bus, London Eye and a river cruise | From £60 | A 24- or 48-hour bus ticket, Eye entry and a one-way boat. Bought separately the same comes to £65.99. | Check dates | 292175
 Option: Bus only | City Sightseeing hop-on hop-off | From £25 | One day, three routes and 45 stops, with recorded commentary. 4.3 from 8,662 reviews. | Check dates | 400017
 Option: Live guide | Vintage open-top Routemaster | From £30 | One 90-minute loop from Embankment. Not hop-on hop-off. 4.6 from 4,302 reviews. | Check dates | 685713
-Option: Cheapest | Ordinary red buses | £1.85 a ride | Capped at £5.55 a day. Route 11 passes St Paul's, Trafalgar Square and Westminster Abbey. No commentary. | See the routes | #the-routes-worth-riding-and-what-they-pass
+Option: Cheapest | Ordinary red buses | £1.85 a ride | Capped at £5.55 a day. Route 26 passes St Paul's, Trafalgar Square and Westminster Abbey. No commentary. | See the routes | #the-routes-worth-riding-and-what-they-pass
 Note: Tour prices are for one adult in September 2026. You reserve the London Eye slot yourself after paying.
 ```
 
@@ -248,7 +248,7 @@ The **Hopper fare** gives unlimited bus journeys within **one hour** of touching
 
 ### The routes worth riding, and what they pass
 
-**Route 11 — the classic.** Liverpool Street, the Bank of England, **St Paul's Cathedral**, Fleet Street, the Strand, **Trafalgar Square**, Whitehall, the **Houses of Parliament**, **Westminster Abbey**, and on to Victoria. That is most of a Big Bus Red Route for £1.85.
+**Route 26 — the landmarks run.** Liverpool Street, the Bank of England, **St Paul's Cathedral**, Fleet Street, the Strand, **Trafalgar Square**, Whitehall, the **Houses of Parliament** and on to Victoria. That is most of a Big Bus Red Route for £1.85. Route 11 no longer makes this journey: it runs from Fulham and the King's Road by Victoria and Westminster to Waterloo.
 
 **Route 24 — north to south.** **Hampstead Heath**, Camden Town, Mornington Crescent, Tottenham Court Road, **Trafalgar Square**, Whitehall, **Westminster** and Pimlico. It reaches Hampstead Heath, where no tour bus goes.
 
@@ -284,7 +284,7 @@ Worth it if:
 ## Who should not
 
 * **Anyone with three or more days.** You will walk past these places anyway and the ticket duplicates them.
-* **Anyone comfortable tapping onto a normal bus.** Route 11 costs £1.85.
+* **Anyone comfortable tapping onto a normal bus.** Route 26 costs £1.85.
 * **Anyone in a hurry.** Tour buses sit in the same traffic and stop more often. Westminster to Trafalgar Square is a fifteen-minute walk; the bus is not faster.
 * **Anyone planning to get off at lots of stops.** The hop-off, wait, hop-on cycle eats a day quickly, especially on a 45-minute frequency.
 
@@ -330,7 +330,7 @@ Worth it if:
 - 🚌 **[Afternoon Tea Bus Tours in London Compared](/articles/afternoon-tea-bus-tours-london/)** — routes, menus, dietary options and prices for every tea bus
 - 🌃 **[London Night Tours](/articles/london-night-tours/)** — the evening buses, the Illuminated River boat and black cabs
 - 🚕 **[London Black Cab Tours](/articles/london-black-cab-tours/)** — a private cab for up to six instead of a bus seat
-- 🎄 **[Christmas Lights Bus Tours](/articles/christmas-lights-bus-tours-london/)** — every lights tour, to 30 December
+- 🎄 **[Christmas Lights Bus Tours](/articles/christmas-lights-bus-tours-london/)** — the tours of the West End lights, which run each November and December
 
 ---
 

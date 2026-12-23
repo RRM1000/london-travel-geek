@@ -3,8 +3,8 @@ title: "Windsor from London: The Castle, the Trains and the Rest of the Day"
 seoTitle: "Windsor Day Trip from London: Trains and Tickets"
 description: "Windsor Castle is £33 in advance in 2027 and shut every Tuesday and Wednesday. Contactless works to both Windsor stations — £7.90 off-peak from Paddington — and St George's Chapel is closed to visitors on Sundays."
 publishedAt: 2026-07-12
-updatedAt: 2026-12-07
-reviewBy: 2026-12-30
+updatedAt: 2026-12-23
+reviewBy: 2027-03-12
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -22,7 +22,7 @@ faq:
   - q: "How much is Windsor Castle?"
     a: "In 2027, £33.00 for an adult booked in advance and £37.00 on the day, £16.50 for a child aged 5 to 17 in advance and £18.50 on the day, and £21.50 for a young person aged 18 to 24. There is no family ticket — children simply go half price — so two adults and two children come to £99.00 in advance. Under-5s are free but still need a ticket."
   - q: "Is Windsor Castle open every day?"
-    a: "No. It is closed every Tuesday and Wednesday, and open Thursday to Monday. It opens at 10:00 all year; last admission is 16:00 with a 17:15 close from March to October, and 15:00 with a 16:15 close from November to February. It is also closed from 24 to 26 December 2026."
+    a: "No. It is closed every Tuesday and Wednesday, and open Thursday to Monday. It opens at 10:00 all year; last admission is 16:00 with a 17:15 close from March to October, and 15:00 with a 16:15 close from November to February. It closes for Christmas too, from 24 to 26 December in 2026."
   - q: "Is St George's Chapel open on Sundays?"
     a: "Not to visitors. On Sundays the Chapel is open only for worship, and worshippers are welcome at the services. On every other open day it takes its last entry at 16:00 and closes at 16:15 to prepare for the 17:15 evening service, which visitors may attend."
   - q: "When is Changing of the Guard at Windsor Castle?"
@@ -48,7 +48,11 @@ Option: Cheapest | Train and castle ticket | £48.80 | £33 ticket booked ahead 
 Note: Prices are for one adult, with the 2027 castle ticket. The Castle is closed on Tuesdays and Wednesdays.
 ```
 
-> ⚠️ **Great Western trains do not run between Paddington and Slough from Sunday 27 to Wednesday 30 December 2026, and the Elizabeth line does not run between Paddington and Reading.** From Thursday 31 December to Sunday 3 January the Elizabeth line stops at Hayes & Harlington, with replacement buses on to Slough, and on Saturday 28 and Sunday 29 November the lines to and from Paddington are shut. Waterloo to Windsor & Eton Riverside is the other route, and South Western Railway has its own engineering work over the same dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
+> ⚠️ **If the Paddington line is shut, go from Waterloo.** Trains from Waterloo to Windsor & Eton Riverside use a different line.
+>
+> - **Christmas Day and Boxing Day:** no trains to Windsor from either station. On Boxing Day, Reading Buses runs its 701 and 702 between London, Slough and Reading instead ([timetable](https://www.reading-buses.co.uk/christmas)). {until=2026-12-26}
+> - **Sunday 27 to Wednesday 30 December:** no trains between Paddington and Slough, with replacement buses from Ealing Broadway. {until=2026-12-30}
+> - **Thursday 31 December to Sunday 3 January:** the Elizabeth line stops at Hayes & Harlington, with replacement buses on to Slough. South Western Railway has its own engineering work over Christmas, so check Waterloo times too ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). {until=2027-01-03}
 
 **The Windsor, Stonehenge and Bath coach tour, from £71, does not get you inside the Castle.** Its inclusions list reads "Admissions to Windsor Castle, Stonehenge and Roman Baths (IF PURCHASED)" — so the tickets are yours to buy on top, and on a Tuesday or Wednesday there is nothing to go into at the Windsor end. [Which tours include what](#day-tours-that-include-windsor-compared) is below. [Stonehenge from London](/articles/stonehenge-day-trip/) and [Bath from London](/articles/bath-day-trip/) price the other two stops.
 
@@ -72,7 +76,7 @@ Peak means **Monday to Friday, 06:30–09:30 and 16:00–19:00**. Trains run rou
 
 ### Coach
 
-Reading Buses' **Green Line 702** runs hourly between central London and LEGOLAND via Slough and Windsor, picking up at **Victoria, Hammersmith and the Royal Albert Hall**. Every single fare on it is **capped at £3**, with a return at £6 bought on the bus, and a group ticket for up to four people all day at £60 on the bus or £50 in the app. It takes considerably longer than the train and costs a third as much. The **703** does the same thing hourly from **Heathrow Terminal 5**, in under an hour.
+Reading Buses' **Green Line 702** runs hourly between central London and LEGOLAND via Slough and Windsor, picking up at **Victoria, Hammersmith and the Royal Albert Hall**. Every single fare on it is **capped at £3**, and the national cap on bus fares in England is £2 for 2027. A return is £6 bought on the bus, and a group ticket for up to four people all day at £60 on the bus or £50 in the app. It takes considerably longer than the train and costs a third as much. The **703** does the same thing hourly from **Heathrow Terminal 5**, in under an hour.
 
 ### Driving
 
@@ -110,7 +114,7 @@ GetYourGuide sells dozens of day trips from London that stop at Windsor, and the
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="18994" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-> ⚠️ **Do not book the £39 one.** <a href="https://www.getyourguide.com/activity/-t166535?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle with Transport</a> has 965 reviews and its own page says entry applies "only if selecting the inclusive option". At £39 it is a coach seat, and you will pay £36 at the gate.
+> ⚠️ **Do not book the £39 one.** <a href="https://www.getyourguide.com/activity/-t166535?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle with Transport</a> has 965 reviews and its own page says entry applies "only if selecting the inclusive option". At £39 it is a coach seat, and you will pay £37 at the gate.
 
 ### Castle plus Stonehenge: £82, and check the option
 
@@ -129,7 +133,7 @@ Swap Bath for Oxford and you get <a href="https://www.getyourguide.com/activity/
 - <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Inner Circle and Windsor</a> — **£189**, 11 hours, **4.9 from 444 reviews**. An hour **inside the stone circle outside opening hours**, which otherwise means booking English Heritage's Stone Circle Experience and getting to Stonehenge at dawn or dusk yourself (see [Stonehenge inner circle tours](/articles/stonehenge-inner-circle-tours/)), then 3¼ hours at Windsor. Castle entry comes only on the "with Windsor Castle Entry" option; the other options give you a walking tour of the town instead.
 - <a href="https://www.getyourguide.com/activity/-t388125?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Hampton Court Palace</a> — **£89**, 7 to 9 hours, 4.7 from 150 reviews. Two palaces on opposite sides of the western suburbs, which is an awkward pair by train. Both tickets read "if option selected", so book the "with Entrance Fees Included" option.
 
-And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the entry-and-coach package from Victoria</a> does include the park ticket — but at **£85** against a £32 online ticket and a £3 capped single on the Green Line 702, you are paying about £53 for a coach seat, and £150 of premium for a family of four. It is rated 4.0 from 136 reviews, the lowest of any big Windsor product.
+And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the entry-and-coach package from Victoria</a> does include the park ticket — but at **£85** against a £32 online ticket, you are paying £53 for a coach seat, when a single on the Green Line 702 is £3 at most. It is rated 4.0 from 136 reviews, the lowest of any big Windsor product.
 
 > ⚠️ **"Entry" inside the includes list is not entry.** Nine of fourteen tour pages put the Castle in the **includes** list with a tick and then qualify it — "Entry to Windsor Castle (if option selected)" — and the from-price is always the option without the ticket. The worst-worded is <a href="https://www.getyourguide.com/activity/-t945?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge, Bath and Roman Baths</a>: "Admissions to Windsor Castle, Stonehenge and Roman Baths (IF PURCHASED)". Before you pay, check the **option name in the date picker** says "with Entry" — and remember the Castle is shut Tuesdays and Wednesdays whichever option you buy.
 
@@ -165,7 +169,9 @@ And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partne
 
 The State Apartments stop admitting 30 minutes after the last admission time. Tickets carry a **timed entry slot**.
 
-**The Castle is shut from Thursday 24 to Saturday 26 December 2026.** The **Semi-State Rooms**, George IV's private rooms, are open until **22 March 2027**, except on 5 and 19 February 2027. On days when parts of the Castle are shut, a reduced admission price applies.
+**The Castle is shut from Thursday 24 to Saturday 26 December 2026.** {until=2026-12-26}
+
+The **Semi-State Rooms**, George IV's private rooms, are open until **22 March 2027**, except on 5 and 19 February 2027. On days when parts of the Castle are shut, a reduced admission price applies.
 
 ### What you actually see
 
@@ -221,13 +227,13 @@ Windsor Great Park beyond it is free and open all year; the charges are for park
 
 ### The river
 
-**French Brothers** sail from **Windsor Promenade**, SL4 1QX. The **40-minute round trip** goes upstream to Boveney Lock past Eton College and the racecourse — **£11.90 adult and £7.90 child online**, £13.50 and £9.00 on the day, with a 2+2 family at £31.70 online. It is an open ticket valid for any 40-minute sailing that day, boats go at least every half hour from 10:00 to 17:00, and dogs travel free.
+**French Brothers** sail from **Windsor Promenade**, SL4 1QX. The **40-minute round trip** goes upstream to Boveney Lock past Eton College and the racecourse — **£14.00 adult, £9.35 child aged 3 to 13 and £37.35 for a 2+2 family** in 2027. Boats go at least every half hour, 10:00 to 17:00 daily from 14 February to 7 November, and 10:00 to 15:00 at weekends only from 1 January to 12 February. Dogs travel free.
 
-The **two-hour cruise** goes the other way, through Romney Lock and the private grounds of the Castle to Albert Bridge — **£19.40 adult and £12.90 child online**.
+The **two-hour cruises** are **£20.30 adult and £13.55 child online**, £23.00 and £15.35 on the day. The upstream one leaves at 13:30, daily from 26 March to 26 September 2027. The downstream one, through Romney Lock and the private grounds of the Castle to Albert Bridge, leaves at 14:00, daily from 29 May to 26 September. Both then run at weekends until 7 November.
 
 ### Eton
 
-Five minutes over Windsor Bridge. **Eton College's museums and exhibition gallery are free and open on Sunday afternoons, 13:30 to 16:00** — the Museum of Eton Life in Brewhouse Yard off the High Street, the Natural History Museum and the Museum of Antiquities on South Meadow Lane. **There are no Heritage Tours in 2026** while essential building works run.
+Five minutes over Windsor Bridge. **Eton College's museums and exhibition gallery are free and open on Sunday afternoons, 13:30 to 16:00** — the Museum of Eton Life in Brewhouse Yard off the High Street, the Natural History Museum and the Museum of Antiquities on South Meadow Lane. The college's guided Heritage Tours did not run in 2026 because of building works.
 
 **Sunday, when St George's Chapel is shut to visitors, is the day Eton's museums are open.**
 
@@ -235,7 +241,7 @@ Five minutes over Windsor Bridge. **Eton College's museums and exhibition galler
 
 **This is a separate day out, not an afternoon after the Castle.** It is two miles from Windsor town centre at SL4 4AY, with over 55 rides and attractions, open from 10:00 and closing between 16:30 and 18:00 depending on the day. It shuts on most weekdays from November to February. Our [LEGOLAND Windsor guide](/articles/legoland-windsor-day-trip/) has the ticket prices by date, every height limit, Fastrack and the closed days, and [theme parks near London](/articles/theme-parks-near-london/) sets it against Thorpe Park, Chessington and Paultons.
 
-**Day tickets start at £32 booked online at least a day ahead, and cost £68 on the day.** Parking is **£13 booked ahead, £15 on the day**, with Priority Parking at £18 per car. Green Line **702 and 703 between them give a half-hourly service** from central Windsor and Slough to the gate for that £3 single. A shuttle bus also runs from stops near both rail stations; it is **chargeable and not operated by the park**.
+**Day tickets start at £32 booked online at least a day ahead, and cost £68 on the day.** Parking is **£13 booked ahead, £15 on the day**, with Priority Parking at £18 per car. Green Line **702 and 703 between them give a half-hourly service** from central Windsor and Slough to the gate for the same capped single. A shuttle bus also runs from stops near both rail stations; it is **chargeable and not operated by the park**.
 
 ### Where to eat
 

@@ -3,8 +3,8 @@ title: "Bath from London: The Roman Baths, the Spa and the Train"
 seoTitle: "Bath Day Trip from London: Trains and Tickets"
 description: "Paddington to Bath Spa takes 1h15 and Advance singles cut the return from £75.90 to £47.60. The Roman Baths cost £24.50 on a weekday and £27.50 at the weekend from 4 January 2027, the rooftop pool is £44, and cars pay nothing in Bath's Clean Air Zone."
 publishedAt: 2026-09-19
-updatedAt: 2026-12-21
-reviewBy: 2026-12-19
+updatedAt: 2026-12-23
+reviewBy: 2027-02-13
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -34,7 +34,7 @@ faq:
 
 The Roman Baths, the Abbey, Pulteney Bridge, the Circus and the Royal Crescent are within fifteen minutes' walk of each other, and the Roman Baths are under ten minutes from the platform.
 
-> 💡 **The Short Version:** **Paddington to Bath Spa, 1h15 direct.** Off-Peak Return **£75.90**, or **£47.60** in Advance singles booked a month out. **Roman Baths £24.50 weekday, £27.50 weekend** from 4 January (£33 to £34 from 27 December to 3 January), all in advance, **£2 more on the door**, timed slots, **allow 90 minutes to 2 hours**. **Thermae Bath Spa rooftop pool £44 weekdays, £49 weekends**, two hours, **16 and over only**, and walk-in slots run out. **Bath Abbey £9**, tower tour **£18**, and Sunday visiting is only **13:00–15:30**. **No.1 Royal Crescent £16**, closed Mondays. **Cars pay nothing in the Clean Air Zone**; older vans pay £9. **2FOR1 covers almost nothing here.** Last direct train back **23:05** on a weekday. **Or take a coach tour** — the <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Bath tour</a> adds the stones to the day with entry included, though the Roman Baths are extra.
+> 💡 **The Short Version:** **Paddington to Bath Spa, 1h15 direct.** Off-Peak Return **£75.90**, or **£47.60** in Advance singles booked a month out. **Roman Baths £24.50 weekday, £27.50 weekend** from 4 January to 25 March 2027, in advance, **£2 more on the door**, timed slots, **allow 90 minutes to 2 hours**. **Thermae Bath Spa rooftop pool £44 weekdays, £49 weekends**, two hours, **16 and over only**, and walk-in slots run out. **Bath Abbey £11** in 2027, and Sunday visiting is only **13:00–15:30**. **No.1 Royal Crescent £16**, closed Mondays and from 4 January to 13 February 2027. **Cars pay nothing in the Clean Air Zone**; older vans pay £9. **2FOR1 covers almost nothing here.** Last direct train back **23:05** on a weekday. **Or take a coach tour** — the <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Bath tour</a> adds the stones to the day with entry included, though the Roman Baths are extra.
 
 ```book-box
 Title: Ways to book Bath
@@ -45,7 +45,10 @@ Option: Whole day in Bath | Direct train, booked ahead | £47.60 return | 1h15 f
 Note: Tour and train prices are for one adult in September 2026.
 ```
 
-> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, or on Saturday 28 and Sunday 29 November, for the Dolphin Junction upgrade.** Trains to and from the Bristol area and South Wales are diverted to run to and from Euston with longer journey times, and most other long-distance trains start and finish at Reading ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
+> ⚠️ **Check the trains for your date before you book a Roman Baths slot.** Roman Baths tickets are non-refundable, and a diverted train can cost you the slot.
+>
+> - **Christmas Day and Boxing Day:** no trains between London and Bath. {until=2026-12-26}
+> - **Sunday 27 December to Sunday 3 January:** no Great Western trains run to or from Paddington. Trains for the Bristol area leave from Euston instead and take longer, and most other long-distance trains start and finish at Reading ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). {until=2027-01-03}
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="61147" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -127,7 +130,9 @@ Charges apply only to **Euro 1–5/V diesel and Euro 1–3 petrol or earlier**, 
 
 ## The Roman Baths
 
-Prices change with the day of the week and the time of year. Visit between 1 November and 31 December 2026 and the [Roman Baths](https://www.romanbaths.co.uk/visit-november-or-december-and-come-back-1-pound) lets you return between 1 January and 28 February 2027 for £1, with the code from your booking confirmation; more offers like it are in [London deals this month](/articles/london-deals-this-month/).
+Prices change with the day of the week and the time of year.
+
+**Go before the end of December and a second visit costs £1.** Visit between 1 November and 31 December 2026 and the [Roman Baths](https://www.romanbaths.co.uk/visit-november-or-december-and-come-back-1-pound) lets you return between 1 January and 28 February 2027 for £1, with the code from your booking confirmation; more offers like it are in [London deals this month](/articles/london-deals-this-month/). {until=2026-12-31}
 
 ![The terrace above the Great Bath at the Roman Baths, its statues along the balustrade with Bath Abbey rising behind](../../assets/articles/bath-day-trip/roman-baths-terrace.jpg)
 
@@ -155,7 +160,7 @@ Prices change with the day of the week and the time of year. Visit between 1 Nov
 
 **If you want a guide instead:** shared one-hour tours leave the Great Bath hourly from 10:00 to 15:00, **£8 per person on top of admission (£9 from January 2027)**, free for under-6s, capped at sixteen people. Private tours run at 11:00 and 15:00 for up to ten people at **£80 per tour** plus admission. Book the admission ticket for an hour before the tour so you have time to reach the Great Bath.
 
-**The Roman Baths open every day of the year except Christmas Day and Boxing Day**, close early on 24 December with last entry at 4.15pm, and open at 10:00 on 1 January.
+**The Roman Baths open every day of the year except Christmas Day and Boxing Day**, close early on 24 December with last entry at 4.15pm, and open at 10:00 on 1 January. On other days they open 9am to 6pm, with last admission at 5pm.
 
 **Cheap ways in, if they apply to you.** £1 tickets for UK visitors on Universal Credit, Pension Credit or ESA. Free entry for full-time students at Bath Spa University, the University of Bath and Bath College with ID, and for Discovery Card holders. Free carer or companion ticket. Blue Peter badge holders get in free with a paying adult.
 
@@ -170,7 +175,7 @@ Prices change with the day of the week and the time of year. Visit between 1 Nov
 | Cross Bath, 90 minutes, Tuesdays only | £40 per person |
 | Treatment packages | £130–£190, or £300–£320 for two |
 
-**The £44 session covers the open-air rooftop pool, the indoor Minerva Bath, the Wellness Suite and the Springs Café**, with towel and robe included. The spa is open 09:00–21:30, with pools and the Wellness Suite closing at 21:00.
+**The £44 session covers the open-air rooftop pool, the indoor Minerva Bath, the Wellness Suite and the Springs Café**, with towel and robe included. The spa is open 09:00–21:30, with pools and the Wellness Suite closing at 21:00. It closes at 20:00 on Christmas Eve and New Year's Eve, and all day on 25 and 26 December and 1 January.
 
 > ⚠️ **Minimum age 16, and walk-in places are not guaranteed.** Thermae Bath Spa is adults-only: 16 to get in, 18 for treatments. The spa strongly recommends booking ahead, because walk-in availability on the day cannot be guaranteed.
 
@@ -195,7 +200,8 @@ Most Stonehenge trips from London bundle Bath in, which is the other way round t
 
 | Ticket | Price |
 | --- | --- |
-| **Abbey and Discovery Museum, adult** | **£9.00** |
+| **Abbey and Discovery Museum, adult, 2027** | **£11.00** |
+| The same, to 31 December 2026 | £9.00 {until=2026-12-31} |
 | Student with ID | £7.50 |
 | **Child (5–15)** | **£5.00** |
 | Families | 10% off |
@@ -206,6 +212,8 @@ Most Stonehenge trips from London bundle Bath in, which is the other way round t
 **The Tower Tour ticket includes the Abbey and the Discovery Museum, so you buy one or the other, not both.** It runs Monday to Saturday subject to availability. No under-5s, 5 to 15s must be accompanied, no bags up the tower, and sensible closed shoes are required — no flip flops, heels or sandals. It is not advised if you struggle with mobility, claustrophobia or vertigo.
 
 > ⚠️ **Sunday visiting is 13:00 to 15:30 only.** Monday to Friday the Abbey is open 10:00–17:30 and Saturday 10:00–18:00, with last entry 30 minutes before closing. It also closes for services and events at short notice.
+>
+> **At Christmas** the Abbey shuts to visitors at 1pm on Thursday 24 December and stays shut until Monday 28 December, when it opens 10:00–16:30. {until=2026-12-28}
 
 Free for Discovery Card holders and BA1 and BA2 residents with proof of address; carers free.
 
@@ -219,11 +227,11 @@ Free for Discovery Card holders and BA1 and BA2 residents with proof of address;
 
 **Pulteney Bridge** is Grade I listed, with shops along both sides, so you can cross it without realising it is a bridge. The weir below is the view to photograph.
 
-**No.1 Royal Crescent** is the one you can go inside. **£16.00 adult, £14.50 concessions, and under-18s free with an accompanying adult** at up to four children per adult. A temporary exhibition is £7 on its own or £2.50 added to main entry. Discovery Card holders get 25% off with the code DISCOVERY26 and Art Fund members 50% with ARTFUND26.
+**No.1 Royal Crescent** is the one you can go inside. **£16.00 adult, £14.50 concessions, and under-18s free with an accompanying adult** at up to four children per adult. A temporary exhibition is £7 on its own or £2.50 added to main entry. Discovery Card holders get 25% off and Art Fund members 50%.
 
 > 💡 **Your No.1 Royal Crescent ticket is good for a year.** Keep it and the named holder gets free entry for up to 12 months.
 
-**Open Tuesday to Sunday 10:00–17:30, last entry 16:30, and closed Mondays** except during local school holidays and bank holidays. It is also shut **16–28 November and 25–26 December 2026**. Prams and buggies cannot go through the house.
+**Open Tuesday to Sunday 10:00–17:30, last entry 16:30, and closed Mondays** except during local school holidays and bank holidays. It is also shut on 25 and 26 December and 1 January, and **from 4 January to 13 February 2027**. Prams and buggies cannot go through the house.
 
 ### The Jane Austen Centre
 
@@ -283,7 +291,7 @@ Little, and none of the headline attractions.
 - **Turning up at Thermae Bath Spa expecting to walk in.** Walk-in availability on the day cannot be guaranteed.
 - **Booking a coach tour whose title names the Roman Baths.** Read the includes list — entry is usually an optional extra.
 
-Prices as at September 2026, with Thermae Bath Spa prices updated November 2026 and Roman Baths prices updated December 2026.
+Train and coach fares as at September 2026; attraction prices as at December 2026.
 
 ## Continue planning your day out
 
