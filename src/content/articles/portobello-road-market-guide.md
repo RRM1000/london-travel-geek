@@ -36,7 +36,7 @@ For the rest of the neighbourhood, from the pubs to Holland Park and Carnival, s
 
 ## Which day, and what trades
 
-The market has traded here since at least 1870, selling food at first; the antiques dealers arrived after the Second World War, according to the [London Museum](https://www.londonmuseum.org.uk/collections/london-stories/portobello-market-londons-largest-antiques-market/). It is run by Kensington and Chelsea Council with a local committee, and [Visit Portobello](https://visitportobello.com/where/), the market's own site, sets out which parts trade when.
+The market has traded here since at least 1870, selling food at first; the antiques dealers arrived after the Second World War, according to the [London Museum](https://www.londonmuseum.org.uk/collections/london-stories/portobello-market-londons-largest-antiques-market/). It is run by Kensington and Chelsea Council with a local committee, and [Visit Portobello](https://www.visitportobello.com/visit/getting-here), the market's own site, sets out which parts trade when.
 
 | Day | What is on |
 | --- | --- |

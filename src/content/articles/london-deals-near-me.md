@@ -38,7 +38,7 @@ The finder draws on the same offers as our deals pages, wherever the venue has a
 - 🍽️ **[Food deals](/articles/food-deals-london/)**: 2-for-1s, money off, set menus, BYO nights and app offers, by day of the week.
 - 🍸 **[Happy hours](/articles/happy-hour-london/)** and 🥂 **[bottomless brunch](/articles/bottomless-brunch-london/)**, with prices and time limits.
 - 👨‍👩‍👧 **[Kids eat free](/articles/kids-eat-free-london/)**: the age limit and the adult spend each offer needs.
-- 🎬 **[Cinema deals](/articles/cinema-deals-london/)**, 🏋️ **[gym offers](/articles/best-gyms-london/#gym-deals-in-london)**, 💆 **[spa day passes](/articles/hotel-spa-pool-day-passes-london/)** and 🎳 **[games and activities](/articles/competitive-socialising-london/)**.
+- 🎬 **[Cinema deals](/articles/cinema-deals-london/)**, 🏋️ **[gym offers](/articles/best-gyms-london/)**, 💆 **[spa day passes](/articles/hotel-spa-pool-day-passes-london/)** and 🎳 **[games and activities](/articles/competitive-socialising-london/)**.
 
 Offers that need a paid card, such as Tastecard, are on the [discount cards](/articles/restaurant-discount-cards-london/) page rather than in the finder, and app-only schemes with no venue of their own are on [off-peak restaurant apps](/articles/off-peak-restaurant-apps-london/).
 
