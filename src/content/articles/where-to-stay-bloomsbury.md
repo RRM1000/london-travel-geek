@@ -5,8 +5,8 @@ description: "Generator's dorm beds and the newly rebuilt Imperial sit about eig
 heroImage: "../../assets/articles/where-to-stay-bloomsbury/kimpton-fitzroy-london-facade.jpg"
 heroImageAlt: "The ornate Victorian terracotta facade of Kimpton Fitzroy London facing Russell Square with a red London bus passing"
 publishedAt: 2026-09-16
-updatedAt: 2026-10-26
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Stay"
@@ -134,7 +134,9 @@ A Lutyens-designed neo-Georgian building a minute along Great Russell Street fro
 
 A full block down the eastern side of Russell Square, interiors by Tara Bernerd & Partners in the 19th-century building, with Fitz's Brasserie, Fitz's Bar, Fitz's Palm Court and an outdoor Terrace.
 
-**Dogs stay free:** no charge and no deposit, though the hotel's own FAQ caps dogs at 35kg, so ring ahead with a big dog. Every dog gets a loaner bed, bowls and a door hanger. A dog-specific room-service menu runs through a partnership with Marleybones, and dog walking and day care can be booked through Paws Galore with 24 hours' notice. Afternoon tea in the Palm Court runs from £49 a head for anyone not staying.
+**Dogs stay free:** no charge and no deposit, though the hotel's own FAQ caps dogs at 35kg, so ring ahead with a big dog. Every dog gets a loaner bed, bowls and a door hanger. A dog-specific room-service menu runs through a partnership with Marleybones, and dog walking and day care can be booked through Paws Galore with 24 hours' notice. Afternoon tea in Fitz's Brasserie is open to anyone not staying, from £49 a head.
+
+A festive tea, from £64, replaces it until 4 January. {until=2027-01-04}
 
 ### The Imperial — the one that rebuilt itself in 2026
 
