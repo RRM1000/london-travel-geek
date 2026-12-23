@@ -5,9 +5,9 @@ description: "London's best gelaterias, the Clapham queue that stretches to the 
 heroImage: "../../assets/articles/best-ice-cream-london/covent-garden-ice-cream-van.jpg"
 heroImageAlt: "A traditional ice cream van painted cream and pink parked beside a red telephone box on the cobbles at Covent Garden, its menu board covered in cones and lollies"
 publishedAt: 2026-08-25
-updatedAt: 2026-12-19
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-15
+reviewBy: 2027-01-20
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -17,11 +17,11 @@ faq:
   - q: "What is the best ice cream in London?"
     a: "Mamasons is named by five sources, the most in this guide, and Gelupo in Soho and Nardulli in Clapham by four. Romeo & Giulietta in Stoke Newington is first in Time Out's ranking."
   - q: "Where can I get vegan ice cream in London?"
-    a: "Marcelo's in Crystal Palace is entirely vegan, made on a house oat-milk base, and open weekends only. Udderlicious marks its vegan flavours on the menu, and Gelupo marks its vegan sorbets."
+    a: "Marcelo's in Crystal Palace is entirely vegan, made on a house oat-milk base, and open weekends only, from March to December. Udderlicious marks its vegan flavours on the menu, and Gelupo marks its vegan sorbets."
   - q: "Which London ice cream shop has the longest queue?"
     a: "Nardulli in Clapham. Four writers describe the queue, one noting it stretches towards the tube on Saturdays. It moves fast. The shop closes for a winter break from 15 December to 20 January."
   - q: "Is London ice cream open in winter?"
-    a: "Gelupo trades every day, to 11pm and to midnight on Fridays and Saturdays. Two shops close for winter: Marcelo's trades until 20 December and is shut in January and February, and Nardulli takes a break from 15 December to 20 January."
+    a: "Gelupo trades every day, to 11pm and to midnight on Fridays and Saturdays. Two shops close for winter: Marcelo's is shut until March, and Nardulli takes a break from 15 December to 20 January."
   - q: "What should I order at Badiani?"
     a: "The Buontalenti: cream, milk, sugar and eggs, nothing else. Badiani's Florentine original dates from 1932."
   - q: "What is ube ice cream?"
@@ -36,7 +36,7 @@ This guide covers **Italian gelaterias**, **small-batch makers** doing miso pean
 > - **The ube:** **Mamasons** in Kentish Town and Chinatown (five sources), Filipino ice cream in a toasted pandesal bun. Ube runs out early.
 > - **Time Out's number one:** **Romeo & Giulietta** in Stoke Newington.
 > - **The Buontalenti:** **Badiani** has twelve shops in London and a Florentine recipe from 1932.
-> - **Vegan:** **Marcelo's** in Crystal Palace, open Saturday 10am to 5pm and Sunday 11am to 5pm only, until 20 December, then shut for January and February.
+> - **Vegan:** **Marcelo's** in Crystal Palace, open Saturday 10am to 5pm and Sunday 11am to 5pm only. Shut until March.
 
 > 📊 **The evidence behind this guide.**
 > **8 sources carrying 106 citations** across **73 named shops**. **20 shops are named by two or more independent sources.**
@@ -270,7 +270,7 @@ A Kentish Town counter selling gelato from a family business whose founder, Dona
 ```venue-card
 What to order: Miso peanut butter and dark chocolate chip
 Opening times: Saturday 10am to 5pm, Sunday 11am to 5pm
-Closed: 21 December to the end of February
+Closed: Until March 2027
 Good for: Vegans, with everything on an oat-milk base
 Where: Haynes Lane Courtyard
 ```
@@ -279,7 +279,7 @@ Where: Haynes Lane Courtyard
 
 More than 100 flavours so far, with a new line-up each week: **miso peanut butter and dark chocolate chip**, chocolate Guinness cake, charred corn vanilla miso, fig leaf and raspberry jam, Earl Grey walnut and sherry fig jam.
 
-> ⚠️ **Weekends only**, Saturday 10–5 and Sunday 11–5, at Haynes Lane Courtyard, until 20 December. It is shut for January and February. Pint pre-orders open Mondays at 12pm.
+> ⚠️ **Weekends only**, Saturday 10–5 and Sunday 11–5, at Haynes Lane Courtyard. It is shut until March. Pint pre-orders open Mondays at 12pm.
 
 ### Udderlicious, Islington
 
@@ -384,5 +384,5 @@ Our [complete guide to eating in London](/articles/eat-in-london-guide/) covers 
 
 ## What to know
 
-* **Check the season and the days.** Marcelo's is weekends only, trades until 20 December and is shut for January and February; Nardulli closes from 15 December to 20 January; Ice Cream Union's Bermondsey parlour is closed until spring 2027.
+* **Check the season and the days.** Marcelo's is weekends only and shut until March; Nardulli closes from 15 December to 20 January; Ice Cream Union's Bermondsey parlour is closed until spring 2027.
 * **Order the plain one first:** Buontalenti at Badiani, fior di latte at Nardulli, nocciola at Oddono's.
