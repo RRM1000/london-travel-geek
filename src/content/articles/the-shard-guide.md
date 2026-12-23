@@ -3,7 +3,7 @@ title: "The View from The Shard: Tickets, Opening Hours and the View Guarantee"
 seoTitle: "The View from The Shard Tickets: From £28, Hours"
 description: "The View from The Shard tickets from £28 for adults and £10 for children. The View Guarantee, winter opening hours, closed Mondays and Tuesdays, discounts, sunset times and the bars in the building."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-28
+updatedAt: 2026-12-23
 reviewBy: 2027-01-01
 sites:
   - london
@@ -38,7 +38,7 @@ faq:
   - q: "What bags can you take into The Shard?"
     a: "Bags up to 55 x 38 x 20 cm (22 x 15 x 8 inches). Anything larger, including large backpacks, is not allowed, and there is no cloakroom. Folded pushchairs can be left in the booking hall free of charge."
   - q: "Is there a discount on The View from The Shard?"
-    a: "National Rail 2FOR1 is listed for general entry, booked 24 hours ahead, until 31 December 2026. The Go City London Pass includes entry, and Mastercard holders can book a Priceless VIP ticket from £45. Registered disabled visitors' carers go in free, and Blue Badge Guides go in free with their badge."
+    a: "National Rail 2FOR1 is listed for general entry on visits to 31 December 2026 only, booked 24 hours ahead. The Go City London Pass includes entry, and Mastercard holders can book a Priceless VIP ticket from £45. Registered disabled visitors' carers go in free, and Blue Badge Guides go in free with their badge."
   - q: "What is the best time to visit The Shard?"
     a: "Book a slot about an hour before sunset, which in December means about 14:55. You get daylight, sunset and the lit city in one visit, because there is no time limit."
 ---
@@ -48,7 +48,7 @@ faq:
 > - **What you get:** indoor platforms on levels 68 and 69 and the open-air deck on level 72, plus a two-photo digital package. No time limit: stay until closing.
 > - **View Guarantee:** if cloud hides more than two of five named landmarks, you get a free revisit voucher valid for at least three months. Claim it on the day, before you leave.
 > - **Closed Mondays and Tuesdays** from November 2026 to March 2027, except a handful of dates listed below. Otherwise open 11:00 to 19:00 (10:00 to 18:00 in January, 12:00 to 20:00 in March) and 10:00 to 22:00 on Saturdays. Last entry is an hour before closing.
-> - **Discounts:** <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The View from The Shard on GetYourGuide</a> for an instant-confirmation booking, National Rail 2FOR1 if you come by train, or the Go City London Pass.
+> - **Discounts:** <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The View from The Shard on GetYourGuide</a> for an instant-confirmation booking, National Rail 2FOR1 if you come by train by 31 December 2026, or the Go City London Pass.
 > - **Sunset:** in winter it falls between about 15:55 and 16:45, so a slot around 15:00 gets you daylight, dusk and the lit city.
 > - **Bags:** nothing larger than 55 x 38 x 20 cm, and no cloakroom.
 
@@ -57,7 +57,7 @@ Title: Ways to book the Shard
 Option: Booked direct | Standard ticket | From £28 | Levels 68, 69 and 72 for as long as you like, with the View Guarantee if cloud hides the landmarks. | See the official site | https://www.theviewfromtheshard.com/ticket-types/
 Option: With champagne | All Inclusive ticket | From £38 | Standard entry, a glass of champagne or a non-alcoholic cocktail, and £5 to spend in the shop. | See what is included | #ticket-prices
 Option: Through GetYourGuide | The View from The Shard | Priced by date | Instant confirmation. Check the listing for its cancellation terms and whether the View Guarantee applies. | Check dates | 24625
-Option: Two by train | National Rail 2FOR1 | Two for the price of one | Booked 24 hours ahead with rail tickets. Listed until 31 December 2026. | See the discounts | #discounts-that-apply
+Option: Two by train | National Rail 2FOR1 | Two for the price of one | Booked 24 hours ahead with rail tickets, for visits to 31 December 2026 only. | See the discounts | #discounts-that-apply
 Note: Prices are from November 2026 and move with the day and time. The Shard is closed on most Mondays and Tuesdays until March 2027.
 ```
 
@@ -117,7 +117,7 @@ Read the [full terms](https://www.theviewfromtheshard.com/view-guarantee/) befor
 
 ## Discounts that apply
 
-- **National Rail 2FOR1.** Two entries for the price of one full-price general ticket for visitors travelling by train. It is booked on the Shard's own site 24 hours ahead and is listed until 31 December 2026. The [Days Out Guide](https://www.daysoutguide.co.uk/) issues the offer, and our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) explains how vouchers work.
+- **National Rail 2FOR1.** Two entries for the price of one full-price general ticket for visitors travelling by train. It is booked on the Shard's own site 24 hours ahead, with no paper voucher, and is listed for visits to 31 December 2026 only. The [Days Out Guide](https://www.daysoutguide.co.uk/the-view-from-the-shard) carries the listing, and our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) has the attractions that carry on in 2027.
 - **The London Pass (Go City).** Entry is included, and holders reserve a slot through Go City. Whether it pays depends on what else you visit: our [London Pass guide](/articles/london-pass-guide/) does the sums. You can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Mastercard Priceless.** The VIP ticket in the table above is for cardholders only.
 - **GetYourGuide.** The <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">View from The Shard listing on GetYourGuide</a> lets you compare dates and prices against the official booking page; check its cancellation terms before you buy.

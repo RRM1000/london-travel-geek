@@ -52,7 +52,7 @@ faq:
 | Tube strikes | None on 31 December or 1 January. The RMT suspended its December and January Tube strike dates on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)) |
 | Royal Parks closures | Primrose Hill locked from 8pm on Wed 30 December to 6am on Fri 1 January 2027; the 2025 closures elsewhere are in the table below |
 | BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; BBC One from 23:30 on 31 December |
-| Thames boat parties | On sale, from £240 per person for 31 December 2026. Both family cruises (the Emerald and the Sapphire of London) and Thames Rockets' speedboats are sold out |
+| Thames boats for the fireworks | On sale for 31 December 2026: Uber Boat's cruise at £195 per person, party boats from £240. Both family cruises (the Emerald and the Sapphire of London) and Thames Rockets' speedboats are sold out |
 | Dinners and parties | On sale, such as The Ritz's gala dinner at £1,500 a head and Sky Garden's dinner-and-party packages from £465 |
 | Hyde Park Winter Wonderland | Confirmed. 19 November 2026 to 3 January 2027, open on 31 December until 10pm |
 
@@ -151,12 +151,13 @@ Boat parties on sale for 31 December 2026 (the sightseeing and dinner boats' New
 
 | Operator and vessel | Price per person | Boarding | Age |
 | --- | --- | --- | --- |
+| [Uber Boat by Thames Clippers](https://www.thamesclippers.com/whats-on-and-offers/new-years-eve-cruise) | £195, with a glass of wine, Champagne at midnight and a snack box | 20:45 to 22:15 from 11 piers, including Greenwich, Canary Wharf, Tower, Battersea Power Station and Putney; back between 00:45 and 01:40 | See its terms |
 | London Party Boats — Jewel of London | £240 standard | 20:15 at Bankside Pier, back by 01:30 | 21 and over |
 | London Party Boats — Pearl of London | £250 standard | 19:30 at Bankside Pier, back by 01:00 | 18 and over |
 
 [London Party Boats](https://www.londonpartyboats.co.uk/tickets/new-year-s-eve-on-the-thames/230) tickets on the Jewel and Pearl include a welcome Prosecco, unlimited beer, wine, Prosecco by the glass and soft drinks, and a buffet; standard tickets are standing and the outdoor decks are unheated. The Jewel of London's Silver VIP balcony package, with a reserved table away from the windows, is £350 a head in pairs; the Gold one, at a window, has sold out. So have the two family cruises, on the Emerald and Sapphire of London, and [Thames Rockets](https://www.thamesrockets.com/new-years-eve-2026/)' 90-minute open speedboat trip for midnight.
 
-**If you do not want to spend £240 on a boat**, watch the display on BBC One, book an early dinner somewhere not doing a set menu (our [late-night eating guide](/articles/late-night-eating-london/) helps), or find a pub that has simply extended its licence rather than one selling a package. [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) is open on 31 December from 11am to 10pm.
+**If you do not want to spend £195 or more on a boat**, watch the display on BBC One, book an early dinner somewhere not doing a set menu (our [late-night eating guide](/articles/late-night-eating-london/) helps), or find a pub that has simply extended its licence rather than one selling a package. [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) is open on 31 December from 11am to 10pm.
 
 For the run-up rather than the night itself — markets, lights, ice rinks and carols — see our guide to [Christmas in London](/articles/christmas-in-london/).
 
