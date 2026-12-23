@@ -3,8 +3,8 @@ title: "The Best Turkish Restaurants in London, Cross-Referenced Across Every Ma
 seoTitle: "Best Turkish Restaurant in London: Green Lanes First"
 description: "The best Turkish restaurant in London, ranked by how many independent guides name it. Mangal II and Antepliler lead, and most are on one road in north London."
 publishedAt: 2026-06-02
-updatedAt: 2026-12-01
-reviewBy: 2026-12-29
+updatedAt: 2026-12-23
+reviewBy: 2027-03-20
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -576,7 +576,6 @@ What to order: Rakı, and let the kitchen run it
 Price: £40 to £70 a head
 Age limit: 16 and over at dinner
 Access: Up stairs, not step-free
-Closed: 24 to 28 December 2026
 Where: The Globe, Bedale Street, 1 min from Borough Market
 Booking: hard | Tables released 60 days ahead; none for walk-ins
 Button: Visit the website | https://kismet.london/
@@ -588,7 +587,9 @@ Button: Visit the website | https://kismet.london/
 
 **A meyhane in the style of Istanbul and northern Cyprus**, upstairs in the building used as Bridget Jones's flat.
 
-A meyhane is a drinking house that feeds you, and the format is **long tables, rakı, and food that keeps arriving** — cold mezze first, then hot, then things off the grill, paced to the drinking rather than to a service. It reopens after Christmas on 29 December.
+A meyhane is a drinking house that feeds you, and the format is **long tables, rakı, and food that keeps arriving** — cold mezze first, then hot, then things off the grill, paced to the drinking rather than to a service.
+
+It is closed from 24 to 28 December. {until=2026-12-28}
 
 Four independent guides name it, all as a *new restaurant* rather than as a Turkish one.
 
