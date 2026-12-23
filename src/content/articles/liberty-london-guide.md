@@ -1,10 +1,10 @@
 ---
 title: "Liberty London: the Tudor-Revival Store, Opening Hours, Liberty Prints, Fabrics and Afternoon Tea"
 seoTitle: "Liberty London: Store Guide, Hours, Prints & Tea"
-description: "Liberty on Great Marlborough Street floor by floor: the 1924 building made from two warships' timbers, the scarf hall, Tana Lawn fabric and haberdashery, Seventy Five restaurant, Christmas 2026 hours and how tax works for visitors."
+description: "Liberty on Great Marlborough Street floor by floor: the 1924 building made from two warships' timbers, the scarf hall, Tana Lawn fabric and haberdashery, Seventy Five restaurant, opening hours and how tax works for visitors."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
-reviewBy: 2027-01-01
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -25,9 +25,9 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What time does Liberty London open?"
-    a: "In December 2026 Liberty opens 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday, with browsing only until noon on Sunday."
+    a: "10am to 8pm Monday to Saturday and on bank holidays, and 11.30am to 6pm on Sunday, with browsing only until noon. In December it stays open to 9pm Monday to Saturday."
   - q: "Is Liberty open on Boxing Day?"
-    a: "Yes, 10am to 8pm on Saturday 26 December 2026. Christmas Eve is 9am to 5pm, Christmas Day is closed, New Year's Eve is 10am to 8pm and New Year's Day is 11am to 8pm."
+    a: "Yes. Its hours for Boxing Day 2026 are 10am to 8pm, and for New Year's Day 2027 11am to 8pm. It is closed on Christmas Day and Easter Sunday."
   - q: "Is Liberty made from old ships?"
     a: "Yes. Liberty says the 1924 Great Marlborough Street building used the timbers of two warships, HMS Impregnable and HMS Hindustan, more than 24,000 cubic feet of it, and that the ships' decks became the shop floors."
   - q: "Where are the Liberty fabrics?"
@@ -37,12 +37,14 @@ faq:
   - q: "Can tourists get a VAT refund at Liberty?"
     a: "No. Liberty offers no VAT refund on in-store purchases. Ordering online for delivery abroad takes UK VAT off the price, with your own country's duties included at checkout."
   - q: "Does Liberty do afternoon tea?"
-    a: "Yes, at Seventy Five, its restaurant on the second floor, from 1pm. The festive afternoon tea is £50 a head from 2 November 2026 to 3 January 2027. Book on OpenTable."
+    a: "Yes, at Seventy Five, its restaurant on the second floor, from 2.30pm Monday to Saturday and 1pm on Sunday. The 2026 festive afternoon tea, served to 3 January 2027, is £50 a head. Book on OpenTable."
 ---
 
 > 💡 **The Short Version:**
 > - **What it is:** Liberty's store on Great Marlborough Street, a black-and-white timbered building from 1924, built from the timbers of two Royal Navy warships. It sells fashion, beauty and home, and is the place to buy Liberty print scarves and fabric.
-> - **Hours in December 2026:** **10am to 9pm Monday to Saturday**, **11.30am to 6pm on Sunday**. Christmas Eve closes at 5pm and **Christmas Day is closed**.
+> - **Hours:** **10am to 8pm Monday to Saturday**, **11.30am to 6pm on Sunday** (browsing only until noon).
+> - **Christmas and New Year:** open to 9pm on 23 December, 9am to 5pm on Christmas Eve, **closed on Christmas Day**, 10am to 8pm from Boxing Day to New Year's Eve except Sunday 27 December (11.30am to 6pm), and 11am to 8pm on New Year's Day. {until=2027-01-01}
+> - **The Liberty Sale** is on, with up to 40% off. {until=2027-01-10}
 > - **Getting there:** **Oxford Circus** (Central, Victoria and Bakerloo lines) is about three minutes' walk; it has no lifts. Carnaby Street is behind the store.
 > - **What decides a visit:** for the **fabric and haberdashery**, go to the **third floor**; for the scarves, the **ground floor**. To eat in the store, **book Seventy Five** on the second floor.
 > - **Shopping from abroad:** there is **no VAT refund** on anything bought in the store.
@@ -59,25 +61,17 @@ For the streets around it, see our [Soho guide](/articles/soho-area-guide/). The
 
 | Day | Hours |
 | :--- | :--- |
-| Monday to Saturday, December 2026 | 10am–9pm |
-| Sunday, December 2026 | 11.30am–6pm (browsing only until noon) |
+| Monday to Saturday | 10am–8pm |
+| Sunday | 11.30am–6pm (browsing only until noon) |
 | Bank holidays | 10am–8pm; closed Easter Sunday |
-
-### Christmas and New Year 2026
-
-| Date | Hours |
-| :--- | :--- |
-| Thursday 24 December | 9am–5pm |
-| Friday 25 December | Closed |
-| Saturday 26 December | 10am–8pm |
-| Sunday 27 December | 11.30am–6pm |
-| Monday 28 to Wednesday 30 December | 10am–8pm |
-| Thursday 31 December | 10am–8pm |
-| Friday 1 January 2027 | 11am–8pm |
+| Wednesday 23 December 2026 | 10am–9pm {until=2026-12-23} |
+| Thursday 24 December 2026 | 9am–5pm {until=2026-12-24} |
+| Friday 25 December 2026 | Closed {until=2026-12-25} |
+| Friday 1 January 2027 | 11am–8pm {until=2027-01-01} |
 
 *From [Liberty's opening hours page](https://www.libertylondon.com/uk/department/our-store/directions-and-opening-hours/).*
 
-Anything bought from 1 November 2026 can be returned until **31 January 2027**.
+Anything bought from 1 November 2026 can be returned until **31 January 2027**. {until=2027-01-31}
 
 ---
 
@@ -156,7 +150,7 @@ For gifts, a one-metre bundle of Tana Lawn is £29.95, a Strawberry Thief sewing
 
 ## Seventy Five restaurant
 
-*Floor 2.* Liberty's restaurant, run by head chef Joe Holness. Brunch is 10am to 11.30am, then lunch, and **afternoon tea from 1pm**: scones alone are £12, and the **festive afternoon tea is £50 a head from 2 November 2026 to 3 January 2027**. From 4pm Monday to Saturday an early-evening menu is **£29 for two courses or £35 for three**. On the main menu, order the **Devonshire crab Caesar (£28)** or the chalk-stream trout gravlax (£16 or £22), and the sticky toffee pudding (£13). Bollinger is £18 a glass.
+*Floor 2.* Liberty's restaurant, run by head chef Joe Holness. Brunch is 10am to 11.30am, then lunch, and **afternoon tea from 2.30pm Monday to Saturday and 1pm on Sunday**: scones alone are £12, and the 2026 festive afternoon tea, served to 3 January 2027, is £50 a head. From 4pm Monday to Saturday an early-evening menu is **£29 for two courses or £35 for three**. On the main menu, order the **Devonshire crab Caesar (£28)** or the chalk-stream trout gravlax (£16 or £22), and the sticky toffee pudding (£13). Bollinger is £18 a glass.
 
 - **Hours:** 10am to 8pm Monday to Saturday, noon to 6pm Sunday. Last food orders are 6.45pm, or 4.45pm on Sunday.
 - **Booking:** [book on OpenTable](https://www.opentable.co.uk/booking/restref/availability?lang=en-GB&restRef=374439) or call 020 8159 6586.
@@ -172,24 +166,19 @@ Details are on [Liberty's Seventy Five page](https://www.libertylondon.com/uk/de
 
 *A Christmas ship of presents in the atrium. Photo: [JuliaC2006](https://commons.wikimedia.org/wiki/File:Liberty_Christmas_ship_2025-12-15.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-The **Christmas Shop** is on the fourth floor, with the Food Hall, where you can build your own hamper. Over Christmas 2026 Liberty also has:
+The **Christmas Shop** is on the fourth floor, with the Food Hall, where you can build your own hamper. Also on 4:
 
-| What | When | Where |
-| :--- | :--- | :--- |
-| **[Gift Curators](https://www.libertylondon.com/uk/department/our-store/experiences/book-liberty-gift-curator-in-store/)**: a booked one-hour session in the Gift Consultation Suite, where Liberty staff pick gifts for your list | Since 5 November | 4 |
-| **Roxy Wraps**: hand wrapping with your name or a message foil-printed on the ribbon, from £13 | Store hours | 4 |
-| **Moët & Chandon Bow Atelier** | Until 3 January 2027 | 4 {until=2027-01-03} |
-| **London Gay Men's Chorus**, free | Sunday 13 December, 1pm–3pm | Central Atrium, G |
+- **[Gift Curators](https://www.libertylondon.com/uk/department/our-store/experiences/book-liberty-gift-curator-in-store/)**: a booked one-hour session in the Gift Consultation Suite, where Liberty staff pick gifts for your list.
+- **Roxy Wraps**: hand wrapping with your name or a message foil-printed on the ribbon, from £13.
+- **Moët & Chandon Bow Atelier**, until 3 January 2027. {until=2027-01-03}
 
-*From [Liberty's Christmas events page](https://www.libertylondon.com/uk/department/our-store/event-hub/christmas-events/), 7 December 2026.*
-
-The streets around the store are lit too: Carnaby Street is a minute away through Kingly Street, and Regent Street's lights are on the other side. Our [Christmas in London guide](/articles/christmas-in-london/) covers the lights and windows across the West End.
+The streets around the store are lit at Christmas too: Carnaby Street is a minute away through Kingly Street, and Regent Street's lights are on the other side. Our [Christmas in London guide](/articles/christmas-in-london/) covers the lights and windows across the West End.
 
 ---
 
 ## The sales
 
-Liberty ran Black Friday offers of up to 30% off, with up to 20% off beauty. On Boxing Day the store opens 10am to 8pm. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours across London that day, and the [Black Friday guide](/articles/black-friday-london/) covers the November offers.
+**The Liberty Sale** started before Christmas 2026 with up to 40% off, and is listed on [Liberty's sale page](https://www.libertylondon.com/uk/department/sale/). On Black Friday 2026 Liberty took up to 30% off, with up to 20% off beauty. Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the other shops, and the [Black Friday guide](/articles/black-friday-london/) covers the November offers.
 
 ---
 

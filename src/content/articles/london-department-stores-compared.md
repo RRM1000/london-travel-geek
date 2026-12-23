@@ -3,8 +3,8 @@ title: "London's Department Stores Compared: Harrods, Fortnum & Mason, Selfridge
 seoTitle: "London Department Stores Compared: Which to Visit"
 description: "Which London department store to visit: Harrods for the Food Halls, Fortnum & Mason for edible gifts and afternoon tea, Selfridges for late opening, Liberty for the building. Hours, food halls, teas, stations and how to do two in a day."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
-reviewBy: 2026-12-24
+updatedAt: 2026-12-23
+reviewBy: 2027-02-28
 sites:
   - london
 canonicalSite: london
@@ -42,7 +42,8 @@ faq:
 > - **Fashion and late shopping:** **[Selfridges](/articles/selfridges-guide/)**, open to **10pm** Monday to Saturday.
 > - **The building and the fabrics:** **[Liberty](/articles/liberty-london-guide/)**, the Tudor-revival store off Regent Street.
 > - **Two in a day:** Harrods and Harvey Nichols are five minutes apart in Knightsbridge; Fortnum's, Liberty, John Lewis and Selfridges run in a line from Piccadilly up Regent Street to Oxford Street.
-> - **Watch out for:** Sunday. Every big store can trade for only six hours, with tills open from about noon to 6pm, and Fortnum's and John Lewis are shut on Boxing Day.
+> - **Watch out for:** Sunday. Every big store can trade for only six hours, with tills open from about noon to 6pm.
+> - **Over Christmas:** Fortnum's and John Lewis are shut on Boxing Day as well as Christmas Day, and John Lewis on New Year's Day too. {until=2027-01-01}
 
 ---
 
@@ -51,13 +52,13 @@ faq:
 | Store | Price | Open late | Nearest station | Food hall | Afternoon tea | Best for |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Harrods](/articles/harrods-guide/)**, Knightsbridge | £££–££££ | 9pm Mon–Sat | Knightsbridge | Yes, the Food Halls, ground floor | The Georgian, £87 | The Food Halls, the building, Harrods-branded gifts and designer fashion. |
-| **[Fortnum & Mason](/articles/fortnum-and-mason-guide/)**, Piccadilly | ££–£££ | 8pm Mon–Sat; 10pm from 14 to 23 December 2026 | Green Park, Piccadilly Circus | Yes, lower ground floor | Diamond Jubilee Tea Salon, £88 | Tea, biscuits, hampers and food gifts, and afternoon tea in the same building. |
+| **[Fortnum & Mason](/articles/fortnum-and-mason-guide/)**, Piccadilly | ££–£££ | 8pm Mon–Sat | Green Park, Piccadilly Circus | Yes, lower ground floor | Diamond Jubilee Tea Salon, £88 | Tea, biscuits, hampers and food gifts, and afternoon tea in the same building. |
 | **[Selfridges](/articles/selfridges-guide/)**, Oxford Street | ££–££££ | 10pm Mon–Sat | Bond Street, Marble Arch | Yes, the Foodhall | Restaurants and bars, including Harry Gordon's and The Fount Bar | Fashion and beauty at every price, and the latest opening of the six. |
-| **[Liberty](/articles/liberty-london-guide/)**, Great Marlborough Street | £££ | 8pm Mon–Sat | Oxford Circus | No; food gifts only | Seventy Five, second floor, from 1pm | The 1924 Tudor-revival building, Liberty print fabrics and scarves. |
+| **[Liberty](/articles/liberty-london-guide/)**, Great Marlborough Street | £££ | 8pm Mon–Sat | Oxford Circus | No; food gifts only | Seventy Five, second floor, from 2.30pm; 1pm on Sunday | The 1924 Tudor-revival building, Liberty print fabrics and scarves. |
 | **Harvey Nichols**, Knightsbridge | £££–££££ | 8pm Mon–Sat | Knightsbridge | Yes, on the fifth floor | Fifth Floor restaurant | Designer fashion and beauty, with fewer crowds than Harrods. |
 | **John Lewis**, Oxford Street | ££ | 8pm Mon–Sat; 9pm Thursday | Oxford Circus, Bond Street | Waitrose Foodhall, basement | Cafés and the 1864 rooftop bar | Homeware, electricals and things meant to last, with price matching. |
 
-*Hours from each store's own pages: Harrods, 25 November 2026; Harvey Nichols, August 2026; the others, 7 December 2026. Tea prices are for the Christmas 2026 menus.*
+*These are usual hours. Several of the stores open later in December. Tea prices are for the Christmas 2026 menus.*
 
 ---
 
@@ -94,18 +95,18 @@ Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the f
 
 ```venue-card
 Good for: Late shopping, the longest hours of the six
-Opening times: Mon–Sat 9am to 10pm in December 2026
+Opening times: Mon–Sat 10am to 10pm, Sunday 11.30am to 6pm
 Where: Oxford Street · Bond Street
 ```
 
-Selfridges is on the north side of Oxford Street at the Marble Arch end. Bond Street station, three minutes away, is on the Central, Jubilee and Elizabeth lines. Its restaurants include Harry Gordon's, The Fount Bar, Downtown Café and Alto by San Carlo. **[Our Selfridges guide](/articles/selfridges-guide/)** has the floors, the Foodhall and the windows.
+Selfridges is on the north side of Oxford Street at the Marble Arch end. Bond Street station, three minutes away, is on the Central, Jubilee and Elizabeth lines. Its restaurants include Harry Gordon's, The Fount Bar, Dolly's and Alto by San Carlo. **[Our Selfridges guide](/articles/selfridges-guide/)** has the floors, the Foodhall and the windows.
 
 ### Liberty
 
 ```venue-card
 Don't miss: Liberty print fabrics and scarves
-Good for: Afternoon tea at Seventy Five, from 1pm
-Opening times: Mon–Sat 10am to 8pm, Sunday noon to 6pm
+Good for: Afternoon tea at Seventy Five, from 2.30pm
+Opening times: Mon–Sat 10am to 8pm, Sunday 11.30am to 6pm
 Where: Great Marlborough Street
 ```
 
@@ -124,7 +125,7 @@ Opening times: Mon–Sat 10am to 8pm, Sunday 11.30am to 6pm
 Where: Opposite Knightsbridge station
 ```
 
-Harvey Nichols stands on the corner of Knightsbridge and Sloane Street, five minutes from Harrods. There is a **café on the fifth floor** too. On Sundays it is browsing only until noon. Its [online sale](https://www.harveynichols.com/sale/) was at up to 50% off in December 2026.
+Harvey Nichols stands on the corner of Knightsbridge and Sloane Street, five minutes from Harrods. There is a **café on the fifth floor** too. On Sundays it is browsing only until noon.
 
 ### John Lewis, Oxford Street
 
@@ -159,9 +160,11 @@ John Lewis sells fashion as well, and price-matches other retailers on the same 
 
 ## The Christmas windows
 
-- **Fortnum & Mason**: "Make It Merrier" in 2026, with mice, a Fortnum's Fairy and characters by the illustrator Olaf Hajek, along the Piccadilly front. The building is lit red after dark.
-- **Harrods**: the whole Brompton Road front is outlined in lights, and Dior has a Christmas pop-up in Harrods' Exhibition Windows space.
-- **Selfridges** and **Liberty**: see the [Selfridges guide](/articles/selfridges-guide/) and the [Liberty guide](/articles/liberty-london-guide/) for their 2026 displays.
+The windows go up in late October and November.
+
+- **Fortnum & Mason**: "Make It Merrier" in 2026, with mice, a Fortnum's Fairy and characters by the illustrator Olaf Hajek, along the Piccadilly front.
+- **Harrods**: the whole Brompton Road front is outlined in lights.
+- **Selfridges** and **Liberty**: see the [Selfridges guide](/articles/selfridges-guide/) and the [Liberty guide](/articles/liberty-london-guide/).
 
 Our [Christmas lights walk](/articles/christmas-lights-walk-london/) links Selfridges, Regent Street and Fortnum's in one evening on foot.
 
@@ -169,9 +172,9 @@ Our [Christmas lights walk](/articles/christmas-lights-walk-london/) links Selfr
 
 ## The sales and tax-free shopping
 
-**On Boxing Day, Saturday 26 December 2026**, Selfridges opens 9am to 10pm and Liberty 10am to 8pm. **Fortnum & Mason and John Lewis are closed.** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the full list, and the Tube and train service that day, when the Elizabeth line does not run. {until=2026-12-26}
+**On Boxing Day, Saturday 26 December 2026**, Selfridges opens 9am to 10pm and Liberty 10am to 8pm. **Fortnum & Mason and John Lewis are closed.** The Elizabeth line does not run that day. {until=2026-12-26}
 
-Our [Black Friday guide](/articles/black-friday-london/) covers the November sales.
+**The winter sales** started before Christmas 2026 at Selfridges (up to 50% off), Liberty (up to 40%) and online at Harvey Nichols (up to 50%). Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the other shops, and our [Black Friday guide](/articles/black-friday-london/) covers the November sales.
 
 **Visitors cannot claim VAT back** on what they carry home; the UK ended the refund on 1 January 2021. VAT comes off only when the shop ships the goods abroad:
 

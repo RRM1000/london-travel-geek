@@ -80,7 +80,7 @@ Every place in the table is closed on Christmas Day.
 
 **On New Year's Eve** they close early: both Westfields, John Lewis and Brent Cross at 6pm, Bicester Village and London Designer Outlet at 5pm, and Selfridges and Liberty at 8pm. {until=2026-12-31}
 
-**In January**, John Lewis opens 10am to 8pm Monday to Saturday (9pm on Thursdays) and Liberty 10am to 9pm, both with a Sunday of 11.30am to 6pm. Brent Cross goes back to its usual hours on Monday 4 January 2027.
+**In January**, John Lewis opens 10am to 8pm Monday to Saturday (9pm on Thursdays) and Liberty 10am to 8pm, both with a Sunday of 11.30am to 6pm. Brent Cross goes back to its usual hours on Monday 4 January 2027.
 
 **The rest of Oxford Street** is in [Oxford Street's festive hours guide](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/), which lists each store. On Boxing Day, Primark Marble Arch and Mango open 8am to 10pm, Uniqlo 10am to 9pm and Abercrombie & Fitch 9am to 10pm. IKEA at Tottenham Court Road is closed, as is John Lewis. **Harrods** publishes its Christmas hours on its [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit).
 

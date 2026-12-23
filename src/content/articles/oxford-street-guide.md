@@ -3,8 +3,8 @@ title: "Oxford Street, Traffic-Free: The Shops, the Food and the Streets Off It"
 seoTitle: "Oxford Street London: Traffic-Free Guide & Shops 2027"
 description: "Oxford Street has been traffic-free between Orchard Street and Great Portland Street since 26 October 2026. Where the closure runs, what happens to buses and bikes, which end to use, the shops worth the trip, where to eat and the side streets to turn into."
 publishedAt: 2026-10-31
-updatedAt: 2026-12-07
-reviewBy: 2026-12-24
+updatedAt: 2026-12-23
+reviewBy: 2027-02-28
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -31,7 +31,6 @@ heroImageAlt: "People walking down the middle of the road on traffic-free Oxford
 
 Oxford Street is one of the streets ranked in our [best streets in London](/articles/best-streets-london/).
 
-*Closure, bus and shop details as of 31 October 2026.*
 
 ## What changed on 26 October 2026
 
@@ -59,7 +58,7 @@ Oxford Street is traffic-free between **Orchard Street**, beside Selfridges, and
 
 **Cycling.** Bicycles, e-bikes, e-scooters and pedicabs are banned on the stretch. Mobility scooters are allowed.
 
-**What comes next.** The layout in place is a temporary "transitional scheme", [according to the Oxford Street Development Corporation](https://www.oxfordstreetdc.org.uk/press/oxford-street-goes-traffic-free/). By the end of spring 2027 it expects more than 50 new trees, two public squares, over 100 seats and dining tables, new lighting and better signage. TfL plans to raise the road to pavement level, with the first two sections due in spring 2027. Building work over Christmas 2026 is limited.
+**What comes next.** The layout in place is a temporary "transitional scheme", [according to the Oxford Street Development Corporation](https://www.oxfordstreetdc.org.uk/press/oxford-street-goes-traffic-free/). By the end of spring 2027 it expects more than 50 new trees, two public squares, over 100 seats and dining tables, new lighting and better signage. TfL plans to raise the road to pavement level, with the first two sections due in spring 2027.
 
 ## Which end to use
 
@@ -82,11 +81,11 @@ Two stores, one beyond each end of the closure. [499-517 Oxford Street](https://
 
 ### Marks & Spencer, Marble Arch
 
-458 Oxford Street, at the western end and outside the closure. Open **8am to 10pm Monday to Saturday** and **12pm to 6pm on Sunday, with browsing from 11.30am**. Its [store page](https://www.marksandspencer.com/stores/marble-arch-770) lists toilets, a café and a bureau de change.
+458 Oxford Street, at the western end and outside the closure. Open **9am to 10pm Monday to Saturday** and **12pm to 6pm on Sunday, with browsing from 11.30am**. Its [store page](https://www.marksandspencer.com/stores/marble-arch-770) lists toilets, a café and a bureau de change.
 
 ### Selfridges
 
-400 Oxford Street, and the store the closure starts beside. It opened in March 1909 and is open **10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday**, according to its own [London store page](https://www.selfridges.com/GB/en/features/info/stores/london/). Its 2026 Christmas windows show scenes from Mexico City, Bangkok and Copenhagen, and the in-store Snow Show is Broadway-themed, as described on [Oxford Street's Christmas page](https://www.oxfordstreet.co.uk/christmas/). The windows now face a pedestrian street. Our [Selfridges guide](/articles/selfridges-guide/) covers the floors, restaurants and Christmas hours.
+400 Oxford Street, and the store the closure starts beside. It opened in March 1909 and is open **10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday**, according to its own [London store page](https://www.selfridges.com/GB/en/features/info/stores/london/). The windows face a pedestrian street. Our [Selfridges guide](/articles/selfridges-guide/) covers the floors and restaurants.
 
 ![The columned stone front of Selfridges on Oxford Street, floodlit at night](../../assets/articles/oxford-street-guide/selfridges-oxford-street.jpg)
 
@@ -106,11 +105,11 @@ Two stores, one beyond each end of the closure. [499-517 Oxford Street](https://
 
 ### John Lewis
 
-300 Oxford Street. Open **10am to 8pm Monday, Tuesday, Wednesday, Friday and Saturday, 10am to 9pm Thursday and 11.30am to 6pm Sunday**; the [Christmas hours](#christmas-opening-hours) are below. John Lewis says the refurbished store has a new 300-seat restaurant and a sports department. The 1864 Rooftop Bar & Kitchen is on the roof, and its festive igloos take bookings for dinners and parties. Our [department stores comparison](/articles/london-department-stores-compared/) sets John Lewis and Selfridges against Harrods, Liberty, Fortnum & Mason and Harvey Nichols.
+300 Oxford Street. Open **10am to 8pm Monday, Tuesday, Wednesday, Friday and Saturday, 10am to 9pm Thursday and 11.30am to 6pm Sunday**. John Lewis says the refurbished store has a new 300-seat restaurant and a sports department. The 1864 Rooftop Bar & Kitchen is on the roof. Our [department stores comparison](/articles/london-department-stores-compared/) sets John Lewis and Selfridges against Harrods, Liberty, Fortnum & Mason and Harvey Nichols.
 
 ![A wall of fairy-lit greenery along the front of John Lewis, under red banners for the Christmas Shop, with shoppers on the pavement](../../assets/articles/oxford-street-guide/john-lewis-christmas-shop.jpg)
 
-*The Christmas Shop signs on the front of John Lewis.*
+*John Lewis dressed for Christmas.*
 
 ### IKEA Oxford Street
 
@@ -187,7 +186,7 @@ Each of these is a minute or two from the street. Listed west to east.
 | **St Christopher's Place** | North | Bond Street | Smaller, pricier shops; pavement tables |
 | **South Molton Street** | South | Bond Street | Fashion shops; the way to Claridge's |
 | **Marylebone Lane** | North | Bond Street | A curving lane to Marylebone High Street |
-| **Hanover Square** | South | Bond Street (Elizabeth line) | The Harry Potter Christmas tree |
+| **Hanover Square** | South | Bond Street (Elizabeth line) | The eastern entrance to the Elizabeth line |
 | **Ramillies Street** | South | Oxford Circus | The Photographers' Gallery |
 | **Carnaby Street and Kingly Court** | South | Oxford Circus | Shops, and three floors of food |
 | **Rathbone Place and Berners Street** | North | Tottenham Court Road | Newer restaurants |
@@ -214,11 +213,15 @@ A curving lane that follows the buried River Tyburn, lined with small shops, pub
 
 ### Hanover Square
 
-Reached by Harewood Place from the south side, near John Lewis. The Elizabeth line's eastern entrance to Bond Street station comes up here. The square holds a Harry Potter Christmas tree, with a snow show every hour on the hour, according to [Oxford Street's Christmas page](https://www.oxfordstreet.co.uk/christmas/). Our [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) goes through the square.
+Reached by Harewood Place from the south side, near John Lewis. The Elizabeth line's eastern entrance to Bond Street station comes up here. Our [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) goes through the square.
+
+Over Christmas 2026 it has a Harry Potter tree, with a snow show every hour on the hour. {until=2027-01-03}
 
 ### Ramillies Street
 
-**The Photographers' Gallery**, at 16-18 Ramillies Street, is off the south side just east of Oxford Circus. Open **10.30am to 6pm Monday to Wednesday and Saturday, 10.30am to 8pm Thursday and Friday, and 11am to 6pm Sunday**. Admission is £14, or £12 booked online, and it is free after 5pm on the first Friday of the month, next on **5 February 2027**. Thursday evenings are its quieter time. It is closed from 24 December 2026 to 1 January 2027.
+**The Photographers' Gallery**, at 16-18 Ramillies Street, is off the south side just east of Oxford Circus. Open **10.30am to 6pm Monday to Wednesday and Saturday, 10.30am to 8pm Thursday and Friday, and 11am to 6pm Sunday**. Admission is £14, or £12 booked online, and it is free after 5pm on the first Friday of the month, next on **8 January and 5 February 2027**, with a booking. Every other Friday it is £5 after 5pm. Thursday evenings are its quieter time.
+
+The gallery is closed from 24 December 2026 to 1 January 2027. {until=2027-01-01}
 
 ### Carnaby Street and Kingly Court
 
@@ -226,7 +229,7 @@ Reached by Harewood Place from the south side, near John Lewis. The Elizabeth li
 
 *Kingly Court. Photo: SisterLondon, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kingly_Court.jpg).*
 
-South of Oxford Circus, about five minutes' walk. Carnaby Street is pedestrian shopping, and **Kingly Court** off it is three floors of restaurants around a courtyard, covered through the winter. The courtyard is busiest from 6pm to 8pm, and most of its restaurants take bookings. Carnaby's Christmas lights have been on since 4 November 2026; the [Soho guide](/articles/soho-area-guide/) and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) cover the streets beyond.
+South of Oxford Circus, about five minutes' walk. Carnaby Street is pedestrian shopping, and **Kingly Court** off it is three floors of restaurants around a courtyard, covered through the winter. The courtyard is busiest from 6pm to 8pm, and most of its restaurants take bookings. The [Soho guide](/articles/soho-area-guide/) and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) cover the streets beyond.
 
 ### Rathbone Place and Berners Street
 
@@ -239,19 +242,11 @@ Both run north from the east end of Oxford Street. Rathbone Place is where Fitzr
 - **Evenings for the lights.** Our [Christmas lights walk](/articles/christmas-lights-walk-london/) has the dates and the quietest nights, and [Christmas in London](/articles/christmas-in-london/) has the other displays.
 - **Oxford Circus on busy Saturdays.** TfL can close the station's entrances when crowds build; Bond Street and Tottenham Court Road are the alternatives.
 
-## Christmas opening hours
+## Sales and holiday hours
 
-The rest of the street's Boxing Day and New Year's Day hours are in our [Boxing Day sales guide](/articles/boxing-day-sales-london/). John Lewis publishes its hours on its [store page](https://www.johnlewis.com/our-shops/oxford-street), and the Photographers' Gallery on its [visit page](https://thephotographersgallery.org.uk/visit).
+Christmas, New Year and bank holiday hours differ shop by shop. Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the hours for the big stores, and which sales are on.
 
-| Date | John Lewis |
-| --- | --- |
-| Monday 7 to Wednesday 23 December | 10am to 9pm (Sundays 11.30am to 6pm) |
-| Thursday 24 December | 10am to 6pm |
-| Friday 25 and Saturday 26 December | Closed |
-| Sunday 27 December | 11.30am to 6pm |
-| Monday 28 to Wednesday 30 December | 10am to 9pm |
-| Thursday 31 December | 10am to 6pm |
-| Friday 1 January 2027 | Closed |
+**John Lewis over Christmas:** 10am to 6pm on Christmas Eve, closed on 25 and 26 December, 11.30am to 6pm on Sunday 27 December, 10am to 9pm from 28 to 30 December, 10am to 6pm on New Year's Eve and closed on New Year's Day. {until=2027-01-01}
 
 ## Toilets
 
@@ -264,6 +259,5 @@ Oxford Street is the border between three areas. [Where to stay in Soho and the 
 ## Carry on
 
 - **[Shopping in London](/articles/shopping-in-london/)**: Regent Street, Bond Street, the markets and the arcades.
-- **[Christmas lights walk](/articles/christmas-lights-walk-london/)**: starts at Selfridges and finishes at Trafalgar Square.
 - **[Best areas to visit in London](/articles/best-areas-to-visit-london/)**: the neighbourhoods compared by what each is for.
-- **[London in November](/articles/things-to-do-in-london-in-november/)**: the lights switch-ons and the rest of the month.
+- **[London in January](/articles/things-to-do-in-london-in-january/)**: the sales, the New Year's Day parade and what closes.
