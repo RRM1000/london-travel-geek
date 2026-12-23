@@ -32,7 +32,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Restaurant Gordon Ramsay High** on floor 60 of 22 Bishopsgate (nine sources), which took its first Michelin star in 2026. Twelve counter seats and one menu (Time Out quotes £250 a head), with every sitting at 7pm, Tuesday to Saturday.
-> - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. The festive lunch menu is £175 for three courses.
+> - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. The à la carte is £190.
 > - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
 > - **A cheaper lunch:** **Pétrus** has a £65 set lunch, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
@@ -128,7 +128,7 @@ The flagship opened in 1998 and has held three stars since 2001. The Good Food G
 
 *The dining room on Royal Hospital Road.*
 
-The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. The à la carte price is from the October 2026 menu. Chef de Cuisine Kim Ratcharoen runs the kitchen.
+The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. Chef de Cuisine Kim Ratcharoen runs the kitchen.
 
 The three-course festive lunch is £175. {until=2026-12-31}
 
@@ -445,13 +445,13 @@ Four more branches of the all-day brasserie. The roast board is for two or more,
 | --- | --- | --- | --- |
 | **Street Burger** (Charing Cross Road, Farringdon, The O2) | A burger and fries | From £17.50 | £20 at The O2 |
 | **Street Pizza** (St Paul's, Battersea) | Bottomless pizza | £20, every day | Walk-ins when there is room; 90 minutes of bottomless Prosecco is £24 extra at St Paul's |
-| **Heddon Street Kitchen, Bar & Grill Mayfair, Bread Street Kitchen St Paul's** | Festive set menu | £29 for two courses, £34 for three | December 2026 |
+| **Heddon Street Kitchen, Bar & Grill Mayfair, Bread Street Kitchen St Paul's** | Festive set menu | £29 for two courses, £34 for three | December 2026 {until=2026-12-31} |
 | **Lucky Cat Mayfair** | Express lunch, two or three courses | £35 or £40 | Monday to Friday, noon to 6pm |
 | **The River Restaurant** | Two-course lunch | £44 | Lunch only |
 | **Pétrus** | Set lunch | £65 | Tuesday to Friday, pre-booked only |
 | **Restaurant 1890** | Lunch | £95 | Saturday only, 12:30pm to 1:30pm |
-| **Savoy Grill** | Pre-theatre menu, November 2026 festive version | £62 for two courses, £68 for three | Monday to Friday, noon to 5:45pm |
-| **Restaurant Gordon Ramsay** | Festive lunch menu | £175, against £190 à la carte | Lunch from noon; card payments only |
+| **Savoy Grill** | Pre-theatre menu, November 2026 | £62 for two courses, £68 for three | Monday to Friday, noon to 5:45pm |
+| **Restaurant Gordon Ramsay** | Festive lunch menu | £175, against £190 à la carte | Lunch from noon; card payments only {until=2026-12-31} |
 | **Bread Street Kitchen The City or Limehouse** | Beef Wellington for two | £130 | Allow 45 minutes for the kitchen |
 
 ### Street Pizza, St Paul's and Battersea
