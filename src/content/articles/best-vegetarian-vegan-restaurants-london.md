@@ -5,9 +5,9 @@ description: "London's best vegetarian and vegan restaurants, from the UK's firs
 heroImage: "../../assets/articles/best-vegetarian-vegan-restaurants-london/club-mexicana.jpg"
 heroImageAlt: "Two loaded tacos on a metal tray at Club Mexicana, piled with pickled red onion, jalapenos, coriander, crema and chilli sauce"
 publishedAt: 2026-06-23
-updatedAt: 2026-12-22
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-12
+reviewBy: 2027-02-27
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -111,7 +111,7 @@ The restaurant is not wheelchair accessible.
 ```venue-card
 What to order: The "faux gras", on a tasting menu
 Price: £80 and over a head
-Opening times: Dinner Tue–Sat; lunch too in December
+Opening times: Dinner Tue–Sat, and Saturday from 1pm
 The menu: Entirely vegan
 Closed: Sunday and Monday
 Where: 21 Romilly Street, Soho
@@ -122,6 +122,8 @@ Button: Book a table | https://www.gauthiersoho.co.uk/bookings.php
 **Alexis Gauthier turned a classical French restaurant entirely vegan in 2021**: the same townhouse dining room and technique, with no animal products.
 
 **Tasting menus are the format**, a five-course Petit Dîner and an eight-course Grand Dîner, built with classical French method: reductions, emulsions and pastry work done without dairy or eggs. The faux gras is the dish that gets written about.
+
+Through December it also opens for lunch from Tuesday to Friday. {until=2026-12-31}
 
 The restaurant runs across three floors of an unmodernised Regency townhouse.
 
@@ -524,7 +526,7 @@ Boxhall City is by Liverpool Street.
 
 ```venue-card
 What to order: The multi-course dinner, the only format
-Price: £55 a head, service extra (December 2026)
+Price: £55 a head, service extra
 The menu: Entirely vegan
 Where: 56 Goldsmith Road, Peckham
 Booking: ticket | Ticketed dinners only
@@ -533,7 +535,7 @@ Button: Book a table | https://booking.resdiary.com/widget/Standard/naifs/19344
 
 A small independent restaurant, started in October 2019 by Anne and Tom and **recommended by the Michelin Guide**, a Guide entry rather than a star or a Bib Gourmand.
 
-Regular service is suspended, and dinners run in series instead; the December 2026 series is a "best of" its past menus. Tell it about dietary requirements as early as possible, because the kitchen is small.
+Regular service is suspended, and ticketed dinners run in series instead. Tell it about dietary requirements as early as possible, because the kitchen is small.
 
 ### Tendril, Oxford Circus
 
@@ -552,7 +554,9 @@ Vegetable-led cooking with global borrowings, in a room that behaves like a neig
 
 A **Michelin Guide** selected restaurant in 2026.
 
-Ask for the vegan version of a dairy dish if you are strictly vegan. On the December 2026 à la carte, small dishes run £5 to £14 and mains £21 to £23. Weekend brunch is a £43 set menu.
+Ask for the vegan version of a dairy dish if you are strictly vegan. On the à la carte, small dishes run £5 to £14 and mains £21 to £23. Weekend brunch is a £43 set menu.
+
+It is closed on 25 and 27 December and 3 January, and opens for dinner only on 1 January. {until=2027-01-03}
 
 ### Holy Carrot, Notting Hill
 
@@ -586,7 +590,6 @@ What to order: "Tofish" and chips, £19
 Price: Burgers from £13.50
 Opening times: Tue–Sun 12pm to 10pm; carvery only on Sunday
 The menu: Entirely vegan
-Christmas: Shut 24 to 26 December and 31 December to 4 January
 Where: 60 Wentworth Street, Shoreditch
 Booking: ahead | Recommended for the carvery
 Button: Visit the website | https://www.unitydiner.co.uk/
@@ -595,6 +598,8 @@ Button: Visit the website | https://www.unitydiner.co.uk/
 **A vegan diner and cocktail bar that donates all its potential profits to Surge Sanctuary**, a home for more than 150 rescued farm animals.
 
 The winter menu also has a **Unity Döner kebab (£14.50) and shakes (£8.50)**. On Sundays it serves what it calls the UK's only vegan carvery.
+
+It is closed from 24 to 26 December and from 31 December to 4 January. {until=2027-01-04}
 
 ### Rovi, Fitzrovia
 
@@ -631,7 +636,9 @@ Button: Visit the website | https://bubala.co.uk/
 
 **Vegetarian cooking inspired by the flavours of the Middle East.**
 
-**Bubala Knows Best**, £45 a head, is chosen by the kitchen and served in waves for the whole table to share. The à la carte menu runs at weekday lunch and all day Sunday. Through November and December the **Bubala Knows Better** menu is £55 a head.
+**Bubala Knows Best**, £45 a head, is chosen by the kitchen and served in waves for the whole table to share. The à la carte menu runs at weekday lunch and all day Sunday.
+
+The **Bubala Knows Better** menu, £55 a head, runs through December. All four restaurants are closed from 24 to 27 December. {until=2026-12-31}
 
 ### Petersham Nurseries, Richmond
 
