@@ -207,7 +207,7 @@ Booking: none | Mostly takeaway
 
 **Maureen runs her Brixton home kitchen as a Jamaican restaurant.**
 
-The fried chicken is what people write about: drumsticks and thighs, golden and jagged, stripped to the bone. It trades as Maureen's Brixton Kitchen. Its closing days are as listed on 1 December 2026.
+The fried chicken is what people write about: drumsticks and thighs, golden and jagged, stripped to the bone. It trades as Maureen's Brixton Kitchen.
 
 ### Roti Joupa — Trinidadian roti, three branches
 

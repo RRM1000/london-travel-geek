@@ -296,7 +296,7 @@ Dalston Junction is on the Overground, which runs through the night on Fridays a
 * **Chinatown** — the late noodle and roast-meat places are open past 1am and priced for the people who work in them.
 * **Food halls.** **Seven Dials Market** trades to 11pm Wednesday to Saturday and **Arcade Food Hall** at Battersea to 11pm on Thursdays and Fridays, both with a dozen counters.
 
-> ⚠️ **Mercato Metropolitano at Elephant & Castle is running a Christmas market in December 2026**, with more than 40 traders. The site is due to close ahead of redevelopment, so do not plan a 2027 late dinner around it.
+> ⚠️ **Mercato Metropolitano at Elephant & Castle is due to close ahead of redevelopment**, so do not plan a 2027 late dinner around it.
 
 ---
 

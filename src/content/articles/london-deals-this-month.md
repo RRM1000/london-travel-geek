@@ -100,7 +100,7 @@ These operators ran a sale in the first weeks of January 2026 and announce the n
 
 Our [food deals in London](/articles/food-deals-london/) page has every restaurant offer by day of the week, and the [restaurant deals](/articles/restaurant-deals-london/), [2-for-1 deals](/articles/two-for-one-deals-london/) and [cheap eats](/articles/cheap-eats-london/) pages go deeper. For the day itself, see [Christmas Day restaurants](/articles/christmas-day-restaurants-london/) and [Christmas pubs](/articles/christmas-pubs-london/).
 
-- **[Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)**: the festive bottomless brunch, two hours of unlimited drinks with a brunch dish, is **from £43.95** every day to 30 December; the classic version, from £39.95, is bookable from 1 January 2027.
+- **[Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)**: the classic bottomless brunch, two hours of unlimited drinks with a brunch dish, is **from £39.95** and bookable from 1 January 2027.
 
 Students should check the [student restaurant discounts](/articles/student-discounts-london/), and families [where kids eat free](/articles/kids-eat-free-london/).
 

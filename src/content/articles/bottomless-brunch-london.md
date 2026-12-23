@@ -90,7 +90,7 @@ The cheapest headline numbers are almost all drinks-only packages, and the food 
 
 **The Little Yellow Door in Notting Hill** runs the same model: buy any brunch dish and add ninety minutes of bottomless drinks for £23.50, every Saturday. For groups of ten or more it switches to a family-style set menu with drinks included at £38.50 a head.
 
-**Slug & Lettuce**: **two hours** with a brunch dish included, seven days a week, at Waterloo, Clapham Junction, Islington and Fulham. Until 1 January 2027 the festive brunch runs instead, from £40.95 Monday to Wednesday and Sunday and from £43.95 Thursday to Saturday; the regular brunch returns on 2 January 2027. An upgrade is £5. Prices vary by site and day, so check the branch.
+**Slug & Lettuce**: **two hours** with a brunch dish included, seven days a week, at Waterloo, Clapham Junction, Islington and Fulham. The regular brunch returns on 2 January 2027 after the festive one, which starts at £40.95. An upgrade is £5. Prices vary by site and day, so check the branch.
 
 **[Turo Turo](https://www.turoturo.co.uk/brunch) in Tooting** adds ninety minutes of bottomless drinks to its Filipino brunch for £25 a head, on Saturdays and Sundays from 10.30am to 2.30pm. The brunch is ordered separately.
 

@@ -14,7 +14,7 @@ faq:
   - q: "What are Borough Market's opening hours?"
     a: "Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm. It is closed on Mondays for most of the year. Entry is free. Not every trader is there every day, and many of the best-known stalls keep shorter weeks than the market."
   - q: "Is Borough Market open on Mondays?"
-    a: "Not usually. It opens on Mondays only in December: from Monday 30 November to Thursday 31 December 2026 it trades seven days a week, Monday to Friday 10am to 5pm. Most of the stalls people queue for still list Monday as closed, so a December Monday has a thinner choice than a Thursday."
+    a: "Not usually. It opens on Mondays only in December, when it trades seven days a week. Most of the stalls people queue for still list Monday as closed, so a December Monday has a thinner choice than a Thursday."
   - q: "What is the best food at Borough Market?"
     a: "Kappacasein's cheese toastie or raclette is named by more independent sources than any other market stall in London (six), but it trades only Thursday to Saturday. JUMA's Iraqi kubba (five sources), Richard Haward's oysters and Bread Ahead's doughnuts (four each), and The Black Pig's pork ciabatta and Gourmet Goat's kid goat kofta wrap (three each) come next."
   - q: "When is Borough Market quietest?"

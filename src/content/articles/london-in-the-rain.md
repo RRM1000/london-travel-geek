@@ -51,7 +51,7 @@ Walking in is free, and both of Giles Gilbert Scott's turbine halls, the restore
 
 **Only the power station building is covered.** Circus West Village, the restaurant quarter in the railway arches beside it, and Electric Boulevard, the newer pedestrian street south of the station, are open to the sky, so you will get wet crossing between them.
 
-**NEON**, a purpose-built exhibition space in Circus West Village, runs large-scale ticketed shows — *Ramses and the Pharaoh's Gold* until 1 January 2027 — and there are two separate cinemas on the estate: the Cinema in the Arches at Circus West Village, and a second screen inside the power station itself. Our [immersive experiences guide](/articles/immersive-experiences-london/) covers venues a short Tube ride away.
+**NEON**, a purpose-built exhibition space in Circus West Village, runs large-scale ticketed shows and there are two separate cinemas on the estate: the Cinema in the Arches at Circus West Village, and a second screen inside the power station itself. Our [immersive experiences guide](/articles/immersive-experiences-london/) covers venues a short Tube ride away.
 
 ![Turbine Hall A inside Battersea Power Station, with its steel roof and skylight above balconies of shops and walkways](../../assets/articles/london-in-the-rain/battersea-turbine-hall-a.jpg)
 

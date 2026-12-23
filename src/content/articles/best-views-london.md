@@ -45,7 +45,7 @@ That changes the whole shape of this question. The Shard still has something no 
 > - **Rooftop bar:** **Frank's Cafe** in Peckham, from the top of a car park. No bookings, card only, and closed until May 2027.
 
 > 📘 **How we choose these (editorial note).**
-> No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Free means free — no minimum spend and no drink required. Prices are as at 2 September 2026. Booking rules and opening hours at the free viewpoints change often; check on the day.
+> No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Free means free — no minimum spend and no drink required. Booking rules and opening hours at the free viewpoints change often; check on the day.
 
 ## Where they are
 

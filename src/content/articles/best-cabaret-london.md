@@ -538,7 +538,7 @@ The setting is 1930s New York: **three sets of live jazz** wrapped in theatrical
 
 Plan your route home from Peckham.
 
-The same company's **Great Christmas Feast**, its Dickens and *A Christmas Carol* show, runs **6 November to 31 December 2026**, with three courses included in every ticket: Classic Dining from £150, Private Dining from £195 and VIP Dining from £235, plus a £4.85 booking fee.
+The same company's **Great Christmas Feast**, its Dickens and *A Christmas Carol* show, runs **6 November to 31 December 2026**, with three courses included in every ticket: Classic Dining from £150, Private Dining from £195 and VIP Dining from £235, plus a £4.85 booking fee. {until=2026-12-31}
 
 ### Sarastro
 

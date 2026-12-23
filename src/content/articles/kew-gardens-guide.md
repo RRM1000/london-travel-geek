@@ -47,7 +47,7 @@ Kew Gardens is a 320-acre UNESCO World Heritage Site on the Thames in southwest 
 
 ```book-box
 Title: Ways to book Kew
-Option: Day ticket | Entry to the Gardens | £17 online | The off-peak adult price to 31 January, £3 less than at the gate. £10 on Tuesdays until 29 December 2026. | See the prices | #2026-ticket-prices-and-booking
+Option: Day ticket | Entry to the Gardens | £17 online | The off-peak adult price to 31 January, £3 less than at the gate. | See the prices | #2026-ticket-prices-and-booking
 Option: Guided day out | Kew, Richmond and Ted Lasso tour | From £440 | Eight hours from central London. Check how many people the price covers. | Check dates | 1298285
 Option: After dark | Christmas at Kew | From £25.50 | The evening light trail, on selected dates until 3 January 2027. Not included in a day ticket. | Read the guide | /articles/christmas-at-kew/
 Note: Children aged 4 to 15 are £2.00 online for a day ticket. In winter, last entry is 2.30pm.

@@ -27,7 +27,7 @@ faq:
   - q: "How much is the Charles Dickens Museum?"
     a: "£14 for an adult, £8 for children aged 6 to 16 and free for under-6s, with a 75p booking fee online. Concessions are £12, and Art Fund and ICOM members go in free by showing their card at the desk (13 December 2026)."
   - q: "When is the Charles Dickens Museum open?"
-    a: "Normally Wednesday to Sunday, 10am to 5pm, last entry 4pm. In December 2026 it also opens on Tuesdays and stays open to 6pm from 1 to 23 December. It is closed 25 and 26 December and 1 January 2027, and on 24 December only Christmas Eve ticket holders get in."
+    a: "Normally Wednesday to Sunday, 10am to 5pm, last entry 4pm. It is closed on 25 and 26 December and 1 January."
   - q: "Is the Charles Dickens Museum decorated for Christmas?"
     a: "Yes. The house is dressed for a Victorian Christmas from 11 November 2026 to 3 January 2027. The decorations come down after 3 January."
   - q: "What is on at the Charles Dickens Museum at Christmas?"

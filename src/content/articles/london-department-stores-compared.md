@@ -84,7 +84,7 @@ Where: Piccadilly
 Button: Visit the website | https://www.fortnumandmason.com/
 ```
 
-Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the food hall below it, the hampers on the third floor and the **Diamond Jubilee Tea Salon** on the fourth. It opens 9am to 10pm Monday to Saturday from 14 to 23 December 2026. **[Our Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)** has the tea menus and the Christmas hours.
+Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the food hall below it, the hampers on the third floor and the **Diamond Jubilee Tea Salon** on the fourth. **[Our Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)** has the tea menus and the Christmas hours.
 
 ![Fortnum & Mason's clock above the Piccadilly entrance, with gilded scrolls and two small doors either side of the dial](../../assets/articles/fortnum-and-mason-guide/fortnum-and-mason-clock.jpg)
 
@@ -169,7 +169,9 @@ Our [Christmas lights walk](/articles/christmas-lights-walk-london/) links Selfr
 
 ## The sales and tax-free shopping
 
-**On Boxing Day, Saturday 26 December 2026**, Selfridges opens 9am to 10pm and Liberty 10am to 8pm. **Fortnum & Mason and John Lewis are closed.** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the full list, and the Tube and train service that day, when the Elizabeth line does not run. Our [Black Friday guide](/articles/black-friday-london/) covers the November sales.
+**On Boxing Day, Saturday 26 December 2026**, Selfridges opens 9am to 10pm and Liberty 10am to 8pm. **Fortnum & Mason and John Lewis are closed.** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the full list, and the Tube and train service that day, when the Elizabeth line does not run. {until=2026-12-26}
+
+Our [Black Friday guide](/articles/black-friday-london/) covers the November sales.
 
 **Visitors cannot claim VAT back** on what they carry home; the UK ended the refund on 1 January 2021. VAT comes off only when the shop ships the goods abroad:
 

@@ -44,7 +44,7 @@ Madame Tussauds London is the original of the waxworks chain, on Marylebone Road
 > - **The price:** An adult ticket is **from £27 online** and **£39 at the door**; a child aged 2 to 15 is **from £24 online** and **£35 at the door**; under-2s go free (4 December 2026). Online prices rise with demand.
 > - **Combos:** Tussauds plus the London Eye is **from £49**; all five Merlin London attractions (Tussauds, the Eye, SEA LIFE, the London Dungeon and Shrek's Adventure) are **from £59**. You get seven days to use the rest.
 > - **Queues:** weekends and school holidays are busiest. Flexi Fast Track (**from £37 online**) has its own entrance; otherwise book an early-morning or late-afternoon slot.
-> - **Allow two hours.** Last entry is two hours before closing: 16:00 on most days in November and December 2026.
+> - **Allow two hours.** Last entry is two hours before closing.
 > - **Leave the suitcase at the hotel.** Security refuses suitcases and large hand luggage, and the cloakroom will not take them. Pushchairs can't go in either, but are stored free.
 > - **By train?** A National Rail ticket gets **one third off** through the Days Out Guide. It is not 2FOR1.
 
@@ -121,7 +121,7 @@ The pass covers Madame Tussauds, the London Eye, SEA LIFE, the London Dungeon an
 
 | Pass | Price | Exclusion dates |
 | :--- | :--- | :--- |
-| **Essential** | £139 | Up to 40 days a year, including 19 and 26–27 December 2026 |
+| **Essential** | £139 | Up to 40 days a year |
 | **Gold** | £239 | Alton Towers fireworks only |
 | **Platinum** | £299 | None |
 

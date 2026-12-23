@@ -48,7 +48,7 @@ faq:
 > - **What you get:** indoor platforms on levels 68 and 69 and the open-air deck on level 72, plus a two-photo digital package. No time limit: stay until closing.
 > - **View Guarantee:** if cloud hides more than two of five named landmarks, you get a free revisit voucher valid for at least three months. Claim it on the day, before you leave.
 > - **Closed Mondays and Tuesdays** from November 2026 to March 2027, except a handful of dates listed below. Otherwise open 11:00 to 19:00 (10:00 to 18:00 in January, 12:00 to 20:00 in March) and 10:00 to 22:00 on Saturdays. Last entry is an hour before closing.
-> - **Discounts:** <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The View from The Shard on GetYourGuide</a> for an instant-confirmation booking, National Rail 2FOR1 until 31 December 2026, or the Go City London Pass.
+> - **Discounts:** <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The View from The Shard on GetYourGuide</a> for an instant-confirmation booking, National Rail 2FOR1 if you come by train, or the Go City London Pass.
 > - **Sunset:** in winter it falls between about 15:55 and 16:45, so a slot around 15:00 gets you daylight, dusk and the lit city.
 > - **Bags:** nothing larger than 55 x 38 x 20 cm, and no cloakroom.
 

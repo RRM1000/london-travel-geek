@@ -586,7 +586,7 @@ Booking: ahead
 Button: Book a table | https://www.opentable.co.uk/berners-tavern
 ```
 
-The Edition hotel's dining room, its walls hung floor to ceiling with framed pictures. It runs a **monthly Pie Series** with guest chefs; December 2026's is Ben Tish's **Iberico pork and rosemary pie**, with £5 from each going to the charity Magic Breakfast. Check which one is on before you go.
+The Edition hotel's dining room, its walls hung floor to ceiling with framed pictures. It runs a **monthly Pie Series** with guest chefs, and £5 from each one goes to the charity Magic Breakfast. Check which one is on before you go.
 
 ### Fish pie
 

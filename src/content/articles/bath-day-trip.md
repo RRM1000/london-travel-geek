@@ -19,7 +19,7 @@ faq:
   - q: "How do you get from London to Bath, and what does it cost?"
     a: "Great Western Railway runs direct from London Paddington to Bath Spa in 1 hour 15 minutes. A walk-up Off-Peak Return is £75.90; Advance singles booked a month ahead are £22.60 out and £25.00 back, so £47.60 for the round trip. National Express service 403 from Victoria Coach Station takes 2 hours 50 minutes and starts at £5.40 one way."
   - q: "How much are the Roman Baths?"
-    a: "Booked in advance, an adult ticket is £26.50 on a weekday and £29 at the weekend until 24 December 2026, £33 from 27 to 31 December and £34 from 1 to 3 January 2027. From 4 January to 25 March 2027 it is £24.50 on a weekday and £27.50 at the weekend, £17.50 and £20.50 for a child aged 6 to 18, and £61 or £71 for a family of two adults and up to four children. Tickets bought on the day cost £2 more each."
+    a: "Booked in advance, an adult ticket from 4 January to 25 March 2027 is £24.50 on a weekday and £27.50 at the weekend, £17.50 and £20.50 for a child aged 6 to 18, and £61 or £71 for a family of two adults and up to four children. Tickets bought on the day cost £2 more each."
   - q: "How long do you need at the Roman Baths?"
     a: "The museum recommends 90 minutes to 2 hours, and warns that the last slots of the day may not be long enough to see everything. Every ticket carries a timed entry slot, the audio guide is included in 13 languages, and there is no re-entry because the route is one way."
   - q: "How much is Thermae Bath Spa's rooftop pool?"
@@ -30,11 +30,11 @@ faq:
     a: "Two things, neither of them the big ones. Mary Shelley's House of Frankenstein is 2FOR1 and the Bridgerton Tour of Bath walking tour is 20% off. The Roman Baths, Thermae Bath Spa, Bath Abbey and the Jane Austen Centre are not in the scheme at all."
 ---
 
-**Paddington to Bath Spa is 1 hour 15 minutes on a direct train, and the Roman Baths cost £26.50 on a weekday against £29 at the weekend until 24 December 2026, then £24.50 and £27.50 from 4 January 2027.** Bath is close enough that you need not leave early, and the Roman Baths are cheaper Monday to Friday.
+**Paddington to Bath Spa is 1 hour 15 minutes on a direct train, and the Roman Baths cost £24.50 on a weekday against £27.50 at the weekend from 4 January 2027.** Bath is close enough that you need not leave early, and the Roman Baths are cheaper Monday to Friday.
 
 The Roman Baths, the Abbey, Pulteney Bridge, the Circus and the Royal Crescent are within fifteen minutes' walk of each other, and the Roman Baths are under ten minutes from the platform.
 
-> 💡 **The Short Version:** **Paddington to Bath Spa, 1h15 direct.** Off-Peak Return **£75.90**, or **£47.60** in Advance singles booked a month out. **Roman Baths £26.50 weekday, £29 weekend until 24 December 2026**, £33 to £34 from 27 December to 3 January, then **£24.50 and £27.50**, all in advance, **£2 more on the door**, timed slots, **allow 90 minutes to 2 hours**. **Thermae Bath Spa rooftop pool £44 weekdays, £49 weekends**, two hours, **16 and over only**, and walk-in slots run out. **Bath Abbey £9**, tower tour **£18**, and Sunday visiting is only **13:00–15:30**. **No.1 Royal Crescent £16**, closed Mondays. **Cars pay nothing in the Clean Air Zone**; older vans pay £9. **2FOR1 covers almost nothing here.** Last direct train back **23:05** on a weekday. **Or take a coach tour** — the <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Bath tour</a> adds the stones to the day with entry included, though the Roman Baths are extra.
+> 💡 **The Short Version:** **Paddington to Bath Spa, 1h15 direct.** Off-Peak Return **£75.90**, or **£47.60** in Advance singles booked a month out. **Roman Baths £24.50 weekday, £27.50 weekend** from 4 January (£33 to £34 from 27 December to 3 January), all in advance, **£2 more on the door**, timed slots, **allow 90 minutes to 2 hours**. **Thermae Bath Spa rooftop pool £44 weekdays, £49 weekends**, two hours, **16 and over only**, and walk-in slots run out. **Bath Abbey £9**, tower tour **£18**, and Sunday visiting is only **13:00–15:30**. **No.1 Royal Crescent £16**, closed Mondays. **Cars pay nothing in the Clean Air Zone**; older vans pay £9. **2FOR1 covers almost nothing here.** Last direct train back **23:05** on a weekday. **Or take a coach tour** — the <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Bath tour</a> adds the stones to the day with entry included, though the Roman Baths are extra.
 
 ```book-box
 Title: Ways to book Bath
@@ -145,7 +145,7 @@ Prices change with the day of the week and the time of year. Visit between 1 Nov
 
 **Tickets bought on the day cost £2 more each.** Under-6s are free but still need a reserved ticket.
 
-**Over Christmas the price is higher.** Until 24 December 2026 an adult pays £26.50 on a weekday and £29 at the weekend, with children at £19.50 and £22. From 27 to 31 December it is £33 every day and from 1 to 3 January £34, with children at £26 and £27.
+**Over Christmas the price is higher.** From 27 to 31 December an adult pays £33 every day and from 1 to 3 January £34, with children at £26 and £27. {until=2027-01-03}
 
 > ⚠️ **Every ticket carries an allocated time slot and you cannot join the queue without one.** Tickets often sell out in advance, especially over the summer; the museum recommends booking at least 24 hours ahead. You have a 15-minute grace period from your slot. Tickets are non-refundable, but the date and time can be moved before your visit by phone or email, subject to availability.
 

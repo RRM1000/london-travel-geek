@@ -77,7 +77,9 @@ faq:
 
 *The Supreme Court, in the former Middlesex Guildhall on Parliament Square.*
 
-**Court times.** Hearings usually run Mondays 11am to 1pm and 2pm to 4pm, and Tuesdays to Fridays 10.30am to 1pm and 2pm to 4pm. Fridays are usually reserved for costs hearings. The list of upcoming cases is on the Court's website, and every hearing is also streamed live. The Registry closes for the Christmas vacation at 5pm on Friday 18 December 2026 and reopens on Monday 4 January 2027.
+**Court times.** Hearings usually run Mondays 11am to 1pm and 2pm to 4pm, and Tuesdays to Fridays 10.30am to 1pm and 2pm to 4pm. Fridays are usually reserved for costs hearings. The list of upcoming cases is on the Court's website, and every hearing is also streamed live.
+
+The Registry is closed for the Christmas vacation and reopens on Monday 4 January 2027. {until=2027-01-03}
 
 **Phones.** You may text or post from the courtroom with your device on silent, but not make or take calls, and laptops are not allowed. Photographs and recordings are banned in the courtroom during a hearing, though you can take photographs in the public areas and the exhibition. Clothing bearing slogans or political statements is not permitted. Security queues are longest between 9.30 and 10.30 and between 13.45 and 14.15.
 

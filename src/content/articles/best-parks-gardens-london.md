@@ -334,7 +334,7 @@ The train sheds sit directly behind it. It is stop three of ten on our [King's C
 
 ### Kew Gardens
 
-*£17 online or £20 at the gate until 31 January 2027 · £10 on Tuesdays until 29 December 2026 · a UNESCO World Heritage Site*
+*£17 online or £20 at the gate until 31 January 2027 · a UNESCO World Heritage Site*
 
 ```venue-card
 Don't miss: The Palm House and the treetop walkway

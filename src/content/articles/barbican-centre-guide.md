@@ -122,7 +122,7 @@ For other ways to split a trip between the City and the West End, see [where to 
 ## Free at the Barbican
 
 - **The Conservatory.** A tropical garden inside the Centre, which the Barbican bills as the second biggest conservatory in London. It opens on listed dates only, which run to **Sunday 3 January 2027**, with a waiting list for new dates. Entry is free but ticketed, and a limited number of day tickets go on sale online at **9.30am** each open day. Large bags, prams and buggies aren't allowed. [See dates and book](https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory).
-- **Concrete and Clay: Archiving the Barbican**, a free display in the foyers about the building's history, runs until **1 January 2027**.
+- **Concrete and Clay: Archiving the Barbican**, a free display in the foyers about the building's history, runs until **1 January 2027**. {until=2027-01-01}
 - **The Barbican Library**, a public lending library inside the Centre.
 
 ![Inside the Barbican Conservatory: palms, monstera and trailing plants spilling over tiers of concrete balconies under a steel and glass roof](../../assets/articles/barbican-centre-guide/barbican-conservatory.jpg)

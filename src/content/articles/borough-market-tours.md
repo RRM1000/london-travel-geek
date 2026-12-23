@@ -65,7 +65,7 @@ Borough Market is at **8 Southwark Street, SE1 1TL**, next to London Bridge stat
 
 The market says not every trader is there every day, so what a stall sells on a Tuesday may not be there on a Saturday. Saturday afternoon is the busiest time.
 
-**December 2026.** The market opens seven days a week from Monday 30 November and through December, at the same hours as above. It opens on Wednesday 23 December until 6pm, on Christmas Eve from 8am to 3pm, and on Thursday 31 December from 10am to 3pm. It is **closed on Christmas Day, Boxing Day, Sunday 27 December and New Year's Day**, and normal hours return on Saturday 2 January 2027. The market says its hours may change.
+**December 2026.** The market opens seven days a week from Monday 30 November and through December, at the same hours as above. It opens on Wednesday 23 December until 6pm, on Christmas Eve from 8am to 3pm, and on Thursday 31 December from 10am to 3pm. It is **closed on Christmas Day, Boxing Day, Sunday 27 December and New Year's Day**, and normal hours return on Saturday 2 January 2027. The market says its hours may change. {until=2027-01-01}
 
 **The three areas.** Borough Market describes itself as three parts:
 

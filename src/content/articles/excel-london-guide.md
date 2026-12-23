@@ -209,7 +209,7 @@ Our [hotels near ExCeL guide](/articles/where-to-stay-near-excel/) sorts the hot
 - **Royal Victoria Dock** is the view from ExCeL's Waterfront side, with the cable car's Royal Docks terminal at one end.
 - **The [London Cable Car](/articles/ifs-cloud-cable-car-guide/)** (see above) crosses to North Greenwich and The O2; our [O2 travel guide](/articles/the-o2-travel-guide/) covers the other side.
 - **WakeUp Docklands**, a cable wakeboard park in the Royal Docks, runs from the water ExCeL backs onto.
-- **Immerse LDN**, an immersive exhibitions venue on the Waterfront about 400m from the West Entrance, runs a changing programme of ticketed shows, including [Wundrful World of Christmas](/articles/christmas-shows-london/#wundrful-world-of-christmas-excel-london) until 24 December 2026 and Euphoria, a Balloon Museum exhibition, until 22 August 2027.
+- **Immerse LDN**, an immersive exhibitions venue on the Waterfront about 400m from the West Entrance, runs a changing programme of ticketed shows, including Euphoria, a Balloon Museum exhibition, until 22 August 2027.
 - **City Hall** — the glass-and-steel building on the dock, formerly The Crystal, has been the Mayor and London Assembly's base since January 2022 and is not a visitor attraction.
 - **Canary Wharf** is one Elizabeth line stop away — about 3 minutes — for the roof garden, Eden Dock and the restaurants at Wood Wharf; see our [Canary Wharf area guide](/articles/canary-wharf-area-guide/).
 - **London City Airport** is a 15-minute walk by ExCeL's own count; by DLR you change at Canning Town.

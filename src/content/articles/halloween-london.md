@@ -119,7 +119,7 @@ A stage adaptation of the horror film franchise, booking at the Ambassadors unti
 
 ![Stranger Things: The First Shadow key art for the stage production at the Phoenix Theatre](../../assets/articles/halloween-london/stranger-things-first-shadow-key-art.jpg)
 
-The London run **ends on Wednesday 23 December 2026**. A prequel to the Netflix series, set in Hawkins in 1959, following young Jim Hopper, Bob Newby and Joyce Maldonado.
+The London run **closed on 23 December 2026**. A prequel to the Netflix series, set in Hawkins in 1959, following young Jim Hopper, Bob Newby and Joyce Maldonado.
 
 Performances run Tuesday to Saturday at 7pm, with matinees Friday and Saturday at 1pm and Sunday at 3pm. **Three hours including an interval.**
 

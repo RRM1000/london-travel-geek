@@ -148,7 +148,7 @@ A park aimed at **children aged 2 to 13**. Day tickets are about £26 online and
 
 *Adventure Island and Southend Pier. Photo: [Leon Wallis](https://commons.wikimedia.org/wiki/File:Southend_pier_and_adventure_island.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-A seafront park beside Southend Pier, and the cheapest day out here. **Entry is free**; rides are **£4 a ticket** or **£30 for a day wristband**, cheaper booked online, and a day wristband comes with a free annual pass, activated on the day (for bookings activated by 31 December 2026). **Under its Go On Together rule, anyone 14 or over riding with a child under 1.2m rides free.** c2c trains from Fenchurch Street take 59 minutes and **contactless works, £10.80 off-peak each way**; Greater Anglia runs from Liverpool Street to Southend Victoria. Both stations are a walk down the High Street from the seafront. The **Christmas Wonderland**, with Father Christmas, runs on 28–29 November, 5–6, 12–13 and 19–24 December 2026, at £40 for a child with one adult.
+A seafront park beside Southend Pier, and the cheapest day out here. **Entry is free**; rides are **£4 a ticket** or **£30 for a day wristband**, cheaper booked online, and a day wristband comes with a free annual pass, activated on the day. **Under its Go On Together rule, anyone 14 or over riding with a child under 1.2m rides free.** c2c trains from Fenchurch Street take 59 minutes and **contactless works, £10.80 off-peak each way**; Greater Anglia runs from Liverpool Street to Southend Victoria. Both stations are a walk down the High Street from the seafront.
 
 ### Dreamland, Margate
 

@@ -273,7 +273,9 @@ Where: 9 Waterloo Place, SW1
 Button: Visit the website | https://www.imperialtreasure.com/
 ```
 
-A formal Cantonese dining room off Pall Mall. The **dim sum set lunch** is the cheapest way in, with a glass of wine or a cocktail for £8 more until 3pm (prices December 2026). It closes on 24 and 25 December 2026.
+A formal Cantonese dining room off Pall Mall. The **dim sum set lunch** is the cheapest way in, with a glass of wine or a cocktail for £8 more until 3pm (prices December 2026).
+
+It closes on 24 and 25 December 2026. {until=2026-12-25}
 
 ## Best value
 

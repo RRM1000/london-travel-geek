@@ -99,7 +99,9 @@ Adejoké Bakare won the amateur category of the Brixton Kitchen competition in 2
 
 The kitchen cooks across three Nigerian traditions, Yoruba, Igbo and Hausa, and calls itself "a modern west African restaurant". The menu has had **sinasir**, a fermented rice cake, under butternut squash purée; **àsáró**, a creamy yam and sweet potato porridge, with smoked eel; **mọ́ínmọ́ín**, a steamed black-eyed bean cake, salted with cured trout; a spiral of cabbage slathered in egusi.
 
-Tables are inscribed with Nsibidi, the ideographic script of southeastern Nigeria, and the wine list is entirely French. The kitchen lists dietary requirements it cannot accommodate; read that page before booking a group. It closes on 24 and 25 December 2026, opens on New Year's Eve, then shuts for its holiday and reopens for dinner on Monday 18 January 2027.
+Tables are inscribed with Nsibidi, the ideographic script of southeastern Nigeria, and the wine list is entirely French. The kitchen lists dietary requirements it cannot accommodate; read that page before booking a group.
+
+It closes on 24 and 25 December 2026, opens on New Year's Eve, then shuts for its holiday and reopens for dinner on Monday 18 January 2027. {until=2027-01-17}
 
 ### Akoko, Fitzrovia — twelve courses and a hand-washing ritual
 

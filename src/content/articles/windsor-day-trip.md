@@ -150,13 +150,13 @@ And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partne
 | Access companion | Free | Free |
 | Under 5 | Free, ticket still needed | Free |
 
-**There is no family ticket.** Children go half price, so two adults and two children is £99.00 in advance. These are the 2027 prices, from 1 January; until 31 December 2026 an adult is £32.00 in advance and a child £16.00. On-the-day tickets cost £4 more per adult and are subject to availability.
+**There is no family ticket.** Children go half price, so two adults and two children is £99.00 in advance. These are the 2027 prices, from 1 January. On-the-day tickets cost £4 more per adult and are subject to availability.
 
 **£1 tickets** are available to people on Universal Credit and other named UK benefits. **Royal Borough of Windsor and Maidenhead Advantage Card** holders get 50% off with one child free per cardholder.
 
 ### Opening days, which is the part that catches people
 
-> ⚠️ **Closed every Tuesday and Wednesday.** Open Thursday to Monday, with two exceptions: the Castle opens on **Tuesday 22 and Tuesday 29 December 2026**.
+> ⚠️ **Closed every Tuesday and Wednesday.** Open Thursday to Monday.
 
 | Season | Opens | Last admission | Closes |
 | --- | --- | --- | --- |
