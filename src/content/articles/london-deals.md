@@ -61,7 +61,7 @@ The offers ending soonest come first, then deals that run every day. Click one f
 
 ## Gyms, spas, cinemas and games
 
-- 🏋️ **[London gyms](/articles/best-gyms-london/#gym-deals-in-london)**: joining offers, day passes and free trials, and council swims from £3.20.
+- 🏋️ **[London gyms](/articles/best-gyms-london/#january-2027-joining-offers)**: joining offers, day passes and free trials, and council swims from £3.20.
 - 💆 **[Hotel spa day passes](/articles/hotel-spa-pool-day-passes-london/)**: hotel spas that sell access without a room, with the current spa offers.
 - 🎬 **[Cinema deals](/articles/cinema-deals-london/)**: every membership and discount compared, and the cheap days on the [cinemas guide](/articles/best-cinemas-london/).
 - 🎳 **[Games and activities](/articles/competitive-socialising-london/)**: off-peak prices at bowling, mini golf and escape rooms, and the [karaoke deals](/articles/best-karaoke-london/).

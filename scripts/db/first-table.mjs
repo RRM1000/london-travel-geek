@@ -314,7 +314,7 @@ async function match() {
       price: r.feeForTwo,
       days: null,
       times: r.sessions.length ? `${r.sessions.join(" and ")} sittings` : null,
-      conditions: "Food only, drinks at full price; service charge is worked out on the full bill; the booking fee is never refunded",
+      conditions: "Food only, drinks at full price; service charge is worked out on the full bill; cancel before the day and the booking fee comes back as account credit, not cash",
       branches: [r.suburb, [r.street, r.postcode].filter(Boolean).join(", ")].filter(Boolean).join(" (") + (r.street || r.postcode ? ")" : ""),
       endDate: ends,
       sourceUrl: r.url,

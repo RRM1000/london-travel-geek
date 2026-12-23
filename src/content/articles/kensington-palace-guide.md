@@ -34,7 +34,7 @@ faq:
   - q: "How long do you need at Kensington Palace?"
     a: "Historic Royal Palaces recommends two to three hours inside the palace. The palace's own quietest time is between 1pm and 3pm."
   - q: "Is Kensington Palace covered by National Rail 2FOR1 or the London Pass?"
-    a: "Both. National Rail 2FOR1 is a pay-at-the-door offer that excludes 1–6 January, 28 March–12 April, 18 July–31 August and 19–31 December. London Pass holders show their pass at the admissions desk. Historic Royal Palaces members go free, and Art Fund National Art Pass holders get free entry from 11 November 2026 to 24 March 2027."
+    a: "Both. National Rail 2FOR1 is a pay-at-the-door offer that excludes 19 December to 5 January, 26 to 29 March, 24 July to 31 August and 18 to 31 December 2027. London Pass holders show their pass at the admissions desk. Historic Royal Palaces members go free, and Art Fund National Art Pass holders get free entry from 11 November 2026 to 24 March 2027."
   - q: "Which parts of Kensington Palace are closed until spring 2027?"
     a: "The Queen's State Apartments are closed until spring 2027 for re-presentation, and the King's Gallery, part of the King's State Apartments, is closed from 18 November 2026 until spring 2027 for roof repairs. The King's State Apartments and Victoria: A Royal Childhood remain open."
   - q: "How do you get to Kensington Palace by Tube?"
@@ -77,7 +77,7 @@ An audio guide is included in the price, in English, French, German, Italian, Ja
 
 ### Discounts that apply
 
-- **National Rail 2FOR1.** A second adult goes free when you show a valid National Rail ticket, paid at the door. It excludes 1–6 January, 28 March–12 April, 18 July–31 August and 19–31 December, so it does nothing for the Christmas fortnight. Our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) lists the other attractions.
+- **National Rail 2FOR1.** A second adult goes free when you show a valid National Rail ticket, paid at the door. It excludes 19 December to 5 January, 26 to 29 March, 24 July to 31 August and 18 to 31 December 2027, so it does nothing for the Christmas fortnight. Our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) lists the other attractions.
 - **The London Pass.** Holders show their physical pass or the QR code in the app at the admissions desk. Our [London Pass guide](/articles/london-pass-guide/) works out when it pays; you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=kensington-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Historic Royal Palaces membership.** From £65 a year, free entry here and at the Tower of London, Hampton Court Palace, Banqueting House and Kew Palace. Members just show their card or confirmation email on most days; a few event days need a free pre-booked ticket. Members also get 10% off in the cafés, shops and the Orangery.
 - **Art Fund National Art Pass.** Free entry from 11 November 2026 to 24 March 2027.
@@ -229,7 +229,7 @@ The [Milestone Hotel](hotel:the-milestone-hotel) faces Kensington Palace, and ou
 1. **Turning up on a Monday or Tuesday.** The palace is shut both days to 23 March 2027, and on 24 to 26 December.
 2. **Expecting the Queen's State Apartments or the King's Gallery.** Both are closed until spring 2027.
 3. **Buying a ticket to see the Sunken Garden.** The garden and the Diana statue are free.
-4. **Planning on 2FOR1 for Christmas week.** It excludes 19–31 December and 1–6 January.
+4. **Planning on 2FOR1 for Christmas week.** It excludes 19 December to 5 January, and 18 to 31 December 2027.
 5. **Arriving with a suitcase.** There is nowhere to leave it.
 
 ---

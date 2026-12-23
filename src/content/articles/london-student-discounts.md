@@ -149,7 +149,7 @@ The rest of London's karaoke rooms, with off-peak prices, are in our [karaoke gu
 
 ## Eating out
 
-Restaurant student discounts are mostly 20% to 30% off food, and many run Sunday to Thursday only. Shoryu Ramen takes 30% off Monday to Wednesday and Frankie & Benny's 30% any day. Every offer, with the proof each one asks for, is in our [student restaurant discounts](/articles/student-discounts-london/) guide; for cheap meals without a discount, see [cheap eats in London](/articles/cheap-eats-london/).
+Restaurant student discounts are mostly 20% to 30% off food, and many run Sunday to Thursday only. Shoryu Ramen takes 20% off food and drink every day, and Frankie & Benny's 30% off food Sunday to Thursday. Every offer, with the proof each one asks for, is in our [student restaurant discounts](/articles/student-discounts-london/) guide; for cheap meals without a discount, see [cheap eats in London](/articles/cheap-eats-london/).
 
 ---
 
