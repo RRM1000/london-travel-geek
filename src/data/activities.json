@@ -7625,7 +7625,7 @@
    "zone": "1",
    "district": "Central",
    "address": "15-20 Phoenix Place",
-   "postcode": "WC1X 0DL",
+   "postcode": "WC1X 0DA",
    "lat": 51.524352,
    "lng": -0.113727,
    "agePolicy": "all-ages",
@@ -7637,7 +7637,7 @@
    "servesFood": "yes",
    "servesAlcohol": "no",
    "whyGo": "A miniature train ride through the actual tunnels of the Post Office's own underground railway, closed in 2003 and reopened with passenger cars built to fit.",
-   "opNote": "The Mail Rail ride is a separate timed ticket from the museum and sells out first. The cars are small and enclosed - not for anyone uneasy in confined spaces.",
+   "opNote": "One ticket covers the museum and the Mail Rail ride, which runs in timed slots. The cars are small and enclosed - not for anyone uneasy in confined spaces.",
    "goodFor": [
     "families",
     "groups",

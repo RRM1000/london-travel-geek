@@ -3,7 +3,7 @@ title: "London Sporting Events 2027: The Big Dates Month by Month, and How to Ge
 seoTitle: "London Sporting Events 2027: Dates and Tickets"
 description: "The big London sporting dates of 2027: Six Nations at Twickenham, the Carabao Cup and FA Cup finals at Wembley, a two-day London Marathon, the Boat Race, Queen's, Wimbledon's 150th Championships and two Ashes Tests, with how each one sells its tickets."
 publishedAt: 2026-11-14
-updatedAt: 2026-12-15
+updatedAt: 2026-12-24
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -59,7 +59,7 @@ England's other two Six Nations games are away: Ireland on Friday 5 February and
 
 | Date | Event | Venue | Tickets |
 |---|---|---|---|
-| Sun 11 Apr, 15.40 and 16.40 | **The Boat Race**, Oxford v Cambridge, men's and women's races, in the Women's Boat Race centenary year | The Thames, Putney to Mortlake | [The Boat Race](https://www.theboatrace.org/): free to watch from the bank |
+| Sun 11 Apr, 15.40 and 16.40 | **The Boat Race**, Oxford v Cambridge: the men, then the women, in the Women's Boat Race centenary year | The Thames, Putney to Mortlake | [The Boat Race](https://www.theboatrace.org/): free to watch from the bank |
 | Sat 24 Apr | **FA Cup semi-finals**, that weekend | Wembley Stadium | [The FA](https://www.thefa.com/competitions/thefacup/round-dates): on sale once the ties are known |
 | Sat 24 and Sun 25 Apr | **London Marathon**, over two days for the first time, with 100,000 runners from Greenwich to The Mall | Central and east London | [TCS London Marathon](https://www.tcslondonmarathon.com/): free to watch; the ballot has closed |
 
@@ -95,13 +95,13 @@ Our [Wembley Stadium travel guide](/articles/wembley-stadium-arena-guide/) cover
 
 | Date | Event | Venue | Tickets |
 |---|---|---|---|
-| Tue 6 July | **England Women v Australia**, T20 international, Women's Ashes | Kia Oval | [ECB](https://www.ecb.co.uk/tickets/england): Surrey members first; general sale opens in December 2026 |
+| Tue 6 July | **England Women v Australia**, T20 international, Women's Ashes | Kia Oval | [ECB](https://www.ecb.co.uk/tickets/england): the Oval's ballot has closed; general sale opens in December 2026 |
 | Fri 16 July | **England Women v Australia**, one-day international, Women's Ashes | Lord's | [Lord's](https://www.lords.org/2027-internationals): on general sale |
 | Sat 17 July | **London Athletics Meet**, the Diamond League's London round | London Stadium | [London Athletics Meet](https://london.diamondleague.com/about/tickets-hospitality/): on sale through British Athletics |
 | Thu 29 July to Mon 2 Aug | **England v Australia**, fifth Ashes Test | Kia Oval | [ECB](https://www.ecb.co.uk/tickets/england): the Oval's ballot has closed; general sale opens in December 2026 |
 | Sun 1 Aug | **Tour de France Femmes**, stage 3: an 18km team time trial, the race's first stage in London | Streets of London | [Tour de France Femmes](https://www.letourfemmes.fr/en/stage-3): free to watch from the roadside |
-| Sat 21 and Sun 22 Aug | **London T100 triathlon**: the pro tour's 2km swim, 80km bike and 18km run, with amateur races the same weekend | Royal Victoria Dock and ExCeL London | [T100](https://t100triathlon.com/races/london-t100/): free to watch; amateur entries open |
-| Usually August | **The Hundred**, with London Spirit at Lord's and Oval Invincibles at the Oval | Lord's and Kia Oval | [The Hundred](https://www.thehundred.com/news/3638548/register-your-interest-for-the-hundred-2027-tickets): signing up gets priority access before general sale |
+| Tue 3 to Sun 29 Aug | **The Hundred**, with London Spirit at Lord's and MI London at the Oval | Lord's and Kia Oval | [The Hundred](https://www.thehundred.com/news/3638548/register-your-interest-for-the-hundred-2027-tickets): signing up gets priority access before general sale |
+| Sat 21 and Sun 22 Aug | **London T100 triathlon**: the pro tour's 2km swim, 80km bike and 18km run, with amateur races the same weekend | Royal Victoria Dock and ExCeL London | [T100](https://t100triathlon.com/london/): free to watch; amateur entries open |
 
 ## September and October
 
@@ -121,7 +121,7 @@ For the big gigs, theatre openings and the rest of the year's major dates alongs
 - **Members get first go.** Surrey members can buy up to eight Ashes Test and eight Women's T20 tickets at the Oval before general sale. LTA Advantage members get a separate Wimbledon draw and a March sale of returned tickets.
 - **Cup finals go through the clubs.** Wembley sells nothing for the Carabao Cup final or the play-off finals itself: tickets, accessible seats included, go through the two competing clubs.
 - **Resell only through the official route.** Ally Pally darts tickets can be resold only on See Tickets Fan-to-Fan. For football, selling a ticket without the club's or organiser's written authority is a criminal offence under [section 166 of the Criminal Justice and Public Order Act 1994](https://www.legislation.gov.uk/ukpga/1994/33/section/166).
-- **Free events are free.** The Boat Race and the London Marathon need no ticket. For the Boat Race, Putney and Hammersmith Bridge are the crowded spots and the towpath pubs fill hours ahead; Barnes Bridge, near the finish, is quieter.
+- **Free events are free.** The Boat Race and the London Marathon need no ticket. For the [Boat Race](/articles/boat-race-london-guide/), Putney and Hammersmith Bridge are the crowded spots and the towpath pubs fill hours ahead; Barnes Bridge, near the finish, is quieter.
 
 ## Getting there
 

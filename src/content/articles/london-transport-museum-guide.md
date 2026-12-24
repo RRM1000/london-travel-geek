@@ -207,6 +207,7 @@ The Museum also runs **Hidden London** tours of disused stations such as Aldwych
 - 🏛️ **[The best museums in London](/articles/best-museums-london/)**: the free national museums and the ticketed ones worth paying for.
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: more days out where kids go free or cheap.
 - 🚇 **[How to use the London Underground](/articles/how-to-use-the-london-underground/)**: fares, contactless and the lines.
+- 📮 **[Postal Museum and Mail Rail](/articles/postal-museum-guide/)**: ride the Post Office's own underground railway.
 - 🕳️ **[Hidden London](/articles/hidden-london-secret-places/)**: more of the city's secret corners.
 - ☔ **[London in the rain](/articles/london-in-the-rain/)**: more indoor days out.
 - 🏨 **[Where to stay in Covent Garden](/articles/where-to-stay-covent-garden/)**: hotels a walk from the Piazza.

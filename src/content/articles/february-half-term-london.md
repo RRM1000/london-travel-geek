@@ -84,9 +84,11 @@ Half term puts most of London's state-school children on holiday in the same wee
 
 - **Young V&A**, Bethnal Green: free, no booking, three galleries with nearly everything meant to be handled, from a sensory area for babies to design benches for teenagers.
 - **[London Transport Museum](/articles/london-transport-museum-guide/)**, Covent Garden: under-18s go free, but still need a booked ticket, and you can climb into most of the buses and trains.
-- **The Postal Museum and Mail Rail**: a 15-minute ride through the Post Office's own tunnels, adults £20.50, children £11. The queue for the train reaches 45 minutes in school holidays.
+- **The Postal Museum and Mail Rail**: a 15-minute ride through the Post Office's own tunnels, adults £20.50, children £11. The queue for the train reaches 45 minutes in school holidays, so go first thing; our [Postal Museum guide](/articles/postal-museum-guide/) has the details.
 
-All three, and the city farms, are in our [London with children guide](/articles/london-with-children/).
+- **Horniman Museum**, Forest Hill: the Nature Gallery and its walrus reopen on 5 February after three years, free, and *Brick Animals* opens on 12 February (£9.95, ages 3 to 16 £7.35). Our [Horniman guide](/articles/horniman-museum-guide/) has the train times.
+
+All four, and the city farms, are in our [London with children guide](/articles/london-with-children/).
 
 ### Family shows in half term
 

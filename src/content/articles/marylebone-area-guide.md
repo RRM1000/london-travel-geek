@@ -131,7 +131,7 @@ A garden square two minutes east of the high street, holding **the Wallace Colle
 
 Frans Hals's *Laughing Cavalier* is here, along with Fragonard's *The Swing*.
 
-**Entry is free, and there is a glazed courtyard restaurant.** Open daily 10am to 5pm, closed only 24 to 26 December.
+**Entry is free, and there is a glazed courtyard restaurant.** Open daily 10am to 5pm, closed only 24 to 26 December. Our [Wallace Collection guide](/articles/wallace-collection-guide/) has a room-by-room route.
 
 ### Baker Street and Marylebone Road
 North: a four-lane road with constant traffic, and the two attractions with the longest queues in the area.

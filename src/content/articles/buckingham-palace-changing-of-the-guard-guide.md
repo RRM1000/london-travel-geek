@@ -251,4 +251,5 @@ The biggest guard ceremony of the year is [Trooping the Colour](/articles/troopi
 - 🏰 **[London's Historic Houses and Palaces](/articles/historic-houses-london/)** — Kensington Palace, Hampton Court, Eltham Palace and the £1 Universal Credit ticket scheme across London.
 - 🌳 **[The Best Parks and Gardens in London](/articles/best-parks-gardens-london/)** — how St James's Park compares with Hyde Park, Kensington Gardens, Regent's Park and Greenwich Park.
 - 🧭 **[The Best Walking Tours in London](/articles/best-walking-tours-london/)** — Changing of the Guard walks, Blue Badge Westminster tours and historic pub routes compared.
+- ☀️ **[Things to Do in London in July](/articles/things-to-do-in-london-in-july/)** — the State Rooms' opening month, with Wimbledon and Pride in the same fortnight.
 - 🛏️ **[Best Areas to Stay in London](/articles/best-areas-to-stay-in-london/)** — how Westminster and Victoria compare with South Bank, Covent Garden and Kensington for hotel value and transport links.

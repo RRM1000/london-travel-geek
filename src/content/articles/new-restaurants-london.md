@@ -49,7 +49,9 @@ Good to know: Cocoa Rooms café open 24 hours, Thu–Sun
 Button: Visit the website | https://www.londonmuseum.org.uk/smithfield/
 ```
 
-The London Museum opened in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks. The museum is closed from 24 to 26 December. {until=2026-12-26}
+The London Museum opened in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks. Our [London Museum guide](/articles/london-museum-guide/) covers the galleries upstairs and down.
+
+The museum is closed from 24 to 26 December. {until=2026-12-26}
 
 ### Wright Brothers, Covent Garden
 

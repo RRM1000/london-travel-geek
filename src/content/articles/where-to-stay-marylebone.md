@@ -80,7 +80,7 @@ Rooms run from Cosy Rooms, listed from £405, to terrace suites and a two-bedroo
 
 *92 rooms and suites · George Street, W1H 5BJ · Bond Street 500m · Check-out 11am · [Hotels.com](hotelscom:h1408397)*
 
-A Georgian former coaching inn with the Wallace Collection as its nearest neighbour. There are 88 rooms and 4 suites, and no two are quite the same.
+A Georgian former coaching inn with the [Wallace Collection](/articles/wallace-collection-guide/) as its nearest neighbour. There are 88 rooms and 4 suites, and no two are quite the same.
 
 <div class="photo-row">
 

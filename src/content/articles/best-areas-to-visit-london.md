@@ -181,7 +181,7 @@ Read the [Mayfair area guide](/articles/mayfair-area-guide/), or walk [Fitzrovia
 
 *Zone 1 · Baker Street or Bond Street · half a day · Sunday for the farmers' market, 10:00 to 14:00*
 
-Marylebone High Street has independent shops and delis, and Daunt Books shelves its main room by country. The Wallace Collection, in a Manchester Square townhouse, is free and open daily 10.00 to 17.00, with Old Masters and a large armour collection. Regent's Park is ten minutes north. Marylebone Lane curves because it follows the course of the buried River Tyburn.
+Marylebone High Street has independent shops and delis, and Daunt Books shelves its main room by country. The [Wallace Collection](/articles/wallace-collection-guide/), in a Manchester Square townhouse, is free and open daily 10.00 to 17.00, with Old Masters and a large armour collection. Regent's Park is ten minutes north. Marylebone Lane curves because it follows the course of the buried River Tyburn.
 
 It is a village street four minutes north of Oxford Street, and most of it shuts by early evening. Baker Street, with 221B and [Madame Tussauds](/articles/madame-tussauds-london-guide/), is the busiest and least pleasant part.
 
@@ -195,7 +195,7 @@ Read the [Marylebone area guide](/articles/marylebone-area-guide/), or walk [Bak
 
 *Zone 1–2 · High Street Kensington · half a day · first thing in the morning*
 
-Kensington Gardens (265 acres) hold [Kensington Palace](/articles/kensington-palace-guide/), the Sunken Garden, the Albert Memorial and the two Serpentine galleries. Holland Park has the Kyoto Garden, with a waterfall, koi and peacocks. The Design Museum's permanent gallery is free, and Leighton House has an Arab Hall lined with tiles from Damascus.
+Kensington Gardens (265 acres) hold [Kensington Palace](/articles/kensington-palace-guide/), the Sunken Garden, the Albert Memorial and the two Serpentine galleries. Holland Park has the Kyoto Garden, with a waterfall, koi and peacocks. The [Design Museum's](/articles/design-museum-guide/) permanent gallery is free, and Leighton House has an Arab Hall lined with tiles from Damascus.
 
 The palace is ticketed; the gardens around it are free. Both parks close at dusk. The Kyoto Garden is small and busy from mid-morning, so allow 20 minutes and go early. Kensington adjoins South Kensington and covers similar ground, so give each its own half day.
 

@@ -86,7 +86,7 @@ Pushchairs: Parked upstairs, not on the train level
 Where: Bloomsbury · Chancery Lane
 ```
 
-**Mail Rail puts you in a narrow train running through the actual tunnels of the Post Office's own underground line**, which carried letters beneath London from 1927 to 1993. The tunnels are no wider than 2.1 metres at their tightest, and it includes pitch darkness, loud noise and flashing light. The ticket converts to an annual pass. The queue for the train reaches 45 minutes in school holidays. Sorted!, the play space for ages 1 to 8, is a separate £5 ticket.
+**Mail Rail puts you in a narrow train running through the actual tunnels of the Post Office's own underground line**, which carried letters beneath London from 1927 to 2003. The tunnels are no wider than 2.1 metres at their tightest, and it includes pitch darkness, loud noise and flashing light. The ticket converts to an annual pass. The queue for the train reaches 45 minutes in school holidays. Sorted!, the play space for ages 1 to 8, is a separate £5 ticket. More in our [Postal Museum guide](/articles/postal-museum-guide/).
 
 ### Natural History Museum and Science Museum, South Kensington
 
@@ -192,6 +192,22 @@ Button: Read the guide | /articles/cat-cafes-london/
 ```
 
 Java Whiskers has a Cat Lounge for children aged 6 and over and a Kitten Lounge for those aged 10 and over, with one adult for every two children aged 6 to 15. Lady Dinah's in Greenwich admits nobody under 12. Prices, rules and the other cafes are in our [cat cafes in London guide](/articles/cat-cafes-london/).
+
+### Horniman Museum and Gardens, Forest Hill
+
+*Free · Aquarium £6.50, ages 3 to 16 £3.50 · Butterfly House £9.90, ages 3 to 16 £6.50 · Forest Hill*
+
+```venue-card
+Don't miss: The Animal Walk, free from 12.30pm
+Price: Museum, gardens and animals free
+Opening times: 10am to 5.30pm
+Takes: Half a day
+Where: Forest Hill, 20 min by train from London Bridge
+Booking: ahead | For the Aquarium and Butterfly House in school holidays
+Button: Read our guide | /articles/horniman-museum-guide/
+```
+
+Alpacas, goats and rabbits, a free play area, a room of instruments anyone can play and 16 acres to run about in. The famous walrus returns on 5 February 2027, when the Nature Gallery reopens.
 
 ### Free city farms
 
@@ -515,6 +531,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 - 🎄 **[Christmas Shows and Pantomimes in London](/articles/christmas-shows-london/)** - pantos, Nutcrackers and shows for under-fives, with age guidance
 - ⚽ **[Premier League Tickets in London](/articles/premier-league-tickets-london/)** — under-12s get in for £5 at Charlton against £39 for a junior Premier League seat
 - 🏛️ **[Houses of Parliament Tours](/articles/houses-of-parliament-tour-guide/)** — the family audio tour, one child free per paying adult, on Saturdays and in recess.
+- ☀️ **[Things to Do in London in August](/articles/things-to-do-in-london-in-august/)** — summer-holiday days out, places to cool off and what to do when it rains
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🖼️ **[National Gallery Guide](/articles/national-gallery-guide/)** — the free Welcome Space at weekends and Canvas Quest, a hide-and-seek game for ages 7 and over

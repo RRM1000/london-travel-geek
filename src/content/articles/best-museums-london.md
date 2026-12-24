@@ -50,7 +50,7 @@ London's great museums are free at the door, and most visitors see three of them
 | **South Kensington** | Natural History Museum, Science Museum, V&A |
 | **Westminster & Trafalgar Square** | National Gallery, National Portrait Gallery, Tate Britain, [Churchill War Rooms](/articles/churchill-war-rooms-guide/) |
 | **South Bank & Bankside** | Tate Modern, Imperial War Museum |
-| **The City** | Bank of England Museum, London's Roman Amphitheatre |
+| **The City** | [London Museum](/articles/london-museum-guide/) (Smithfield), Bank of England Museum, London's Roman Amphitheatre |
 | **Covent Garden** | London Transport Museum |
 | **East London** | Young V&A (Bethnal Green), London Museum Docklands (Canary Wharf) |
 | **Greenwich** | National Maritime Museum and the Queen's House, both free; the ticketed Cutty Sark is beside them: [Cutty Sark and National Maritime Museum guide](/articles/cutty-sark-national-maritime-museum-guide/) |
@@ -65,6 +65,7 @@ London's great museums are free at the door, and most visitors see three of them
 | **Natural History Museum** | South Kensington | Free; book a ticket | Daily 10am–5.50pm | Hintze Hall and the blue whale, the dinosaurs |
 | **Science Museum** | South Kensington | Free; Wonderlab ticketed | Daily 10am–6pm | Stephenson's Rocket, Apollo 10, Wonderlab with children |
 | **V&A South Kensington** | South Kensington | Free | Daily 10am–5.45pm, Fridays to 10pm | The Cast Courts, fashion and jewellery |
+| **[London Museum](/articles/london-museum-guide/)** | Smithfield | Free | Sunday to Thursday 10am–6pm, Friday and Saturday to 11pm | The Cheapside Hoard, the Lord Mayor's coach and the train window |
 | **Tate Modern** | Bankside | Free | Sunday to Thursday 10am–6pm, Friday and Saturday to 9pm | The Turbine Hall and the view from the Blavatnik Building |
 | **[Tate Britain](/articles/tate-britain-guide/)** | Millbank | Free | Daily 10am–6pm | The national collection of British art |
 | **National Gallery** | Trafalgar Square | Free | Daily 10am–6pm, Fridays to 9pm | Sunflowers, the Fighting Temeraire, the Arnolfini Portrait |
@@ -350,7 +351,7 @@ Sir John Soane's on Lincoln's Inn Fields, the Grant on Gower Street and the Petr
 
 ## Newly open
 
-V&A East opened two sites in Stratford in the last eighteen months, and the London Museum opened its new home at Smithfield on 28 November 2026.
+V&A East opened its two Stratford sites in May 2025 and April 2026, and the London Museum opened its new home at Smithfield on 28 November 2026.
 
 ### V&A East Storehouse, Stratford
 
@@ -373,7 +374,7 @@ Opened in May 2025, and not a museum in the usual sense but a **working store yo
 
 The **Order an Object** service sets it apart: you can request almost anything in the collection and have it brought out to you, also free.
 
-The **David Bowie Centre** opened inside it in September 2025, holding his personal archive.
+The **David Bowie Centre** opened inside it in September 2025, holding his personal archive. It is the one part with a charge, £5. Our [V&A East guide](/articles/v-and-a-east-guide/) explains how to order an object, step by step.
 
 ### V&A East Museum, Stratford
 
@@ -393,7 +394,7 @@ Button: Visit the website | https://www.vam.ac.uk/east/museum/visit
 
 The separate, purpose-built museum on **East Bank** in the Olympic Park, opened 18 April 2026 with *The Music is Black: A British Story*, on 125 years of Black music-making in Britain.
 
-The two buildings are ten minutes apart; do both in a morning.
+The two buildings are about 20 minutes' walk apart through the park; allow half a day for both.
 
 ### London Museum, Smithfield
 
@@ -416,7 +417,7 @@ The old Museum of London reopened here on 28 November 2026, rehoused in the **Vi
 
 The **Goldsmiths' Gallery** is free and shows the Cheapside Hoard, a cache of jewellery and gemstones buried for about 250 years ([museum's galleries page](https://www.londonmuseum.org.uk/smithfield/free-galleries/)).
 
-The opening programme, *London Tastes*, runs to August 2027 and is about the city's food.
+The opening programme, *London Tastes*, runs to August 2027 and is about the city's food. Our [London Museum guide](/articles/london-museum-guide/) has a two-hour route, last entry times and what opens in 2027 and 2028.
 
 Free audio tours on the Bloomberg Connects app pick ten objects each from the new galleries, chosen and voiced by Damon Albarn, David Olusoga, Ian McKellen, Katherine Parkinson, Sadiq Khan and Sara Pascoe. Bring headphones. [The museum's audio tours page](https://www.londonmuseum.org.uk/smithfield/visit/bloomberg-connects/)
 
@@ -458,7 +459,7 @@ Booking: ticket
 
 *The Mail Rail train.*
 
-A **miniature train ride through the actual tunnels** of the Post Office's own underground railway, closed to mail in 2003.
+A **miniature train ride through the actual tunnels** of the Post Office's own underground railway, closed to mail in 2003. The adult ticket is £20.50 and includes the museum. Our [Postal Museum guide](/articles/postal-museum-guide/) says who the ride suits and how to miss the queue.
 
 <div data-stay-strip></div>
 
@@ -501,7 +502,7 @@ A Victorian tea trader's collection, most famous for **a walrus stuffed by taxid
 
 Beyond the walrus there is a serious anthropology collection, a musical instrument gallery, and sixteen acres of gardens with a bandstand and a view north across the whole city.
 
-Getting there is an overground ride from London Bridge rather than a Tube trip.
+There is no Tube: take the train from London Bridge to Forest Hill, about 20 minutes. Our [Horniman guide](/articles/horniman-museum-guide/) has the prices and the times to plan round.
 
 ---
 

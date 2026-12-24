@@ -45,7 +45,7 @@ This guide covers Kensington west of the museums: **Kensington High Street and t
 
 **Kensington High Street and Kensington Gardens** is the north-east corner. Kensington Palace, the Diana Memorial Playground and the Serpentine galleries are across the road in the park, and High Street Kensington station (District and Circle lines) is in the middle of the high street. The Royal Garden, The Milestone and Copthorne Tara are here.
 
-**Holland Park** is the west end of the high street: the park, the Kyoto Garden and the Design Museum on its southern edge. There is one place to sleep inside it, the Safestay hostel. Holland Park station is Central line.
+**Holland Park** is the west end of the high street: the park, the Kyoto Garden and the [Design Museum](/articles/design-museum-guide/) on its southern edge. There is one place to sleep inside it, the Safestay hostel. Holland Park station is Central line.
 
 **Earl's Court** is the Victorian grid south of Cromwell Road: garden squares, the most hotels in this guide, and the lowest prices. The station has the District and Piccadilly lines. Earl's Court Road, Kenway Road and Hogarth Road are London's Little Manila, with the Filipino restaurants and bakeries in our [Filipino food guide](/articles/best-filipino-restaurants-london/).
 

@@ -16,7 +16,7 @@ faq:
   - q: "What is the best park in London?"
     a: "Depends what you want. Richmond Park is the largest and has free-roaming deer. Hampstead Heath has the swimming ponds and the Parliament Hill view. Regent's Park has the formal gardens, including London's largest rose collection. All three are free."
   - q: "Which London gardens are free?"
-    a: "All eight Royal Parks, Postman's Park, St Dunstan in the East, the Crystal Palace Dinosaurs and most local parks. The Barbican Conservatory is free but needs a timed ticket booked on the day. Kew Gardens and Chelsea Physic Garden charge."
+    a: "All eight Royal Parks, Postman's Park, St Dunstan in the East, the Crystal Palace Dinosaurs and most local parks. The Barbican Conservatory is free with a timed ticket on selected dates to 3 January 2027, then closed until 2030. Kew Gardens and Chelsea Physic Garden charge."
   - q: "Where can I swim outdoors in London?"
     a: "Hampstead Heath has three bathing ponds — men's, women's and mixed — and a lido. The men's and women's ponds stay open through winter and the mixed pond closes for it; an adult pays £5. London Fields Lido and Brockwell Lido are heated 50-metre outdoor pools. The Serpentine in Hyde Park has a lido too."
   - q: "What are the Crystal Palace Dinosaurs?"
@@ -31,7 +31,7 @@ London is nearly half green space. Beyond the famous parks are a bombed Wren chu
 > - **The deer and the scale:** **Richmond Park**, free and 2,500 acres, so pick a gate near what you want. Keep 50 metres from the deer.
 > - **Swimming and a view:** **Hampstead Heath**, with three bathing ponds at £5 for an adult and the Parliament Hill view over the City.
 > - **A ruined Wren church:** **St Dunstan in the East**, free and now a garden. Early morning is quietest.
-> - **Under glass:** **The Barbican Conservatory**, 1,500 plant species. It is free but ticketed, and open on selected dates only.
+> - **Under glass:** **The Barbican Conservatory**, 1,500 plant species. It is free but ticketed, and open on selected dates to 3 January 2027; it then closes until 2030.
 > - **The dinosaurs:** **Crystal Palace Dinosaurs**, sculpted in 1854 and free to walk round whenever the park is open.
 
 ## Where they are
@@ -292,7 +292,7 @@ Booking: ticket | Released online at 9.30am on each open day
 
 Around **1,500 species of plants and trees**, some rare or endangered in the wild, grow across 23,000 square feet under a steel and glass roof.
 
-> ⚠️ **Turning up without a ticket does not work.** The Conservatory is closed on any date not listed, and **the day tickets are limited**, for timed entry slots. Check the Barbican's own listing for the dates, then book.
+> ⚠️ **The last open day is Sunday 3 January 2027.** The Conservatory then closes for restoration and reopens in 2030. Until then it is closed on any date not listed, and **the day tickets are limited**, for timed entry slots. Check the Barbican's own listing for the dates, then book.
 
 **Two practical things.** **There is nowhere to leave luggage, a pram or a buggy**, and none of them is allowed in. And there are **steps in parts of the Conservatory**, so wheelchair access is limited. Guide dogs are welcome; other dogs are not.
 
@@ -400,7 +400,7 @@ Where: Barnes · twenty minutes from Hammersmith
 * **Gunnersbury Triangle**, Chiswick — woodland that grew up **between three railway lines**, saved from development by a public inquiry.
 * **Walthamstow Wetlands** — Europe's largest urban wetland reserve, and a working reservoir system.
 * **Woodberry Wetlands**, Stoke Newington — reservoirs opened to the public in 2016 after 180 years closed.
-* **Sydenham Hill Wood** — the last fragment of the Great North Wood.
+* **Sydenham Hill Wood** — the last fragment of the Great North Wood. The [Horniman's gardens](/articles/horniman-museum-guide/), 16 free acres with a skyline view, are nearby in Forest Hill.
 
 ---
 
@@ -431,6 +431,7 @@ Where: Barnes · twenty minutes from Hammersmith
 
 * **All eight Royal Parks are free, and their hours differ.** Hyde Park, Green Park and St James's Park are open 5am to midnight. Kensington Gardens and Greenwich Park open at 6am and The Regent's Park at 5am, and all three close at dusk. Richmond Park and Bushy Park are open to walkers 24 hours a day, except at night during their deer culls.
 * **Bringing a dog?** Our [dog-friendly hotels guide](/articles/dog-friendly-hotels-london/) gives each hotel's fee, weight limit and walk to the nearest park, with the Royal Parks' lead rules.
+* **For show gardens rather than parks**, the [Chelsea Flower Show](/articles/chelsea-flower-show-guide/) fills the Royal Hospital's grounds from 18 to 22 May 2027, with public tickets from £61.
 * **For the trees themselves in autumn colour**, see our guide to [where to see autumn leaves in London](/articles/best-places-autumn-leaves-london/) — which parks, which named trees, and when it peaks.
 
 ---

@@ -272,6 +272,7 @@ Our [South Bank walk](/articles/south-bank-walk/) starts at Westminster Bridge a
 - 🏛️ **[South Bank area guide](/articles/south-bank-area-guide/)** — the riverside, the Southbank Centre and where to eat.
 - 🚶 **[South Bank walk](/articles/south-bank-walk/)** — Westminster Bridge to Tower Bridge along the river.
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)** — what is worth the money with a family.
+- 🦋 **[Horniman Museum and Gardens](/articles/horniman-museum-guide/)** — a smaller aquarium for £6.50, with a free museum and gardens round it.
 - ☔ **[London in the rain](/articles/london-in-the-rain/)** — more indoor days out.
 - 🚆 **[National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/)** — what a train ticket gets you at London attractions.
 - ♿ **[Step-free London](/articles/step-free-london/)** — accessible stations and attractions.

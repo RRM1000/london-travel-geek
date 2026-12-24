@@ -180,7 +180,7 @@ Turn right along Paddington Street. The south garden is a quiet square of plane 
 
 **A national museum in a townhouse, and free.** Hertford House on Manchester Square holds Frans Hals's *Laughing Cavalier*, Fragonard's *The Swing* and an armoury.
 
-**Open daily 10am–5pm**, closed only 24–26 December. It is the one stop that works in the rain, and it has a restaurant and café in its glazed courtyard. Our [best galleries guide](/articles/best-galleries-london/) says to allow about ninety minutes.
+**Open daily 10am–5pm**, closed only 24–26 December. It is the one stop that works in the rain, and it has a restaurant and café in its glazed courtyard. Allow about ninety minutes; our [Wallace Collection guide](/articles/wallace-collection-guide/) has a route for it.
 
 ## 11. St Christopher's Place to Bond Street
 

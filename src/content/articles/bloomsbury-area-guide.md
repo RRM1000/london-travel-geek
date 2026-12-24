@@ -89,7 +89,8 @@ Bloomsbury has its own share of the commemorative plaques marking where notable 
 4. **[The Charles Dickens Museum](/articles/charles-dickens-museum-guide/)** — The Doughty Street house where he wrote *Oliver Twist* and *Nicholas Nickleby*, open Wednesday to Sunday, 10am to 5pm.
 5. **Lamb's Conduit Street** — A half-pedestrianised street of independent shops and restaurants, with The Lamb, a Victorian pub with original snob screens.
 6. **The Foundling Museum** — The story of Britain's first children's charity and its Hogarth collection. Adult tickets are £14.50 (£13.50 online); closed Mondays.
-7. **The Wellcome Collection** — A free museum on the Euston Road, with medical curiosities. Closed Mondays. The Cartoon Museum (£12) is at 63 Wells Street in Fitzrovia.
+7. **[The Postal Museum and Mail Rail](/articles/postal-museum-guide/)** — A 15-minute ride through the Post Office's own railway tunnels, with the museum across the street. Adults £20.50; closed Mondays outside school holidays.
+8. **The Wellcome Collection** — A free museum on the Euston Road, with medical curiosities. Closed Mondays. The Cartoon Museum (£12) is at 63 Wells Street in Fitzrovia.
 
 ![The glass and steel lattice roof of the British Museum's Great Court](../../assets/articles/bloomsbury-area-guide/british-museum-great-court.jpg)
 

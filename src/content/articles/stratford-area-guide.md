@@ -140,6 +140,7 @@ It is for drinking and wandering, not sightseeing. It is best on a summer aftern
 
 ## Go deeper
 
+- **[V&A East](/articles/v-and-a-east-guide/)** — which of the two free buildings to choose, how to order an object, and what the David Bowie Centre costs.
 - **[The best parks and gardens in London](/articles/best-parks-gardens-london/)** — the Queen Elizabeth Olympic Park alongside the royal parks and the other big green spaces.
 - **[Shopping in London](/articles/shopping-in-london/)** — where Westfield Stratford City sits against the West End streets and the department stores.
 - **[Outdoor cinema in London](/articles/outdoor-cinema-london/)** — Rooftop Cinema Club's summer screen on Roof East, the eighth floor of Stratford Shopping Centre, facing the Orbit and the Olympic Park.

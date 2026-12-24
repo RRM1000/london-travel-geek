@@ -142,6 +142,7 @@ Lincoln's Inn Fields is London's largest public square. The Hunterian Museum of 
 - 🆓 **[Free things to do in London](/articles/free-things-to-do-london/)**: more free museums, views and gardens.
 - 🏺 **[British Museum guide](/articles/british-museum-guide/)**: 15 minutes' walk away, with its own Egyptian galleries.
 - 🏰 **[Historic houses in London](/articles/historic-houses-london/)**: other homes kept as their owners left them, including Dickens's.
+- 🖼️ **[Wallace Collection](/articles/wallace-collection-guide/)**: another free private collection left to the nation, in a Marylebone townhouse.
 - 🔍 **[Secret and hidden London](/articles/hidden-london-secret-places/)**: more places most visitors walk past.
 - 🗺️ **[Bloomsbury area guide](/articles/bloomsbury-area-guide/)**: where to eat and stay north of Holborn.
 - 🎭 **[Covent Garden area guide](/articles/covent-garden-area-guide/)**: ten minutes south.

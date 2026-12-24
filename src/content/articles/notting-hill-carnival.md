@@ -161,4 +161,5 @@ The Carnival covers the W10 and W11 postcodes, and the organisers advise booking
 - 🛍️ **[Portobello Road Market guide](/articles/portobello-road-market-guide/)**: antiques, vintage and food stalls, busiest on Saturdays.
 - 🍗 **[Best Caribbean restaurants in London](/articles/best-caribbean-restaurants-london/)**: jerk, roti and patties the rest of the year.
 - 🎶 **[London music festivals 2027](/articles/london-music-festivals-2027/)**: the summer's other big outdoor events.
+- ☀️ **[Things to do in London in August](/articles/things-to-do-in-london-in-august/)**: the rest of the month, from outdoor films to swimming ponds.
 - 🗓️ **[Best time to visit London](/articles/best-time-to-visit-london/)**: August weather, school holidays and bank holidays.

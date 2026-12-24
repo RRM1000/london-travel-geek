@@ -32,6 +32,10 @@
   "940GZZLUHBN",
   "HUBTCR"
  ],
+ "boat-race-london-guide": [
+  "940GZZLUPYB",
+  "HUBHMS"
+ ],
  "borough-market-guide": [
   "HUBLBG",
   "940GZZLUBOR"
@@ -77,6 +81,10 @@
   "940GZZLUSKS",
   "940GZZLUHPC"
  ],
+ "chelsea-flower-show-guide": [
+  "940GZZLUSSQ",
+  "HUBVIC"
+ ],
  "churchill-war-rooms-guide": [
   "HUBWSM",
   "940GZZLUSJP",
@@ -107,6 +115,9 @@
  "cutty-sark-national-maritime-museum-guide": [
   "HUBCUT",
   "HUBGNW"
+ ],
+ "design-museum-guide": [
+  "940GZZLUHSK"
  ],
  "excel-london-guide": [
   "HUBCUS"
@@ -157,6 +168,9 @@
   "HUBLBG",
   "940GZZLUTWH"
  ],
+ "horniman-museum-guide": [
+  "910GFORESTH"
+ ],
  "houses-of-parliament-tour-guide": [
   "HUBWSM"
  ],
@@ -196,6 +210,10 @@
   "HUBWAT",
   "HUBWSM",
   "HUBCHX"
+ ],
+ "london-museum-guide": [
+  "HUBZFD",
+  "940GZZLUBBN"
  ],
  "london-stadium-travel-guide": [
   "HUBSRA",
@@ -258,6 +276,15 @@
  "portobello-road-market-guide": [
   "940GZZLUNHG",
   "940GZZLULAD"
+ ],
+ "postal-museum-guide": [
+  "940GZZLURSQ",
+  "HUBZFD"
+ ],
+ "pride-in-london-guide": [
+  "940GZZLUGPK",
+  "HUBCHX",
+  "HUBTCR"
  ],
  "regents-park-marylebone-walk": [
   "940GZZLUBST"
@@ -390,10 +417,18 @@
  "up-at-the-o2": [
   "HUBNGW"
  ],
+ "v-and-a-east-guide": [
+  "HUBSRA",
+  "910GHACKNYW"
+ ],
  "v-and-a-guide": [
   "940GZZLUSKS",
   "940GZZLUGTR",
   "940GZZLUKNB"
+ ],
+ "wallace-collection-guide": [
+  "HUBBDS",
+  "940GZZLUBST"
  ],
  "wapping-area-guide": [
   "910GWAPPING",

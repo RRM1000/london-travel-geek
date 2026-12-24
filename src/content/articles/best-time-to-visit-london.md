@@ -92,23 +92,23 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 **March** is the driest month (39mm) and still cold (12°C average high). Good Friday and Easter Monday fall on **26 and 29 March 2027**, with the Easter school holidays starting the same Friday and running to **9 April**. British Summer Time begins on **28 March 2027** — clocks go forward at 1am — which is Easter Sunday that year. Our [March guide](/articles/things-to-do-in-london-in-march/) has the Easter weekend, the last Six Nations game and the exhibitions opening.
 
-**April** averages 15°C (March: 12°C) and has just over two more hours of daylight than March by mid-month. **The Boat Race** is on **Sunday 11 April 2027**, and the **TCS London Marathon** runs across **two days, Saturday 24 and Sunday 25 April 2027**, for the only time, with 100,000 runners. Our [April guide](/articles/things-to-do-in-london-in-april/) has both, with Vaisakhi and the month's openings.
+**April** averages 15°C (March: 12°C) and has just over two more hours of daylight than March by mid-month. **[The Boat Race](/articles/boat-race-london-guide/)** is on **Sunday 11 April 2027**, and the **TCS London Marathon** runs across **two days, Saturday 24 and Sunday 25 April 2027**, for the only time, with 100,000 runners. Our [April guide](/articles/things-to-do-in-london-in-april/) has both, with Vaisakhi and the month's openings.
 
 ![The elite women's field running past spectators and a brass band on a London street during the TCS London Marathon](../../assets/articles/best-time-to-visit-london/london-marathon-runners.jpg)
 *The Marathon's elite women's field.*
 
-**May** averages 18°C and 197 hours of sunshine. The bank holidays are on **3 and 31 May 2027**, the second running straight into the May half term (**31 May-4 June**). The **RHS Chelsea Flower Show** runs **18-22 May 2027**.
+**May** averages 18°C and 197 hours of sunshine. The bank holidays are on **3 and 31 May 2027**, the second running straight into the May half term (**31 May-4 June**). The **[RHS Chelsea Flower Show](/articles/chelsea-flower-show-guide/)** runs **18-22 May 2027**. Our [May guide](/articles/things-to-do-in-london-in-may/) has both long weekends and the cup finals.
 
 ### Summer: June to August
 
-**June** has the longest days (16 hours 41 minutes of daylight by mid-month) and a 22°C average high. **[Trooping the Colour](/articles/trooping-the-colour-london/)**, the King's Birthday Parade, is on **Saturday 12 June 2027**. **The Championships, Wimbledon** begin on **Monday 28 June 2027**, the tournament's 150th anniversary year, and run to **11 July**.
+**June** has the longest days (16 hours 41 minutes of daylight by mid-month) and a 22°C average high. **[Trooping the Colour](/articles/trooping-the-colour-london/)**, the King's Birthday Parade, is on **Saturday 12 June 2027**. **The Championships, Wimbledon** begin on **Monday 28 June 2027**, the tournament's 150th anniversary year, and run to **11 July**. Our [June guide](/articles/things-to-do-in-london-in-june/) says what to do with the long evenings.
 
-**July is the warmest and sunniest month of the year** — 24°C average high, 206 hours of sunshine. **Pride in London** returns on **Saturday 3 July 2027**, and Wimbledon finishes on **11 July**. The BBC Proms run at the Royal Albert Hall from mid-July to mid-September. School summer holidays start on **23 July 2027** in Camden, so most of July is still term time.
+**July is the warmest and sunniest month of the year** — 24°C average high, 206 hours of sunshine. **[Pride in London](/articles/pride-in-london-guide/)** returns on **Saturday 3 July 2027**, and Wimbledon finishes on **11 July**. The BBC Proms run at the Royal Albert Hall from mid-July to mid-September. School summer holidays start on **23 July 2027** in Camden, so most of July is still term time; our [July guide](/articles/things-to-do-in-london-in-july/) splits the month there.
 
 ![A doubles match on an outside grass court at Wimbledon, with the ivy-covered show court and its results boards behind](../../assets/articles/best-time-to-visit-london/wimbledon-championships-court.jpg)
 *Wimbledon, an outside court.*
 
-**August** is peak family-holiday season: the school summer holidays cover essentially the whole month, and the summer bank holiday is **Monday 30 August 2027**. **Notting Hill Carnival** runs that bank holiday weekend: **Saturday 28 August** (the steel band competition), **Sunday 29 August** (J'ouvert and the children's parade) and **Monday 30 August** (the main parade); our [Notting Hill Carnival guide](/articles/notting-hill-carnival/) covers the route and station closures. The average high is 23°C, with slightly more rain than July.
+**August** is peak family-holiday season: the school summer holidays cover essentially the whole month, and the summer bank holiday is **Monday 30 August 2027**. **Notting Hill Carnival** runs that bank holiday weekend: **Saturday 28 August** (the steel band competition), **Sunday 29 August** (J'ouvert and the children's parade) and **Monday 30 August** (the main parade); our [Notting Hill Carnival guide](/articles/notting-hill-carnival/) covers the route and station closures. The average high is 23°C, with slightly more rain than July. Our [August guide](/articles/things-to-do-in-london-in-august/) has places to cool down and rainy-day plans for children.
 
 <div data-stay-strip></div>
 

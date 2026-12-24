@@ -100,5 +100,6 @@ English Heritage puts the 2027 times, the parking sale and the bus details on it
 - 🗿 **[Stonehenge from London](/articles/stonehenge-day-trip/)** — tickets, trains and the bus on an ordinary day.
 - 🌅 **[Stonehenge inner circle tours](/articles/stonehenge-inner-circle-tours/)** — inside the stones outside opening hours.
 - 🏰 **[Windsor, Stonehenge and Bath in one day](/articles/windsor-stonehenge-bath-tour/)** — the combo coach tours.
+- 🌅 **[London in June](/articles/things-to-do-in-london-in-june/)** — where to spend the longest evenings of the year if you stay in the city.
 - 🎪 **[London music festivals 2027](/articles/london-music-festivals-2027/)** — the rest of the summer's outdoor dates.
 - 🚌 **[Day trips from London](/articles/day-trips-from-london/)** — every destination compared.

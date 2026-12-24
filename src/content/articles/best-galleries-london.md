@@ -357,9 +357,9 @@ Button: Visit the website | https://www.wallacecollection.org/
 
 *The armoury, at the Wallace Collection.*
 
-A single townhouse full of Old Masters, armour and French eighteenth-century furniture, left to the nation in 1897 **on condition that nothing ever leaves it** — no loans out, ever. Everything you see is always here.
+A single townhouse full of Old Masters, armour and French eighteenth-century furniture, left to the nation in 1897. Lady Wallace's bequest said nothing should ever leave it, and nothing was lent until 2019, when the trustees won permission for temporary loans.
 
-Frans Hals's *The Laughing Cavalier* is the famous one; the armoury in the basement is the surprise.
+Frans Hals's *The Laughing Cavalier* is the famous one; the armoury, in the old stables on the ground floor, is the surprise. Our [Wallace Collection guide](/articles/wallace-collection-guide/) has a 90-minute route.
 
 **You can finish it in one visit**, which is true of almost nothing else here. It is stop ten of eleven on our [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/).
 
@@ -493,7 +493,7 @@ Holland Park itself is next door if you want to make an afternoon of it.
 Don't miss: Designer Maker User, on the top floor
 Price: Free; exhibitions ticketed
 Opening times: Mon to Thu 10am to 5pm, Fri to Sun 10am to 6pm
-Where: Kensington High Street · 8 min from the station
+Where: Kensington High Street · 10 min from the station
 Button: Visit the website | https://designmuseum.org/
 ```
 
@@ -505,7 +505,7 @@ The building is the **old Commonwealth Institute of 1962**, kept for its hyperbo
 
 *The atrium, at the Design Museum.*
 
-It sits on the Holland Park side of Kensington High Street.
+It sits on the Holland Park side of Kensington High Street. Our [Design Museum guide](/articles/design-museum-guide/) covers which exhibition to book, with LEGO opening on 31 May 2027.
 
 ### Colosseum: The Legendary Arena and Space Explorers, Camden
 

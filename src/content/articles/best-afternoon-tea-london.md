@@ -728,7 +728,7 @@ The grand hotels run from about £85 to well over £100 a head. These cost less.
 
 #### The museums and galleries
 
-* **The Wallace Collection**, Marylebone — tea in the glass-roofed courtyard of a Manchester Square townhouse full of Old Masters, and the museum itself is free. A festive afternoon tea is served from 12pm to 5pm (last sitting 4pm).
+* **The [Wallace Collection](/articles/wallace-collection-guide/)**, Marylebone — tea in the glass-roofed courtyard of a Manchester Square townhouse full of Old Masters, and the museum itself is free. A festive afternoon tea is served from 12pm to 5pm (last sitting 4pm).
 * **The [British Museum](/articles/british-museum-guide/)** — in the Great Court under the Foster roof. <a href="https://www.getyourguide.com/activity/-t114220?partner_id=WWP7I0R&amp;cmp=best-afternoon-tea-london-museums" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book it on GetYourGuide</a>.
 * **The National Gallery** — a guided tour of the gallery with afternoon tea. <a href="https://www.getyourguide.com/activity/-t436924?partner_id=WWP7I0R&amp;cmp=best-afternoon-tea-london-museums" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book it on GetYourGuide</a>.
 

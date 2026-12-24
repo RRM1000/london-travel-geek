@@ -147,7 +147,7 @@ V&A East: Daily 10:00 to 18:00, Thursdays and Saturdays to 22:00
 Where: Cromwell Road, South Kensington; the V&A East sites are in Stratford
 ```
 
-**Friday Late is a free, drop-in night of performance, film and DJs in the South Kensington galleries**, held on the last Friday of every month except January, May and December. The V&A's two East London sites at Stratford, the East Museum and the Storehouse, are free too. Our [V&A guide](/articles/v-and-a-guide/) has the galleries to start with.
+**Friday Late is a free, drop-in night of performance, film and DJs in the South Kensington galleries**, held on the last Friday of every month except January, May and December. The V&A's two East London sites at Stratford, the East Museum and the Storehouse, are free too. Our [V&A guide](/articles/v-and-a-guide/) has the galleries to start with, and our [V&A East guide](/articles/v-and-a-east-guide/) says which Stratford building to choose.
 
 ### Tate Modern
 
@@ -192,7 +192,7 @@ Where: The General Market, Smithfield
 Booking: free | Ticket recommended in the opening weeks
 ```
 
-**The old Museum of London, reopened on 28 November 2026 in the Victorian General Market at Smithfield.** The free galleries hold the Lord Mayor's State Coach and the Cheapside Hoard, jewellery and gemstones buried for about 250 years. DJs play on Friday and Saturday nights. Our [museums guide](/articles/best-museums-london/#london-museum-smithfield) has more.
+**The old Museum of London, reopened on 28 November 2026 in the Victorian General Market at Smithfield.** The free galleries hold the Lord Mayor's State Coach and the Cheapside Hoard, jewellery and gemstones buried for about 250 years. DJs play on Friday and Saturday nights. Our [London Museum guide](/articles/london-museum-guide/) has a route through its three spaces and the places to eat.
 
 ### More free museums, in a line each
 
@@ -203,7 +203,8 @@ Booking: free | Ticket recommended in the opening weeks
 - **Bank of England Museum, Bartholomew Lane:** free, Monday to Friday 10:00 to 17:00, and you can try to lift a real gold bar. Closed at weekends, and from 21 December 2026 to 15 January 2027.
 - **Guildhall Art Gallery and London's Roman Amphitheatre, the City:** free, usually 10:00 to 17:00. The walls of the City's Roman amphitheatre, found in 1988 when the gallery was being built, are on show inside it. Free 30 to 45-minute tours run Tuesday to Sunday at 12:15 and 13:15. Closed 24 to 26 December, 1 January and 16 and 17 January 2027.
 - **[National Maritime Museum and the Queen's House, Greenwich](/articles/cutty-sark-national-maritime-museum-guide/):** both free, daily 10:00 to 17:00. Only the Cutty Sark charges.
-- **Wallace Collection, Manchester Square:** permanent collection free, daily 10:00 to 17:00, closed 24, 25 and 26 December. A Marylebone town house full of French paintings and armour, and quiet.
+- **[Horniman Museum and Gardens](/articles/horniman-museum-guide/), Forest Hill:** museum free daily 10:00 to 17:30, closed 24, 25 and 26 December, with 16 acres of gardens, farm animals and a skyline view. The aquarium and butterfly house are ticketed.
+- **Wallace Collection, Manchester Square:** permanent collection free, daily 10:00 to 17:00, closed 24, 25 and 26 December. A Marylebone town house full of French paintings and armour, and quiet. See our [Wallace Collection guide](/articles/wallace-collection-guide/).
 - **[Royal Academy of Arts, Piccadilly](/articles/royal-academy-of-arts-guide/):** the John Madejski Fine Rooms show the RA's own collection free, with no booking: Tuesday to Thursday and Sunday 11:00 to 16:00, Friday and Saturday until 21:00. Closed Mondays, and from 4 to 22 January 2027. The main exhibitions are ticketed.
 - **Sir John Soane's Museum, Holborn:** free, Wednesday to Sunday 10:00 to 17:00, no booking, so expect to wait for admission. It is closed Monday and Tuesday, and from 4 to 12 January 2027 for conservation work. Our [Soane's Museum guide](/articles/sir-john-soanes-museum-guide/) has the free tours and the candlelit Lates.
 - **[The Barbican](/articles/barbican-centre-guide/):** the Conservatory is free but ticketed, with day tickets released from 9.30am on each open day to 3 January 2027.
@@ -377,6 +378,8 @@ If you would rather have a guide, our [walking tours](/articles/best-walking-tou
 | **1 January 2027** | New Year's Day Parade | 1pm to 4.30pm through the West End, free to watch standing. See the [January guide](/articles/things-to-do-in-london-in-january/). |
 | **19 to 30 January 2027** | Winter Lights, Canary Wharf | Light installations around the estate, free. |
 | **February** | Chinese New Year | The New Year falls on Saturday 6 February 2027; the free parade and the celebrations in Trafalgar Square and Chinatown follow on a Sunday. See the [Chinese New Year guide](/articles/chinese-new-year-london/). |
+| **11 April 2027** | The Boat Race | Two rowing races between Oxford and Cambridge, free to watch from the bank from Putney to Mortlake. See the [Boat Race guide](/articles/boat-race-london-guide/). |
+| **3 July 2027** | Pride in London | The parade through the West End and the street stages, none of them ticketed. See the [Pride guide](/articles/pride-in-london-guide/). |
 | **29 and 30 August 2027** | Notting Hill Carnival | The Sunday family day and the Monday adults' parade are free to all; only Saturday's steel band competition is ticketed. See the [Carnival guide](/articles/notting-hill-carnival/). |
 | **11 to 19 September 2027** | Open House Festival | Buildings in all 33 London boroughs open to the public for free. Some tours need booking, which opens in mid-July. See the [September guide](/articles/things-to-do-in-london-in-september/). |
 | **November** | Lord Mayor's Show | A procession of more than 7,000 people that takes the new Lord Mayor through the City to swear loyalty to the Crown, free to watch from the pavement. See the [November guide](/articles/things-to-do-in-london-in-november/). |

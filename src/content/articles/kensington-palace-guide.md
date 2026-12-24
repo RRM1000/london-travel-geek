@@ -236,6 +236,7 @@ The [Milestone Hotel](hotel:the-milestone-hotel) faces Kensington Palace, and ou
 
 ## Continue planning your London trip
 
+- 🪑 **[Design Museum guide](/articles/design-museum-guide/)** — the free collection and ticketed exhibitions at the other end of the high street.
 - 🌳 **[Kensington Area Guide](/articles/kensington-area-guide/)** — Holland Park, the Design Museum and Leighton House.
 - 🏨 **[Where to Stay in Kensington](/articles/where-to-stay-kensington/)** — hotels by the palace, High Street Kensington and Earl's Court.
 - 🏞️ **[Best Parks and Gardens in London](/articles/best-parks-gardens-london/)** — Kensington Gardens, Hyde Park and the rest.

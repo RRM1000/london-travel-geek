@@ -129,6 +129,7 @@ If you fall ill on a Sunday or bank holiday, our [healthcare for visitors guide]
 ## Continue planning your London trip
 
 - 🗓️ **[Best time to visit London](/articles/best-time-to-visit-london/)**: weather, school holidays and events month by month.
+- 🌷 **[London in May](/articles/things-to-do-in-london-in-may/)** and **[in August](/articles/things-to-do-in-london-in-august/)**: what is on over the three bank holiday weekends between Easter and Christmas.
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)**: the markets, lights and what is open on Christmas Day.
 - 🍽️ **[Christmas Day restaurants](/articles/christmas-day-restaurants-london/)**: the menus, prices and booking deadlines.
 - 🛍️ **[Boxing Day sales](/articles/boxing-day-sales-london/)**: opening times on 26 December and the January sales.

@@ -258,6 +258,7 @@ The route is **step-free on pavements throughout** and never more than five minu
 - **[Shoreditch and Spitalfields](/articles/shoreditch-spitalfields-walk/)** — Spitalfields is a short walk north of Bank, where this one starts.
 - **[Bankside and Borough](/articles/bankside-borough-walk/)** — finishes at St Paul's over the Millennium Bridge, ten minutes west of Bank along Cheapside, so walk it first and start this one after.
 - **[The Harry Potter filming locations walk](/articles/harry-potter-filming-locations-walk/)** — starts at Leadenhall Market, stop 3 here, and runs to Westminster by way of the Leaky Cauldron door, the Millennium Bridge and Gringotts.
+- **[London Museum guide](/articles/london-museum-guide/)** — the free museum in Smithfield's old market, ten minutes north of St Paul's and open to 11pm on Fridays and Saturdays.
 - **[Watching a trial at the Old Bailey](/articles/watch-a-trial-london/)** — the public gallery a few minutes from St Paul's, with the ID and phone rules.
 
 ## What to do with the rest of the day

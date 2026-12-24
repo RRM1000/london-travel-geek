@@ -132,6 +132,7 @@ The British Museum is ten minutes' walk west, and Sir John Soane's Museum about 
 
 - 🏰 **[Historic houses in London](/articles/historic-houses-london/)**: other homes kept as their owners left them.
 - 🏛️ **[Sir John Soane's Museum](/articles/sir-john-soanes-museum-guide/)**: free, and another house left as it was.
+- 📮 **[Postal Museum and Mail Rail](/articles/postal-museum-guide/)**: about five minutes' walk east, with a train through the Post Office's old tunnels.
 - 🏺 **[British Museum guide](/articles/british-museum-guide/)**: ten minutes' walk away.
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)**: markets, lights and shows for the season.
 - 🎭 **[Christmas shows in London](/articles/christmas-shows-london/)**: other versions of *A Christmas Carol* and the pantomimes.

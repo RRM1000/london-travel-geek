@@ -137,6 +137,8 @@ Wembley hosts England internationals and, in 2026, the Union Jack Classic colleg
 
 **Prices.** Hotel rates fall from the August peak in the first week, then climb sharply for the middle stretch when Open House, the Design Festival and Fashion Week land on top of each other. The first and last weeks of September are the value.
 
+**Coming a little earlier?** Our [August guide](/articles/things-to-do-in-london-in-august/) has Carnival, the outdoor cinema and the school-holiday days out.
+
 **Looking ahead.** October brings the [BFI London Film Festival](/articles/london-film-festival/) and the clocks going back. It is all in our [Things to Do in London in October](/articles/things-to-do-in-london-in-october/) guide.
 
 **Comparing September against the rest of the year?** [Best Time to Visit London](/articles/best-time-to-visit-london/) sets every month's weather, crowds and cost against each other.

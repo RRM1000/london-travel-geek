@@ -311,6 +311,8 @@ If you picked the West End for the theatre, our [London theatre guide](/articles
 
 **For Heathrow**, walk to Tottenham Court Road and take the Elizabeth line. Nothing involving the Piccadilly line from Piccadilly Circus beats it.
 
+Rooms here go early for [Pride in London](/articles/pride-in-london-guide/), on Saturday 3 July 2027, when Soho's roads are closed until the small hours.
+
 For dinner on the doorstep, our [guide to the best food in Chinatown](/articles/best-food-chinatown-london/) goes street by street from Gerrard Street to Newport Court.
 
 If you have not settled on an area yet, our guide to the [best areas to stay in London](/articles/best-areas-to-stay-in-london/) sorts the whole city by what the trip is for.

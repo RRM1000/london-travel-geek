@@ -50,7 +50,7 @@ faq:
 | 14 Mar | **Nan Goldin: You Never Did Anything Wrong**, four recent films and archive photographs | Hayward Gallery | [Southbank Centre](https://www.southbankcentre.co.uk/whats-on/nan-goldin-you-never-did-anything-wrong/): £19; closed Mondays |
 | 14 Mar | **Peggy Guggenheim in London** | [Royal Academy](/articles/royal-academy-of-arts-guide/) | [Royal Academy](https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london): £17 |
 | 21 Mar | **Multiplied Wonders: Italian Renaissance Woodcuts**, Rooms 90 and 90a | [British Museum](/articles/british-museum-guide/) | Free {until=2027-03-21} |
-| 4 Apr | **Es Devlin: Other Worlds** | Design Museum | [Design Museum](https://designmuseum.org/exhibitions/es-devlin-other-worlds): adults from £17.09; book a time slot online, with a few tickets held at the desk when online slots sell out |
+| 4 Apr | **Es Devlin: Other Worlds** | [Design Museum](/articles/design-museum-guide/) | [Design Museum](https://designmuseum.org/exhibitions/es-devlin-other-worlds): adults from £17.09; book a time slot online, with a few tickets held at the desk when online slots sell out |
 | 11 Apr | **Van Eyck: The Portraits**, all of Jan van Eyck's portraits together | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits): £18 with an audio guide; under-18s free; booked timed tickets |
 | 11 Apr | **Vanessa Bell & Duncan Grant: Inside Bloomsbury** | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant): £20, concessions £19 |
 | 11 Apr | **Tarek Atoui: Hold**, the Hyundai Commission in the Turbine Hall | [Tate Modern](/articles/tate-modern-guide/) | Free |
@@ -60,7 +60,7 @@ faq:
 | 9 May | **Constantinople to Istanbul: One City, Two Empires** | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires): £25 weekdays, £27 weekends; advance booking recommended |
 | 11 July | **Wildlife Photographer of the Year** | [Natural History Museum](/articles/natural-history-museum-guide/) | [Natural History Museum](https://www.nhm.ac.uk/visit/exhibitions/wildlife-photographer-of-the-year.html): adults from £17 off-peak, £21 peak; children £10.50 peak |
 | 11 July | **The Bayeux Tapestry**, on loan from Bayeux | [British Museum](/articles/british-museum-guide/); [our Bayeux guide](/articles/bayeux-tapestry-british-museum/) | [British Museum](https://www.britishmuseum.org/exhibitions/bayeux-tapestry): sold out to 31 March; April to July released in early 2027. Adults £33, under-16s free |
-| 8 Aug | **The Nue Black Aesthetic**, contemporary Black designers | Design Museum | [Design Museum](https://designmuseum.org/exhibitions/the-nue-black-aesthetic): adults from £15.29 |
+| 8 Aug | **The Nue Black Aesthetic**, contemporary Black designers | [Design Museum](/articles/design-museum-guide/) | [Design Museum](https://designmuseum.org/exhibitions/the-nue-black-aesthetic): adults from £15.29 |
 
 ## February
 
@@ -69,6 +69,7 @@ faq:
 | 2 Feb to 9 May | **Jacqueline Marval: When in Paris**, the French painter behind one of the earliest known female nude self-portraits | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/jacqueline-marval/): adults from £20 with donation; 10% off when booked online |
 | 11 Feb to 18 Apr | **Pierre Alechinsky: In Paperland**, his first major UK show at a public gallery in over six decades | Serpentine South | [Serpentine](https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/): free |
 | 11 Feb to 23 May | **Peter Blake: Pop Art Life**, portraits across his media, found objects included | [National Portrait Gallery](/articles/national-portrait-gallery-guide/) | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): £19 Monday to Thursday, £21 Friday to Sunday |
+| 12 Feb 2027 to 3 Jan 2028 | **Brick Animals**, animals built from LEGO bricks, the museum's walrus among them | [Horniman Museum](/articles/horniman-museum-guide/) | [Horniman](https://www.horniman.ac.uk/event/brick-animals/): adults £9.95, ages 3 to 16 £7.35 |
 | 16 Feb to 13 June | **Sahara Longe**, a display of new paintings responding to Van Dyck | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/): included in gallery admission |
 | 25 Feb to 27 June | **Monet: Painting Time**, Tate Modern's first exhibition devoted to Monet alone | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/monet): £26, concessions £25, £5 for 16 to 25s on Tate Collective; on sale now. Open to 9pm on Fridays and Saturdays, 8pm on Sundays |
 
@@ -90,7 +91,7 @@ faq:
 | 9 Apr to 19 Sept | **Rembrandt**, the etchings that changed printmaking | Royal Academy | [Royal Academy](https://www.royalacademy.org.uk/exhibition/rembrandt): £17, or £19.50 with a donation |
 | 15 Apr to 29 Aug | **Characters of Fashion**, how writers from Jane Austen to Zadie Smith dressed themselves and their characters | Barbican Art Gallery | [Barbican](https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion): on sale in spring 2027 |
 | 22 Apr to 30 Aug | **Ink**, Tate's first exhibition of ink painting | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/ink) |
-| From 24 Apr | **South Asia Now: Fashion. Art. Design.**, over 200 works | V&A East Museum | [V&A](https://www.vam.ac.uk/exhibitions/south-asia-now-fashion-art-design): tickets available soon |
+| From 24 Apr | **South Asia Now: Fashion. Art. Design.**, over 200 works | [V&A East Museum](/articles/v-and-a-east-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/south-asia-now-fashion-art-design): tickets available soon |
 
 ## May
 
@@ -100,7 +101,8 @@ faq:
 | 22 May to 5 Sept | **Collected**, more than 40 works gathered together for the first time, Picasso's Weeping Woman among them | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/collected): pay what you wish |
 | 25 May to 5 Sept | **David Shrigley**, a new exhibition inspired by Dutch and Flemish 17th-century painting | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/david-shrigley/): not yet on sale; Friends book first |
 | 26 May to 5 Sept | **Adrian Piper, I'm This Space: Selected Works 1967–2027** | Serpentine South | [Serpentine](https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/): free |
-| From 29 May | **Sculpture in Clay** | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/sculpture-in-clay): tickets available soon |
+| From 29 May | **Sculpture in Clay** | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/sculpture-in-clay): tickets available soon |
+| 31 May 2027 to 23 Apr 2028 | **The LEGO Exhibition: Building Worlds**, the brand's story from a wooden toy workshop in 1932 | [Design Museum](/articles/design-museum-guide/) | [Design Museum](https://designmuseum.org/exhibitions-and-displays/the-lego-exhibition-building-worlds): on sale in 2027; members' preview 28 to 30 May |
 
 ## June and July
 
@@ -135,7 +137,7 @@ faq:
 | 11 Nov 2027 to 16 Apr 2028 | **Edvard Munch**, his "soul paintings", organised with the MUNCH museum | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/edvard-munch) |
 | 18 Nov 2027 to 23 Apr 2028 | **The Tudors**, Tate's first show of Tudor art in 30 years | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-tudors) |
 
-Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)). The **London Museum** opened its new home in Smithfield on **28 November 2026**, with free entry and booking recommended for the first weeks ([London Museum](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/)).
+Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)). The **London Museum** opened its new home in Smithfield on **28 November 2026**, with free entry and booking recommended for the first weeks ([London Museum](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/)). Its underground Vaults open in spring 2027 with a free exhibition, *Londinium: The Making of a Roman City*; our [London Museum guide](/articles/london-museum-guide/) has the details.
 
 <div data-stay-strip></div>
 

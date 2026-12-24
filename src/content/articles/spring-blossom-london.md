@@ -164,5 +164,6 @@ Button: Visit the website | https://www.royalparks.org.uk/visit/parks/richmond-p
 
 - **Go early.** Notting Hill's streets are quietest early on weekdays, and a park is emptier in the morning than at the weekend.
 - **Watch the weather.** The peaks move by a fortnight with the winter, and rain or wind can shorten a bloom to days.
-- **Month by month:** our [March](/articles/things-to-do-in-london-in-march/) and [April](/articles/things-to-do-in-london-in-april/) guides list what else is on.
+- **Month by month:** our [March](/articles/things-to-do-in-london-in-march/) and [April](/articles/things-to-do-in-london-in-april/) guides list what else is on, and [May's](/articles/things-to-do-in-london-in-may/) has the azaleas, the Chelsea Flower Show and the two bank holidays.
+- **When the blossom is over:** the [Chelsea Flower Show](/articles/chelsea-flower-show-guide/) is on 18 to 22 May 2027, and Chelsea's shops cover their fronts in flowers for free the same week.
 - **More outdoors:** the [Notting Hill](/articles/notting-hill-colourful-houses/) walk and [Greenwich](/articles/greenwich-area-guide/) pair well with blossom.

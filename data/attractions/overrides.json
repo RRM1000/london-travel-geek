@@ -256,7 +256,8 @@
     ],
     "notes": "Last Mail Rail ride 16:00.",
     "source_url": "https://www.postalmuseum.org/visit-us/",
-    "checked_on": "2026-12-06"
+    "checked_on": "2026-12-06",
+    "guide": "postal-museum-guide"
   },
   "westminster-abbey": {
     "closed_days": [
@@ -566,7 +567,8 @@
     "price_band": "free",
     "adult_price_gbp": 0,
     "booking": "recommended",
-    "price_note": "free general admission ticket, booked online"
+    "price_note": "free general admission ticket, booked online",
+    "guide": "london-museum-guide"
   },
   "horniman-museum": {
     "hours": {
@@ -580,7 +582,8 @@
     },
     "notes": "Butterfly House 10:30-16:00. Gardens open from 07:15 (08:00 on Sundays).",
     "source_url": "https://www.horniman.ac.uk/",
-    "checked_on": "2026-12-06"
+    "checked_on": "2026-12-06",
+    "guide": "horniman-museum-guide"
   },
   "dulwich-picture-gallery": {
     "hours": {
@@ -772,5 +775,11 @@
   },
   "thames-barrier": {
     "guide": "thames-barrier-guide"
+  },
+  "design-museum": {
+    "guide": "design-museum-guide"
+  },
+  "wallace-collection": {
+    "guide": "wallace-collection-guide"
   }
 }

@@ -5,7 +5,7 @@ description: "The Boat Race on 11 April, the London Marathon over two days on 24
 heroImage: "../../assets/articles/london-marathon-guide/london-marathon-isle-of-dogs.jpg"
 heroImageAlt: "The elite women's lead pack running past spectators and a brass band on Westferry Road, Isle of Dogs, with the Canary Wharf towers behind"
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-24
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -18,7 +18,7 @@ faq:
   - q: "Is Easter in April in 2027?"
     a: "No. Easter Sunday is 28 March 2027, so Good Friday and Easter Monday are both in March and April has no bank holiday. The Easter school holidays in Camden, Lambeth and Royal Greenwich run on to Friday 9 April, and the summer term starts on Monday 12 April."
   - q: "When is the Boat Race 2027?"
-    a: "Sunday 11 April 2027, with races at 3.40pm and 4.40pm on the Thames from Putney to Mortlake. It is free to watch from the bank."
+    a: "Sunday 11 April 2027, with the men's race at 3.40pm and the women's at 4.40pm on the Thames from Putney to Mortlake. It is free to watch from the bank."
   - q: "Why is the London Marathon on two days in 2027?"
     a: "The organisers are running it over Saturday 24 and Sunday 25 April 2027, for the first and only time, so 100,000 runners can take part across the weekend. It is free to watch from anywhere on the course."
   - q: "When is Vaisakhi in Trafalgar Square in 2027?"
@@ -55,7 +55,7 @@ April 2027 starts in the second week of the Easter school holidays and ends with
 
 ## The Boat Race — Sunday 11 April
 
-**[The Boat Race](https://www.theboatrace.org/) is on Sunday 11 April 2027, with races at 3.40pm and 4.40pm**, on the Thames from Putney to Mortlake, in the centenary year of the Women's Boat Race. It is free to watch from either bank. Putney and Hammersmith Bridge are the crowded spots and the towpath pubs fill hours ahead; Barnes Bridge, near the finish, is quieter. The rest of the year's free sport is in [London sporting events 2027](/articles/london-sporting-events-2027/).
+**[The Boat Race](https://www.theboatrace.org/) is on Sunday 11 April 2027, with the men's race at 3.40pm and the women's at 4.40pm**, on the Thames from Putney to Mortlake. It is the centenary of the Women's Boat Race, which is the last race of the day for the first time. It is free to watch from either bank. Putney and Hammersmith Bridge are the crowded spots and the towpath pubs fill hours ahead; Barnes Bridge, near the finish, is quieter. Our [Boat Race guide](/articles/boat-race-london-guide/) covers the stretch-by-stretch views, the big screens and the pubs. The rest of the year's free sport is in [London sporting events 2027](/articles/london-sporting-events-2027/).
 
 ## The London Marathon — Saturday 24 and Sunday 25 April
 
@@ -121,7 +121,7 @@ April 2027 starts in the second week of the Easter school holidays and ends with
 
 **Getting around.** Our [getting around London guide](/articles/getting-around-london-transport-guide/) covers the Tube and the alternatives, and [London transport costs](/articles/london-public-transport-costs-and-fares/) has the fares and caps.
 
-**Choosing your month?** [Best time to visit London](/articles/best-time-to-visit-london/) compares April with the rest of the year, and [March's guide](/articles/things-to-do-in-london-in-march/) covers the month before, with the Easter weekend and the clocks going forward.
+**Choosing your month?** [Best time to visit London](/articles/best-time-to-visit-london/) compares April with the rest of the year, and [March's guide](/articles/things-to-do-in-london-in-march/) covers the month before, with the Easter weekend and the clocks going forward. [May's guide](/articles/things-to-do-in-london-in-may/) has two bank holidays and the Chelsea Flower Show.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="things-to-do-in-london-in-april-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

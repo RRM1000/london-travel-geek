@@ -293,7 +293,7 @@ Our [aparthotels guide](/articles/aparthotels-london/) compares these with the r
 
 ## The Chelsea Flower Show
 
-The RHS Chelsea Flower Show runs from **18 to 22 May 2027** in the grounds of the Royal Hospital Chelsea: RHS members' days are 18 and 19 May, public days 20 to 22 May, and the show stays open until 10pm for Chelsea Late on Friday 21 May. All tickets are on sale now, and the [RHS](https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show) says to book before 4 January 2027 for the best prices. Book the room when you book the tickets.
+The RHS Chelsea Flower Show runs from **18 to 22 May 2027** in the grounds of the Royal Hospital Chelsea: RHS members' days are 18 and 19 May, public days 20 to 22 May, and the show stays open until 10pm for Chelsea Late on Friday 21 May. All tickets are on sale now, and the [RHS](https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show) says to book before 4 January 2027 for the best prices. Book the room when you book the tickets. Our [Chelsea Flower Show guide](/articles/chelsea-flower-show-guide/) covers which day to pick, the ticket types and the walk from Sloane Square.
 
 ## Where to stay just outside
 

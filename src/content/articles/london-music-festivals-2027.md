@@ -244,6 +244,7 @@ Each of these has a station about **90 minutes or less by train from central Lon
 ## Continue planning your London trip
 
 - 🗓️ **[What's On in London](/whats-on/)**: every gig, show and concert we list, searchable by date and price
+- ☀️ **London month by month:** [June](/articles/things-to-do-in-london-in-june/), [July](/articles/things-to-do-in-london-in-july/) and [August](/articles/things-to-do-in-london-in-august/), with what to do on the days between festivals
 - 🏟️ **[London Concerts 2027](/articles/london-concerts-2027/)**: the stadium and arena gigs, from Harry Styles at Wembley to U2 at Tottenham
 - 📅 **[Major Events Calendar](/whats-on/big-events/)**: the big gigs, sport and shows by month
 - 🎟️ **[Tickets Going On Sale Soon](/whats-on/on-sale/)**

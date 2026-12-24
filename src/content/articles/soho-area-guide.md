@@ -230,8 +230,9 @@ The [Harry Potter filming locations walk](/articles/harry-potter-filming-locatio
 1. **Coming in the morning.** Much of Soho does not open until midday.
 2. **Expecting to book everywhere.** Several of the best restaurants are walk-in only. Arrive at 17:30 or after 21:00 to avoid the worst queues.
 3. **Treating Carnaby Street as the destination.** Twenty minutes is enough. Kingly Court beside it is better.
-4. **Driving or taking a cab.** Much of Soho is pedestrianised or one-way, and the Congestion Charge applies. Walk.
-5. **Missing the last Tube on a weeknight.** Night Tube runs Friday and Saturday only; other nights the last trains go around 00:30.
+4. **Coming on Pride weekend by accident.** Soho's streets close to traffic and hold three of the stages on Saturday 3 July 2027; our [Pride in London guide](/articles/pride-in-london-guide/) has the plan for the day.
+5. **Driving or taking a cab.** Much of Soho is pedestrianised or one-way, and the Congestion Charge applies. Walk.
+6. **Missing the last Tube on a weeknight.** Night Tube runs Friday and Saturday only; other nights the last trains go around 00:30.
 
 ## Where to stay
 

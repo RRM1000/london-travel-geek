@@ -118,3 +118,4 @@ If you are staying over for it, our guide to [where to stay in Westminster](/art
 - 💂 **[Changing of the Guard](/articles/buckingham-palace-changing-of-the-guard-guide/)**: the days, the times and where to stand
 - 🚶 **[Westminster walk](/articles/westminster-walk/)**: the Palace, Horse Guards and the Abbey on foot
 - 📍 **[Westminster area guide](/articles/westminster-area-guide/)**: where to eat and what to see nearby
+- 🌹 **[Things to do in London in June](/articles/things-to-do-in-london-in-june/)**: the tennis, the concerts and the long evenings round the parade

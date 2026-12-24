@@ -47,7 +47,8 @@
     {
       "title": "The Boat Race",
       "start": "2027-04-11",
-      "venue": "The Thames, Putney to Mortlake"
+      "venue": "The Thames, Putney to Mortlake",
+      "guide": "boat-race-london-guide"
     },
     {
       "title": "TCS London Marathon",
@@ -198,6 +199,21 @@
       "end": "2027-01-10",
       "venue": "London Palladium",
       "guide": "christmas-shows-london"
+    },
+    {
+      "title": "RHS Chelsea Flower Show",
+      "group": "festival",
+      "start": "2027-05-18",
+      "end": "2027-05-22",
+      "venue": "Royal Hospital Chelsea",
+      "guide": "chelsea-flower-show-guide"
+    },
+    {
+      "title": "Pride in London",
+      "group": "festival",
+      "start": "2027-07-03",
+      "venue": "Hyde Park Corner to Whitehall",
+      "guide": "pride-in-london-guide"
     }
   ],
   "remove": [

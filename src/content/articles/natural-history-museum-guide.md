@@ -222,6 +222,7 @@ More routes are in our [step-free London guide](/articles/step-free-london/).
 - 🛏️ **[Where to Stay in South Kensington](/articles/where-to-stay-south-kensington/)**: hotels within walking distance of the museum quarter.
 - 🖼️ **[The Best Museums in London](/articles/best-museums-london/)**: how the Natural History Museum compares with the others.
 - 👨‍👩‍👧 **[London with Children](/articles/london-with-children/)**: pairing South Kensington's museums with parks, boat rides and hands-on galleries by age group.
+- 🐘 **[Horniman Museum and Gardens](/articles/horniman-museum-guide/)**: south London's natural history collection, with its overstuffed walrus back on 5 February 2027.
 - ♿ **[Step-Free London](/articles/step-free-london/)**: accessible Tube stations, bus ramps and Changing Places toilets across central London.
 - 🌧️ **[London in the Rain](/articles/london-in-the-rain/)**: indoor days, including the dry tunnel from the station to the museum.
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** and **[The London Pass Guide](/articles/london-pass-guide/)**: free national museums alongside paid landmarks such as the [Tower of London](/articles/tower-of-london-guide/) and [Westminster Abbey](/articles/westminster-abbey-guide/).

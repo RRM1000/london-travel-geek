@@ -85,7 +85,7 @@ Kensington has its own share of the commemorative plaques marking where notable 
 1. **Kensington Palace** — A royal residence since 1689 and the birthplace of Queen Victoria. The State Apartments are ticketed (adults £16.00 until 3 January 2027, then £13.00; open Wednesday to Sunday, 10am to 4pm, closed Monday and Tuesday). The **Sunken Garden** beside it is free. Our [Kensington Palace guide](/articles/kensington-palace-guide/) has prices, closed days and what to see.
 2. **Kensington Gardens** — 265 acres. The Albert Memorial, the Italian Gardens at the north end, the Peter Pan statue and the Diana Memorial Playground.
 3. **Holland Park and the Kyoto Garden** — A Japanese garden given by Kyoto in 1991, with a tiered waterfall, koi and peacocks. Free and small; allow twenty minutes.
-4. **The Design Museum** — In the former Commonwealth Institute, under a 1962 hyperbolic paraboloid roof. The permanent gallery is free.
+4. **[The Design Museum](/articles/design-museum-guide/)** — In the former Commonwealth Institute, under a 1962 hyperbolic paraboloid roof. The permanent gallery is free; exhibitions start at £15.29.
 5. **Leighton House** — The purpose-built studio-home of the Victorian painter Frederic Leighton, with an Arab Hall lined in Damascus tiles. Ticketed; open Wednesday to Monday, 10am to 5.30pm.
 6. **Serpentine Galleries** — Two free contemporary art spaces in Kensington Gardens, with a **Pavilion** commissioned from a different architect each summer.
 7. **Opera Holland Park** — Summer opera under canvas in the ruins of Holland House.

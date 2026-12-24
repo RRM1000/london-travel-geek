@@ -153,6 +153,8 @@ Rooms this close to ExCeL price against the show calendar, so a quiet week is ch
 
 For a cheaper bed, the hostels around King's Cross, such as [Generator London King's Cross](hotel:generator-london), are about 45 minutes from ExCeL: Thameslink from St Pancras to Farringdon, then the Elizabeth line to Custom House. Our [guide to London's hostels](/articles/best-hostels-london/) compares them.
 
+Comic Con shares its dates with the late-May bank holiday weekend. Our [guide to London in May](/articles/things-to-do-in-london-in-may/) has what else is on.
+
 ## Not to be confused with: London Comic Con Spring
 
 **London Comic Con Spring** is a different show, run by Showmasters (not MCM/ReedPop) at **Olympia London**.

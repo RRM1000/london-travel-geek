@@ -176,7 +176,7 @@ It is **small and faded**, with no sign or frame, and easy to walk past, so look
 
 **One of the 2024 animals is on show indoors.** Banksy's piranhas — a shoal painted on the glass of a City of London police sentry box, so it read as an aquarium — appeared on Ludgate Hill in August 2024 and were later taken into storage.
 
-They are on display at the **London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 5 and 6.
+They are on display at the **London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 5 and 6. If you stay longer, our [London Museum guide](/articles/london-museum-guide/) has a two-hour route.
 
 ![The Victorian market building at Smithfield with its green-domed corner tower, on a clear morning](../../assets/articles/banksy-walk-london/london-museum-smithfield.jpg)
 

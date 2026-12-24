@@ -223,6 +223,7 @@ The galleries close at 17:00 (20:30 on Fridays), earlier than the Tapestry on la
 
 - 🏛️ **[British Museum Guide](/articles/british-museum-guide/)** — free entry, the entrances, bag rules and what to see in one or two hours.
 - 🏘️ **[Bloomsbury Area Guide](/articles/bloomsbury-area-guide/)** — the garden squares, bookshops and small museums around the British Museum.
+- ☀️ **[Things to Do in London in July](/articles/things-to-do-in-london-in-july/)** — the tapestry's last days, and what else to book for the same trip.
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)** — every big show of the year, with prices and how each one books.
 - 🏺 **[Best Museums in London](/articles/best-museums-london/)** — the other free national museums.
 - 🏰 **[Tower of London Guide](/articles/tower-of-london-guide/)** — the White Tower, the Norman keep at its centre.

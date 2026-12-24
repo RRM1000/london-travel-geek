@@ -549,7 +549,7 @@ Ravinder Bhogal was born in Kenya to Indian parents, and her menu draws on South
 
 The October menu shows the range in four dishes: the **Scotch egg** with banana ketchup, **kuku paka**, the Kenyan coconut chicken curry, with sukuma wiki greens and saffron rice, **Sichuan caramel aubergine** (£24) and a **scrag-end pie** (£30).
 
-Café Jikoni, its walk-in sister at V&A East in Stratford, opened in April 2026.
+Café Jikoni, its walk-in sister at [V&A East](/articles/v-and-a-east-guide/) in Stratford, opened in April 2026.
 
 ### The Regency Club, Queensbury — Indian and Kenyan since 1991
 

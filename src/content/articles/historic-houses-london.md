@@ -466,6 +466,8 @@ Christopher Wren's hospital, begun in 1682 and **still home to the Chelsea Pensi
 
 **The Sunday services are open to everyone**, preceded by a parade of the Pensioners in Figure Court.
 
+**The grounds become the [Chelsea Flower Show](/articles/chelsea-flower-show-guide/) from 18 to 22 May 2027**, when you need a show ticket to get in.
+
 ![The long south front of the Royal Hospital Chelsea seen across its lawns](../../assets/articles/historic-houses-london/royal-hospital-chelsea-south-front.jpg)
 
 *The Royal Hospital Chelsea.*
@@ -515,7 +517,7 @@ Admission covers the cloisters, College Garden, Chapter House and Pyx Chamber; t
 **Free:**
 
 * **Sir John Soane's Museum** — free entry. The candlelit evening Lates are ticketed and sell out; the December 2026 one was £25.
-* **The Wallace Collection** — a Manchester Square townhouse of paintings, furniture and armour, free, permanently.
+* **The [Wallace Collection](/articles/wallace-collection-guide/)** — a Manchester Square townhouse of paintings, furniture and armour, free, permanently.
 * **Guildhall Art Gallery** — free, and the Roman amphitheatre in the basement is included.
 * **Burgh House** in Hampstead — free, with the Hampstead Museum inside it.
 
@@ -534,7 +536,7 @@ Admission covers the cloisters, College Garden, Chapter House and Pyx Chamber; t
 * **Evensong is free** at both St Paul's and Westminster Abbey, on most days, and is the cheapest way inside either.
 * **Sir John Soane's is very small** and you can't book: numbers inside are capped, so there can be a queue. Go early.
 * **Historic Royal Palaces membership** covers the Tower, Hampton Court, Kensington Palace and Kew Palace, and is worth it if you are doing two or more.
-* **The Fitzrovia Chapel and Barbican Conservatory** open on selected dates only, and the Conservatory needs a free timed ticket booked on the day.
+* **The Fitzrovia Chapel** opens on selected dates only.
 
 ---
 

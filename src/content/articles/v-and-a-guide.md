@@ -185,7 +185,7 @@ See our [step-free London guide](/articles/step-free-london/) for the Tube.
 - **Cycling:** bike hire is on Exhibition Road and Thurloe Place.
 - **Blue Badge:** 12 spaces on Exhibition Road, up to four hours, 08:30 to 18:30. They cannot be booked.
 - **Next door:** the [Natural History Museum](/articles/natural-history-museum-guide/) and the [Science Museum](/articles/science-museum-guide/) are both on Exhibition Road. Pick one for the other half of the day.
-- **East London:** V&A East Museum in Queen Elizabeth Olympic Park, Stratford, is free and open daily 10:00 to 18:00, and until 22:00 on Thursdays and Saturdays, according to the V&A.
+- **East London:** V&A East Museum in Queen Elizabeth Olympic Park, Stratford, is free and open daily 10:00 to 18:00, and until 22:00 on Thursdays and Saturdays. So is the V&A East Storehouse, where you can walk among the racks. Our [V&A East guide](/articles/v-and-a-east-guide/) covers both.
 
 ---
 

@@ -105,7 +105,7 @@ For cinema, the **Prince Charles** off Leicester Square and **The Garden Cinema*
 
 A short flight of stairs from Barbican station leads over a bridge onto the estate's raised highwalks, and from there the Centre connects **two art galleries** (the main gallery and the free Curve), **three cinema screens**, the 1,943-seat **Barbican Hall** (home to the London Symphony Orchestra), the **Barbican Theatre** and **The Pit**, and the public **Barbican Library** by internal walkway. Our [City of London area guide](/articles/city-of-london-area-guide/#smithfield-and-barbican) has the wider estate, and our [independent cinemas guide](/articles/best-cinemas-london/#barbican-cinema-city-of-london) covers the Barbican's own repertory programme, including a second pair of screens a few minutes away on Beech Street.
 
-The **Conservatory**, around 1,500 species inside the old theatre's fly tower, is free but opens on selected dates only, listed on [the Barbican's own booking page](https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory), with a small batch of day tickets released online at 9.30am on the day itself.
+The **Conservatory**, around 1,500 species inside the old theatre's fly tower, closes for restoration after 3 January 2027 and reopens in 2030. Until then it is free but opens on selected dates only, listed on [the Barbican's own booking page](https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory), with a small batch of day tickets released online at 9.30am on the day itself.
 
 ![Palms, monstera and trailing vines spilling from the tiered concrete balconies of the Barbican Conservatory, under a steel-framed glass roof](../../assets/articles/london-in-the-rain/barbican-conservatory-interior.jpg)
 
@@ -147,7 +147,7 @@ London's two Westfield centres are fully roofed malls.
 
 **The London Silver Vaults**, Holborn — a vault complex under Chancery Lane with more than forty dealers and, by its own claim, the largest single collection of silver for sale in the world. Free to browse, Monday to Friday and Saturday mornings.
 
-**Mail Rail**, at the Postal Museum in Bloomsbury — a miniature train on a circular route through the Post Office's own tunnels beneath Mount Pleasant, about fifteen minutes end to end.
+**Mail Rail**, at the Postal Museum in Bloomsbury — a miniature train on a circular route through the Post Office's own tunnels beneath Mount Pleasant, about fifteen minutes end to end. The £20.50 ticket covers the museum too; see our [Postal Museum guide](/articles/postal-museum-guide/).
 
 **Babylon Park**, Camden — an underground, three-storey theme park at Hawley Wharf with an indoor rollercoaster, a drop tower and arcade games throughout. Free to enter, pay per ride.
 

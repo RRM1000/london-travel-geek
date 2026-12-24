@@ -172,7 +172,6 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 - **Windrush Food Culture**, National Maritime Museum, free, to **3 January**.
 - **The Music is Black: A British Story**, V&A East Museum, to **10 January**, £22.50 on weekdays and £24.50 at weekends.
 - **Rising Voices: Contemporary Art from Asia, Australia and the Pacific**, V&A South Kensington, to **10 January**, £17.
-- **LAIKA presents Wildwood: The Exhibition**, Design Museum, to **10 January**, with the free Mezzanine display.
 - **Justin Caguiat: Change Ringing**, Serpentine South, free, to **10 January**.
 - **Salman Toor: Someone Like You**, the Courtauld Gallery, to **10 January**.
 - **Ana Mendieta**, Tate Modern, to **17 January**. **Zineb Sedira: When Words Fall Silent, Cinema Speaks**, in Tate Britain's Duveen Galleries, is free and ends the same day, as does the free V&A display **Freddie Mercury | Splendid Things**.
@@ -183,7 +182,8 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 - **Painting the French Riviera**, Royal Academy, to **31 January**: £24 to £26, with Friday and Saturday opening until 9pm. How the Côte d'Azur drew Monet, Braque and Derain.
 - **Korea**, British Museum, to **31 January**, in Room 35: adults £20, or £18 off-peak.
 - **Amar Kanwar**, Serpentine North, free, to **31 January**.
-- **PLATFORM: Simone Brewster**, Design Museum, a free display, to **24 January**.
+- **LAIKA presents Wildwood: The Exhibition**, [Design Museum](/articles/design-museum-guide/), to **31 January**, with the free Mezzanine display: adults from £15.29.
+- **PLATFORM: Simone Brewster**, Design Museum, a free display, to **21 January**.
 
 ### Still running
 

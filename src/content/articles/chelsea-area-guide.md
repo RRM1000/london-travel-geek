@@ -179,7 +179,7 @@ Between the King's Road and the river. **St Leonard's Terrace** faces the Royal 
 
 **Three restaurants here need booking**: **Daphne's at 112 Draycott Avenue**, **Kutir at 10 Lincoln Street** for modern Indian, and **Dinings SW3** in a mews off Walton Street for Japanese small plates.
 
-**The Royal Hospital Chelsea** is the anchor: Wren's home for army veterans, with Pensioners in residence since 1692. Its grounds are free and open on weekdays, and it hosts the Chelsea Flower Show every May (18 to 22 May 2027), when the area is congested and hotel prices rise.
+**The Royal Hospital Chelsea** is the anchor: Wren's home for army veterans, with Pensioners in residence since 1692. Its grounds are free and open on weekdays, and it hosts the [Chelsea Flower Show](/articles/chelsea-flower-show-guide/) every May (18 to 22 May 2027), when the area is congested and hotel prices rise.
 
 ![The ornate red brick and stone frontage of the World's End Distillery pub on the King's Road](../../assets/articles/chelsea-area-guide/kings-road.jpg)
 

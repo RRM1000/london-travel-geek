@@ -366,7 +366,7 @@ The pub opens at 7am for its City Boy Breakfast, the kitchen is known for steaks
 
 **Liverpool Street** has the Elizabeth, Central, Circle, Hammersmith & City and Metropolitan lines, the Overground, and the Stansted Express. Its Elizabeth line platforms connect underground to **Moorgate**, which adds the Northern line.
 
-**Farringdon** has the Elizabeth line and Thameslink, which runs direct to Gatwick and Luton airports and to St Pancras for the Eurostar. **City Thameslink** and **Blackfriars** are on the same line.
+**Farringdon** has the Elizabeth line and Thameslink, which runs direct to Gatwick and Luton airports and to St Pancras for the Eurostar. **City Thameslink** and **Blackfriars** are on the same line. Farringdon is also the station for the free [London Museum](/articles/london-museum-guide/), open to 11pm on Fridays and Saturdays.
 
 **Bank and Monument** are one interchange: Central, Northern, Waterloo & City, District, Circle and the DLR to London City Airport and Canary Wharf. **Tower Hill** is District and Circle, with Tower Gateway on the DLR next door. **St Paul's** is Central; **Barbican** is Circle, Hammersmith & City and Metropolitan, the direct line to King's Cross St Pancras.
 

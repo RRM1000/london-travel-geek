@@ -834,6 +834,7 @@ The show has returned to its home in the Hippodrome's own theatre, the Matcham R
 
 ## Continue planning your London trip
 
+- 🏳️‍🌈 **[Pride in London](/articles/pride-in-london-guide/)** — the free cabaret stage on Dean Street, on 3 July 2027
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
 - 🎪 **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🎭 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**

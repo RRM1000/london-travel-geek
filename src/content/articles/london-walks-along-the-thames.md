@@ -132,7 +132,7 @@ You emerge at the Cutty Sark with the Old Royal Naval College ahead of you.
 
 Flat and mostly quiet. Past **Battersea Park** and the Peace Pagoda, under the pink-and-green Albert Bridge, along the Wandsworth reach and into Putney where the rowing clubs line the embankment.
 
-Best done on a spring morning when the crews are out. On Boat Race day itself the towpath is packed for hours before the start.
+Best done on a spring morning when the crews are out. On [Boat Race](/articles/boat-race-london-guide/) day itself, Sunday 11 April 2027, the towpath is packed for hours before the start.
 
 ## Thames Barrier to the Woolwich Ferry
 

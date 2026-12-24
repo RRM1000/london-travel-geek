@@ -490,7 +490,7 @@ Where: London Museum, Smithfield
 
 Banksy painted a shoal of piranhas on the glass of a City of London police sentry box on Ludgate Hill, so it read as an aquarium; it was moved to Guildhall Yard, then into storage.
 
-**It is on display at the new London Museum at Smithfield, which opened on 28 November 2026.** The museum is about 11 minutes' walk from the Basquiat pair in the Beech Street tunnel, an easy detour on our [Banksy route](/articles/banksy-walk-london/).
+**It is on display at the new London Museum at Smithfield, which opened on 28 November 2026.** It stands by the entrance, before the galleries ([London Museum guide](/articles/london-museum-guide/)). The museum is about 11 minutes' walk from the Basquiat pair in the Beech Street tunnel, an easy detour on our [Banksy route](/articles/banksy-walk-london/).
 
 ### The Croydon rat, London Transport Museum
 
