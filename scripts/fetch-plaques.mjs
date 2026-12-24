@@ -241,6 +241,25 @@ function categorise(rolesRaw) {
   return "other";
 }
 
+// Only Commons files are kept: they carry an open licence and a named author,
+// which scripts/plaque-media.mjs looks up. The dump's Flickr and Geograph
+// photos come with no licence field, so they are left out.
+function commonsFile(raw) {
+  const m = /commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?]+)/.exec(raw || "");
+  if (!m) return "";
+  try { return decodeURIComponent(m[1]).replaceAll("_", " "); } catch { return ""; }
+}
+// The dump lists honours, relatives and degrees beside real occupations. The
+// map card prints one role, so it takes the first that says what someone did.
+const NOT_A_ROLE = / of the (most|order|royal|society|british)|order of|knight|baronet|recipient|fellow|bachelor|doctor -|laureate|^(son|daughter|wife|husband|father|mother|brother|sister|friend|cousin|nephew|niece|uncle|aunt|grandson|granddaughter|lover|partner|widow|student|pupil|owner|employee|founder member) of |\b(MBE|OBE|CBE|KBE|FRS|QC|KC|MA|MBBS)\b/i;
+function firstRole(raw) {
+  try { return String(JSON.parse(raw).find((r) => !NOT_A_ROLE.test(r)) ?? "").trim(); } catch { return ""; }
+}
+const person = (o) => /^(man|woman)$/.test(o.lead_subject_type);
+const wikiTitle = (raw) => /en\.wikipedia\.org\/wiki\/(.+)$/.exec(raw || "")?.[1] ?? "";
+// Empty fields are dropped: the page treats a missing key as "none".
+const compact = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== ""));
+
 // Slim to what the map needs. Inscriptions ARE the content, so they stay.
 const LONDON = { latMin: 51.2, latMax: 51.75, lngMin: -0.6, lngMax: 0.4 };
 const plaques = [];
@@ -252,6 +271,15 @@ for (const o of seen.values()) {
     outside++; continue;
   }
   plaques.push({
+    ...compact({
+      // The dump gives buildings and routes "born" years too.
+      born: person(o) ? o.lead_subject_born_in : "",
+      died: person(o) ? o.lead_subject_died_in : "",
+      role: firstRole(o.lead_subject_roles),
+      wiki: wikiTitle(o.lead_subject_wikipedia),
+      photo: commonsFile(o.main_photo),
+      portrait: commonsFile(o.lead_subject_image),
+    }),
     id: Number(o.id),
     title: o.title,
     inscription: o.inscription,
@@ -261,7 +289,7 @@ for (const o of seen.values()) {
     org: cleanOrg(o.organisations),
     erected: o.erected || "",
     address: o.address || "",
-    subject: o.lead_subject_name || "",
+    subject: (o.lead_subject_name || "").trim(),
     category: categorise(o.lead_subject_roles),
   });
 }
@@ -286,8 +314,6 @@ fs.writeFileSync(
       count: plaques.length,
       plaques,
     },
-    null,
-    1,
   ) + "\n",
 );
 
