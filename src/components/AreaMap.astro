@@ -13,9 +13,7 @@
 // coordinates, and a pin that vanishes next month is exactly the kind of
 // stale content the sheets are designed to age visibly rather than silently.
 //
-// The map itself follows the existing restaurant-map pattern from
-// ArticleLayout: collapsed <details>, Leaflet loaded only on first open, and
-// the same shell classes so the styling is shared rather than duplicated.
+// The map itself is drawn by scripts/guide-maps.ts, like every map in a guide, when its section is opened.
 import restaurantData from "../data/restaurants.json";
 import activityData from "../data/activities.json";
 import hotelData from "../data/hotels.json";
@@ -77,7 +75,9 @@ const summaryParts = groups.map((g) => `${g.rows.length} ${g.summaryNoun}`);
       </div>
       <p class="restaurant-map-legend">
         {groups.map((g) => (
-          <span><span class={`restaurant-map-key area-map-key--${g.type}`}></span>{g.label}</span>
+          <button type="button" class="gm-key" data-map-group={g.type} aria-pressed="true" disabled>
+            <span class={`restaurant-map-key area-map-key--${g.type}`}></span>{g.label}
+          </button>
         ))}
       </p>
     </details>
@@ -92,198 +92,28 @@ const summaryParts = groups.map((g) => `${g.rows.length} ${g.summaryNoun}`);
     scroll-margin-top: 2rem;
   }
 
-  /* Category colours for the pins and legend keys. Leaflet injects the pin
-     markup at runtime, so these must be :global. The pin shape itself comes
-     from .restaurant-map-marker in ArticleLayout - only the fill is ours. */
+  /* Category colours for the pins and the key. scripts/guide-maps.ts draws the pins, so these are :global. */
   :global(.area-map-key--restaurant),
   :global(.area-map-marker--restaurant) {
+    --pin: var(--accent);
     background: var(--accent);
   }
 
   :global(.area-map-key--activity),
   :global(.area-map-marker--activity) {
+    --pin: #1d6fa5;
     background: #1d6fa5;
   }
 
   :global(.area-map-key--hidden),
   :global(.area-map-marker--hidden) {
+    --pin: #6941c6;
     background: #6941c6;
   }
 
   :global(.area-map-key--hotel),
   :global(.area-map-marker--hotel) {
+    --pin: #1f7a4d;
     background: #1f7a4d;
   }
 </style>
-
-<script>
-  // Same lazy-load contract as ArticleLayout's restaurant maps: Leaflet is
-  // fetched on first open, never on page load. The loader cooperates with
-  // ArticleLayout's copy via the shared window.L check and the
-  // data-leaflet-script/styles markers, so whichever runs first wins and the
-  // other attaches to it.
-  type Leaflet = {
-    map: (element: HTMLElement, options?: Record<string, unknown>) => any;
-    tileLayer: (url: string, options?: Record<string, unknown>) => any;
-    divIcon: (options: Record<string, unknown>) => any;
-    marker: (position: [number, number], options?: Record<string, unknown>) => any;
-    latLngBounds: (positions: [number, number][]) => any;
-  };
-
-  const leafletWindow = window as Window & { L?: Leaflet };
-  let leafletPromise: Promise<Leaflet> | undefined;
-
-  const loadLeaflet = () => {
-    if (leafletWindow.L) return Promise.resolve(leafletWindow.L);
-    if (leafletPromise) return leafletPromise;
-
-    leafletPromise = new Promise<Leaflet>((resolve, reject) => {
-      if (!document.querySelector("link[data-leaflet-styles]")) {
-        const stylesheet = document.createElement("link");
-        stylesheet.rel = "stylesheet";
-        stylesheet.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
-        stylesheet.dataset.leafletStyles = "";
-        document.head.append(stylesheet);
-      }
-
-      const existingScript = document.querySelector<HTMLScriptElement>(
-        "script[data-leaflet-script]",
-      );
-
-      const finish = () => {
-        if (leafletWindow.L) resolve(leafletWindow.L);
-        else reject(new Error("Leaflet did not load."));
-      };
-
-      if (existingScript) {
-        existingScript.addEventListener("load", finish, { once: true });
-        existingScript.addEventListener("error", reject, { once: true });
-        return;
-      }
-
-      const script = document.createElement("script");
-      script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
-      script.dataset.leafletScript = "";
-      script.addEventListener("load", finish, { once: true });
-      script.addEventListener("error", reject, { once: true });
-      document.head.append(script);
-    });
-
-    return leafletPromise;
-  };
-
-  type AreaMarker = {
-    name: string;
-    lat: number;
-    lng: number;
-    type: string;
-    label: string;
-    station?: string;
-  };
-
-  const createPopup = (marker: AreaMarker) => {
-    const content = document.createElement("div");
-    content.className = "restaurant-map-popup";
-
-    const name = document.createElement("strong");
-    name.textContent = marker.name;
-    content.append(name);
-
-    const details = document.createElement("span");
-    details.textContent = [marker.label, marker.station].filter(Boolean).join(" · ");
-    content.append(details);
-
-    const links = document.createElement("span");
-    const mapLink = document.createElement("a");
-    mapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-      `${marker.name}, London`,
-    )}`;
-    mapLink.target = "_blank";
-    mapLink.rel = "noopener noreferrer";
-    mapLink.textContent = "Open in Google Maps";
-    links.append(mapLink);
-    content.append(links);
-
-    return content;
-  };
-
-  const initialiseAreaMap = async (element: HTMLElement, markers: AreaMarker[]) => {
-    if (element.dataset.mapReady === "true") return;
-    element.dataset.mapReady = "true";
-
-    try {
-      const L = await loadLeaflet();
-      element.replaceChildren();
-
-      const map = L.map(element, { scrollWheelZoom: false });
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      }).addTo(map);
-
-      const positions: [number, number][] = [];
-
-      for (const markerData of markers) {
-        const position: [number, number] = [markerData.lat, markerData.lng];
-        positions.push(position);
-
-        const icon = L.divIcon({
-          className: "restaurant-map-marker-wrap",
-          html: `<span class="restaurant-map-marker area-map-marker--${markerData.type}" aria-hidden="true"></span>`,
-          iconSize: [26, 34],
-          iconAnchor: [13, 34],
-          popupAnchor: [0, -30],
-        });
-
-        L.marker(position, {
-          icon,
-          title: markerData.name,
-          alt: markerData.name,
-        })
-          .addTo(map)
-          .bindPopup(createPopup(markerData));
-      }
-
-      map.fitBounds(L.latLngBounds(positions), {
-        padding: [28, 28],
-        maxZoom: 15,
-      });
-
-      const shell = element.closest<HTMLDetailsElement>("details");
-      shell?.addEventListener("toggle", () => {
-        if (shell.open) window.setTimeout(() => map.invalidateSize(), 0);
-      });
-    } catch {
-      element.innerHTML =
-        "<p>The map could not load. Every place on it is listed in the sections of this guide.</p>";
-      delete element.dataset.mapReady;
-    }
-  };
-
-  for (const element of document.querySelectorAll<HTMLElement>("[data-area-map]")) {
-    const section = element.closest("section");
-    const dataTag = section?.querySelector<HTMLScriptElement>("[data-area-map-data]");
-    if (!dataTag?.textContent) continue;
-
-    let markers: AreaMarker[];
-    try {
-      markers = JSON.parse(dataTag.textContent);
-    } catch {
-      continue;
-    }
-
-    const shell = element.closest<HTMLDetailsElement>("details");
-    if (shell?.open) {
-      void initialiseAreaMap(element, markers);
-    } else {
-      shell?.addEventListener(
-        "toggle",
-        () => {
-          if (shell.open) void initialiseAreaMap(element, markers);
-        },
-        { once: true },
-      );
-    }
-  }
-</script>

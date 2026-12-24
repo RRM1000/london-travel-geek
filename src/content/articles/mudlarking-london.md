@@ -67,6 +67,8 @@ Groups need permission too: anyone organising a walk or tour on the foreshore ap
 
 ## Staying safe
 
+<div data-thames-level></div>
+
 ![The shingle beach at Bankside under Blackfriars railway bridge at low tide, with a mudlark crouching at the water's edge and railings at the top of the stairs](../../assets/articles/mudlarking-london/bankside-beach.jpg)
 *Bankside beach, under Blackfriars Bridge. Photo: David Howard, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)*
 

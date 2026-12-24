@@ -1,0 +1,70 @@
+/* The maps inside guides (scripts/guide-maps.ts and the toilets map). Pin colours stay with each map's key. */
+.guide-map .maplibregl-canvas { outline-offset: -3px; }
+.guide-map .maplibregl-ctrl-group { overflow: hidden; border-radius: 0.6rem; box-shadow: var(--shadow-md); }
+.guide-map .maplibregl-ctrl-group button { width: 2.4rem; height: 2.4rem; }
+.guide-map .maplibregl-ctrl-attrib { font-size: 0.7rem; }
+.guide-map .maplibregl-cooperative-gesture-screen { background: rgb(14 27 44 / 0.55); font: 600 1.05rem/1.4 var(--body); }
+
+.gm-pin { cursor: pointer; }
+.gm-pin[hidden] { display: none; }
+/* The colour class paints the key as well; a pin takes it on its inner shape. */
+.gm-pin { background: none !important; }
+.gm-pin > span {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 2.5px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  background: var(--pin, var(--accent));
+  box-shadow: 0 2px 5px rgb(14 27 44 / 0.28), 0 6px 14px rgb(14 27 44 / 0.2);
+  color: #fff;
+  transform: rotate(-45deg);
+  transform-origin: 50% 100%;
+  transition: transform 160ms var(--ease), box-shadow 160ms var(--ease);
+}
+.gm-pin:not(.gm-pin--stop, .gm-pin--dot) > span::after { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: #fff; content: ""; }
+.gm-pin:not(.gm-pin--stop, .gm-pin--dot):is(:hover, .is-open) > span { transform: rotate(-45deg) scale(1.18); }
+.gm-pin--dot > span,
+.gm-pin--stop > span { border-radius: 50%; transform: none; transform-origin: center; }
+.gm-pin--dot > span { width: 1.05rem; height: 1.05rem; border-width: 2px; }
+.gm-pin--dot:is(:hover, .is-open) > span { transform: scale(1.45); }
+.gm-pin--stop > span { width: 1.95rem; height: 1.95rem; font: 700 0.86rem/1 var(--body); }
+.gm-pin--stop:is(:hover, .is-open) > span { transform: scale(1.16); }
+.gm-pin--alt > span { border-color: var(--accent); background: #fff; color: var(--accent-deep); }
+.gm-pin:is(:hover, .is-open) { z-index: 3; }
+.gm-pin:focus-visible { outline: 0; }
+.gm-pin:focus-visible > span { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--ink); }
+
+.gm-popup.gm-popup { z-index: 5; font-family: var(--body); }
+.gm-popup .maplibregl-popup-content {
+  padding: 0;
+  border-radius: 0.9rem;
+  box-shadow: 0 2px 8px rgb(14 27 44 / 0.14), 0 18px 44px rgb(14 27 44 / 0.26);
+  color: var(--ink);
+  font: inherit;
+  animation: gm-in 0.2s var(--ease);
+}
+.gm-popup .maplibregl-popup-close-button { top: 0.4rem; right: 0.4rem; width: 2rem; height: 2rem; border-radius: 50%; color: var(--muted); font-size: 1.25rem; line-height: 1; }
+.gm-popup .maplibregl-popup-close-button:hover { background: var(--surface-strong); }
+@keyframes gm-in { from { opacity: 0; transform: translateY(6px); } }
+.gm-card { display: grid; gap: 0.3rem; min-width: 13rem; padding: 0.95rem 1.05rem 0.85rem; font-size: 0.9rem; line-height: 1.45; }
+.gm-card strong { padding-right: 1.6rem; font: 600 1.1rem/1.25 var(--display); }
+.gm-card p { margin: 0 !important; }
+.gm-card__label { display: inline-flex; align-items: center; gap: 0.4rem; padding-right: 1.8rem; color: var(--muted); font-size: 0.8rem; font-weight: 650; }
+.gm-card__label i { width: 0.65rem; height: 0.65rem; border-radius: 50%; }
+.gm-card__details { color: var(--muted); }
+.gm-card__links { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.3rem; padding-top: 0.55rem; border-top: 1px solid var(--line); font-size: 0.87rem; font-weight: 650; }
+
+/* An area map's key: each one shows or hides its pins. */
+.gm-key { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.25rem; padding: 0.3rem 0.8rem; border: 1px solid var(--line-strong); border-radius: 99px; background: var(--surface); color: var(--ink); font-size: 0.86rem; font-weight: 600; cursor: pointer; transition: opacity var(--transition), background var(--transition); }
+.gm-key:hover:not(:disabled) { background: var(--surface-strong); }
+.gm-key:disabled { cursor: default; }
+.gm-key[aria-pressed="false"] { opacity: 0.5; text-decoration: line-through; }
+.gm-key:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .gm-pin > span, .gm-popup .maplibregl-popup-content { transition: none; animation: none; } }
+
+/* The numbered examples in a walk's key. */
+.restaurant-map-legend .route-map-marker { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border: 2px solid var(--accent); border-radius: 50%; background: var(--accent); color: #fff; font: 700 0.75rem/1 var(--body); }
+.restaurant-map-legend .route-map-marker--alt { background: #fff; color: var(--accent-deep); }
+.guide-map .maplibregl-ctrl-attrib a { color: var(--muted) !important; font-weight: 500 !important; text-decoration: none !important; background: none !important; }

@@ -1,6 +1,6 @@
 ---
 name: walking-route
-description: Build a numbered London walking-route guide - an article of numbered stops in walking order with a Leaflet map, a Google Maps link and a day-by-day breakdown of what is open. Use when asked to create, add or write a walking route or walk for an area (South Bank, Westminster, a canal stretch, Canary Wharf to Greenwich), when asked to turn an area guide's suggested route into its own page, or when a route needs stops, a map or a Maps link. Covers the research standard, the map wiring, the SEO handoff and the area-guide integration.
+description: Build a numbered London walking-route guide - an article of numbered stops in walking order with a map, a Google Maps link and a day-by-day breakdown of what is open. Use when asked to create, add or write a walking route or walk for an area (South Bank, Westminster, a canal stretch, Canary Wharf to Greenwich), when asked to turn an area guide's suggested route into its own page, or when a route needs stops, a map or a Maps link. Covers the research standard, the map wiring, the SEO handoff and the area-guide integration.
 ---
 
 # Walking route builder
@@ -227,9 +227,8 @@ node scripts/balance-gyg-widgets.mjs
 
 Then check the rendered page, not the markdown: pins numbered in order, the dashed
 line passing through every on-route stop, popup anchors jumping to the right
-sections. The line uses `smoothFactor: 0` because Leaflet's default simplification
-silently drops near-collinear vertices — it lost two stops on the South Bank's
-river bend before that was set.
+sections. `src/scripts/guide-maps.ts` draws the map. The line's source keeps `tolerance: 0`, because the default simplification
+can drop near-collinear points and the line would miss a stop.
 
 Hand the user a clickable preview link, once, when the page is first created. See
 [[show-the-rendered-page]].

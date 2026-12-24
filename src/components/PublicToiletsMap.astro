@@ -4,14 +4,8 @@
 // Zone 1 facilities pulled from the Great British Public Toilet Map's own
 // GraphQL API (see scripts note in the article's git history) and written
 // to public/public-toilets.json - fetched client-side rather than inlined,
-// same reasoning as plaques.astro: ~93KB would needlessly bloat this
+// since ~93KB would needlessly bloat this
 // article's HTML for a section most readers never open.
-//
-// Unlike the marathon route map this replaced elsewhere on the site, this
-// is POINT markers over a roughly square area (Zone 1), not a thin line
-// over a wide-but-short bounding box - the exact shape that made fitBounds
-// force excessive zoom-out there. Clustering (Leaflet.markercluster, same
-// plugin plaques.astro uses) handles the marker count instead.
 //
 // The "find nearest" widget exists because ArticleLayout only ever injects
 // one-off components like this one right after <slot/> - the very end of
@@ -22,8 +16,7 @@
 // one-off component also relies on), the article's own top callout links
 // straight to #toilets-near-me, and this widget answers the actual
 // question - "which one, right now" - without requiring the full map to
-// load at all. It reuses the same public-toilets.json fetch as the map,
-// just without Leaflet.
+// load at all. It reuses the same public-toilets.json fetch as the map, without the map code.
 import fs from "node:fs";
 
 // The count in the summary comes from the same file the client fetches, read
@@ -49,7 +42,7 @@ try {
   </div>
 
   <h3 id="toilets-map-title">Map: Zone 1 public toilets</h3>
-  {/* OPEN BY DEFAULT. This costs every visitor the Leaflet download and the
+  {/* OPEN BY DEFAULT. This costs every visitor the map code and the
       93KB of toilet data, which the lazy-load below was written to avoid - but
       that calculation was made when this sat at the bottom of the page and most
       readers never reached it. At the top of a page people arrive at needing a
@@ -174,9 +167,7 @@ try {
     border: 1px solid var(--line, #e2dbcf);
     overflow: hidden;
     background: var(--surface-strong, #f0ebe2);
-    /* Same isolation fix as the plaques map - Leaflet's panes/controls run
-       z-index up to ~1000, which otherwise beats the sticky header once
-       scrolled past it. */
+    /* Keeps the map's own layers below the sticky header. */
     isolation: isolate;
   }
   .toilets-map-canvas p {
@@ -205,40 +196,20 @@ try {
     display: inline-block;
     border: 1px solid rgb(0 0 0 / 0.25);
   }
-  .toilets-map-key--free { background: #1f7a4d; }
-  .toilets-map-key--paid { background: var(--accent, #d6392f); }
-  .toilets-map-key--unknown { background: #9aa5ad; }
+  :global(.toilets-map-key--free) { background: #1f7a4d; }
+  :global(.toilets-map-key--paid) { background: var(--accent, #d6392f); }
+  :global(.toilets-map-key--unknown) { background: #9aa5ad; }
 
   .toilets-map-source {
     margin: 0.6rem 0 0;
     font-size: 0.8rem;
     color: var(--muted, #5a6a7d);
   }
-
-  /* Leaflet builds these at runtime, outside Astro's scoping. */
-  :global(.toilets-pop) { font-family: inherit; max-width: 16rem; }
-  :global(.toilets-pop strong) { font-size: 0.95rem; }
-  :global(.toilets-pop-line) { margin: 0.3em 0; font-size: 0.85em; color: var(--ink-soft, #22344a); }
-  :global(.toilets-pop-badges) { margin: 0.3em 0 0; font-size: 0.8em; color: var(--muted, #5a6a7d); }
-
-  :global(.toilets-map-canvas .marker-cluster),
-  :global(.toilets-map-canvas .marker-cluster div) {
-    background: rgb(29 78 137 / 0.85);
-    color: #fff;
-  }
-  :global(.toilets-map-canvas .marker-cluster) {
-    border: 3px solid rgb(255 255 255 / 0.9);
-    box-shadow: 0 1px 4px rgb(14 27 44 / 0.22);
-  }
-  :global(.toilets-map-canvas .marker-cluster div) {
-    font: 600 0.78rem/1 var(--body, system-ui, sans-serif);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
 </style>
 
 <script>
+  import { guideMap, whenOpened } from "../scripts/map-lib";
+
   type Toilet = {
     name: string | null;
     lat: number;
@@ -262,7 +233,7 @@ try {
     s.replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m]!);
 
   // -------------------------------------------------------- nearest-to-you
-  // No Leaflet here at all - this is the fast path for someone who searched
+  // No map here at all - this is the fast path for someone who searched
   // "public toilets near me" on their phone and should not have to wait for
   // a map library to load just to get an answer. Distance is straight-line
   // (haversine), not walking distance - close enough at this scale, and the
@@ -361,45 +332,11 @@ try {
   }
   initNearestWidget();
 
-  // Same one-loader-wins pattern as the plaques page and the area maps:
-  // whichever component gets there first injects the script/styles, and
-  // anything after it reuses window.L rather than double-loading.
-  function loadCss(href: string, marker: string) {
-    if (document.querySelector(`link[${marker}]`)) return;
-    const l = document.createElement("link");
-    l.rel = "stylesheet";
-    l.href = href;
-    l.setAttribute(marker, "");
-    document.head.appendChild(l);
-  }
-  function loadScript(src: string): Promise<void> {
-    return new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = src;
-      s.onload = () => resolve();
-      s.onerror = () => reject(new Error(`failed to load ${src}`));
-      document.head.appendChild(s);
-    });
-  }
-  async function loadLeaflet(): Promise<any> {
-    const w = window as any;
-    if (w.L && w.L.markerClusterGroup) return w.L;
-    loadCss("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "data-leaflet-styles");
-    loadCss("https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css", "data-mc-styles");
-    loadCss("https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css", "data-mcd-styles");
-    if (!w.L) await loadScript("https://unpkg.com/leaflet@1.9.4/dist/leaflet.js");
-    if (!w.L?.markerClusterGroup) {
-      await loadScript("https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js");
-    }
-    if (!w.L?.markerClusterGroup) throw new Error("Leaflet/markercluster did not load.");
-    return w.L;
-  }
-
   function popupHtml(t: Toilet): string {
     const title = t.name || `Public toilet${t.area ? `, ${t.area}` : ""}`;
     const priceLine =
       t.category === "paid"
-        ? `Paid${t.price ? ` — ${esc(t.price)}` : ""}`
+        ? `Paid${t.price ? `, ${esc(t.price)}` : ""}`
         : t.category === "free"
           ? "Free"
           : "Payment status not recorded";
@@ -409,86 +346,68 @@ try {
       t.radar && "🔑 RADAR key",
     ].filter(Boolean).join(" · ");
     return `
-      <div class="toilets-pop">
+      <div class="gm-card">
+        <span class="gm-card__label"><i class="toilets-map-key--${t.category}"></i>${priceLine}</span>
         <strong>${esc(title)}</strong>
-        <p class="toilets-pop-line">${priceLine}${t.area ? ` · ${esc(t.area)}` : ""}</p>
-        ${t.notes ? `<p class="toilets-pop-line">${esc(t.notes)}</p>` : ""}
-        ${badges ? `<p class="toilets-pop-badges">${badges}</p>` : ""}
+        ${t.area ? `<span class="gm-card__details">${esc(t.area)}</span>` : ""}
+        ${t.notes ? `<p>${esc(t.notes)}</p>` : ""}
+        ${badges ? `<span class="gm-card__details">${badges}</span>` : ""}
+        <div class="gm-card__links"><a href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=${t.lat},${t.lng}" target="_blank" rel="noopener">Walk here</a></div>
       </div>`;
   }
 
   async function initialiseMap(container: HTMLElement) {
     if (container.dataset.mapReady === "true") return;
     container.dataset.mapReady = "true";
-
     try {
-      const [toiletsRes, L] = await Promise.all([
-        fetch("/public-toilets.json"),
-        loadLeaflet(),
-      ]);
-      const data = await toiletsRes.json();
-      const toilets: Toilet[] = data.toilets || [];
+      const toilets = await loadToilets();
       if (!toilets.length) throw new Error("no data");
-
-      container.replaceChildren();
-      const map = L.map(container, { scrollWheelZoom: false });
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      }).addTo(map);
-
-      const cluster = L.markerClusterGroup({
-        chunkedLoading: true,
-        maxClusterRadius: 42,
-        spiderfyOnMaxZoom: true,
-        disableClusteringAtZoom: 17,
+      const { gl, map } = await guideMap(container, toilets.map((t) => [t.lng, t.lat]), { maxZoom: 15 });
+      map.addSource("toilets", {
+        type: "geojson", cluster: true, clusterRadius: 44, clusterMaxZoom: 15,
+        data: { type: "FeatureCollection", features: toilets.map((t, id) => ({ type: "Feature", properties: { id, category: t.category }, geometry: { type: "Point", coordinates: [t.lng, t.lat] } })) },
       });
+      map.addLayer({ id: "clusters", type: "circle", source: "toilets", filter: ["has", "point_count"], paint: {
+        "circle-color": ["step", ["get", "point_count"], "#1d4e89", 15, "#173f70", 50, "#0e1b2c"],
+        "circle-radius": ["interpolate", ["linear"], ["sqrt", ["get", "point_count"]], 1.4, 14, 5, 19, 12, 27],
+        "circle-stroke-width": 3, "circle-stroke-color": "#fff" } });
+      map.addLayer({ id: "count", type: "symbol", source: "toilets", filter: ["has", "point_count"],
+        layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Noto Sans Bold"], "text-size": 12.5, "text-allow-overlap": true }, paint: { "text-color": "#fff" } });
+      map.addLayer({ id: "pins", type: "circle", source: "toilets", filter: ["!", ["has", "point_count"]], paint: {
+        "circle-color": ["match", ["get", "category"], "free", CATEGORY_COLOUR.free, "paid", CATEGORY_COLOUR.paid, CATEGORY_COLOUR.unknown],
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 11, 6, 16, 10], "circle-stroke-width": 2.5, "circle-stroke-color": "#fff" } });
 
-      const positions: [number, number][] = [];
-      for (const t of toilets) {
-        positions.push([t.lat, t.lng]);
-        const colour = CATEGORY_COLOUR[t.category] || CATEGORY_COLOUR.unknown;
-        const marker = L.circleMarker([t.lat, t.lng], {
-          radius: 6,
-          weight: 1.5,
-          color: "#fff",
-          fillColor: colour,
-          fillOpacity: 0.9,
-        }).bindPopup(popupHtml(t));
-        cluster.addLayer(marker);
+      const popup = new gl.Popup({ className: "gm-popup", maxWidth: "17.5rem", offset: 12, focusAfterOpen: false });
+      map.on("click", async (e: any) => {
+        const near = [[e.point.x - 8, e.point.y - 8], [e.point.x + 8, e.point.y + 8]];
+        const [hit] = map.queryRenderedFeatures(near, { layers: ["pins", "clusters"] });
+        if (!hit) return;
+        if (hit.layer.id === "clusters") {
+          const zoom = await map.getSource("toilets").getClusterExpansionZoom(hit.properties.cluster_id);
+          map.easeTo({ center: hit.geometry.coordinates, zoom: zoom + 0.2 });
+        } else {
+          popup.setLngLat(hit.geometry.coordinates).setHTML(popupHtml(toilets[hit.properties.id])).addTo(map);
+        }
+      });
+      for (const l of ["pins", "clusters"]) {
+        map.on("mouseenter", l, () => (map.getCanvas().style.cursor = "pointer"));
+        map.on("mouseleave", l, () => (map.getCanvas().style.cursor = ""));
       }
-      map.addLayer(cluster);
-
-      // Zone 1 is roughly square (~5km wide, ~5km tall), not a thin line, so
-      // fitBounds behaves the way it does on the area-guide maps rather than
-      // the aspect-ratio problem a wide-but-short route line caused
-      // elsewhere on this site.
-      map.fitBounds(L.latLngBounds(positions), { padding: [24, 24], maxZoom: 15 });
-
-      const shell = container.closest<HTMLDetailsElement>("details");
-      shell?.addEventListener("toggle", () => {
-        if (shell.open) window.setTimeout(() => map.invalidateSize(), 0);
-      });
     } catch (e) {
-      console.error(e);
-      container.innerHTML =
-        "<p>The map could not load. The data is at <a href=\"/public-toilets.json\">/public-toilets.json</a>.</p>";
+      console.warn(e);
+      container.innerHTML = "<p>The map could not load. Use the button above to list the toilets nearest to you.</p>";
       delete container.dataset.mapReady;
     }
   }
 
+  // The map sits open near the top of the page, so it waits until it is about to be seen.
   for (const el of document.querySelectorAll<HTMLElement>("[data-toilets-map]")) {
-    const shell = el.closest<HTMLDetailsElement>("details");
-    if (shell?.open) {
-      void initialiseMap(el);
-    } else {
-      shell?.addEventListener(
-        "toggle",
-        () => {
-          if (shell.open) void initialiseMap(el);
-        },
-        { once: true },
-      );
-    }
+    whenOpened(el, () => {
+      new IntersectionObserver((es, io) => {
+        if (!es.some((e) => e.isIntersecting)) return;
+        io.disconnect();
+        void initialiseMap(el);
+      }, { rootMargin: "300px" }).observe(el);
+    });
   }
 </script>

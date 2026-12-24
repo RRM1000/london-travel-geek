@@ -111,6 +111,8 @@ If there is a queue outside a Tube station, customers who identify themselves as
 
 > ⚠️ **If a lift is out, TfL pays for the taxi.** Where there is no reasonable step-free alternative, TfL will book you an **accessible taxi at its own cost**, to another step-free station or to your destination station anywhere in Greater London, whichever is quicker. This applies on the Tube, the Overground and the Elizabeth line, and it applies whether or not you booked assistance. Ask a member of staff or press the information button on a Help Point.
 
+<div data-lift-status></div>
+
 ## Buses: the part of the network that works everywhere
 
 ![A red London double-decker with its centre-door ramp lowered to the pavement, the wheelchair symbol on the front beside the roundel](../../assets/articles/step-free-london/london-bus-wheelchair-ramp.jpg)

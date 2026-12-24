@@ -3,6 +3,8 @@
 // source, so 3,600 of them cost no DOM. The side list, the cards and the walk
 // all read the same filtered array.
 
+import { loadMapLibre } from "./map-lib";
+
 type Plaque = {
   id: number; title: string; inscription: string; lat: number; lng: number;
   colour: string; org: string; erected: string; address: string; subject: string; category: string;
@@ -499,20 +501,6 @@ function openFromHash() {
 }
 
 // ----------------------------------------------------------------------- map
-const LIB = "https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl";
-function loadMapLibre(): Promise<any> {
-  const w = window as any;
-  if (w.maplibregl) return Promise.resolve(w.maplibregl);
-  const css = document.createElement("link");
-  css.rel = "stylesheet"; css.href = `${LIB}.css`;
-  document.head.append(css);
-  return new Promise((ok, no) => {
-    const s = document.createElement("script");
-    s.src = `${LIB}.js`; s.onload = () => ok(w.maplibregl); s.onerror = no;
-    document.head.append(s);
-  });
-}
-
 // A little enamel plaque: disc, inner ring and three lines of lettering.
 function plaqueIcon(colour: string, star: boolean): ImageData {
   const n = 72, c = document.createElement("canvas");

@@ -4,6 +4,7 @@ import remarkHotelLinks from "./src/lib/remark-hotel-links.mjs";
 import remarkPartnerLinks from "./src/lib/remark-partner-links.mjs";
 import remarkBigEvents from "./src/lib/remark-big-events.mjs";
 import remarkStayStrips from "./src/lib/remark-stay-strips.mjs";
+import remarkLiveTravel from "./src/lib/remark-live-travel.mjs";
 import remarkSubmitEvent from "./src/lib/remark-submit-event.mjs";
 import remarkVenueListings from "./src/lib/remark-venue-listings.mjs";
 import remarkVenueDeals from "./src/lib/remark-venue-deals.mjs";
@@ -35,7 +36,7 @@ export default defineConfig({
   // file for why this replaced a hand-maintained endpoint.
   integrations: [slashLinks(), sitemap()],
   markdown: {
-    remarkPlugins: [remarkDealTables, remarkAreaRestaurants, remarkAreaDeals, remarkTopicDeals, remarkOtherDeals, remarkHotelLinks, remarkPartnerLinks, remarkStayStrips, remarkBigEvents, remarkSubmitEvent, remarkVenueListings, remarkVenueDeals, remarkUntil, remarkWwMap, remarkBmMap, remarkVenueMap, remarkVenueCards, remarkCallouts],
+    remarkPlugins: [remarkDealTables, remarkAreaRestaurants, remarkAreaDeals, remarkTopicDeals, remarkOtherDeals, remarkHotelLinks, remarkPartnerLinks, remarkStayStrips, remarkLiveTravel, remarkBigEvents, remarkSubmitEvent, remarkVenueListings, remarkVenueDeals, remarkUntil, remarkWwMap, remarkBmMap, remarkVenueMap, remarkVenueCards, remarkCallouts],
     rehypePlugins: [rehypeTableAlign, rehypeTableResponsive],
   },
   vite: {

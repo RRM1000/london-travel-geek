@@ -2,6 +2,8 @@
 import { Image } from "astro:assets";
 import "../styles/cards.css";
 import "../styles/callouts.css";
+import "../styles/live-travel.css";
+import "../styles/guide-map.css";
 import type { ImageMetadata } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "./BaseLayout.astro";
@@ -624,9 +626,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
   </script>
 
   <script>
-    import { restaurantMaps } from "../data/restaurantMaps";
-    import { routeMaps } from "../data/routeMaps";
-    import { hotelMaps, hotelCategoryLabels } from "../data/hotelMaps";
 
     const videoButtons = document.querySelectorAll<HTMLButtonElement>(
       "[data-youtube-video]",
@@ -655,391 +654,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
       );
     }
 
-    type Leaflet = {
-      map: (element: HTMLElement, options?: Record<string, unknown>) => any;
-      tileLayer: (url: string, options?: Record<string, unknown>) => any;
-      divIcon: (options: Record<string, unknown>) => any;
-      marker: (position: [number, number], options?: Record<string, unknown>) => any;
-      polyline: (positions: [number, number][], options?: Record<string, unknown>) => any;
-      latLngBounds: (positions: [number, number][]) => any;
-    };
-
-    const leafletWindow = window as Window & { L?: Leaflet };
-    let leafletPromise: Promise<Leaflet> | undefined;
-
-    const loadLeaflet = () => {
-      if (leafletWindow.L) return Promise.resolve(leafletWindow.L);
-      if (leafletPromise) return leafletPromise;
-
-      leafletPromise = new Promise<Leaflet>((resolve, reject) => {
-        if (!document.querySelector('link[data-leaflet-styles]')) {
-          const stylesheet = document.createElement("link");
-          stylesheet.rel = "stylesheet";
-          stylesheet.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
-          stylesheet.dataset.leafletStyles = "";
-          document.head.append(stylesheet);
-        }
-
-        const existingScript = document.querySelector<HTMLScriptElement>(
-          "script[data-leaflet-script]",
-        );
-
-        const finish = () => {
-          if (leafletWindow.L) resolve(leafletWindow.L);
-          else reject(new Error("Leaflet did not load."));
-        };
-
-        if (existingScript) {
-          existingScript.addEventListener("load", finish, { once: true });
-          existingScript.addEventListener("error", reject, { once: true });
-          return;
-        }
-
-        const script = document.createElement("script");
-        script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
-        script.dataset.leafletScript = "";
-        script.addEventListener("load", finish, { once: true });
-        script.addEventListener("error", reject, { once: true });
-        document.head.append(script);
-      });
-
-      return leafletPromise;
-    };
-
-    const createPopup = (
-      marker: (typeof restaurantMaps)[string][number],
-    ) => {
-      const content = document.createElement("div");
-      content.className = "restaurant-map-popup";
-
-      const name = document.createElement("strong");
-      name.textContent = marker.name;
-      content.append(name);
-
-      const details = document.createElement("span");
-      details.textContent = [
-        marker.area,
-        marker.price,
-        marker.station ? `near ${marker.station}` : undefined,
-      ]
-        .filter(Boolean)
-        .join(" · ");
-      content.append(details);
-
-      const links = document.createElement("span");
-
-      if (marker.articleAnchor) {
-        const articleLink = document.createElement("a");
-        articleLink.href = marker.articleAnchor;
-        articleLink.textContent = "Read recommendation";
-        links.append(articleLink);
-      }
-
-      if (marker.videoUrl) {
-        const videoLink = document.createElement("a");
-        videoLink.href = marker.videoUrl;
-        videoLink.textContent = "Watch this visit";
-        links.append(videoLink);
-      }
-
-      const mapLink = document.createElement("a");
-      mapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-        `${marker.name}, ${marker.area}, London`,
-      )}`;
-      mapLink.target = "_blank";
-      mapLink.rel = "noopener noreferrer";
-      mapLink.textContent = "Open in Google Maps";
-      links.append(mapLink);
-      content.append(links);
-
-      return content;
-    };
-
-    const initialiseRestaurantMap = async (element: HTMLElement) => {
-      if (element.dataset.mapReady === "true") return;
-
-      const markers = restaurantMaps[element.dataset.restaurantMap ?? ""];
-      if (!markers?.length) return;
-
-      element.dataset.mapReady = "true";
-
-      try {
-        const L = await loadLeaflet();
-        element.replaceChildren();
-
-        const map = L.map(element, { scrollWheelZoom: false });
-        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          maxZoom: 19,
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        }).addTo(map);
-
-        const positions: [number, number][] = [];
-
-        for (const markerData of markers) {
-          const position: [number, number] = [
-            markerData.latitude,
-            markerData.longitude,
-          ];
-          positions.push(position);
-
-          const icon = L.divIcon({
-            className: "restaurant-map-marker-wrap",
-            html: `<span class="restaurant-map-marker restaurant-map-marker--${markerData.type}" aria-hidden="true"></span>`,
-            iconSize: [26, 34],
-            iconAnchor: [13, 34],
-            popupAnchor: [0, -30],
-          });
-
-          L.marker(position, {
-            icon,
-            title: markerData.name,
-            alt: markerData.name,
-          })
-            .addTo(map)
-            .bindPopup(createPopup(markerData));
-        }
-
-        map.fitBounds(L.latLngBounds(positions), {
-          padding: [28, 28],
-          maxZoom: 13,
-        });
-
-        const shell = element.closest<HTMLDetailsElement>("details");
-        shell?.addEventListener("toggle", () => {
-          if (shell.open) window.setTimeout(() => map.invalidateSize(), 0);
-        });
-      } catch {
-        element.innerHTML =
-          '<p>The map could not load. You can still use the restaurant areas and nearest-station details in the guide below.</p>';
-        delete element.dataset.mapReady;
-      }
-    };
-
-    // Hotel maps: one pin per property, coloured by its category (the operator
-    // on the aparthotels map, dorm bathrooms on the hostels map), with the note
-    // from the guide in the popup. Same lazy-load and fallback as the
-    // restaurant maps; the data is hand-authored in hotelMaps.ts.
-    const initialiseHotelMap = async (element: HTMLElement) => {
-      if (element.dataset.mapReady === "true") return;
-
-      const markers = hotelMaps[element.dataset.hotelMap ?? ""];
-      if (!markers?.length) return;
-
-      element.dataset.mapReady = "true";
-
-      try {
-        const L = await loadLeaflet();
-        element.replaceChildren();
-
-        const map = L.map(element, { scrollWheelZoom: false });
-        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          maxZoom: 19,
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        }).addTo(map);
-
-        const positions: [number, number][] = [];
-
-        for (const markerData of markers) {
-          const position: [number, number] = [markerData.latitude, markerData.longitude];
-          positions.push(position);
-
-          const icon = L.divIcon({
-            className: "restaurant-map-marker-wrap",
-            html: `<span class="restaurant-map-marker hotel-map-marker--${markerData.category}" aria-hidden="true"></span>`,
-            iconSize: [26, 34],
-            iconAnchor: [13, 34],
-            popupAnchor: [0, -30],
-          });
-
-          const content = document.createElement("div");
-          content.className = "restaurant-map-popup";
-
-          const name = document.createElement("strong");
-          name.textContent = markerData.name;
-
-          const details = document.createElement("span");
-          details.textContent = `${hotelCategoryLabels[markerData.category]} · ${markerData.area}`;
-
-          const note = document.createElement("span");
-          note.textContent = markerData.note;
-
-          const links = document.createElement("span");
-          if (markerData.articleAnchor) {
-            const articleLink = document.createElement("a");
-            articleLink.href = markerData.articleAnchor;
-            articleLink.textContent = "Read about it";
-            links.append(articleLink);
-          }
-          const mapLink = document.createElement("a");
-          mapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-            `${markerData.name}, ${markerData.area}, London`,
-          )}`;
-          mapLink.target = "_blank";
-          mapLink.rel = "noopener noreferrer";
-          mapLink.textContent = "Open in Google Maps";
-          links.append(mapLink);
-
-          content.append(name, details, note, links);
-
-          L.marker(position, { icon, title: markerData.name, alt: markerData.name })
-            .addTo(map)
-            .bindPopup(content);
-        }
-
-        map.fitBounds(L.latLngBounds(positions), { padding: [28, 28], maxZoom: 14 });
-
-        const shell = element.closest<HTMLDetailsElement>("details");
-        shell?.addEventListener("toggle", () => {
-          if (shell.open) window.setTimeout(() => map.invalidateSize(), 0);
-        });
-      } catch {
-        element.innerHTML =
-          '<p>The map could not load. Every property is listed by area in the guide below.</p>';
-        delete element.dataset.mapReady;
-      }
-    };
-
-    // Walking routes: numbered pins in walking order, joined by a line, so the
-    // shape of the walk reads off the map without opening a single popup.
-    // Alternatives that share a number (the three City viewpoints) are left off
-    // the line, otherwise it doubles back through places you would not walk.
-    const initialiseRouteMap = async (element: HTMLElement) => {
-      if (element.dataset.mapReady === "true") return;
-
-      const stops = routeMaps[element.dataset.routeMap ?? ""];
-      if (!stops?.length) return;
-
-      element.dataset.mapReady = "true";
-
-      try {
-        const L = await loadLeaflet();
-        element.replaceChildren();
-
-        const map = L.map(element, { scrollWheelZoom: false });
-        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          maxZoom: 19,
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        }).addTo(map);
-
-        const positions: [number, number][] = [];
-        const line: [number, number][] = [];
-
-        for (const stop of stops) {
-          const position: [number, number] = [stop.latitude, stop.longitude];
-          positions.push(position);
-          if (stop.onRoute) line.push(position);
-
-          const icon = L.divIcon({
-            className: "route-map-marker-wrap",
-            html:
-              `<span class="route-map-marker${stop.onRoute ? "" : " route-map-marker--alt"}">` +
-              `${stop.stop}</span>`,
-            iconSize: [28, 28],
-            iconAnchor: [14, 14],
-            popupAnchor: [0, -16],
-          });
-
-          const content = document.createElement("div");
-          content.className = "restaurant-map-popup";
-          const name = document.createElement("strong");
-          name.textContent = `${stop.stop}. ${stop.name}`;
-          const note = document.createElement("span");
-          note.textContent = stop.note;
-          content.append(name, note);
-          if (stop.articleAnchor) {
-            const links = document.createElement("div");
-            const jump = document.createElement("a");
-            jump.href = stop.articleAnchor;
-            jump.textContent = "Read about this stop";
-            links.append(jump);
-            content.append(links);
-          }
-
-          L.marker(position, { icon, title: stop.name, alt: stop.name })
-            .addTo(map)
-            .bindPopup(content);
-        }
-
-        if (line.length > 1 && typeof L.polyline === "function") {
-          L.polyline(line, {
-            color: "#c2410c",
-            weight: 3,
-            opacity: 0.7,
-            dashArray: "6 6",
-            // Leaflet simplifies polylines by default, which drops vertices that
-            // are nearly collinear at the current zoom. Every vertex here is a
-            // numbered stop, so the line has to keep all of them - on the South
-            // Bank's river bend the default quietly lost two.
-            smoothFactor: 0,
-          }).addTo(map);
-        }
-
-        map.fitBounds(L.latLngBounds(positions), { padding: [30, 30], maxZoom: 16 });
-
-        const shell = element.closest<HTMLDetailsElement>("details");
-        shell?.addEventListener("toggle", () => {
-          if (shell.open) window.setTimeout(() => map.invalidateSize(), 0);
-        });
-      } catch {
-        element.innerHTML =
-          '<p>The map could not load. The stops are numbered in walking order in the guide below, each with its nearest station.</p>';
-        delete element.dataset.mapReady;
-      }
-    };
-
-    for (const element of document.querySelectorAll<HTMLElement>(
-      "[data-route-map]",
-    )) {
-      const shell = element.closest<HTMLDetailsElement>("details");
-      if (shell?.open) {
-        void initialiseRouteMap(element);
-      } else {
-        shell?.addEventListener(
-          "toggle",
-          () => {
-            if (shell.open) void initialiseRouteMap(element);
-          },
-          { once: true },
-        );
-      }
-    }
-
-    for (const element of document.querySelectorAll<HTMLElement>(
-      "[data-hotel-map]",
-    )) {
-      const shell = element.closest<HTMLDetailsElement>("details");
-      if (shell?.open) {
-        void initialiseHotelMap(element);
-      } else {
-        shell?.addEventListener(
-          "toggle",
-          () => {
-            if (shell.open) void initialiseHotelMap(element);
-          },
-          { once: true },
-        );
-      }
-    }
-
-    for (const element of document.querySelectorAll<HTMLElement>(
-      "[data-restaurant-map]",
-    )) {
-      const shell = element.closest<HTMLDetailsElement>("details");
-      if (shell?.open) {
-        void initialiseRestaurantMap(element);
-      } else {
-        shell?.addEventListener(
-          "toggle",
-          () => {
-            if (shell.open) void initialiseRestaurantMap(element);
-          },
-          { once: true },
-        );
-      }
-    }
   </script>
 </BaseLayout>
 
@@ -1343,14 +957,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
     height: auto;
     margin-top: 1.75rem;
     border-radius: var(--card-radius);
-  }
-
-  /* Map tiles are images too. Without this, the photo margin above pushed every
-     tile 28px down while the pins stayed put, so each pin sat a pin's height
-     north of its real spot on every map on the site. */
-  .article__body :global(.leaflet-container img) {
-    margin: 0;
-    border-radius: 0;
   }
 
   .article__body :global(hr) {
@@ -2441,15 +2047,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
     min-height: 32rem;
     background: var(--surface-strong);
     font-size: 0.9rem;
-    /* CONTAIN LEAFLET'S Z-INDEXES.
-       Leaflet gives its own panes z-index 200-700 (markers 600, popups 700).
-       The sticky site header is z-index 90. Because .leaflet-container is
-       positioned but has z-index:auto it creates NO stacking context, so those
-       panes compete with the header directly and win - pins and popups scroll
-       up and paint over the nav bar.
-       position + a z-index of 0 makes this element a stacking context, which
-       traps every Leaflet layer inside it. 0 rather than a bigger number so the
-       map still sits below the header rather than above it. */
+    /* The map's own layers and pop-ups stay inside this box, below the sticky header. */
     position: relative;
     z-index: 0;
   }
@@ -2485,11 +2083,13 @@ const hasAds = !isAdFree(Astro.url.pathname);
 
   .article__body :global(.restaurant-map-key--editorial),
   .article__body :global(.restaurant-map-marker--editorial) {
+    --pin: var(--accent);
     background: var(--accent);
   }
 
   .article__body :global(.restaurant-map-key--video),
   .article__body :global(.restaurant-map-marker--video) {
+    --pin: #6941c6;
     background: #6941c6;
   }
 
@@ -2498,31 +2098,37 @@ const hasAds = !isAdFree(Astro.url.pathname);
      too, so colour is never the only way to tell them apart. */
   .article__body :global(.hotel-map-key--locke),
   .article__body :global(.hotel-map-marker--locke) {
+    --pin: #0072b2;
     background: #0072b2;
   }
 
   .article__body :global(.hotel-map-key--native),
   .article__body :global(.hotel-map-marker--native) {
+    --pin: #009e73;
     background: #009e73;
   }
 
   .article__body :global(.hotel-map-key--cheval),
   .article__body :global(.hotel-map-marker--cheval) {
+    --pin: #cc79a7;
     background: #cc79a7;
   }
 
   .article__body :global(.hotel-map-key--supercity),
   .article__body :global(.hotel-map-marker--supercity) {
+    --pin: #d55e00;
     background: #d55e00;
   }
 
   .article__body :global(.hotel-map-key--staycity),
   .article__body :global(.hotel-map-marker--staycity) {
+    --pin: #e69f00;
     background: #e69f00;
   }
 
   .article__body :global(.hotel-map-key--wilde),
   .article__body :global(.hotel-map-marker--wilde) {
+    --pin: #3a3a3a;
     background: #3a3a3a;
   }
 
@@ -2533,21 +2139,25 @@ const hasAds = !isAdFree(Astro.url.pathname);
      fourth kind. The popup names the category too. */
   .article__body :global(.hotel-map-key--ensuite),
   .article__body :global(.hotel-map-marker--ensuite) {
+    --pin: #009e73;
     background: #009e73;
   }
 
   .article__body :global(.hotel-map-key--some-ensuite),
   .article__body :global(.hotel-map-marker--some-ensuite) {
+    --pin: #0072b2;
     background: #0072b2;
   }
 
   .article__body :global(.hotel-map-key--shared),
   .article__body :global(.hotel-map-marker--shared) {
+    --pin: #e69f00;
     background: #e69f00;
   }
 
   .article__body :global(.hotel-map-key--unpublished),
   .article__body :global(.hotel-map-marker--unpublished) {
+    --pin: #8a8a8a;
     background: #8a8a8a;
   }
 
@@ -2555,86 +2165,20 @@ const hasAds = !isAdFree(Astro.url.pathname);
      says which too, so colour is never the only cue. */
   .article__body :global(.hotel-map-key--free),
   .article__body :global(.hotel-map-marker--free) {
+    --pin: #009e73;
     background: #009e73;
   }
 
   .article__body :global(.hotel-map-key--ticketed),
   .article__body :global(.hotel-map-marker--ticketed) {
+    --pin: #d55e00;
     background: #d55e00;
   }
 
   .article__body :global(.restaurant-map-key--streetfood),
   .article__body :global(.restaurant-map-marker--streetfood) {
+    --pin: #d97706;
     background: #d97706;
-  }
-
-  .article__body :global(.restaurant-map-marker-wrap) {
-    border: 0;
-    background: transparent;
-  }
-
-  .article__body :global(.restaurant-map-marker) {
-    display: block;
-    position: relative;
-    width: 1.6rem;
-    height: 1.6rem;
-    border: 3px solid white;
-    border-radius: 50% 50% 50% 0;
-    box-shadow: 0 0.2rem 0.65rem rgb(0 0 0 / 0.35);
-    rotate: -45deg;
-  }
-
-  /* Route pins are round and carry their stop number, so the walking order
-     reads straight off the map. Teardrops would fight the numeral. */
-  .article__body :global(.route-map-marker-wrap) {
-    border: 0;
-    background: transparent;
-  }
-
-  .article__body :global(.route-map-marker) {
-    display: grid;
-    place-items: center;
-    width: 1.75rem;
-    height: 1.75rem;
-    border: 2px solid white;
-    border-radius: 50%;
-    background: #c2410c;
-    box-shadow: 0 0.2rem 0.65rem rgb(0 0 0 / 0.35);
-    color: white;
-    font-family: var(--display);
-    font-size: 0.85rem;
-    line-height: 1;
-  }
-
-  /* Alternatives that share a stop number - the three viewpoints - are hollow,
-     so it is obvious you pick one rather than walking all three. */
-  .article__body :global(.route-map-marker--alt) {
-    background: white;
-    border-color: #c2410c;
-    color: #c2410c;
-  }
-
-  .article__body :global(.restaurant-map-popup) {
-    display: grid;
-    gap: 0.35rem;
-    min-width: 12rem;
-    font-family: var(--body);
-    line-height: 1.35;
-  }
-
-  .article__body :global(.restaurant-map-popup strong) {
-    font-family: var(--display);
-    font-size: 1rem;
-  }
-
-  .article__body :global(.restaurant-map-popup > span) {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 0.75rem;
-  }
-
-  .article__body :global(.restaurant-map-popup a) {
-    font-size: 0.8rem;
   }
 
   .article__sidebar {
@@ -2762,6 +2306,13 @@ const hasAds = !isAdFree(Astro.url.pathname);
     }
   }
 </style>
+
+<script>
+  // Each of these loads only on a page that has the thing it draws.
+  if (document.querySelector("[data-live-travel], [data-lift-list]")) import("../scripts/live-travel");
+  if (document.querySelector("[data-thames-level-box]")) import("../scripts/thames-level");
+  if (document.querySelector("[data-restaurant-map], [data-hotel-map], [data-route-map], [data-area-map]")) import("../scripts/guide-maps");
+</script>
 
 <script>
   document.querySelectorAll('.article__body .line-guide').forEach((guide) => {

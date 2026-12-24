@@ -1,0 +1,150 @@
+/* Live travel panel: markup from remark-live-travel.mjs, filled in by scripts/live-travel.ts.
+   The repeated class outranks the article's own p, ul and li rules, which would otherwise space these. */
+.live-travel {
+  --lt-pad: clamp(0.9rem, 3vw, 1.25rem);
+  margin-block: var(--space-4);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--surface);
+  box-shadow: 0 1px 2px rgb(14 27 44 / 5%), 0 10px 26px -18px rgb(14 27 44 / 28%);
+}
+.live-travel.live-travel.live-travel p,
+.live-travel.live-travel.live-travel ul,
+.live-travel.live-travel.live-travel dl,
+.live-travel.live-travel.live-travel dd { margin: 0; padding: 0; max-width: none; }
+.live-travel.live-travel.live-travel ul { list-style: none; }
+.live-travel.live-travel.live-travel li::before,
+.live-travel.live-travel.live-travel li::marker { content: none; }
+
+.live-travel.live-travel.live-travel .live-travel__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.7rem var(--lt-pad);
+  background: var(--ink);
+  color: #fff;
+}
+.live-travel.live-travel.live-travel .live-travel__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #fff;
+  font-size: 0.95rem;
+  font-variation-settings: "wght" 700;
+}
+.live-travel.live-travel.live-travel .live-travel__one { color: #fff; font-size: 0.95rem; opacity: 0.85; }
+.live-travel.live-travel.live-travel .live-travel__pulse {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #4cc38a;
+  box-shadow: 0 0 0 0 rgb(76 195 138 / 60%);
+  animation: lt-pulse 2.4s ease-out infinite;
+}
+@keyframes lt-pulse { 70%, 100% { box-shadow: 0 0 0 0.5rem rgb(76 195 138 / 0%); } }
+@media (prefers-reduced-motion: reduce) { .live-travel__pulse { animation: none; } }
+
+.live-travel.live-travel.live-travel .live-travel__tabs { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.live-travel.live-travel.live-travel .live-travel__tabs button {
+  min-height: 2.25rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 99px;
+  background: transparent;
+  color: #fff;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+}
+.live-travel.live-travel.live-travel .live-travel__tabs button:hover { background: rgb(255 255 255 / 12%); }
+.live-travel.live-travel.live-travel .live-travel__tabs button[aria-selected="true"] { border-color: #fff; background: #fff; color: var(--ink); font-variation-settings: "wght" 650; }
+.live-travel.live-travel.live-travel .live-travel__tabs button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* Holds its height while loading, so the text below does not jump far. */
+.live-travel.live-travel.live-travel .live-travel__body { min-height: 13rem; }
+.live-travel.live-travel.live-travel.live-travel--lifts .live-travel__body { min-height: 6rem; }
+.live-travel.live-travel.live-travel .live-travel__wait { padding: 1.1rem var(--lt-pad); color: var(--muted); font-size: 0.95rem; }
+
+.live-travel.live-travel.live-travel .live-travel__trains { display: grid; }
+.live-travel.live-travel.live-travel .live-travel__trains li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.8fr) 2fr;
+  gap: 0.1rem 1rem;
+  margin: 0;
+  padding: 0.6rem var(--lt-pad) 0.6rem calc(var(--lt-pad) + 0.75rem);
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.live-travel.live-travel.live-travel .live-travel__trains li:first-child { border-top: 0; }
+.live-travel.live-travel.live-travel .live-travel__trains li::after {
+  position: absolute;
+  inset: 0.65rem auto 0.65rem var(--lt-pad);
+  width: 4px;
+  border-radius: 4px;
+  background: var(--line-colour);
+  content: "";
+}
+.live-travel.live-travel.live-travel .live-travel__line { font-variation-settings: "wght" 650; }
+.live-travel.live-travel.live-travel .live-travel__line small { color: var(--muted); font-size: 0.85rem; font-variation-settings: "wght" 450; }
+.live-travel.live-travel.live-travel .live-travel__next b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.live-travel.live-travel.live-travel .live-travel__facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr));
+  gap: 1px;
+  border-top: 1px solid var(--line);
+  background: var(--line);
+}
+.live-travel.live-travel.live-travel .live-travel__facts li {
+  display: flex;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0.8rem var(--lt-pad);
+  background: color-mix(in srgb, var(--surface-strong) 45%, var(--surface));
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+.live-travel.live-travel.live-travel .live-travel__facts svg { flex: none; margin-top: 0.1rem; color: var(--ink-soft); }
+.live-travel.live-travel.live-travel .live-travel__facts div { min-width: 0; }
+.live-travel.live-travel.live-travel .live-travel__facts strong { display: block; font-size: 0.94rem; }
+.live-travel.live-travel.live-travel .live-travel__facts span { color: var(--muted); }
+.live-travel.live-travel.live-travel .live-travel__facts .is-bad svg,
+.live-travel.live-travel.live-travel .live-travel__facts .is-bad strong { color: #b3261e; }
+.live-travel.live-travel.live-travel .live-travel__bar { display: block; height: 5px; margin-top: 0.4rem; overflow: hidden; border-radius: 5px; background: var(--line-strong); }
+.live-travel.live-travel.live-travel .live-travel__bar::after { display: block; width: var(--full); height: 100%; border-radius: inherit; background: var(--accent); content: ""; }
+
+.live-travel.live-travel.live-travel .live-travel__sum { padding: 0.9rem var(--lt-pad) 0.3rem; font-variation-settings: "wght" 650; }
+.live-travel.live-travel.live-travel .live-travel__lifts { padding-bottom: 0.4rem; }
+.live-travel.live-travel.live-travel .live-travel__lifts dt { padding: 0.55rem var(--lt-pad) 0; border-top: 1px solid var(--line); font-size: 0.95rem; font-variation-settings: "wght" 650; }
+.live-travel.live-travel.live-travel .live-travel__lifts dd { padding: 0.1rem var(--lt-pad) 0.6rem; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+
+.live-travel.live-travel.live-travel .live-travel__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding: 0.6rem var(--lt-pad);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.live-travel.live-travel.live-travel .live-travel__foot a { color: inherit; }
+.live-travel.live-travel.live-travel .live-travel__foot a:last-child:not(:only-of-type) { margin-left: auto; color: var(--accent-deep); font-variation-settings: "wght" 650; }
+
+@media (max-width: 34rem) {
+  .live-travel.live-travel.live-travel .live-travel__trains li { grid-template-columns: 1fr; }
+  .live-travel.live-travel.live-travel .live-travel__facts { grid-template-columns: 1fr; }
+}
+
+/* The Thames level chart (scripts/thames-level.ts). */
+.thames-level__chart { display: block; width: 100%; height: auto; padding-inline: calc(var(--lt-pad) - 0.5rem); }
+.thames-level__chart text { fill: var(--muted); font-size: 14px; }
+.thames-level__water { fill: color-mix(in srgb, #2f6f9f 16%, transparent); }
+.thames-level__line { fill: none; stroke: #2f6f9f; stroke-width: 2.5; stroke-linejoin: round; }
+.thames-level__turn { fill: #2f6f9f; }
+.thames-level__now { fill: var(--accent); stroke: #fff; stroke-width: 2.5; }
+.live-travel.live-travel.live-travel .thames-level__note { padding: 0.4rem var(--lt-pad) 0.9rem; font-size: 0.92rem; }
+@media (max-width: 34rem) { .thames-level__chart text { font-size: 21px; } }
