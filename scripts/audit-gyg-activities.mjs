@@ -17,7 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
+const UA = "LondonTravelGeek/1.0 (+https://www.londontravelgeek.co.uk)";
 const ids = new Map(); // id -> Map(file -> Set(kind))
 const add = (id, file, kind) => {
   if (!ids.has(id)) ids.set(id, new Map());

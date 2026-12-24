@@ -15,7 +15,7 @@ const args = Object.fromEntries(process.argv.slice(2).filter((a) => a.startsWith
 const q = process.argv.slice(2).find((a) => !a.startsWith("--"));
 const currency = args.currency ?? "GBP";
 const n = args.n ?? 10;
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
+const UA = "LondonTravelGeek/1.0 (+https://www.londontravelgeek.co.uk)";
 
 // The feed answers long id lists with nothing, so check them eight at a time.
 if (args.ids && args.ids.split(",").length > 8) {
