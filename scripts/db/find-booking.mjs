@@ -74,7 +74,7 @@ function read(html, base) {
   for (const href of [...links.map((l) => l.href), ...embeds]) {
     const p = PLATFORMS.find(([, re]) => re.test(href));
     // a widget script alone is not a booking page; keep it only when it names the venue
-    if (p && !/\.js(\?|$)/i.test(href)) { booking = { platform: p[0], url: cleanBooking(href) }; break; }
+    if (p && !/\.(css|m?js|json|svg|png|jpe?g|webp|woff2?)(\?|%|$)/i.test(href)) { booking = { platform: p[0], url: cleanBooking(href) }; break; }
   }
   let price = null;
   for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {

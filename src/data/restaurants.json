@@ -6323,7 +6323,7 @@
    "station": "Bond Street",
    "walkMin": 5,
    "price": "££",
-   "bookingUrl": "https://www.goldenhindrestaurant.com/wp-content/plugins/booknbook/assets/css/booknbook.css?ver=2.1.1",
+   "bookingUrl": "https://booking.goldenhindrestaurant.com/en/booking",
    "website": "https://www.goldenhindrestaurant.com/?utm_source=Google-Maps&utm_medium=Link-Profile&utm_campaign=social_media",
    "setting": "historic-building",
    "goodFor": [
@@ -7538,7 +7538,6 @@
    "walkMin": 5,
    "price": "£",
    "booking": "walk-in",
-   "bookingUrl": "https://static.parastorage.com/services/table-reservations-ooi/1.2804.0/ReservationAddOnViewerWidget.min.css",
    "website": "https://www.sagarlondon.com/coventgarden",
    "goodFor": [
     "families",
@@ -8261,7 +8260,6 @@
    "station": "Angel",
    "walkMin": 4,
    "price": "££",
-   "bookingUrl": "https://jamdelish.co.uk/wp-content/plugins/Booking/cache/quform.css?ver=1745443894",
    "website": "https://www.jamdelish.co.uk/",
    "goodFor": [
     "groups",
@@ -13748,7 +13746,6 @@
    "walkMin": 7,
    "price": "££££",
    "booking": "weeks",
-   "bookingUrl": "https://www.belmond.com/_nuxt/BookingFlowSidebarMainCta.Ck7Q-ULI.css",
    "website": "https://www.belmond.com/hotels/europe/uk/london/belmond-cadogan-hotel/?utm_source=local_search&utm_medium=link&utm_campaign=google_business",
    "setting": "hotel",
    "noise": "quiet",
@@ -14155,7 +14152,7 @@
    "walkMin": 5,
    "price": "££££",
    "booking": "weeks",
-   "bookingUrl": "https://www.sevenrooms.com/static2/reservations/vendor1-B01FTBpd-121933.js",
+   "bookingUrl": "https://www.sevenrooms.com/explore/kurisuomakase/reservations/create/search/",
    "website": "https://www.sevenrooms.com/explore/kurisuomakase/reservations/create/search/",
    "setting": "counter",
    "noise": "quiet",
@@ -14196,7 +14193,6 @@
    "walkMin": 7,
    "price": "££££",
    "booking": "weeks",
-   "bookingUrl": "https://www.sevenrooms.com/reservations/embed.js%E2%80%9D",
    "website": "http://umurestaurant.com/",
    "noise": "quiet",
    "goodFor": [
@@ -17083,7 +17079,6 @@
    "walkMin": 4,
    "price": "££",
    "booking": "walk-in",
-   "bookingUrl": "https://mytools.aleno.me/reservations/v2.0/reservations.css",
    "website": "http://www.hummusbar.co.uk/",
    "goodFor": [
     "families",
@@ -21235,7 +21230,6 @@
    "walkMin": 3,
    "price": "££",
    "booking": "walk-in",
-   "bookingUrl": "https://anteplilerlondon.co.uk/wp-content/plugins/booking/vendors/_custom/bootstrap-css/css/bootstrap.css?ver=10.15.5",
    "website": "https://anteplilerlondon.co.uk/doner/",
    "noise": "loud",
    "goodFor": [
@@ -21311,7 +21305,6 @@
    "walkMin": 9,
    "price": "££",
    "booking": "walk-in",
-   "bookingUrl": "https://static.parastorage.com/services/table-reservations-ooi/1.2801.0/ReservationAddOnViewerWidget.min.css",
    "website": "http://www.fmmangal.co.uk/",
    "noise": "loud",
    "goodFor": [
