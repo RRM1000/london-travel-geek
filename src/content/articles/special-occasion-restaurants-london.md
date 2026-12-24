@@ -49,7 +49,7 @@ London has **six three-Michelin-star restaurants** in the 2026 guide, and a seco
 | **The City** | Duck & Waffle |
 | **Soho** | Bob Bob Ricard |
 
-**Price guide:** **£££** £40–£70 · **££££** £90+. Among the three-star rooms, the range actually runs from about **£96** for two courses at lunch at Hélène Darroze to **£295** for dinner at The Ledbury.
+**Price guide:** **£££** £40–£70 · **££££** £90+. Among the three-star rooms, the range runs from about **£70** for two courses at lunch at Hélène Darroze to **£295** for dinner at The Ledbury.
 
 ---
 
@@ -132,7 +132,7 @@ The Table Lumière is not offered by default.
 
 ```venue-card
 What to order: Landes chicken, or truffle in season
-Price: Two-course lunch about £96, tasting menus from £230
+Price: Lunch starters £28 to £42, mains £42 to £74; tasting menus from £230
 Closed: Sunday and Monday
 Where: The Connaught, Carlos Place, 8 min from Bond Street
 Booking: hard | Months ahead
@@ -415,7 +415,7 @@ A starred restaurant's lunch is the same kitchen and room as dinner for less.
 
 * **La Trompette**, Chiswick — **£45** for three courses, Wednesday to Friday.
 * **Chez Bruce**, Wandsworth — **£48.50** for three courses on the weekday set lunch, Tuesday to Friday; the standard lunch is **£68.50**.
-* **Hélène Darroze at The Connaught** — à la carte is served **at lunch only**, and two courses come in around £96 against £230 for the shortest tasting menu — the cheapest three-star lunch on this page.
+* **Hélène Darroze at The Connaught** — à la carte is served **at lunch only**, and two courses start at about £70, against £230 for the five-course tasting menu: the cheapest three-star lunch on this page. It is not served in December.
 * **Restaurant Gordon Ramsay**, Chelsea — **£175** for the festive lunch menu dated 1 December 2026, Tuesday to Saturday, against £190 à la carte and £225 for the Prestige menu.
 * **The Ledbury**, Notting Hill — **£220** for six courses at lunch against **£295** for dinner. A £75 saving on the same kitchen.
 
@@ -440,6 +440,8 @@ A starred restaurant's lunch is the same kitchen and room as dinner for less.
 
 ## Continue planning your London trip
 
+- ⭐ **[Michelin-Starred Restaurants in London](/articles/michelin-star-restaurants-london/)** — the full 2026 list, and which starred rooms serve a lunch you can afford
+- 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — chef's-choice counters from £25 to £420
 - 💌 **[Valentine's Day in London 2027](/articles/valentines-day-london/)** — Sunday 14 February: when these rooms open bookings, and the views and cruises to pair them with
 - 💐 **[Date Ideas in London](/articles/date-ideas-london/)** — first dates, cheaper romantic restaurants and proposal spots
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**

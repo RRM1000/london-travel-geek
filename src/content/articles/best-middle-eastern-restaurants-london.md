@@ -300,7 +300,6 @@ Dinner is a seasonal sharing menu, and there is a pre-theatre set menu. The coun
 
 ```venue-card
 What to order: Kababs and flatbread
-Price: Kababs £26 and £28
 Best seats: At the kitchen counter
 Where: 27 Romilly Street; also 1 Bedale Street, Borough Market
 ```

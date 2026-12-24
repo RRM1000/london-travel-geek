@@ -552,6 +552,7 @@ There is no Tube: take the train from London Bridge to Forest Hill, about 20 min
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: the Horniman's Nature Gallery, the London Museum's Vaults and what else opens, with dates
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🎨 **[The Best Galleries in London](/articles/best-galleries-london/)**
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**

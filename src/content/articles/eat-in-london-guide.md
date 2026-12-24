@@ -200,6 +200,9 @@ Full guide: [**Cheap Eats in London**](/articles/cheap-eats-london/) for the fir
 
 ### By Occasion
 
+* [**Michelin-starred restaurants**](/articles/michelin-star-restaurants-london/) — Every starred restaurant by area, and the lunches that cost least.
+* [**Bib Gourmand restaurants**](/articles/bib-gourmand-restaurants-london/) — Michelin's award for good cooking at a moderate price, by area.
+* [**Omakase**](/articles/best-omakase-london/) — Chef's-choice counters compared by price, seats and how far ahead to book.
 * [**Special occasions**](/articles/special-occasion-restaurants-london/) — What to book and how far ahead.
 * [**Gordon Ramsay restaurants**](/articles/gordon-ramsay-restaurants-london/) — Every Ramsay restaurant in London, from three Michelin stars to £20 bottomless pizza, ranked by the sources that recommend each one.
 * [**Chain restaurants**](/articles/best-chain-restaurants-london/) — Dishoom, Hoppers, Padella, Hawksmoor and the other London mini-chains, grouped by food, with what to order and whether you can walk in.

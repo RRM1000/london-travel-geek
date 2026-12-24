@@ -233,3 +233,5 @@ Landmark hotels at landmark prices, and quiet at night.
 - **Soho and Covent Garden** — East, cheaper, and far more open in the evening.
 
 Our [Mayfair hotel guide](/articles/where-to-stay-mayfair/) compares the grand hotels and the cheaper beds.
+
+To eat here, [Michelin-starred restaurants in London](/articles/michelin-star-restaurants-london/) lists Mayfair's starred rooms, and [the omakase guide](/articles/best-omakase-london/) compares its sushi counters by price.

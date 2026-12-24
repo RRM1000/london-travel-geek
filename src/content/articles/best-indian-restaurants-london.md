@@ -173,9 +173,9 @@ Button: Book a table | https://www.veeraswamy.com/reservations/
 
 The menu changes monthly and runs from Anglo-Indian classics such as mulligatawny and country captain to a Hyderabad lamb biryani and a crab biryani, served in an ornate first-floor room.
 
-![Brass karahis of prawn and chicken curry on the table at Veeraswamy, with a dish of garlic and coriander naan and a glass of red wine](../../assets/articles/best-indian-restaurants-london/veeraswamy.jpg)
+![Karahis of prawn and chicken curry on the table at Veeraswamy, with a dish of garlic and coriander naan and a glass of red wine](../../assets/articles/best-indian-restaurants-london/veeraswamy.jpg)
 
-*Veeraswamy's dining room.*
+*Curries at Veeraswamy.*
 
 > ⚠️ **Check the rules before you book.** The minimum spend does not apply to the [pre-theatre menu](https://www.veeraswamy.com/whats-on/pre-theatre-and-post-theatre-dining/).
 
@@ -605,9 +605,9 @@ A restaurant that calls itself a celebration of food, art and music, with jukebo
 
 ▶ **In the videos:** [Harrison Webb visits from 18:15](https://www.youtube.com/watch?v=6mDJrJFvllo&t=1095s).
 
-![A bowl of aloo dish served on floral vintage china](../../assets/articles/best-indian-restaurants-london/empire-empire.jpg)
+![A dish with a golden pastry lid and a bone standing through it, on floral vintage china](../../assets/articles/best-indian-restaurants-london/empire-empire.jpg)
 
-*Empire Empire's dining room. Photo: [Brokentaco](https://www.flickr.com/photos/92024986@N00/54019764399), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*A pastry-topped dish at Empire Empire. Photo: [Brokentaco](https://www.flickr.com/photos/92024986@N00/54019764399), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 #### Colonel Saab, Bloomsbury
 
@@ -793,6 +793,7 @@ Named by the sources but not written up above.
 
 ## Continue planning your London trip
 
+- ⭐ **[Michelin-Starred Restaurants in London](/articles/michelin-star-restaurants-london/)** — the starred Indian restaurants among them
 - 🔀 **[The Best Fusion Restaurants in London](/articles/best-fusion-restaurants-london/)** — Indo-Chinese Hakka cooking, from Fatt Pundit in Soho to the suburban kitchens
 - 🥥 **[The Best Sri Lankan Restaurants in London](/articles/best-sri-lankan-restaurants-london/)** — a separate tradition: hoppers, kottu and lamprais, not a tandoor
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**

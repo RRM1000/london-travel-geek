@@ -30,7 +30,7 @@ faq:
   - q: "Hawksmoor or Blacklock for a Sunday roast?"
     a: "Blacklock is cheaper: beef rump is £27 against £29.50 for Hawksmoor's dry-aged rump, and its All In puts beef, lamb and pork on the table for £28 a head. Gravy top-ups are free and it seats until 8pm. Hawksmoor's roast is beef only, with a £35 sirloin and sharing cuts such as prime rib, and it is guaranteed only until 5pm."
   - q: "Is a Michelin-starred Sunday roast worth it?"
-    a: "The Harwood Arms in Fulham is London's only Michelin-starred pub. Sunday is £64 for two courses or £79 for three, with the roast carved for two to share: Jersey beef sirloin, bacon-wrapped deer shoulder, pork belly or cod. That is roughly double a good neighbourhood pub. It serves all day Sunday and books up to 90 days ahead."
+    a: "The Harwood Arms in Fulham has a Michelin star, as does The Kerfield Arms in Camberwell. At the Harwood, Sunday lunch is £64 for two courses or £79 for three, with the roast carved for two to share: Jersey beef sirloin, bacon-wrapped deer shoulder, pork belly or cod. That is roughly double a good neighbourhood pub. It serves all day Sunday and books up to 90 days ahead."
   - q: "Is there an award for the best Sunday roast in London?"
     a: "Not for the roast itself. Two judged, dated rankings reach it: the Estrella Damm Top 50 Gastropubs, which put The Devonshire first in the UK and The Red Lion & Sun third, and the National Pub & Bar Awards, whose Industry's Choice top ten is voted by 400 industry judges and put The Devonshire first, The French House third and The Red Lion & Sun fourth in 2026. Both rank the pub across all seven days, not its Sunday lunch, so read a placing as evidence about the pub."
 ---
@@ -266,9 +266,9 @@ Booking: hard | Opens 90 days ahead; a no-show costs £50 a head
 Button: Visit the pub's site | https://harwoodarms.com/
 ```
 
-![A roast at the Harwood Arms on a board: two tall Yorkshire puddings, roast potatoes, pink beef and broccoli](../../assets/articles/best-sunday-roast-london/harwood-arms-roast.jpg)
+![A roast at the Harwood Arms on a board: two tall Yorkshire puddings, roast potatoes, bacon-wrapped meat and broccoli](../../assets/articles/best-sunday-roast-london/harwood-arms-roast.jpg)
 
-**London's only Michelin-starred pub**, on Walham Grove. Two of its directors supply the kitchen: Mike Robinson's Deer Box sends wild venison from the 60,000 acres of deer land he oversees, and Brett Graham's Capability Graham sends Jersey beef and Iberian pork.
+**A Michelin-starred pub** on Walham Grove, one of two in London with The Kerfield Arms. Two of its directors supply the kitchen: Mike Robinson's Deer Box sends wild venison from the 60,000 acres of deer land he oversees, and Brett Graham's Capability Graham sends Jersey beef and Iberian pork.
 
 The roast is carved for two: Jersey beef sirloin (£7.50 a head extra), bacon-wrapped deer shoulder, Cumbrian pork belly or Cornish cod, with Yorkshire puddings and cauliflower cheese. Start with the £12 **venison scotch egg**, a soft-yolked egg fried in venison sausagemeat.
 

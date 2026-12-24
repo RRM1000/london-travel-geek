@@ -30,7 +30,7 @@ faq:
   - q: "Are there dog-friendly hotels in Covent Garden and Soho?"
     a: "In Covent Garden, Wilde's aparthotel takes one dog up to 20kg for stays of seven nights or more, and Travelodge's Covent Garden branch takes pets in every room. Rosewood London, free for dogs, is in neighbouring Holborn. For Soho and Oxford Circus, Treehouse on Langham Place charges nothing, and The Langham, at the top of Regent Street, charges £100 a stay."
   - q: "Which dog-friendly hotels are nearest Hyde Park?"
-    a: "Mandarin Oriental Hyde Park is two minutes from the park and lets dogs into its public spaces, bar the Dinner by Heston restaurant and the spa. Royal Lancaster, at £25 a pet per day, is three minutes from the Italian Gardens in Kensington Gardens. The Milestone, at £50 a night, is four minutes from the Broad Walk."
+    a: "Mandarin Oriental Hyde Park is two minutes from the park and lets dogs into its public spaces, bar the main restaurant and the spa. Royal Lancaster, at £25 a pet per day, is three minutes from the Italian Gardens in Kensington Gardens. The Milestone, at £50 a night, is four minutes from the Broad Walk."
 ---
 
 The fee for a dog at a London hotel runs from nothing to £100 a stay and the weight limit from 9kg to none. Some hotels let the dog into every restaurant and bar; others keep it in the bedroom.
@@ -59,7 +59,7 @@ The rule most of them share is the one that shapes the trip: **you cannot leave 
 | **Red Carnation's five** | Victoria, Bloomsbury, Kensington, Mayfair, Knightsbridge | £50 a night | One to three dogs, by room | A £500 damage deposit at four of the five |
 | **Bankside Hotel** | Bankside | £75 supplement | Two dogs | Pet-friendly rooms only |
 | **The Langham** | Regent Street | £100 per dog per stay | One dog, 20kg | Allowed in only two of its restaurants and bars |
-| **Mandarin Oriental Hyde Park** | Knightsbridge | Not published | Two under 10kg or one under 20kg; cats too | Not in Dinner by Heston or the spa |
+| **Mandarin Oriental Hyde Park** | Knightsbridge | Not published | Two under 10kg or one under 20kg; cats too | Not in the main restaurant or the spa |
 | **The Beaumont** | Mayfair | Not published | None published | Ask the fee when you book |
 | **Wilde aparthotels** | Four London sites | £20 a night plus £50 clean | One dog, 20kg | Seven-night minimum stay |
 | **Travelodge** | Across London | Cleaning fee per pet, per booking | Two pets | Not in the Bar Café |
@@ -157,7 +157,7 @@ Nearest park: Hyde Park, 2 min
 Where: 66 Knightsbridge, SW1X 7LA · Knightsbridge
 ```
 
-**[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** takes cats too. Its [FAQ](https://www.mandarinoriental.com/en/london/hyde-park/about) lets pets into every public space except Dinner by Heston Blumenthal, the spa and the event rooms, and The Aubrey has a dog menu at brunch. Bowls are supplied.
+**[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** takes cats too. Its [FAQ](https://www.mandarinoriental.com/en/london/hyde-park/about) lets pets into every public space except the main restaurant (Dinner by Heston Blumenthal until 9 January 2027), the spa and the event rooms, and The Aubrey has a dog menu at brunch. Bowls are supplied.
 
 <div class="photo-row">
 

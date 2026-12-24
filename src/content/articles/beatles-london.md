@@ -23,7 +23,7 @@ faq:
   - q: "How much does a Beatles walking tour in London cost?"
     a: "From £17 for a two-hour walk through Soho and Mayfair, though that one has only a handful of reviews so far. The best-reviewed option is £20 for a two-hour walk called 'In My Life' with guide Richard Porter, 4.6 from 272 reviews. A pricier £49 version adds Trident Studios, where 'Hey Jude' was recorded, to Abbey Road and Savile Row."
   - q: "Can you go inside 3 Savile Row, where the Beatles played their last gig?"
-    a: "No. It's private premises, and Apple Corps' recording studio there closed in 1975. A blue plaque went up on the façade on 5 April 2019, with Westminster Council's permission, marking the rooftop concert of 30 January 1969, the band's last live performance. You view it from the pavement. Westminster approved plans on 24 November 2026 to open the building as a Beatles exhibition in 2027."
+    a: "No. It's private premises, and Apple Corps' recording studio there closed in 1975. A blue plaque went up on the façade on 5 April 2019, with Westminster Council's permission, marking the rooftop concert of 30 January 1969, the band's last live performance. You view it from the pavement. Westminster approved plans on 24 November 2026 to open the building as a Beatles exhibition in 2027. It will be ticketed, over seven floors, with the basement studio recreated and access to the roof."
   - q: "Is the Beatles Store on Baker Street run by Apple Corps?"
     a: "No. It's an independent shop, Come Together Ltd, unaffiliated with the band's company. It's at 231/233 Baker Street, open daily 10am to 6.30pm, a minute from the Tube station, and it does carry a large range of Beatles merchandise."
   - q: "What's the best way to get from London to Liverpool for the Cavern Club and the Beatles Story?"
@@ -47,7 +47,7 @@ Option: On your own | Self-guided London route | £0 for the sites | The crossin
 Note: Prices are for one adult in December 2026. Liverpool on your own costs less: advance trains are from £14 each way and the Beatles Story is £20.
 ```
 
-> ⚠️ **You can't go inside Abbey Road Studios or 3 Savile Row.** Both are working private buildings. The crossing, the studio wall and the rooftop plaque are what you visit, and there is no Beatles attraction in London run by the band's own company.
+> ⚠️ **You can't go inside Abbey Road Studios or 3 Savile Row.** Both are working private buildings. The crossing, the studio wall and the rooftop plaque are what you visit, and there is no Beatles attraction in London run by the band's own company until **The Beatles at 3 Savile Row** opens in 2027. Our [new attractions guide](/articles/new-attractions-london-2027/) has what is planned there.
 
 ## What it all costs
 
@@ -249,6 +249,7 @@ Or replace the Liverpool leg with the **£199 packaged day tour**.
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: what is planned at 3 Savile Row, and the year's other openings
 - 🪄 **[Harry Potter in London](/articles/harry-potter-london/)**
 - 🚶 **[Best Walking Tours in London](/articles/best-walking-tours-london/)**
 - 🏘️ **[Marylebone Area Guide](/articles/marylebone-area-guide/)**

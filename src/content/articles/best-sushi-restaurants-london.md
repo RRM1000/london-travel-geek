@@ -164,7 +164,7 @@ Service is 12.5%. The second SUMI is at 26–27 Devonshire Street, Marylebone.
 
 ```venue-card
 What to order: The omakase, around 18 servings
-Price: £100 and over a head
+Price: £210 a head
 Dinner: Wednesday to Saturday, two sittings
 Lunch: Saturday
 Closed: Sunday to Tuesday
@@ -630,7 +630,7 @@ The **tuna sanshoku** is akami, chutoro and otoro. The counter omakase seats ten
 
 ```venue-card
 What to order: "One by One" menu, at the counter only
-Price: £50 for eight pieces, £60 for eleven
+Price: £92 for ten pieces and a hand roll
 Dinner omakase: £35 for eight pieces, £45 for eleven
 Lunch sets: £16 to £45
 Opening times: Daily, noon to 3pm and 6pm to 11pm
@@ -985,6 +985,7 @@ Bookings are on its website only, with a waiting list for cancellations. MOGA, a
 
 ## Continue planning your London trip
 
+- 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — the counters by price, including the ones that are not sushi
 - 🇯🇵 **[The Best Japanese Restaurants in London](/articles/best-japanese-restaurants-london/)** — ramen, izakaya, yakitori and kaiseki, by format
 - 🍜 **[The Best Ramen in London](/articles/best-ramen-london/)** — tonkotsu, chicken broth and brothless bowls, with prices and which shops take bookings
 - 🔀 **[The Best Fusion Restaurants in London](/articles/best-fusion-restaurants-london/)** — Nikkei and Mexican-Japanese rooms such as Chotto Matte and Los Mochis

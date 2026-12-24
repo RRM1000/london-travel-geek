@@ -99,7 +99,7 @@ By postcode: **E1 36** (33 independents, mostly Brick Lane curry houses), **WC2 
 
 The photograph at the top of this page is **Babel Grill House at 40 Brick Lane**: a **2-for-1** offer, **Monday to Thursday only**, no Friday, no Saturday, no bank holidays, and you must telephone to book.
 
-Better-known restaurants on the list: **Arros QD** in Fitzrovia, **Maresco** in Soho, **Kapara Soho**, **Bala Baya** in Southwark, **Farzi London**, **Café Spice Namasté**, **Macellaio RC**, **Escocesa**, **Bar Esteban**, **Dirty Bones Soho**, **The Mayfair Chippy** and **Yuu Kitchen** — about a dozen out of 635.
+Better-known restaurants on the list: **Arros QD** in Fitzrovia, **Maresco** in Soho, **Kapara Soho**, **Bala Baya** in Southwark, **Farzi London**, **Macellaio RC**, **Escocesa**, **Bar Esteban**, **Dirty Bones Soho**, **The Mayfair Chippy** and **Yuu Kitchen** — about a dozen out of 635.
 
 **The restrictions.** Exclusions across the 635 London pages:
 

@@ -67,7 +67,7 @@ These are from our [Sunday roast guide](/articles/best-sunday-roast-london/), wh
 
 *£££ · Walham Grove · Michelin-starred pub*
 
-**London's only Michelin-starred pub**, with **wild venison** from the deer land run by one of its directors. Roasts run **all day Sunday until 8.15pm**. **Tables open 90 days ahead**, so 7 March has been bookable since 7 December 2026, and **a no-show costs £50 a head** ([The Harwood Arms](https://harwoodarms.com/)).
+**A Michelin-starred pub**, with **wild venison** from the deer land run by one of its directors. Roasts run **all day Sunday until 8.15pm**. **Tables open 90 days ahead**, so 7 March has been bookable since 7 December 2026, and **a no-show costs £50 a head** ([The Harwood Arms](https://harwoodarms.com/)).
 
 ### The Canton Arms, Stockwell
 

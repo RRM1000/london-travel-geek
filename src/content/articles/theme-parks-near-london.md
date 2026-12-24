@@ -196,6 +196,7 @@ Fright Nights is for teenagers and adults, with scare mazes for 13 and over; the
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: Minecraft World at Chessington, and what else opens in London
 - 🌀 **[Thorpe Park](/articles/thorpe-park-day-trip/)** — tickets, the train and the 950 bus, height limits and Fright Nights.
 - 🦁 **[Chessington World of Adventures](/articles/chessington-world-of-adventures-day-trip/)** — the zoo, the rides and the Zone 6 train.
 - 🧱 **[LEGOLAND Windsor](/articles/legoland-windsor-day-trip/)** — tickets, the train and bus from London, and what suits which age.

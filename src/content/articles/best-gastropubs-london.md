@@ -26,7 +26,7 @@ faq:
   - q: "What is the best gastropub in central London?"
     a: "The Devonshire in Soho, number one in the UK in the 2026 Estrella Damm Top 50. Also central: The French House in Soho (47th, and the Evening Standard's number one), The Audley in Mayfair, The George in Fitzrovia and The Eagle in Farringdon, which opened in 1991 as the first gastropub."
   - q: "Does any London pub have a Michelin star?"
-    a: "One. The Harwood Arms in Fulham holds a Michelin star, and Michelin describes it as London's only Michelin-starred pub. The Hero in Maida Vale holds a Bib Gourmand, Michelin's award for good cooking at a moderate price."
+    a: "Two in the 2026 guide: The Harwood Arms in Fulham and The Kerfield Arms in Camberwell, which won its star in February 2026. The Hero in Maida Vale holds a Bib Gourmand, Michelin's award for good cooking at a moderate price."
   - q: "Which London gastropubs don't take bookings?"
     a: "The Audley in Mayfair is walk-ins only, and takes cards, not cash. The Devonshire's downstairs pub and roof terrace are walk-in only, though its upstairs restaurant books. The Guinea's pub is walk-ins only too, though its restaurant books. The Eagle in Farringdon only books tables for five to ten people, by phone."
   - q: "Which London gastropubs are closed on Mondays?"
@@ -41,7 +41,7 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 
 > 💡 **The Short Version.**
 > - **The most cited:** **The Devonshire** in Soho (17 sources), Gastropub of the Year at the National Restaurant Awards in June 2026. The pub and roof terrace take no bookings.
-> - **The Michelin star:** **The Harwood Arms** in Fulham, London's only Michelin-starred pub. Two courses are £64, and lunch is Friday and Saturday only.
+> - **The Michelin star:** **The Harwood Arms** in Fulham, one of two London pubs with a star. The other is The Kerfield Arms in Camberwell. Two courses are £64, and lunch is Friday and Saturday only.
 > - **The set lunch:** **The Hero** in Maida Vale (15 sources), a Bib Gourmand with two courses for £25, Monday to Friday.
 > - **Time Out's number one:** **The Camberwell Arms** (13 sources), a restaurant inside a nineteenth-century pub in Camberwell.
 > - **The Evening Standard's number one:** **The French House** in Soho. Reservations open 60 days ahead, and the restaurant is closed on Sunday.
@@ -96,7 +96,7 @@ The [Estrella Damm Top 50 Gastropubs](https://www.top50gastropubs.com/list/1-50)
 | 25 | The Kerfield Arms | Camberwell |
 | 33 | [The Waterman's Arms](#the-watermans-arms-barnes--a-river-balcony-and-a-spit-roast) | Barnes |
 | 35 | The Tamil Crown | Islington |
-| 36 | [The Harwood Arms](#the-harwood-arms-fulham--londons-only-michelin-starred-pub) | Fulham |
+| 36 | [The Harwood Arms](#the-harwood-arms-fulham--a-michelin-starred-pub) | Fulham |
 | 39 | The Bull & Last | Highgate |
 | 43 | [The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-ins-welcome) | Shoreditch |
 | 47 | [The French House](#the-french-house-soho--the-evening-standards-number-one) | Soho |
@@ -195,7 +195,7 @@ Landlord Heath Ball runs it with a wine list Hot Dinners calls legendary, and **
 
 A walk from Hampstead Heath, Kenwood and Highgate Cemetery.
 
-### The Harwood Arms, Fulham — London's only Michelin-starred pub
+### The Harwood Arms, Fulham — a Michelin-starred pub
 
 *£££ · Fulham Broadway · Cited by 14 sources · One Michelin star · #36, Estrella Damm Top 50 Gastropubs 2026 · #19 of 20, Time Out · [the pub's site](https://www.harwoodarms.com/)*
 
@@ -209,11 +209,11 @@ Booking: hard | Opens 90 days ahead; a card is needed
 Button: Visit the pub's site | https://www.harwoodarms.com/
 ```
 
-![A roast at The Harwood Arms on a wooden board: pink beef, two tall Yorkshire puddings, roast potatoes and broccoli](../../assets/articles/best-gastropubs-london/harwood-arms-roast.jpg)
+![A roast at The Harwood Arms on a wooden board: bacon-wrapped meat, two tall Yorkshire puddings, roast potatoes and broccoli](../../assets/articles/best-gastropubs-london/harwood-arms-roast.jpg)
 
 *The Sunday roast at The Harwood Arms.*
 
-The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has been a director since 2009, and head chef Josh Cutress came from there too. **Game is the menu**: the **venison Scotch egg** is the thing to order at the bar (more in our [Scotch eggs guide](/articles/best-scotch-eggs-london/)), and Time Out's pick in the dining room was roast muntjac with celeriac and pickled pear. On a backstreet off Fulham Broadway.
+One of two London pubs with a **Michelin star**; the other is [The Kerfield Arms](/articles/michelin-star-restaurants-london/). Brett Graham of The Ledbury has been a director since 2009, and head chef Josh Cutress came from there too. **Game is the menu**: the **venison Scotch egg** is the thing to order at the bar (more in our [Scotch eggs guide](/articles/best-scotch-eggs-london/)), and Time Out's pick in the dining room was roast muntjac with celeriac and pickled pear. On a backstreet off Fulham Broadway.
 
 Lunch is also served on Thursday 3, 10 and 17 December 2026. It is closed from 24 to 26 December 2026 and reopens at 4pm on 27 December, and New Year's Eve is a three-course menu at £120. The largest table seats eight. You can bring one bottle of wine per person, at £40 corkage.
 
@@ -619,7 +619,7 @@ An 18th-century Grade II-listed pub, sibling to The Cadogan Arms. Hot Dinners pi
 - **South Asian kitchens in old pubs:** [The Tamil Prince](#the-tamil-prince-islington--a-tamil-kitchen-in-a-barnsbury-pub), its sibling The Tamil Crown (#35 in the award), and, further out, the Prince of Wales in Southall, which Gary Eats filmed as London's answer to the Birmingham desi pub.
 - **French and European:** [The French House](#the-french-house-soho--the-evening-standards-number-one), [The Baring](#the-baring-islington--more-restaurant-than-pub), [Anchor & Hope](#anchor--hope-waterloo--european-cooking-on-the-cut) and [The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team). The Prince Arthur in Belgravia and the Prince Arthur in Hackney, Time Out's number three, are different pubs.
 - **Fire and grill:** [The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page), [The Parakeet](#the-parakeet-kentish-town--cooked-over-fire) and [The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-ins-welcome).
-- **Michelin-recognised:** [The Harwood Arms](#the-harwood-arms-fulham--londons-only-michelin-starred-pub) holds a star and [The Hero](#the-hero-maida-vale--a-bib-gourmand-and-a-25-set-lunch) a Bib Gourmand. Michelin's dining-pubs list also names The Bull & Last, The Marksman, The Pig and Butcher, The Baring, The Clarence Tavern, The Devonshire, The Holland and The Victoria in East Sheen.
+- **Michelin-recognised:** [The Harwood Arms](#the-harwood-arms-fulham--a-michelin-starred-pub) and The Kerfield Arms each hold a star, and [The Hero](#the-hero-maida-vale--a-bib-gourmand-and-a-25-set-lunch) a Bib Gourmand. Michelin's dining-pubs list also names The Bull & Last, The Marksman, The Pig and Butcher, The Baring, The Clarence Tavern, The Devonshire, The Holland and The Victoria in East Sheen.
 
 ## Cheapest ways in
 
@@ -641,7 +641,7 @@ Named by five or six sources each, without a full entry here.
 | The Shaston Arms | Soho | 6 | Time Out's #5; a sister pub to The Waterman's Arms; lunch Tuesday to Saturday |
 | The Guinea Grill | Mayfair | 6 | A Mayfair steak grill; the pub at the front is walk-in only |
 | The Princess of Shoreditch | Shoreditch | 6 | Black pudding Scotch egg at the bar; closed Monday |
-| The Kerfield Arms | Camberwell | 5 | #25 in the award, The Baring's sibling; closed Monday |
+| The Kerfield Arms | Camberwell | 5 | #25 in the award and a Michelin star, The Baring's sibling; closed Monday |
 | The Culpeper | Spitalfields | 5 | A pub on the ground floor, a restaurant above, five bedrooms and a rooftop garden |
 | The Macbeth | Hoxton | 5 | A Portuguese and Northern Spanish menu at 70 Hoxton Street; kitchen 6pm to 10pm Monday to Friday, 1pm to 10pm Saturday, 1pm to 5pm Sunday |
 
@@ -682,6 +682,7 @@ Each is named by a written guide and by a YouTube channel.
 
 ## Continue planning your London trip
 
+- ⭐ **[Michelin-Starred Restaurants in London](/articles/michelin-star-restaurants-london/)** — the two starred pubs, and everywhere else with a star
 - ⚽ **[Sports Bars in London](/articles/best-sports-bars-london/)** — where to watch football, rugby and the NFL, and which bars take bookings
 - 🍖 **[The Best Sunday Roast in London](/articles/best-sunday-roast-london/)**
 - 🥧 **[The Best Pies in London](/articles/best-pies-london/)** — pie and mash shops from M. Manze to Goddards, plus pub pies, fish pie and pork pies

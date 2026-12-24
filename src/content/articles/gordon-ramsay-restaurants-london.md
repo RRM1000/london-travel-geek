@@ -19,7 +19,7 @@ faq:
   - q: "Which Gordon Ramsay restaurants in London have Michelin stars?"
     a: "Four, all in the 2026 guide: Restaurant Gordon Ramsay in Chelsea (three stars), and one star each for Restaurant Gordon Ramsay High at 22 Bishopsgate, Pétrus in Knightsbridge and Restaurant 1890 at the Savoy. Savoy Grill is listed in the guide without a star."
   - q: "What is the cheapest way to eat at a Gordon Ramsay restaurant in London?"
-    a: "Street Pizza at St Paul's and Battersea sells bottomless pizza for £20, all day, every day. Street Burger sells a burger and fries from £17.50 (£20 at The O2). Lucky Cat in Mayfair has a weekday express lunch at £35 for two courses, and Pétrus has a £65 set lunch from Tuesday to Friday that must be booked in advance. Prices as of 1 December 2026."
+    a: "Street Pizza at St Paul's and Battersea sells bottomless pizza for £20, all day, every day. Street Burger sells a burger and fries from £17.50 (£20 at The O2). Lucky Cat in Mayfair has a weekday express lunch at £35 for two courses, and Pétrus has a four-course lunch at £59, Tuesday to Friday, that must be booked in advance. Prices as of December 2026."
   - q: "Do you need to book a Gordon Ramsay restaurant?"
     a: "For the Michelin-starred rooms, yes: Restaurant Gordon Ramsay High seats 12 people at one 7pm start from Tuesday to Saturday, and Restaurant 1890 has ten tables. Savoy Grill, The River Restaurant, Lucky Cat and Bread Street Kitchen take bookings through Gordon Ramsay Restaurants. Street Pizza and Street Burger take walk-ins when there is room but recommend booking, and the HDN bar at Heddon Street Kitchen is walk-in only."
   - q: "Are all Gordon Ramsay restaurants in London run by Gordon Ramsay?"
@@ -35,7 +35,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 > - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. The à la carte is £190.
 > - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
-> - **A cheaper lunch:** **Pétrus** has a £65 set lunch, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
+> - **A cheaper lunch:** **Pétrus** has a four-course lunch at £59, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
 > - **£20 or less:** **Street Pizza** is £20 bottomless, and **Street Burger** is £17.50 with fries.
 > - **A set menu under £35:** Heddon Street Kitchen, Gordon Ramsay Bar & Grill and Bread Street Kitchen St Paul's serve two festive courses for £29 or three for £34 (December 2026).
 
@@ -73,7 +73,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 ## Which Gordon Ramsay restaurant to choose
 
 * **For the cooking he is famous for:** Restaurant Gordon Ramsay in Chelsea, three Michelin stars since 2001. Ramsay no longer cooks there; Kim Ratcharoen runs the kitchen.
-* **For a starred meal for less:** Pétrus, where the set lunch is £65 from Tuesday to Friday.
+* **For a starred meal for less:** Pétrus, where the four-course lunch is £59 from Tuesday to Friday.
 * **For a view:** Restaurant Gordon Ramsay High (tasting menu, 12 seats) or Lucky Cat (sharing plates and a bar) on the 60th floor of 22 Bishopsgate.
 * **For Beef Wellington:** Savoy Grill (£66 a portion), or the £130 Wellington for two at Bread Street Kitchen and the Bar & Grill.
 * **For the TV show:** Hell's Kitchen at the Cumberland, Marble Arch.
@@ -160,7 +160,7 @@ Time Out, which gave it three out of five, calls the whole thing "a numbers game
 
 ```venue-card
 What to order: Lobster raviolo, or the Aynhoe Park deer
-Price: Set lunch £65, three courses £125, menus £155 and £195
+Price: Set lunch £59, three courses £125, menus £155 and £195
 Set lunch: Tue–Fri, pre-booked only
 Closed: Sunday and Monday
 Dress code: Smart trainers are fine
@@ -448,7 +448,7 @@ Four more branches of the all-day brasserie. The roast board is for two or more,
 | **Heddon Street Kitchen, Bar & Grill Mayfair, Bread Street Kitchen St Paul's** | Festive set menu | £29 for two courses, £34 for three | December 2026 {until=2026-12-31} |
 | **Lucky Cat Mayfair** | Express lunch, two or three courses | £35 or £40 | Monday to Friday, noon to 6pm |
 | **The River Restaurant** | Two-course lunch | £44 | Lunch only |
-| **Pétrus** | Set lunch | £65 | Tuesday to Friday, pre-booked only |
+| **Pétrus** | Four-course lunch | £59 | Tuesday to Friday, pre-booked only |
 | **Restaurant 1890** | Lunch | £95 | Saturday only, 12:30pm to 1:30pm |
 | **Savoy Grill** | Pre-theatre menu, November 2026 | £62 for two courses, £68 for three | Monday to Friday, noon to 5:45pm |
 | **Restaurant Gordon Ramsay** | Festive lunch menu | £175, against £190 à la carte | Lunch from noon; card payments only {until=2026-12-31} |

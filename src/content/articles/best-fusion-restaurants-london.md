@@ -642,6 +642,7 @@ Off the grill there is also the **Argentine sirloin** (£44); to start, a **ched
 
 ## Continue planning your London trip
 
+- 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — with Juno and Humble Chicken, the two that mix cuisines
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🇵🇪 **[The Best Peruvian Restaurants in London](/articles/best-peruvian-restaurants-london/)** — the Nikkei rooms, and the criollo kitchens beside them
 - 🍛 **[The Best Indian Restaurants in London](/articles/best-indian-restaurants-london/)**

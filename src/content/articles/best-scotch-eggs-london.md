@@ -33,7 +33,7 @@ Most of London's best-known Scotch eggs are bar snacks in gastropubs, fried to o
 
 > 🥚 **The short version.**
 > - **The most named:** **[Fortnum & Mason](#fortnum--mason)** on Piccadilly, 7 of 24 sources. A traditional egg is £4.50 in the food hall, and the shop says it invented the dish in 1738.
-> - **The pub egg to cross town for:** **[The Harwood Arms](#the-harwood-arms)** in Fulham, 5 sources. Venison Scotch egg, £12, from London's only Michelin-starred pub.
+> - **The pub egg to cross town for:** **[The Harwood Arms](#the-harwood-arms)** in Fulham, 5 sources. Venison Scotch egg, £12, from a pub with a Michelin star.
 > - **The most recent competition winner:** **[The Hunter's Moon](#the-hunters-moon)** on Fulham Road won the 2022 Scotch Egg Challenge. Its egg is now mutton and leek.
 > - **At a market:** **[The Ginger Pig](#the-ginger-pig)**, Borough Market, 4 sources. £5.50, closed Mondays.
 > - **In Mayfair:** **[The Guinea Grill](#the-guinea-grill)**, £7.50 from the bar menu, open every day.
@@ -136,7 +136,7 @@ Button: Visit the pub's site | https://www.harwoodarms.com/
 
 *A Scotch egg, served hot.*
 
-The **venison egg** is the dish the sources name this pub for, from the Standard in 2012 to Hot Dinners' gastropub guide in January 2026 and a TikTok in December 2026. The Harwood is the one pub in London with a Michelin star, and game runs through the whole menu; Brett Graham of The Ledbury is a director.
+The **venison egg** is the dish the sources name this pub for, from the Standard in 2012 to Hot Dinners' gastropub guide in January 2026 and a TikTok in December 2026. The Harwood has a Michelin star, and game runs through the whole menu; Brett Graham of The Ledbury is a director.
 
 It is a backstreet pub off Fulham Broadway, and the egg is on the snacks menu. More in our [gastropubs guide](/articles/best-gastropubs-london/).
 

@@ -516,6 +516,7 @@ Neither sushi counter nor ramen shop: a broad **everyday Japanese menu**.
 
 ## Continue planning your London trip
 
+- 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — what £60, £100 and £300 buys at a counter
 - 🍣 **[The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/)** — omakase counters, à la carte rooms, handroll bars and cheap counters
 - 🍵 **[The Best Matcha in London](/articles/best-matcha-london/)** — matcha bars and Japanese tea rooms, from Tsujiri to Katsute 100
 - 🍜 **[The Best Ramen in London](/articles/best-ramen-london/)** — tonkotsu, chicken broth and brothless bowls, with prices and which shops take bookings

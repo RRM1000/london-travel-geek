@@ -822,6 +822,7 @@ The most useful of the four for the West End.
 
 **Paying less to eat out in London:**
 
+- 🍽️ **[Bib Gourmand Restaurants in London](/articles/bib-gourmand-restaurants-london/)** — a step up in price: good cooking at a moderate price, with dishes from under £10
 - 🇳🇬 **[The Best West African Restaurants in London](/articles/best-west-african-restaurants-london/)** — Bola Cuisine in New Cross, under a tenner
 - 🥥 **[The Best Sri Lankan Restaurants in London](/articles/best-sri-lankan-restaurants-london/)**
 - 🇵🇭 **[The Best Filipino Restaurants in London](/articles/best-filipino-restaurants-london/)** — a pandesal sando or a boodle fight, for four or more

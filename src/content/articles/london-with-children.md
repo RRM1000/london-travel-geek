@@ -516,6 +516,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: the walrus, LEGO, dinosaurs and Minecraft World, with dates
 - 👪 **[Best family-friendly restaurants in London](/articles/best-family-restaurants-london/)**: where to eat with children, with each kids' menu and price
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎳 **[Bowling in London](/articles/bowling-london/)**: which alleys have ramps and bumpers, and when under-18s must leave

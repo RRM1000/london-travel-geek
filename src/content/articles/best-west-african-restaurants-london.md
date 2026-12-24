@@ -15,7 +15,7 @@ tags: [restaurants, West African restaurants, Nigerian restaurants, Ghanaian res
 draft: false
 faq:
   - q: "What is the best West African restaurant in London?"
-    a: "Chishuru in Fitzrovia has the strongest claim. It holds a Michelin star in the 2026 guide, and its chef Adejoké Bakare took Chef of the Year at the 2024 National Restaurant Awards. Akoko, four streets away, holds a star too and is named by just as many independent sources. Michelin's African selection for Greater London is those two plus Akara, which holds a Bib Gourmand."
+    a: "Chishuru in Fitzrovia has the strongest claim. It holds a Michelin star in the 2026 guide, and its chef Adejoké Bakare took Chef of the Year at the 2024 National Restaurant Awards. Akoko, also in Fitzrovia, holds a star too and is named by just as many independent sources. Michelin's African selection for Greater London is those two plus Akara, which holds a Bib Gourmand."
   - q: "What is the difference between Nigerian and Ghanaian food?"
     a: "Both sell jollof and fried plantain. A Ghanaian kitchen has waakye — rice and black-eyed beans steamed with dried sorghum leaves until both go red-brown — plus banku and kenkey, the sour fermented corn doughs. A Nigerian kitchen has egusi, a stew thickened with ground melon seed, pounded yam and amala to eat it with, and suya, thin beef grilled and dusted in a peanut-and-chilli spice called yaji."
   - q: "Where is the best jollof rice in London?"
@@ -34,7 +34,7 @@ The published lists follow the stars and cover thinly the part of the scene the 
 
 > 💡 **The Short Version.**
 > - **The star:** **Chishuru** in Fitzrovia (ten sources), a Michelin star for Nigerian cooking. Set menu only: £55 at lunch, £105 at dinner (£115 from 29 January 2027).
-> - **Also starred:** **Akoko**, four streets away (ten sources). The tasting menu is £130 and takes two and a half hours, and the shorter lunch menu is £65.
+> - **Also starred:** **Akoko**, also in Fitzrovia (ten sources). The tasting menu is £130 and takes two and a half hours, and the shorter lunch menu is £65.
 > - **Without a tasting menu:** **Akara** in Borough Yards (nine sources), a Bib Gourmand in the 2026 guide. Ask for a counter seat.
 > - **Nigerian small plates:** **Chuku's** in Tottenham (seven sources). Closed Mondays, and dinner only from Tuesday to Friday, from 5.30pm.
 > - **Ivorian:** **Sikatiô** in Brockley, 34th in The Vittles 99. The plates are for sharing, so go with at least one other person.
@@ -113,10 +113,12 @@ Price: £130; shorter lunch menu £65
 Opening times: Dinner Mon–Sat, lunch Thu–Sat
 Closed: Sunday
 Allergies: Some can't be catered for; check its list
-Where: 21 Berners Street, W1T 3LP
+Where: 14 Wells Street, W1T 3PG, from 21 January 2027
 Booking: hard | Weeks ahead for a weekend
 Button: Book a table | https://www.sevenrooms.com/reservations/akoko
 ```
+
+Akoko reopens at 14 Wells Street on 21 January 2027, after six years on Berners Street. {until=2027-01-20}
 
 Aji Akokomi's restaurant took its Michelin star in 2024 and holds it in the 2026 guide. The name means first, or time, in Yoruba.
 
@@ -407,12 +409,13 @@ Brixton is the other cluster: Enish on Coldharbour Lane, Sato's Kitchen on Stock
 
 ## Continue planning your London trip
 
+- ⭐ **[Michelin-Starred Restaurants in London](/articles/michelin-star-restaurants-london/)** — Akoko and Chishuru, and the rest of the list
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🌴 **[The Best Caribbean Restaurants in London](/articles/best-caribbean-restaurants-london/)** — the other side of London's Black food scene, and it overlaps in Peckham and Brixton
 - 🥘 **[The Best Street Food in London](/articles/best-street-food-london/)** — every multi-trader market and food hall, compared on traders, seating and which days they exist
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)** — the same under-£15 territory across every other cuisine
 - 🍗 **[The Best Fried Chicken in London](/articles/best-fried-chicken-london/)**
 - 🎨 **[Peckham Area Guide](/articles/peckham-area-guide/)**
-- 🏛️ **[Fitzrovia Area Guide](/articles/fitzrovia-area-guide/)** — Akoko and Chishuru are four streets apart in it
+- 🏛️ **[Fitzrovia Area Guide](/articles/fitzrovia-area-guide/)** — the streets around Akoko and Chishuru
 
 *Stalls and takeaway counters change hours more often than restaurants do — check before travelling.*

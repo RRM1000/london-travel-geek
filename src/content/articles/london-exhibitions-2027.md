@@ -151,6 +151,7 @@ Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, 
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: new museums, rides and immersive shows, in date order
 - 🖼️ **[National Gallery Guide](/articles/national-gallery-guide/)**, **[Tate Modern Guide](/articles/tate-modern-guide/)** and **[V&A Guide](/articles/v-and-a-guide/)**: entrances, hours and the rooms to see first
 - 🧵 **[The Bayeux Tapestry at the British Museum](/articles/bayeux-tapestry-british-museum/)**: tickets, member booking and the scenes to find
 - 🏛️ **[British Museum Guide](/articles/british-museum-guide/)**: the rest of the museum, free

@@ -217,3 +217,5 @@ Well connected and cheaper than Zone 1, in a modern, retail-led setting.
 - **Stratford and Westfield** — Large modern hotels beside the station and the mall.
 - **Hackney Wick** — Warehouse conversions on the canal, quieter.
 - **Shoreditch** — Twenty minutes west, with more to do in the evening.
+
+Phantom Peak opens in Westfield Stratford City on 12 February 2027. See [new attractions in London 2027](/articles/new-attractions-london-2027/) for prices and the year's other openings.

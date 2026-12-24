@@ -127,6 +127,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: what opens in which month
 - ✈️ **[The UK ETA Guide](/articles/uk-eta-guide/)** — the £20 permit to sort before you fly, whichever month you land
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** — where the money really goes once you're here, and what's free
 - 🧳 **[What to Pack for London](/articles/what-to-pack-for-london/)** — clothes for each season, the UK plug and paying for the Tube

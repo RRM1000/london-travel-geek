@@ -206,7 +206,7 @@ Button: Book a table | https://mantecarestaurant.co.uk/book
 ```
 
 ![Thick strands of pasta coated in a glossy orange sauce with cracked black pepper, in a dark pan](../../assets/articles/best-italian-restaurants-london/manteca.jpg)
-*The pig skin ragù rigatoni.*
+*Pasta at Manteca.*
 
 **Chris Leach and David Carter's nose-to-tail Italian**, with **whole-animal butchery feeding a menu of house-cured salumi and hand-rolled pasta**. The salumeria is on site and visible.
 
@@ -608,6 +608,7 @@ Padella, Bancone and Lina Stores each run several London restaurants; the [chain
 
 ## Continue planning your London trip
 
+- 🍽️ **[Bib Gourmand Restaurants in London](/articles/bib-gourmand-restaurants-london/)** — Bancone, Padella and Manteca hold one
 - 🍕 **[The Best Pizza in London](/articles/best-pizza-london/)**
 - 🍛 **[The Best Indian Restaurants in London](/articles/best-indian-restaurants-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**

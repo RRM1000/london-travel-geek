@@ -468,6 +468,7 @@ The cheapest French lunch is at the stalls of **Borough Market**, where Camille 
 
 ## Continue planning your London trip
 
+- ⭐ **[Michelin-Starred Restaurants in London](/articles/michelin-star-restaurants-london/)** — by area, with the cheapest lunches
 - ⭐ **[Special Occasion Restaurants in London](/articles/special-occasion-restaurants-london/)**
 - 🇮🇹 **[Best Italian Restaurants in London](/articles/best-italian-restaurants-london/)**
 - 🥘 **[Best Spanish Restaurants in London](/articles/best-spanish-restaurants-london/)**

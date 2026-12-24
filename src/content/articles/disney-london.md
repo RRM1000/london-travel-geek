@@ -29,7 +29,7 @@ faq:
   - q: "Where is the Disney Store in London?"
     a: "There are two. The main store is at 350-352 Oxford Street, W1C 1JH, open 9am to 10pm Monday to Saturday and 12pm to 6pm on Sunday. The second is on the lower ground floor of Selfridges, 400 Oxford Street, a few minutes' walk west."
   - q: "How long is Secret Cinema's Pirates of the Caribbean, and can children go?"
-    a: "About two and a half hours, from 16 February to 6 June 2027 at 49 Olympian Way on the Greenwich Peninsula. Thursday, Friday and Saturday evenings are recommended for 18+ and admit no one under 16. Other performances are recommended for 12+ and admit no one under 7."
+    a: "The show is 2 hours 5 minutes, and doors open an hour before. It runs from 16 February to 6 June 2027 at 49 Olympian Way on the Greenwich Peninsula. Thursday, Friday and Saturday evenings are recommended for 18+ and admit no one under 16. Other performances are recommended for 12+ and admit no one under 7."
   - q: "Is there a direct train from London to Disneyland Paris?"
     a: "No. Eurostar sells London to Disneyland Paris as one ticket via Lille, with a change at Lille Europe onto a TGV to Marne-la-Vallée Chessy, the station at the park gates."
 ---
@@ -104,7 +104,7 @@ For everything else on in the West End, see [the London theatre guide](/articles
 
 ## Secret Cinema: Disney's Pirates of the Caribbean, Greenwich Peninsula
 
-*From £49 · about 2 hours 30 minutes · 16 February to 6 June 2027 · 49 Olympian Way, SE10 0NA, five minutes' walk from North Greenwich*
+*From £49 · 2 hours 5 minutes · 16 February to 6 June 2027 · 49 Olympian Way, SE10 0NA, five minutes' walk from North Greenwich*
 
 *The Curse of the Black Pearl* staged around you with actors, stunts, a live band and projection mapping, with food and drink to buy throughout. Dress as a pirate, smuggler or member of high society. Standing General Admission lets you roam; Roam and Return gives you a seat to come back to, and both start at £49.
 

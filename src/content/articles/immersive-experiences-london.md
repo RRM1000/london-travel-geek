@@ -151,12 +151,12 @@ Two add-ons are bought with the ticket: a 30-minute Puzzle Hunt across the town 
 
 ### Secret Cinema: Disney's Pirates of the Caribbean, Greenwich Peninsula — 16 February to 6 June 2027
 
-*Standing and seated Roam and Return both from £49 · about 2 hours 30 minutes · no under-7s, and no under-16s on Thursday to Saturday evenings · 49 Olympian Way, North Greenwich*
+*Standing and seated Roam and Return both from £49 · 2 hours 5 minutes · no under-7s, and no under-16s on Thursday to Saturday evenings · 49 Olympian Way, North Greenwich*
 
 ```venue-card
 What it is: The Curse of the Black Pearl, staged around you
 Price: From £49, standing or seated
-How long: About 2 hours 30 minutes
+How long: 2 hours 5 minutes; doors an hour before
 Ages: 7+; 16+ Thursday to Saturday evenings
 Dates: 16 February to 6 June 2027
 What to wear: Pirate, smuggler or high society
@@ -768,6 +768,7 @@ The history is played for laughs, with Jack the Ripper and Sweeney Todd as set p
 
 ## Continue planning your London trip
 
+- 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: everything opening in the year, from Phantom Peak to the Beatles at 3 Savile Row
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
 - 🎭 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**

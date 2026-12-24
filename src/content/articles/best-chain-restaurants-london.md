@@ -421,7 +421,6 @@ The locations page on Honest's site filters for the restaurants that take bookin
 
 ```venue-card
 What to order: Koobideh or jujeh kabab
-Price: Kababs £26 and £28
 Awards: Bib Gourmand 2026
 Seating: Parties of two sit at the counter
 Payment: Cards only

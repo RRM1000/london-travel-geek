@@ -89,7 +89,7 @@ On the corner of Knightsbridge and Wilton Place. **The rooftop pool is heated, o
 
 *Over £350 · 66 Knightsbridge, SW1X 7LA · Knightsbridge station next door · [Hotels.com](hotel:mandarin-oriental-hyde-park)*
 
-Between Knightsbridge and Hyde Park. It sells a Mandarin Family Room, a Knightsbridge Family Room and interconnecting rooms. Dinner by Heston Blumenthal and The Aubrey, a Japanese izakaya, are in the building, and afternoon tea in The Rosebery looks over the park. Mandarin Oriental has a second London hotel in Mayfair, so check which one you are booking. The bathroom pictured below is a suite's, not the standard room's.
+Between Knightsbridge and Hyde Park. It sells a Mandarin Family Room, a Knightsbridge Family Room and interconnecting rooms. The Aubrey, a Japanese izakaya, is in the building, and afternoon tea in The Rosebery looks over the park. Mandarin Oriental has a second London hotel in Mayfair, so check which one you are booking. The bathroom pictured below is a suite's, not the standard room's.
 
 ![The bathroom of the Two-Bedroom Imperial Suite at Mandarin Oriental Hyde Park: a freestanding oval bath in front of French windows onto trees, twin basins on a black marble counter and illuminated oval mirrors](../../assets/articles/where-to-stay-chelsea/mandarin-oriental-hyde-park-bathroom.jpg)
 

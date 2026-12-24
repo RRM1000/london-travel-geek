@@ -36,7 +36,7 @@ The two most-named restaurants are on it. **The one judged award went to Peckham
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Sông Quê Café** on Kingsland Road (eight sources), queued for since 2002. Bookings are by phone.
-> - **The Bib Gourmand:** **Lai Rai** in Peckham, the only Vietnamese restaurant in the UK or Ireland with one. Evening service starts at 6pm on weekdays.
+> - **The Bib Gourmand:** **Lai Rai** in Peckham, the only Vietnamese restaurant in London with one. Evening service starts at 6pm on weekdays.
 > - **Northern phở:** **Phở Thúy Tây** near Surrey Quays (four sources), where the beef phở takes around twenty hours.
 > - **Rice rolls:** **Việt Grill** on Kingsland Road (six sources), for Hanoi-style steamed bánh cuốn.
 > - **South-western cooking:** **Mien Tay** on Kingsland Road and in Fulham, for the Mekong catfish clay pot.
@@ -150,7 +150,7 @@ Booking: ahead | Seven or more take a set menu, £45 a head
 Button: Book a table | https://www.sevenrooms.com/explore/lairai/reservations/create/search/
 ```
 
-**The only Vietnamese restaurant in the UK or Ireland with a Michelin Bib Gourmand**, awarded in February 2026 — the guide's mark for good cooking at a fair price rather than a star.
+**The only Vietnamese restaurant in London with a Michelin Bib Gourmand**, awarded in February 2026 — the guide's mark for good cooking at a fair price rather than a star.
 
 ![A banh mi sandwich and a green papaya-style salad laid out on a table at Lai Rai, with steel cups](../../assets/articles/best-vietnamese-restaurants-london/lai-rai.jpg)
 

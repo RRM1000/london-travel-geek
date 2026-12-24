@@ -166,7 +166,7 @@ A selection; the [full restaurant list](/articles/eat-in-london-guide/) has more
 | --- | --- | --- | --- | --- |
 | **Kitchen Table** | Tasting menu | ££££ | 70 Charlotte Street | Two Michelin stars at a horseshoe counter; no menu given out in advance |
 | **Chishuru** | West African | ££££ | 3 Great Titchfield Street | Michelin-starred West African cooking on a fixed menu |
-| **Akoko** | West African | ££££ | 21 Berners Street | Michelin star; Nigeria, Ghana and Senegal over a grill and clay oven |
+| **Akoko** | West African | ££££ | 14 Wells Street, from 21 January 2027 | Michelin star; Nigeria, Ghana and Senegal over a grill and clay oven |
 | **Roka** | Robatayaki | ££££ | 37 Charlotte Street | The robata grill in the middle of the room |
 | **Berners Tavern** | Modern British | ££££ | 10 Berners Street | An Edwardian ballroom hung floor to ceiling with pictures |
 | **Sushi Atelier** | Sushi counter | £££ | 114 Great Portland Street | Omakase at the counter |

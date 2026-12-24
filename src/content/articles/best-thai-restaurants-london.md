@@ -488,6 +488,7 @@ Where: 181 King's Cross Road
 
 ## Continue planning your London trip
 
+- 🍽️ **[Bib Gourmand Restaurants in London](/articles/bib-gourmand-restaurants-london/)** — Kiln, Plaza Khao Gaeng, Kolae, Singburi and Kruk are on the list
 - 🥟 **[Best Chinese and East Asian Restaurants](/articles/best-chinese-east-asian-restaurants-london/)**
 - 🇯🇵 **[Best Japanese Restaurants in London](/articles/best-japanese-restaurants-london/)**
 - 🍣 **[The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/)**
