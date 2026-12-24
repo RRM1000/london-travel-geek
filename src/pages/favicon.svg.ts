@@ -13,12 +13,13 @@ const MARK_PATH =
 
 export const GET: APIRoute = () => {
   const isLondon = activeSite.id === "london";
-  // Blue Hour navy, white mark. Toolkit keeps its drawn compass.
-  const background = isLondon ? "#0E1B2C" : "#102536";
-  const foreground = "#FFFFFF";
+  // Red mark on white, as in the header logo. Taipei's is red on navy.
+  // Toolkit keeps its drawn compass.
+  const background = isLondon ? "#FFFFFF" : "#102536";
+  const foreground = isLondon ? "#FE312C" : "#FFFFFF";
   const mark = isLondon
     ? `<circle cx="32" cy="32" r="32" fill="${background}"/>` +
-      `<g transform="translate(17.090 8.32) scale(0.175407)">` +
+      `<g transform="translate(16.259 7.000) scale(0.185185)">` +
       `<path fill="${foreground}" fill-rule="evenodd" d="${MARK_PATH}"/></g>`
     : `<circle cx="32" cy="32" r="26" fill="${background}"/><circle cx="32" cy="32" r="19" fill="none" stroke="currentColor" stroke-width="4"/><path d="m41 23-5 13-13 5 5-13 13-5Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>`;
 
