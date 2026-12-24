@@ -1,7 +1,8 @@
 // Keeps /my-trip/ opening with no signal. Controls that page only (scope /my-trip/).
 // The page is asked for fresh first and the kept copy is the fallback; built assets never change, so the kept
 // copy is used first. The plan itself is kept by the page, in localStorage.
-const CACHE = "my-trip-v1";
+// ignoreVary: scripts and fonts are asked for with an Origin header, which the kept copy was not.
+const CACHE = "my-trip-v2";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
   e.waitUntil(
@@ -15,7 +16,7 @@ self.addEventListener("message", (e) => {
   e.waitUntil(
     caches.open(CACHE).then(async (c) => {
       await c.add(new Request(shell, { cache: "reload" })).catch(() => {});
-      await Promise.all(own.map(async (u) => { if (!(await c.match(u))) await c.add(u).catch(() => {}); }));
+      await Promise.all(own.map(async (u) => { if (!(await c.match(u, { ignoreVary: true }))) await c.add(u).catch(() => {}); }));
       // Drop the built files of an older version of the page.
       for (const r of await c.keys()) if (r.url !== shell && !own.includes(r.url)) await c.delete(r);
     }),
@@ -25,8 +26,8 @@ self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== self.location.origin) return;
   if (e.request.mode === "navigate") {
-    e.respondWith(fetch(e.request).catch(() => caches.match(shell).then((r) => r || Response.error())));
+    e.respondWith(fetch(e.request).catch(() => caches.match(shell, { ignoreVary: true }).then((r) => r || Response.error())));
   } else {
-    e.respondWith(caches.match(e.request).then((hit) => (hit && u.pathname.startsWith("/_astro/") ? hit : fetch(e.request).catch(() => hit || Response.error()))));
+    e.respondWith(caches.match(e.request, { ignoreVary: true }).then((hit) => (hit && u.pathname.startsWith("/_astro/") ? hit : fetch(e.request).catch(() => hit || Response.error()))));
   }
 });
