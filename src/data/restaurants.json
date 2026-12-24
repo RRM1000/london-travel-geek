@@ -5575,7 +5575,7 @@
    "district": "West",
    "borough": "Hammersmith and Fulham",
    "address": "Walham Grove, London SW6 1QJ, UK",
-   "postcode": "SW6 1QJ",
+   "postcode": "SW6 1QP",
    "lat": 51.483039,
    "lng": -0.196649,
    "station": "Fulham Broadway",
@@ -5588,7 +5588,7 @@
     "date",
     "groups"
    ],
-   "whyGo": "London's only Michelin-starred pub, and the venison comes from the owners' own stalking.",
+   "whyGo": "A pub with a Michelin star, and the venison comes from the owners' own stalking.",
    "signature": "Venison scotch egg",
    "signals": "3 sources: Balance Journal, The Infatuation, British Food Crew",
    "lists": [
@@ -20319,7 +20319,7 @@
     "solo",
     "groups"
    ],
-   "whyGo": "Named after the black-eyed bean fritter it is built around, from the Chishuru team - the casual counterpart to the starred room.",
+   "whyGo": "Named after the black-eyed bean fritter it is built around, from the Akoko team - the casual counterpart to the starred room.",
    "signature": "Akara",
    "sourceCount": "10",
    "sourceTiers": "A2 B4 C3 D1",
