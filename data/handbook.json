@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "inProgress": [],
   "nextUp": [
     {
@@ -112,6 +112,14 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-24",
+      "what": "Plaques map redesigned (commit f3dc6093, not pushed): a map in the site colours, cards with the plaque photo, portrait, dates and a short biography, a searchable list, filters, an 8-stop walk from any plaque, 3D buildings and shareable links. Free services only: OpenFreeMap tiles, Wikimedia photos. scripts/plaque-media.mjs refreshes the photos. Do not run scripts/fetch-plaques.mjs without --build: openplaques.org bars automated reading."
+    },
+    {
+      "date": "2026-12-24",
+      "what": "London Travel Geek favicon now red and white to match the logo (328f2edd, not pushed). Taipei Travel Geek favicon now navy (branch favicon-navy, not pushed)."
+    },
     {
       "date": "2026-12-23",
       "what": "The redesigned emails are live: the weekly newsletters, the approval link and the sign-up and itinerary emails (mailer v4, mailer-approve v5, newsletter v12). Checked with dry runs; nothing was sent. The Christmas weekend draft is made at 7am on 24 December and goes out at 9am on 25 December if nobody approves it sooner."
