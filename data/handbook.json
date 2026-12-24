@@ -2,13 +2,12 @@
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
   "updated": "2026-12-24",
-  "inProgress": [
-    "London update of 24 December, all on branch ltg-redesign and not pushed. Done: live travel panels, the live Thames level, My Trip with journey times, weather and offline use, one map style on every map, and 13 new guides (six museums, May to August, Chelsea Flower Show, the Boat Race, Pride). Being checked: Michelin stars, Bib Gourmand, omakase and new attractions 2027. Then a full build and Rob's go-ahead."
-  ],
+  "inProgress": [],
   "nextUp": [
     {
       "what": "January date tidy: about 70 guides reach their review date by 31 December, and the Christmas lines lapse by 2 January."
     },
+    "London, 21 January 2027: Akoko moves to 14 Wells Street; update its database row and run the facts-line sync on the West African guide. Before then: Café Spice Namasté stays out until it reopens.",
     {
       "what": "Tour prices that may have moved, to check on GetYourGuide: activities 215430, 2257, 1309, 795342, 365450, 1301, 64192 and 1247476."
     },
@@ -50,6 +49,7 @@
     "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why."
   ],
   "waitingOnRob": [
+    "Go-ahead to push the 24 December London update (branch ltg-redesign, full build passed): 17 new guides, live travel panels, live Thames level, My Trip upgrades, one map style, red favicon, plaque map, booking button fixes.",
     "Museum details whose sites we can't read: London Museum hours, bag rules and tickets after 31 December; Postal Museum prices and opening days; Wallace Collection hours and 2027 exhibition prices.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
     "Breakfast and brunch refresh: go-ahead for the fixes and additions from the 30 Nov review, and whether Hawksmoor still serves breakfast. Booking windows unknown for Nina, Lagana and Tiella (OpenTable); Carbone and Dorian need confirming.",
@@ -114,7 +114,7 @@
   "recentlyDone": [
     {
       "date": "2026-12-24",
-      "what": "Thirteen new guides written, checked and saved (ea3de5db, not pushed), and nine Book buttons that opened a page of code fixed, with a build check so it can't happen again (07979838)."
+      "what": "The London update is finished and the full build passed (809 pages), not pushed: 17 new guides, each checked by a second agent (six museums, May to August, Chelsea Flower Show, the Boat Race, Pride, Michelin stars, Bib Gourmand, omakase, new attractions 2027), live travel and Thames panels, My Trip journeys, weather and offline use, and nine broken Book buttons fixed with a build check."
     },
     {
       "date": "2026-12-24",
