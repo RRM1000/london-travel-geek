@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "inProgress": [],
   "nextUp": [
     {
@@ -112,6 +112,14 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-25",
+      "what": "New guide to London's unusual museums, new Tube strike dates including New Year, a private-rooms section in the pod hotels guide, and local previews no longer load GetYourGuide widgets. On branch ltg-redesign, not pushed."
+    },
+    {
+      "date": "2026-12-25",
+      "what": "The dead-link check that loaded GetYourGuide pages is paused: it was inflating the click count. A monthly Deactivated activities report from the partner site replaces it."
+    },
     {
       "date": "2026-12-24",
       "what": "The London update is finished and the full build passed (809 pages), not pushed: 17 new guides, each checked by a second agent (six museums, May to August, Chelsea Flower Show, the Boat Race, Pride, Michelin stars, Bib Gourmand, omakase, new attractions 2027), live travel and Thames panels, My Trip journeys, weather and offline use, and nine broken Book buttons fixed with a build check."
