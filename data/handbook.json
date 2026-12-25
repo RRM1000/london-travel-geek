@@ -5,6 +5,9 @@
   "inProgress": [],
   "nextUp": [
     {
+      "what": "Before 31 December: the New Year's Eve boat party (1521257) only earns if the site is published by then. The Booking.com sale line removes itself after 6 January."
+    },
+    {
       "what": "January date tidy: about 70 guides reach their review date by 31 December, and the Christmas lines lapse by 2 January."
     },
     "London, 21 January 2027: Akoko moves to 14 Wells Street; update its database row and run the facts-line sync on the West African guide. Before then: Café Spice Namasté stays out until it reopens.",
@@ -112,6 +115,18 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-25",
+      "what": "New guide: best bike tours in London, linked from the cycling, walking tours, bus tours, parks, Richmond and solo pages. The cycling page has a booking calendar. Not pushed."
+    },
+    {
+      "date": "2026-12-25",
+      "what": "Hotel search box now has a Booking.com and a Hotels.com button, and a current-sale line that removes itself (data/hotel-offers.json; node scripts/fetch-hotel-offers.mjs lists new sales). Also on the budget hotels and deals pages. Not pushed."
+    },
+    {
+      "date": "2026-12-25",
+      "what": "New Year's Eve masked ball boat, Harry Potter coach and cruise packages, a Thames single, return and day-pass table, and seven guides given best-selling tours they lacked. City Cruises' day pass price corrected to under £20. Not pushed."
+    },
     {
       "date": "2026-12-25",
       "what": "New guide to London's unusual museums, new Tube strike dates including New Year, a private-rooms section in the pod hotels guide, and local previews no longer load GetYourGuide widgets. On branch ltg-redesign, not pushed."
