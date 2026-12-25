@@ -194,7 +194,7 @@ Button: Visit the website | https://www.florence-nightingale.co.uk/visiting-us/
 
 *Inside the Florence Nightingale Museum. Photo: [Doyle of London](https://commons.wikimedia.org/wiki/File:Interior_of_the_Florence_Nightingale_Museum_%2801%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-The life of the founder of modern nursing, told between walls dressed as hedges and rose beds. It has her lamp from the Crimean War, her medicine chest and Athena, the little owl she rescued as an owlet and carried in her pocket, stuffed and in a glass case.
+The life of the founder of modern nursing, told between walls dressed as hedges and rose beds. It has her lamp from the Crimean War, her medicine chest and Athena, her pet owl, stuffed and in a glass case.
 
 **Look for it at parking level** in the hospital grounds, off Lambeth Palace Road. School groups visit Tuesday to Friday, 10am to 2pm in term time, and the museum opens until 8pm on the last Thursday of the month. The [South Bank guide](/articles/south-bank-area-guide/) covers what is on either side.
 
@@ -237,7 +237,7 @@ Button: Visit the website | https://www.novelty-automation.com/
 
 *My-Nuke, one of the machines. Photo: [Lord Belbury](https://commons.wikimedia.org/wiki/File:My_Nuke_arcade_machine.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-A narrow shop full of home-made arcade machines by the engineer Tim Hunkin, all of them jokes about modern life. You launder money, load a home nuclear reactor, get frisked by a pair of rubber gloves, or hold your hand in the cage of a panting dog for as long as you dare.
+A shop full of home-made arcade machines by the engineer Tim Hunkin, all of them jokes about modern life. You launder money, load a home nuclear reactor, get frisked by a pair of rubber gloves, or hold your hand in the cage of a panting dog for as long as you dare.
 
 **£28 buys 35 tokens, enough to play every machine once.** Five cost £6.
 
@@ -324,7 +324,7 @@ Button: Visit the website | https://www.testingworks.org.uk/visit
 
 *The testing machine. Photo: [Lars Plougmann](https://commons.wikimedia.org/wiki/File:Kirkaldy_Testing_Museum_testing_machine.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-David Kirkaldy built a hydraulic machine to find out how much load metal takes before it snaps, and moved it to this purpose-built works in 1874. It is 47 feet long, weighs 116 tons and still works. Metal from the collapsed Tay Bridge was tested here. The motto over the door is "Facts not Opinions".
+David Kirkaldy built a hydraulic machine to find out how much load metal takes before it snaps, and moved it to this purpose-built works in 1874. It is 47 feet long, weighs 116 tons and still works. The motto over the door is "Facts not Opinions".
 
 **Pay for the longer tour if you want to see something break.** Dates for early 2027:
 
@@ -528,9 +528,9 @@ Button: Visit the website | https://www.dennissevershouse.co.uk/
 
 *18 Folgate Street. Photo: [Bex Walton](https://commons.wikimedia.org/wiki/File:Dennis_Severs%27_House_-_2026-05-17.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-A Georgian house arranged as the home of an 18th-century family who always seem to be in the next room. Fires are lit and food is on the table. There are no labels, and on Sundays and Silent Nights nobody speaks.
+A Georgian house arranged as if the 18th-century family living there had just left the room. Fires are lit, clocks tick and the rooms smell of perfume and cloves. On a Silent visit, by day or by candlelight, nobody speaks.
 
-**There are no toilets, photography is not allowed, and it is not accessible by wheelchair.** The [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) passes two minutes away.
+**There are no toilets, photography is not allowed, and it is not accessible by wheelchair.** The [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) passes close by.
 
 Daytime visits with the house dressed for Christmas cost £18, to 10 January 2027. {until=2027-01-10}
 
@@ -550,7 +550,7 @@ Button: Visit the website | https://www.freud.org.uk/visit/
 
 *Freud's couch. Photo: [Zde](https://commons.wikimedia.org/wiki/File:Study_with_the_couch,_Freud_Museum_London,_18M0143.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-Sigmund Freud moved here in 1938 after fleeing Nazi-occupied Vienna, and his study was kept as he left it: the rug-covered couch his patients lay on, his desk crowded with ancient figures, and a chair designed for the way he liked to sit, sideways. Salvador Dalí's portrait of him hangs in the house.
+Sigmund Freud moved here in 1938 after fleeing Nazi-occupied Vienna, and his study was kept as he left it: the rug-covered couch his patients lay on, the desk with his favourite antiquities, and an oddly shaped chair designed to suit the way he sat. Salvador Dalí's portrait of him hangs in the house.
 
 **Add it to a day in [Hampstead](/articles/hampstead-area-guide/)**, uphill from here.
 
@@ -571,7 +571,7 @@ Button: Visit the website | https://raggedschoolmuseum.org.uk/
 
 *The classroom. Photo: [Marathon](https://commons.wikimedia.org/wiki/File:Schoolroom_in_the_Ragged_School_Museum_-_geograph.org.uk_-_8019510.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-Dr Barnardo opened a free school for the poorest East End children in these canalside warehouses in 1877, and it ran until 1908. The classroom has its old desks and inkwells, another room shows a family's kitchen and bed, and the café opens onto the canal towpath.
+Dr Barnardo opened a free school for the poorest East End children in these canalside warehouses in 1877, and it ran until 1908. The classroom has rows of old wooden desks with inkwells, and the café opens onto the canal towpath.
 
 **Come on the first Sunday of the month** for a Victorian lesson. The towpath outside is on our list of [London's best canal walks](/articles/best-canal-walks-london/).
 
