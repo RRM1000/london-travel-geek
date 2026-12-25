@@ -167,6 +167,7 @@ Behind the hill, and at 2,500 acres the largest of London's Royal Parks, so arri
 
 - **[The best parks and gardens in London](/articles/best-parks-gardens-london/)** — Richmond Park against the rest, and the other places to find deer and old oaks.
 - **[Seeing the deer in Richmond Park and Bushy Park](/articles/richmond-park-deer/)** — the rut, the birthing season, the 50-metre rule and the gate times.
+- **[Best bike tours in London](/articles/best-bike-tours-london/)** — including the e-bike ride from Battersea to Richmond Park.
 - **[Ted Lasso filming locations](/articles/ted-lasso-filming-locations-richmond/)** — the Prince's Head, Paved Court and the guided Ted Lasso walks.
 - **[Outdoor swimming in London](/articles/outdoor-swimming-london/)** — Pools on the Park and Hampton Pool, both outdoor and open through the winter.
 - **[Board game cafés in London](/articles/board-game-cafes-london/)** — Library Pot in Richmond and Ice & Dice in Teddington.

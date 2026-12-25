@@ -543,8 +543,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
   </script>
 
   <script>
-    // The stay strips: put the reader's dates on the Hotels.com search. The
-    // link already works without them, so this only ever adds.
+    // The stay strips: put the reader's dates on the Hotels.com and Booking.com
+    // searches. The links already work without them, so this only ever adds.
     const isoDay = (d: Date) => d.toISOString().slice(0, 10);
 
     // Once a reader has picked dates in any stay strip, every Hotels.com hotel
@@ -581,9 +581,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
     for (const form of document.querySelectorAll<HTMLFormElement>("[data-stay-strip-form]")) {
       const start = form.querySelector<HTMLInputElement>('input[name="startDate"]');
       const end = form.querySelector<HTMLInputElement>('input[name="endDate"]');
-      const go = form.querySelector<HTMLAnchorElement>(".stay-strip__go");
-      const base = go?.getAttribute("href");
-      if (!start || !end || !go || !base) continue;
+      const buttons = [...form.querySelectorAll<HTMLAnchorElement>(".stay-strip__go")];
+      if (!start || !end || !buttons.length) continue;
 
       const today = isoDay(new Date());
       start.min = today;
@@ -608,11 +607,15 @@ const hasAds = !isAdFree(Astro.url.pathname);
         if (!end.value || end.value <= start.value) end.value = isoDay(next);
       });
 
-      go.addEventListener("click", () => {
-        const dated = start.value && end.value && end.value > start.value;
-        go.setAttribute("href", dated ? `${base}&startDate=${start.value}&endDate=${end.value}` : base);
-        if (dated) rememberDates(start.value, end.value);
-      });
+      for (const go of buttons) {
+        const base = go.getAttribute("href") ?? "";
+        const [from, to] = (go.dataset.dateParams ?? "startDate,endDate").split(",");
+        go.addEventListener("click", () => {
+          const dated = start.value && end.value && end.value > start.value;
+          go.setAttribute("href", dated ? `${base}&${from}=${start.value}&${to}=${end.value}` : base);
+          if (dated) rememberDates(start.value, end.value);
+        });
+      }
 
       end.addEventListener("change", () => {
         if (start.value && end.value && end.value > start.value) rememberDates(start.value, end.value);
@@ -620,8 +623,13 @@ const hasAds = !isAdFree(Astro.url.pathname);
 
       form.addEventListener("submit", (e) => {
         e.preventDefault();
-        go.click();
+        buttons[0].click();
       });
+    }
+
+    // A sale that ended after this page was built.
+    for (const offer of document.querySelectorAll<HTMLElement>("[data-offer-ends]")) {
+      if ((offer.dataset.offerEnds ?? "") < isoDay(new Date())) offer.remove();
     }
   </script>
 
@@ -996,9 +1004,9 @@ const hasAds = !isAdFree(Astro.url.pathname);
     overflow: hidden;
   }
 
-  /* The Hotels.com stay strip, from remark-stay-strips. On a phone it is two
-     rows: the name, then the dates and the button. Where the column is wide
-     enough it is one. Mobile-first on purpose: built CSS turns max-width
+  /* The stay strip, from remark-stay-strips. On a phone it is three rows: the
+     name, the dates, then the two sites. Where the column is wide enough the
+     dates and the sites share one. Mobile-first on purpose: built CSS turns max-width
      queries into range syntax that iOS before 16.4 ignores, and a phone that
      ignores this min-width query still gets the layout meant for it. */
   .article__body :global(.stay-strip) {
@@ -1011,7 +1019,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
 
   .article__body :global(.stay-strip__form) {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
     gap: 0.45rem;
     margin: 0;
@@ -1122,9 +1130,16 @@ const hasAds = !isAdFree(Astro.url.pathname);
     color: var(--bg);
   }
 
+  .article__body :global(.stay-strip__offer) {
+    margin: 0.55rem 0 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
   @media (min-width: 46rem) {
     .article__body :global(.stay-strip__form) {
-      grid-template-columns: minmax(0, 1fr) 9.5rem 9.5rem auto;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 0.55rem;
     }
 
@@ -1138,7 +1153,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
     /* Bed, name and "ad" on the first line, the promise under them. */
     .article__body :global(.stay-strip__lead) {
       display: grid;
-      grid-column: auto;
       grid-template-areas: "icon name ad" "icon sub sub";
       grid-template-columns: 1.4rem auto 1fr;
       column-gap: 0.45rem;

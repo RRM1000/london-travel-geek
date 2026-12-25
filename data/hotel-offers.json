@@ -1,0 +1,14 @@
+{
+  "_note": "Hotel sales printed under the stay strips (src/lib/remark-stay-strips.mjs). Only offers CJ lists for one of our joined hotel programmes, with an end date. `ends` is the last day the line shows: the build drops it after that, and the page script hides it for readers of an older build. Find new ones with `node scripts/fetch-hotel-offers.mjs`, then add them here by hand.",
+  "offers": [
+    {
+      "merchant": "Booking.com",
+      "cjLinkId": "17344162",
+      "text": "15% or more off end-of-year stays",
+      "ends": "2027-01-06",
+      "destination": "https://www.booking.com/dealspage.html?campaign_id=late_escape&label=sp_mp_late_escape",
+      "cjEnds": "2027-01-07 08:59",
+      "added": "2026-12-25"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 ---
 title: "Thames River Cruises in London: Which to Book and What They Cost"
 seoTitle: "Thames River Cruises London 2027: Prices & Routes"
-description: "Every kind of Thames cruise compared on price, piers and commentary. Westminster to Greenwich from £14.62 online, a £9 City Cruises day pass, lunch from £43, dinner from £99, speedboats from £59.95 and the seasonal boat to Kew and Hampton Court."
+description: "Every kind of Thames cruise compared on price, piers and commentary. Westminster to Greenwich from £14.62 online, a City Cruises day pass for under £20, lunch from £43, dinner from £99, speedboats from £59.95 and the seasonal boat to Kew and Hampton Court."
 publishedAt: 2026-06-15
-updatedAt: 2026-12-21
+updatedAt: 2026-12-25
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -18,11 +18,11 @@ tags: [Thames cruises, river cruises, City Cruises, Thames River Sightseeing, Ub
 draft: false
 faq:
   - q: "Which Thames cruise is best?"
-    a: "For sightseeing, a narrated boat from Westminster to Greenwich: Thames River Sightseeing from £14.62 one way online, or City Cruises at £15, both with commentary from the crew. City Cruises' one-day hop-on hop-off pass is £9 online, the cheapest narrated option on the river. For a meal, City Cruises' lunch cruise from £43 covers the same landmarks as the £99 dinner. For thrills, Thames Rockets' 50-minute speedboat from the London Eye is £59.95."
+    a: "For sightseeing, a narrated boat from Westminster to Greenwich: Thames River Sightseeing from £14.62 one way online, or City Cruises at £15, both with commentary from the crew. City Cruises' one-day hop-on hop-off pass is under £20 online, less than its own return ticket. For a meal, City Cruises' lunch cruise from £43 covers the same landmarks as the £99 dinner. For thrills, Thames Rockets' 50-minute speedboat from the London Eye is £59.95."
   - q: "How much is a Thames river cruise?"
-    a: "Prices in September 2026: Westminster to Greenwich one way £14.62 to £15 online, return £19.12 to £21. Day passes £9 (City Cruises, online) to £29.30 (Uber Boat). Lunch cruise from £43, afternoon tea from £55, dinner from £99, all City Cruises adult prices that rise on busy dates. Speedboats £59.95 to £84.95. Westminster to Hampton Court on the seasonal upriver boat is £27 one way."
+    a: "Prices in September 2026: Westminster to Greenwich one way £14.62 to £15 online, return £19.12 to £21. Day passes from under £20 (City Cruises, online) to £29.30 (Uber Boat). Lunch cruise from £43, afternoon tea from £55, dinner from £99, all City Cruises adult prices that rise on busy dates. Speedboats £59.95 to £84.95. Westminster to Hampton Court on the seasonal upriver boat is £27 one way."
   - q: "Is the Uber Boat cheaper than a cruise?"
-    a: "Only slightly, and not always. Westminster to Greenwich on Uber Boat is £12.40 by contactless at most times, against £14.62 online with Thames River Sightseeing and £15 with City Cruises. The Uber Boat is faster and runs every 10 to 20 minutes, but has no commentary unless you buy its £2.50 audio guide. City Cruises' £9 one-day pass beats all three."
+    a: "Only slightly, and not always. Westminster to Greenwich on Uber Boat is £12.40 by contactless at most times, against £14.62 online with Thames River Sightseeing and £15 with City Cruises. The Uber Boat is faster and runs every 10 to 20 minutes, but has no commentary unless you buy its £2.50 audio guide. A day of hop-on hop-off is under £20 with City Cruises' one-day pass, against £29.30 online for Uber Boat's."
   - q: "Do Thames cruises run in winter?"
     a: "Yes. City Cruises sails every day of the year; from 26 October 2026 its last departure from Westminster to Greenwich is 14:40. Thames River Sightseeing runs a winter timetable from 2 November with no service on 24, 25 and 26 December. Uber Boat and Thames Rockets run all year. The upriver boat to Kew, Richmond and Hampton Court is seasonal and tide-dependent."
   - q: "Can you do a Thames dinner cruise?"
@@ -31,10 +31,10 @@ faq:
     a: "About an hour on Thames River Sightseeing and 70 minutes on City Cruises, with commentary on both. Uber Boat takes 27 minutes from Tower Pier to Greenwich. A City Cruises return takes around three hours including the stops."
 ---
 
-**Westminster to Greenwich by narrated boat costs £14.62 to £15 one way online, and City Cruises sells a one-day hop-on hop-off pass for £9.** That pass is cheaper than tapping a card on the commuter Uber Boat. Lunch cruises start at £43 and speedboats at £59.95.
+**Westminster to Greenwich by narrated boat costs £14.62 to £15 one way online, and City Cruises sells a one-day hop-on hop-off pass for under £20.** The commuter Uber Boat covers the same stretch for £12.40, without the commentary. Lunch cruises start at £43 and speedboats at £59.95.
 
 > 💡 **The Short Version.**
-> - **Sightseeing:** [Thames River Sightseeing](https://thamesriversightseeing.com/booking-tickets/westminster-to-greenwich-thames-river-sightseeing/) from Westminster to Greenwich, from £14.62 online, about an hour with live commentary. [City Cruises](https://www.cityexperiences.com/london/city-cruises/river-thames-sightseeing/) is £15 single and £21 return, online only, or £9 for its one-day pass. Uber Boat is cheap and fast at £12.40 by contactless, with no commentary.
+> - **Sightseeing:** [Thames River Sightseeing](https://thamesriversightseeing.com/booking-tickets/westminster-to-greenwich-thames-river-sightseeing/) from Westminster to Greenwich, from £14.62 online, about an hour with live commentary. [City Cruises](https://www.cityexperiences.com/london/city-cruises/river-thames-sightseeing/) is £15 single and £21 return, online only, or under £20 for its one-day pass. Uber Boat is cheap and fast at £12.40 by contactless, with no commentary.
 > - **Meals:** City Cruises lunch from £43, afternoon tea from £55 and dinner from £99, all booked ahead.
 > - **Speed:** Thames Rockets from £59.95 for 50 minutes. No pregnant passengers.
 > - **Upriver:** one boat a day to Kew, Richmond and Hampton Court, £27 one way.
@@ -43,7 +43,7 @@ faq:
 
 ```book-box
 Title: Ways to book a Thames cruise
-Option: Cheapest | One-day river pass | £9 | Hop on and off at Westminster, the London Eye, Tower and Greenwich, with the captain's commentary. | Check dates | 1382143
+Option: All day | One-day river pass | Under £20 | Hop on and off at Westminster, the London Eye, Tower and Greenwich, with the captain's commentary. | Check dates | 1382143
 Option: Lunch on board | Two-course lunch cruise | £36 | 105 minutes on the river, with tea and coffee. | Check dates | 26664
 Option: An evening out | Dinner cruise with dancing | From £79 | Three hours with a live performance. | Check dates | 5275
 Option: Fast | Speedboat with a comedian guide | From £65 | 50 minutes. Not for pregnant passengers or anyone with a back or neck condition. | Check dates | 16670
@@ -54,7 +54,7 @@ Note: Prices are for one adult in September 2026.
 
 | If you want | Book | Adult price | Details |
 | --- | --- | --- | --- |
-| Landmarks with a guide, cheapest | City Cruises one-day pass | £9 online | Unlimited trips between Westminster, London Eye, Tower and Greenwich piers until the last boat; captain's commentary in English, app in 14 languages |
+| Landmarks with a guide, all day | City Cruises one-day pass | under £20 online | Unlimited trips between Westminster, London Eye, Tower and Greenwich piers until the last boat; captain's commentary in English, app in 14 languages |
 | Westminster to Greenwich, one way | Thames River Sightseeing | from £14.62 online | An hour with the skipper talking; tickets also sold at the pier, and good on any sailing that day |
 | Just to get there | Uber Boat | £12.40 contactless | Every 10 to 20 minutes, faster, indoor seats; no commentary |
 | A sit-down meal | City Cruises lunch or dinner | from £43 / £99 | Fixed boarding time, pre-booked only; window tables seat two |
@@ -63,11 +63,28 @@ Note: Prices are for one adult in September 2026.
 | Kew, Richmond or Hampton Court | Thames River Boats | £20 / £22 / £27 single | One departure a day from Westminster at 11:00; three and a quarter hours to Hampton Court |
 | London lit up at night | Illuminated River tour, Uber Boat | £19.90 | Saturdays at 21:30 from Tower Pier, until 8 May 2027 |
 
+### Single, return or day pass?
+
+| Ticket | City Cruises | Thames River Sightseeing | Uber Boat |
+| --- | --- | --- | --- |
+| **Single**, Westminster to Greenwich | £15 | from £14.62 | £12.40 by contactless |
+| **Return** | £21 | from £19.12 | Two singles, £24.80 |
+| **One-day pass**, hop on and off | Under £20 | from £21.21, with a second day free | £29.30 online |
+| **24-hour pass** | £24.95 | — | — |
+| **Commentary** | Captain, in English; app in 14 languages | Skipper, live | £2.50 audio guide |
+
+- **One trip, sitting still:** a single. Come back by DLR or train from Greenwich.
+- **There and back, or any stop on the way:** City Cruises' one-day pass costs less than its own return.
+- **Two days on the river:** Thames River Sightseeing's pass, which adds Embankment, Festival and Bankside piers.
+- **Late starters:** the 24-hour pass runs into the next day, so an afternoon and the following morning both count.
+
+A pass covers sightseeing boats only. Lunch, dinner, afternoon tea and speedboats are separate tickets.
+
 ## Book a cruise direct
 
 The cruises that cover most people, bookable on GetYourGuide:
 
-- **£9** — <a href="https://www.getyourguide.com/activity/-t1382143?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">City Cruises one-day unlimited river pass</a> — the same £9 pass as on City Cruises' own site: Westminster, London Eye, Tower and Greenwich piers, captain's commentary, 4.5 from 816 reviews
+- **Under £20** — <a href="https://www.getyourguide.com/activity/-t1382143?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">City Cruises one-day unlimited river pass</a> — Westminster, London Eye, Tower and Greenwich piers, captain's commentary, 4.5 from 1,199 reviews
 - **£17** — <a href="https://www.getyourguide.com/activity/-t71379?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Westminster to Greenwich cruise, one way or return</a> — the most reviewed Thames cruise on GetYourGuide, 4.5 from 25,506 reviews, with a downloadable audio commentary
 - **£16** — <a href="https://www.getyourguide.com/activity/-t193403?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">45-minute circular cruise from the London Eye, with an optional London Eye ticket</a> — live commentary, back where you started, 4.5 from 4,463 reviews
 - **£25** — <a href="https://www.getyourguide.com/activity/-t5273?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hop-on hop-off sightseeing cruise</a> — Westminster, London Eye, Tower and Greenwich piers, 4.4 from 3,297 reviews
@@ -82,7 +99,7 @@ The two main narrated services between Westminster and Greenwich both pass the H
 
 Boats leave **Westminster Pier every 40 minutes from 10:00**, calling at **London Eye Pier, Tower Pier and Greenwich**. The captain gives a commentary in English, and the City Experiences app carries it in 14 other languages. Each boat has an open upper deck, a heated saloon, a bar and toilets with baby changing and disabled facilities.
 
-- **Tickets (September 2026):** single **£15**, return **£21**; children 5 to 15 **£10.25** and **£15**; under-5s free. A [24-hour hop-on hop-off pass](https://www.cityexperiences.com/london/city-cruises/river-red-rover/) is **£24.95** (family of two adults and three children £49), and the [one-day pass](https://www.cityexperiences.com/london/city-cruises/1-day-hop-on-hop-off-river-pass/) is **£9**, child **£7.50**.
+- **Tickets (September 2026):** single **£15**, return **£21**; children 5 to 15 **£10.25** and **£15**; under-5s free. A [24-hour hop-on hop-off pass](https://www.cityexperiences.com/london/city-cruises/river-red-rover/) is **£24.95** (family of two adults and three children £49), and the [one-day pass](https://www.cityexperiences.com/london/city-cruises/1-day-hop-on-hop-off-river-pass/) is **under £20**.
 - **Online only.** The sightseeing ticket cannot be bought at the piers.
 - **Journey times:** Westminster to Tower 40 minutes, Westminster to Greenwich 70 minutes, Tower to Greenwich 30 minutes.
 - **Last boat to Greenwich** from Westminster: **14:40** on the winter timetable, which runs from 26 October 2026 to 22 March 2027. The [timetable](https://www.cityexperiences.com/london/city-cruises/sightseeing-schedule/) lists every departure.

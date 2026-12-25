@@ -59,6 +59,8 @@ The offers ending soonest come first, then deals that run every day. Click one f
 - 🎟️ **[Is the London Pass worth it?](/articles/london-pass-guide/)**: which itineraries it pays on and which it loses on. If it suits yours, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=london-deals" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - 🧭 **[London on a budget](/articles/london-on-a-budget/)**: what a careful day and a comfortable day cost, and how to pay less for each part.
 
+<div data-stay-strip></div>
+
 ## Gyms, spas, cinemas and games
 
 - 🏋️ **[London gyms](/articles/best-gyms-london/#january-2027-joining-offers)**: joining offers, day passes and free trials, and council swims from £3.20.

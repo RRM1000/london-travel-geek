@@ -67,6 +67,8 @@ Every hotel here is named by independent lists, blogs and travellers, and was ke
 | [The Z Hotel Shoreditch](#the-z-hotel-shoreditch) | £150 | £95 | Shoreditch: 1 min walk to Old Street |
 | [Good Hotel London](#good-hotel-london) | £150 | £75 | Royal Victoria Dock: 9 min walk to Custom House |
 
+<div data-stay-strip></div>
+
 ## What a night actually costs
 
 Each hotel was priced on its cheapest double or twin for two adults, for one night, with taxes and fees, on the five nights below; at some that is a windowless room. **Its typical night is the middle of those prices**, and that decides whether it's in.
@@ -565,6 +567,8 @@ These hotels are named by four or more independent sources, but their typical ni
 | [The Hoxton, Holborn](hotelscom:266481024) | 4 | £304 | £239 to £369 |
 
 The Corner London City, the most-cited budget hotel of all, was £132 on the October Sunday and £153 on the December Saturday, and sold out on the October Saturday; its 2027 prices on Hotels.com run from £446 to £1,008 a night. The Culpeper had rooms on two of the five nights, at £185 both times, and St. Athans Hotel on one, at £106.
+
+<div data-stay-strip></div>
 
 ## The budget chains, compared
 

@@ -3,7 +3,7 @@ title: "Cycling in London: Bike Hire, E-Bikes and the E-Scooter Rules"
 seoTitle: "London Bike Hire & E-Scooters 2027: Prices and the Law"
 description: "What Santander Cycles and Forest actually cost, why a privately owned e-scooter is illegal to ride in London, and the licence rule that catches visitors out."
 publishedAt: 2026-08-28
-updatedAt: 2026-10-26
+updatedAt: 2026-12-25
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -92,7 +92,9 @@ A guided ride covers the central sights without you having to find the route, an
 | <a href="https://www.getyourguide.com/activity/-t68396?partner_id=WWP7I0R&amp;cmp=cycling-bike-hire-scooters-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Private Gold Classic tour</a> | £265 for up to 4 | 3 hours | 4.8 from 107 reviews | A private, child-friendly ride with a guide, on traditional bikes or e-bikes |
 | <a href="https://www.getyourguide.com/activity/-t38977?partner_id=WWP7I0R&amp;cmp=cycling-bike-hire-scooters-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court Palace bike tour</a> | £300 for up to 4 | 3½ hours | 5.0 from 28 reviews | The Thames out to Hampton Court Palace, with a market stop to buy lunch and a picnic in the old royal hunting ground |
 
-For the same ground on foot, see our [walking tours guide](/articles/best-walking-tours-london/).
+Our [best bike tours in London](/articles/best-bike-tours-london/) guide compares these and the e-bike, family and evening rides by route, start point and minimum age. For the same ground on foot, see our [walking tours guide](/articles/best-walking-tours-london/).
+
+<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="27370" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cycling-bike-hire-scooters-london-london-bike-tour" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="159101,15875,27370"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -186,6 +188,7 @@ Central London traffic is not the whole picture. These are traffic-free or near 
 - 💷 **[London Transport Costs and Fares](/articles/london-public-transport-costs-and-fares/)**
 - 🎫 **[Oyster Card Guide](/articles/oyster-card-guide-london/)**
 - ⛵ **[How to Use London's River Boats](/articles/how-to-use-london-river-boats/)**
+- 🚲 **[Best Bike Tours in London](/articles/best-bike-tours-london/)**
 - 🌳 **[Best Parks and Gardens in London](/articles/best-parks-gardens-london/)**
 - 🚶 **[London Walks Along the Thames](/articles/london-walks-along-the-thames/)**
 

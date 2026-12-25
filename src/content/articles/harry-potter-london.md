@@ -3,7 +3,7 @@ title: "Harry Potter in London: Everything a Fan Can Actually Do"
 seoTitle: "Harry Potter London 2027: Prices & What to Skip"
 description: "Studio Tour tickets are £58.50 for 2026 dates and cannot be bought on the door. Cursed Child is now one play. The Cauldron has closed. Prices, addresses and what to skip."
 publishedAt: 2026-09-05
-updatedAt: 2026-11-19
+updatedAt: 2026-12-25
 reviewBy: 2027-01-15
 sites:
   - london
@@ -99,6 +99,18 @@ Tickets are non-refundable but can be moved for a £10 admin fee, so **sold-out 
 **The shuttle bus is included in your entry ticket.** It runs at least every half hour from 9.20am, with earlier services from 8.15am on 9am-opening days, and the last one back leaves when the tour closes.
 
 Oyster and contactless are valid all the way to Watford Junction, which sits outside the London zones, so budget the return separately rather than assuming your daily cap covers it. **An off-peak return is £14.40, so a full adult day out is £72.90 on a 2026 ticket (£75.40 on a 2027 one) before food.** The official alternative is a Golden Tours ticket-and-transfer package by branded coach from central London, from £95.50 — about £23 more than doing it yourself.
+
+**Ticket and transport together**, for when the studio's own site has sold out of your date:
+
+| Package | Adult price | Leaves from |
+| --- | --- | --- |
+| <a href="https://www.getyourguide.com/activity/-t31392?partner_id=WWP7I0R&amp;cmp=harry-potter-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Entry and coach from Victoria</a> | From £92 | Victoria Coach Station |
+| <a href="https://www.getyourguide.com/activity/-t82665?partner_id=WWP7I0R&amp;cmp=harry-potter-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Entry and coach from King's Cross</a> | From £92 | King's Cross |
+| <a href="https://www.getyourguide.com/activity/-t52391?partner_id=WWP7I0R&amp;cmp=harry-potter-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Entry and coach, with an extended stay option</a> | From £92 | Victoria, Paddington or Marble Arch |
+| <a href="https://www.getyourguide.com/activity/-t297085?partner_id=WWP7I0R&amp;cmp=harry-potter-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Entry and hotel pickup</a> | From £158 | Your Zone 1 hotel, in a shared car |
+| <a href="https://www.getyourguide.com/activity/-t469400?partner_id=WWP7I0R&amp;cmp=harry-potter-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Entry and a Thames cruise</a> | From £82.64 | No transport to the studio; the cruise is from Westminster or Tower Pier |
+
+The [Studio Tour guide](/articles/harry-potter-studio-tour/#tour-packages-compared-and-what-they-really-cost) compares all the packages, including the Oxford day trip.
 
 ### How long, and what it is like
 

@@ -443,6 +443,7 @@ Where: Barnes · twenty minutes from Hammersmith
 - 👀 **[The Best Views in London](/articles/best-views-london/)**
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🦌 **[Richmond Area Guide](/articles/richmond-area-guide/)**
+- 🚲 **[Best Bike Tours in London](/articles/best-bike-tours-london/)** — guided rides through the royal parks
 - 🧖 **[Saunas and Cold Plunges in London](/articles/saunas-cold-plunge-london/)** — including the winter sauna at Parliament Hill Lido.
 - 🌳 **[Hampstead Area Guide](/articles/hampstead-area-guide/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**

@@ -3,7 +3,7 @@ title: "The Harry Potter Studio Tour: Tickets, Extras and How to Get There"
 seoTitle: "Harry Potter Studio Tour London: Prices and Travel"
 description: "Warner Bros. Studio Tour London costs £58.50 for 2026 dates and cannot be bought on the door. Every optional extra with its price, the cheapest ways to get there from London, and what is included."
 publishedAt: 2026-09-20
-updatedAt: 2026-12-21
+updatedAt: 2026-12-25
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -84,7 +84,7 @@ The family price is not a separate product. Put two adults and two children in t
 
 **The coach packages are one product sold by several companies.** Four resellers run the same day out (a coach from central London, about four hours inside, a rep with the tickets) from Victoria, Bloomsbury, King's Cross, Paddington and Marble Arch. The Victoria coach has the most reviews, 4.7 from almost 29,000. Only two others add something: the Victoria, Paddington or Marble Arch coach sells an extended stay of about six hours inside, and the branded bus, run by Golden Tours, is the only one listed as wheelchair accessible.
 
-**The Studio Tour and Thames cruise** is the ticket and a hop-on hop-off cruise from Westminster or Tower Pier, which you can take on a different day, with **no transport at all**. <a href="https://www.getyourguide.com/activity/-t469400?partner_id=WWP7I0R&amp;cmp=harry-potter-studio-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The package</a> is rated 4.8 from 1,194 reviews, from £82.64 but more on most dates, and non-refundable. Bought separately, the £58.50 ticket and City Cruises' [£9 one-day river pass](/articles/thames-river-cruises-london/) come to £67.50.
+**The Studio Tour and Thames cruise** is the ticket and a hop-on hop-off cruise from Westminster or Tower Pier, which you can take on a different day, with **no transport at all**. <a href="https://www.getyourguide.com/activity/-t469400?partner_id=WWP7I0R&amp;cmp=harry-potter-studio-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The package</a> is rated 4.8 from 1,194 reviews, from £82.64 but more on most dates, and non-refundable. Bought separately, the £58.50 ticket and City Cruises' [one-day river pass](/articles/thames-river-cruises-london/), under £20, come to less than £78.50.
 
 **The Studio Tour and Oxford day trip** is the only package that adds a second place: a guided walk round Oxford in the morning, then the Studio Tour, back in London after 11 hours. It is rated 4.7 from about 5,500 reviews, from £152. Our [Oxford day trip guide](/articles/oxford-day-trip/) covers the city on its own.
 

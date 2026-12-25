@@ -383,6 +383,24 @@ export const stayFreeCancelLink = (slug) => {
   return `https://www.anrdoezrs.net/links/${CJ_PID}/type/dlg/sid/${sid}/${STAY_SEARCH_FREE_CANCEL_URL}`;
 };
 
+// Booking.com's London search, beside Hotels.com's in the stay strip. Rob, 25
+// December 2026: let readers choose, then compare clicks and bookings in CJ.
+// CJ's own terms on that day: Booking.com 4% with a one-day window; Hotels.com
+// 8% with seven days, falling to 4% on 1 January 2027. The address follows the
+// search links Booking.com supplies through CJ; &checkin=…&checkout=… is added
+// by the page script. nflt=fc%3D2 is its free-cancellation filter.
+export const BOOKING_SEARCH_URL =
+  "https://www.booking.com/searchresults.en-gb.html?ss=London%2C%20United%20Kingdom&group_adults=2&no_rooms=1";
+export const bookingSearchLink = (slug, { freeCancel = false } = {}) => {
+  if (!CJ_PID) return "";
+  const sid = `${freeCancel ? "fc-" : ""}${String(slug ?? "").replace(/[^a-z0-9-]/gi, "")}`.slice(0, 64);
+  return `https://www.anrdoezrs.net/links/${CJ_PID}/type/dlg/sid/${sid || "strip"}/${BOOKING_SEARCH_URL}${freeCancel ? "&nflt=fc%3D2" : ""}`;
+};
+
+/** A CJ-tracked link to a merchant's sale page, from data/hotel-offers.json. The sid separates it from the searches. */
+export const hotelOfferLink = (destination, slug) =>
+  withCjSid(cj(destination), `offer-${String(slug ?? "").replace(/[^a-z0-9-]/gi, "")}`);
+
 // The guides whose readers are choosing a place to stay. Not food or SIM pages:
 // a hotel search beside a burger list reads as an ad break, not a service.
 export const STAY_STRIP_CATEGORIES = new Set([

@@ -131,7 +131,7 @@ A food tour is a long lunch eaten with the group, stop by stop. The food is incl
 
 *£45 · 3½ hours · 4.9 from 614 reviews · <a href="https://www.getyourguide.com/activity/-t17285?partner_id=WWP7I0R&amp;cmp=solo-traveller-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
-**The City and the East End by bike, from medieval London to its stranger characters**, covering more ground in an afternoon than a walk can. For the royal side instead, the [Royal Parks and Palaces afternoon ride](https://www.getyourguide.com/activity/-t151133?partner_id=WWP7I0R&amp;cmp=solo-traveller-tours-london) is £39 for 3½ hours, 4.9 from 105 reviews. Our [cycling guide](/articles/cycling-bike-hire-scooters-london/) covers hiring a bike to ride on your own.
+**The City and the East End by bike, from medieval London to its stranger characters**, covering more ground in an afternoon than a walk can. For the royal side instead, the [Royal Parks and Palaces afternoon ride](https://www.getyourguide.com/activity/-t151133?partner_id=WWP7I0R&amp;cmp=solo-traveller-tours-london) is £39 for 3½ hours, 4.9 from 105 reviews. Our [cycling guide](/articles/cycling-bike-hire-scooters-london/) covers hiring a bike to ride on your own. The other group rides are in [best bike tours in London](/articles/best-bike-tours-london/).
 
 ![Two riders getting on red cruiser bikes on a park path, with grass, trees and pigeons behind](../../assets/articles/solo-traveller-tours-london/bike-tour-london-park.jpg)
 

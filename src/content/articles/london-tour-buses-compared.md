@@ -321,6 +321,7 @@ Worth it if:
 - 🚌 **[How to Use London Buses and Trams](/articles/how-to-use-london-buses-and-trams/)**
 - 💷 **[London Transport Costs and Fares](/articles/london-public-transport-costs-and-fares/)**
 - 🚲 **[Cycling and Bike Hire in London](/articles/cycling-bike-hire-scooters-london/)**
+- 🚴 **[Best Bike Tours in London](/articles/best-bike-tours-london/)** — guided rides past the same landmarks
 - ⛵ **[How to Use London's River Boats](/articles/how-to-use-london-river-boats/)**
 - 🗓️ **[Three Days in London](/articles/three-days-in-london-itinerary/)**
 - ⛪ **[St Paul's Cathedral](/articles/st-pauls-cathedral-guide/)**, **[Tower Bridge](/articles/tower-bridge-guide/)** and the **[Tower of London](/articles/tower-of-london-guide/)**: three stops on the routes, each with its own ticket rules

@@ -326,5 +326,6 @@ Choose from three trails, **Westminster, Brixton or the City of London**, each o
 * **Rather go on your own?** Our self-guided walks cover [Westminster](/articles/westminster-walk/), [the City](/articles/city-of-london-walk/), [the South Bank](/articles/south-bank-walk/), [Covent Garden](/articles/covent-garden-walk/) and [Shoreditch and Spitalfields](/articles/shoreditch-spitalfields-walk/), with maps.
 * **Travelling alone?** [The best tours in London for solo travellers](/articles/solo-traveller-tours-london/) picks the pub walks, tip-based tours and day trips where joining on your own is normal.
 * **Want a photographer on the walk?** [Photography tours and photoshoots in London](/articles/london-photography-tours/) covers photo walks, night walks and private shoots.
+* **Rather cycle?** [The best bike tours in London](/articles/best-bike-tours-london/) cover the same sights in about three hours, on a bike or an e-bike.
 * **Already buying a bus tour?** Tootbus and Big Bus tickets bundle in some walking tours. See [London tour buses compared](/articles/london-tour-buses-compared/).
 * **Choosing where to walk?** [The best areas to visit in London](/articles/best-areas-to-visit-london/) compares the neighbourhoods by what each is best for, how long it takes and the best day to go.

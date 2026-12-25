@@ -113,6 +113,8 @@ Every current gym deal is in our [London gyms guide](/articles/best-gyms-london/
 - **[Bruges](/articles/bruges-day-trip/)**: the free Winter Glow festival runs to 31 January 2027 ([Visit Bruges](https://www.visitbruges.be/en)).
 - **[Paris](/articles/paris-day-trip/)**: the Louvre's free first-Friday evening skips January in 2027, because 1 January is a closed day; the next is Friday 5 February, after 6pm ([Louvre](https://www.louvre.fr/en/visit/hours-admission)).
 
+<div data-stay-strip></div>
+
 ## Getting there and around in January 2027
 
 ⚠️ **Over Christmas and New Year:** no TfL services run on Christmas Day, almost no National Rail trains run on Boxing Day, and engineering work affects Paddington and Liverpool Street until Sunday 3 January. Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the closures. {until=2027-01-03}
