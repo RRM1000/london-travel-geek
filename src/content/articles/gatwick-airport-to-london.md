@@ -3,7 +3,7 @@ title: "Gatwick Airport to London: Every Transport Option Compared"
 seoTitle: "Gatwick Airport to London: Express £24, Southern £10.70"
 description: "The Gatwick Express costs £24.00 with contactless and takes 31 minutes to Victoria. Southern takes 32 to 34 minutes for £10.70 off-peak, and Thameslink runs direct to London Bridge and St Pancras."
 publishedAt: 2026-08-01
-updatedAt: 2026-12-17
+updatedAt: 2026-12-25
 reviewBy: 2027-03-01
 sites:
   - london
@@ -115,6 +115,7 @@ Flying home from Gatwick? Entry to the <a href="https://www.getyourguide.com/act
 * **Route:** Gatwick to London Victoria, non-stop, in 31 minutes.
 * **Trains:** twice an hour. On weekdays in January 2027 the first leaves Gatwick at 05:41 and the last at 23:10.
 * **Fare:** £24.00 with contactless or Oyster, which doesn't count towards the daily cap. Buying online in advance at gatwickexpress.com takes 10% off.
+* **Booking a set date:** GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t471219?partner_id=WWP7I0R&amp;cmp=gatwick-airport-to-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Gatwick Express ticket</a> too, rated 4.5 from 364 reviews.
 
 **Travelling in a group of three or more?** A GroupSave ticket takes a third off the fare.
 

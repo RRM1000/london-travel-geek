@@ -3,7 +3,7 @@ title: "Charles Dickens Museum: Tickets, Opening Hours and Christmas at 48 Dough
 seoTitle: "Charles Dickens Museum: Tickets, Hours, Christmas"
 description: "The Charles Dickens Museum at 48 Doughty Street is £14 for an adult and open Wednesday to Sunday. The house is dressed for a Victorian Christmas to 3 January 2027, with A Christmas Carol performed in the house and a £25 Christmas Eve opening."
 publishedAt: 2026-12-13
-updatedAt: 2026-12-13
+updatedAt: 2026-12-25
 reviewBy: 2027-01-01
 sites:
   - london
@@ -92,6 +92,8 @@ From 11 November 2026 to 3 January 2027 the house is decorated for a Victorian C
 
 Art Fund and ICOM free entry does not cover Christmas Eve.
 
+**A Dickens walk to go with it:** <a href="https://www.getyourguide.com/activity/-t1553750?partner_id=WWP7I0R&amp;cmp=charles-dickens-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">A Christmas Carol: Dickens' London walking tour</a> is from about £24, rated 4.9 from 53 reviews.
+
 ---
 
 ## What's inside
@@ -109,6 +111,8 @@ Allow about an hour. A staff-operated platform lift links four levels; ask at th
 ### Guided tours
 
 Out-of-hours guided tours of the house cost **£28** plus a 75p booking fee, for ages 12 and up, usually every second Wednesday at 5pm. Tickets cannot be refunded or exchanged. [Book a guided tour](https://dickensmuseum.digitickets.co.uk/category/50837).
+
+For his London outside the house, the <a href="https://www.getyourguide.com/activity/-t1562708?partner_id=WWP7I0R&amp;cmp=charles-dickens-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Shakespeare, Dickens and London's writers walking tour</a> is from about £30, rated 5.0 from 14 reviews.
 
 ---
 

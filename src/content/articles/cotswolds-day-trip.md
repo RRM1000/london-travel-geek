@@ -3,7 +3,7 @@ title: "The Cotswolds from London: Which Villages You Can Actually Reach"
 seoTitle: "Cotswolds Day Trip from London: Trains and Buses"
 description: "The Cotswolds is not one place and it has almost no buses between villages. Paddington to Moreton-in-Marsh is £54 return and the 801 bus gets you to Stow and Bourton hourly, including Sundays. Bibury and Broadway have no Sunday service at all."
 publishedAt: 2026-09-15
-updatedAt: 2026-12-21
+updatedAt: 2026-12-25
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -129,6 +129,8 @@ The tours differ in village line-up, time on the ground in each village, group s
 > ⚠️ **The one entry trap in the set.** The £77 **Cotswolds and Blenheim Palace** tour lists "Blenheim Palace entry (**if option selected**)" in its inclusions, and sells a "Flexi Day-Tour without Entrance Tickets" alongside the ticketed one. Book the wrong box and you spend two hours in the grounds without the state rooms; the ticket is **£31** at the door. The tour **does not** visit Highclere Castle.
 
 **For the classic four villages, book the <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Small-Group Tour at £89</a>.** Burford, Bibury, Bourton and Stow, a hard cap of 16 passengers, and 4.8 from 5,186 reviews. It leaves from the Urban Baristas coffee shop by **South Kensington** at 08:25 and is back in 9½ hours. No children under seven.
+
+**If that one is full**, the <a href="https://www.getyourguide.com/activity/-t1153007?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Small-Group Full-Day Cotswolds Guided Tour</a> has the same 4.8 rating, from 507 reviews.
 
 **For the cheapest credible coach, the <a href="https://www.getyourguide.com/activity/-t795342?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Villages Group Tour at £74</a>** — Burford, Bibury and Bourton with **4 hours 20 minutes out of the vehicle**, from **Paddington, Eastbourne Terrace, Stop E**. It is a full-size coach rated 4.3, against 4.8 for the £89 tour. The <a href="https://www.getyourguide.com/activity/-t1124804?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">minibus version at £75</a> from **Euston** gives the same three villages with longer stops in Burford and Bibury, on 46 reviews, not 932.
 

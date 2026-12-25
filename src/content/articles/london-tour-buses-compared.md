@@ -3,7 +3,7 @@ title: "London Tour Buses Compared: Routes, Stops and Prices"
 seoTitle: "London Hop-On Hop-Off Buses 2027: Online Saves 13–41%"
 description: "Every Big Bus stop and the Golden Tours, Tootbus and City Sightseeing routes, with what each really costs — Golden Tours from £24.78 online against £42 at the kerb — and the ordinary red bus that covers much of the same ground for £1.85."
 publishedAt: 2026-06-28
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -171,6 +171,8 @@ A short connector rather than a sightseeing loop; at **every 45 minutes**, plan 
 ### Big Bus with the London Eye
 
 A 24- or 48-hour Big Bus ticket with **London Eye entry** and a **one-way City Cruises boat between Westminster and Tower piers**, about 40 minutes with live commentary. The <a href="https://www.getyourguide.com/activity/-t292175?partner_id=WWP7I0R&amp;cmp=london-tour-buses-compared" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">London Eye, River Cruise and Hop-on Hop-off Bus Tour</a> is **from £60** on GetYourGuide, 4.4 from 6,698 reviews. Bought separately, Big Bus Discover at £36.99 and a [£29 advance Eye ticket](/articles/london-eye-guide/) come to £65.99. The 48-hour version adds three guided walks: the Royal Walk, Jack the Ripper and Harry Potter. **The Eye slot is not booked for you**: reserve it through Big Bus's booking portal once you have paid, and do it early for a sunset slot.
+
+**Don't want the Eye?** The <a href="https://www.getyourguide.com/activity/-t5089?partner_id=WWP7I0R&amp;cmp=london-tour-buses-compared" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Big Bus hop-on hop-off ticket with an optional river cruise</a> is from about £29, rated 4.2 from 5,266 reviews.
 
 ---
 

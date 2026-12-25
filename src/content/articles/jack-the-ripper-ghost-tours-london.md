@@ -3,7 +3,7 @@ title: "Jack the Ripper and Ghost Tours in London: Walks, the Museum and the Gho
 seoTitle: "Jack the Ripper Tours London: Walks, Museum, Ghost Bus"
 description: "Jack the Ripper walks, the Jack the Ripper Museum, ghost walks and the Ghost Bus in London, with meeting points, start times, length, prices and which are suitable for children."
 publishedAt: 2026-11-09
-updatedAt: 2026-11-10
+updatedAt: 2026-12-25
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -95,6 +95,14 @@ The guides carry **handheld projectors** and cast period photographs, crime-scen
 
 A walk through Whitechapel's murder sites that shows uncensored photographs of the victims and weighs the evidence. It is for ages 16 and over only. A private option is available.
 
+### Two cheaper Ripper walks
+
+*From about £12 · 4.8 from 540 reviews · <a href="https://www.getyourguide.com/activity/-t654723?partner_id=WWP7I0R&amp;cmp=jack-the-ripper-ghost-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Night walking tour in Whitechapel</a>*
+
+*From about £15 · 4.7 from 271 reviews · <a href="https://www.getyourguide.com/activity/-t632966?partner_id=WWP7I0R&amp;cmp=jack-the-ripper-ghost-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Interactive night walking tour</a>*
+
+The **Whitechapel night walk** is the lowest price here and the better rated of the two. The **interactive tour** costs a few pounds more.
+
 ### Ripper pub tours
 
 *From £20 · 2 hours · <a href="https://www.getyourguide.com/activity/-t1234502?partner_id=WWP7I0R&amp;cmp=jack-the-ripper-ghost-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Taverns and Dark Tales, £20, 4.4 from 20 reviews</a> · <a href="https://www.getyourguide.com/activity/-t981012?partner_id=WWP7I0R&amp;cmp=jack-the-ripper-ghost-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Tour with Historic Pub Stops, £29, 4.8 from 596 reviews</a>*
@@ -136,6 +144,10 @@ There is no toilet on board, no cash is taken, and alcohol is not allowed. Only 
 *Ghosts, Ghouls and Gallows £22 · 2 hours · 4.5 from 1,447 reviews · <a href="https://www.getyourguide.com/activity/-t96390?partner_id=WWP7I0R&amp;cmp=jack-the-ripper-ghost-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
 **Ghosts, Ghouls and Gallows**, from See Your City, is billed as the Original London Ghost Walk. It goes through royal parks with grim histories and past what it calls haunted houses. It runs in French and German as well as English, entirely outdoors, and the streets are old and uneven.
+
+*Ghosts, Legends and Mysteries, from about £19 · 4.6 from 162 reviews · <a href="https://www.getyourguide.com/activity/-t962786?partner_id=WWP7I0R&amp;cmp=jack-the-ripper-ghost-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+
+**Ghosts, Legends and Mysteries** is another evening ghost walk, for dates when the first two are full.
 
 *Haunted London £20 · 2 hours · <a href="https://www.walks.com/our-walks/haunted-london/" target="_blank" rel="noopener">See the walk on London Walks' site</a>*
 

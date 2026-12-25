@@ -105,6 +105,8 @@ It is **free** and **open Monday to Friday only, 10am to 5pm, last entry 4.30pm*
 
 The lanes are **public and open around the clock**. The shops, pubs and restaurants inside keep their own hours and most are a **weekday business**, so a Sunday visit gets you the architecture and a closed shutter. It is the place to time this walk around lunch: see Where to eat below.
 
+**Prefer a guide?** The <a href="https://www.getyourguide.com/activity/-t1362913?partner_id=WWP7I0R&amp;cmp=city-of-london-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Empire, Trade, Finance and Hidden History walking tour</a> is from about £15, rated 5.0 from 71 reviews.
+
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="city-of-london-walk-walking-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="359535,765419,1242361"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## 4. The tower cluster
