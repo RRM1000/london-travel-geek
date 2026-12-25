@@ -5,7 +5,7 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-19
+updatedAt: 2026-12-25
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -229,7 +229,7 @@ The route to a ticket is in our [Premier League tickets guide](/articles/premier
 
 ## The Tube and trains over the New Year
 
-**The Tube strikes called for 4 and 6 January are off.** The RMT suspended its December and January Tube driver strikes on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel.
+**The Tube strikes called for New Year's Day, 4 January and 6 January are off.** The TSSA union suspended its Piccadilly line strike, due to run into 1 January, on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). The RMT suspended its December and January Tube driver strikes on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel.
 
 **Network Rail's engineering runs through the first weekend of the year.**
 

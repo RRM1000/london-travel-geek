@@ -3,7 +3,7 @@ title: "How to Use the London Underground: A First-Time Visitor’s Guide"
 seoTitle: "How to Use the London Underground"
 description: "A practical guide to planning Tube journeys, paying the correct fare, navigating stations and travelling confidently on the London Underground."
 publishedAt: 2026-08-08
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 reviewBy: 2027-01-15
 sites:
   - london
@@ -38,7 +38,7 @@ The London Underground—**the Tube**—is the world's oldest underground railwa
 > - **Christmas Day:** no Tube, DLR, Overground or Elizabeth line trains at all, and no TfL buses. {until=2026-12-25}
 > - **Boxing Day:** the Tube starts later than normal, the Elizabeth line doesn't run, and there is no Night Tube. {until=2026-12-26}
 > - **To Heathrow, 26 to 30 December:** the Piccadilly line is the only train. {until=2026-12-30}
-> - **New Year's Eve:** most TfL services run through the night, at normal fares ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)). {until=2027-01-01}
+> - **New Year's Eve:** most TfL services run through the night, at normal fares ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)). The Piccadilly line strike called for that night is off. {until=2027-01-01}
 > - **Saturday 30 and Sunday 31 January:** no Piccadilly line through central London or to Heathrow. {until=2027-01-31}
 > - **Saturday 6 and Sunday 7 February:** no District line between Earl's Court and Whitechapel, and no Circle line between Edgware Road and Aldgate via Victoria. {until=2027-02-07}
 > - **Monday 15 to Wednesday 17 February:** no Piccadilly line through central London or to Heathrow. {until=2027-02-17}

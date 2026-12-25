@@ -3,7 +3,7 @@ title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-21
+updatedAt: 2026-12-25
 reviewBy: 2027-01-04
 sites:
   - london
@@ -332,7 +332,7 @@ Hotels run festive tea menus, usually from early November to the first week of J
 
 **TfL runs no services at all on Christmas Day** ([TfL](https://tfl.gov.uk/christmas-travel)) — no Tube, buses, Overground, DLR, Elizabeth line, trams or river boats. The only transport running is taxis and private hire, Santander Cycles, rental e-scooters in some boroughs, coaches, Dial-a-Ride for registered members and a few bus routes run by other operators. **On New Year's Eve most TfL services run through the night**, with some central stations closed or exit-only at short notice to prevent overcrowding and some central buses on diversion. The Congestion Charge does not apply from Christmas Day to Friday 1 January 2027. **Boxing Day is reduced, not closed**: the Tube and buses run, but the Elizabeth line and the Liberty, Lioness, Suffragette and Weaver lines of the Overground do not, and there is no Night Tube that night. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/#getting-there-on-boxing-day) lists every closure that day, and TfL lists the planned closures over the period on the Central, District, Hammersmith & City, Piccadilly, Elizabeth, Mildmay, Suffragette, Weaver and Windrush lines.
 
-**No Tube strikes are planned over Christmas.** On 15 December 2026 the RMT suspended its December and January Tube driver strikes after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)), so the Tube runs on 4 and 6 January. The union also called dates on 17, 23 and 25 February 2027 and still has a mandate for further action; check TfL Go before travelling then.
+**No Tube strikes are planned over Christmas or New Year.** The TSSA union's Piccadilly line strike, called for 31 December and 1 January, was suspended on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). On 15 December 2026 the RMT suspended its December and January Tube driver strikes after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)), so the Tube runs on 4 and 6 January. The union also called dates on 17, 23 and 25 February 2027 and still has a mandate for further action; check TfL Go before travelling then.
 
 **National Rail has its own closures around Christmas 2026**, and no trains run in England on Christmas Day itself ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)):
 

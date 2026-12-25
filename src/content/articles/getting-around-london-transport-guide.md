@@ -3,7 +3,7 @@ title: "Getting Around London: A Complete Transport Overview"
 seoTitle: "Getting Around London: Transport Guide"
 description: "An introduction to every practical way to travel around London, including trains, buses, trams, boats, taxis, the cable car and all six main airports."
 publishedAt: 2026-07-31
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 reviewBy: 2027-01-15
 sites:
   - london
@@ -39,7 +39,8 @@ The Underground (the "Tube") is the network most visitors know, but buses, commu
 > - **Christmas Day:** no trains, trams or TfL buses. Black cabs, minicabs, coaches, Santander Cycles and a few bus routes run by other operators are all there is ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)). {until=2026-12-25}
 > - **Boxing Day:** the Tube and buses start later than normal and there is no Elizabeth line. Nearly all National Rail trains stay off; Chiltern, Southern and the Stansted Express run on some routes. {until=2026-12-26}
 > - **Heathrow, 26 to 30 December:** no Elizabeth line or Heathrow Express, so the Piccadilly line is the only train. {until=2026-12-30}
-> - **New Year's Eve:** most TfL services run through the night, at normal fares. {until=2027-01-01}
+> - **New Year's Eve:** most TfL services run through the night, at normal fares. The Piccadilly line strike called for 31 December and 1 January is off ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). {until=2027-01-01}
+> - **Uxbridge, 26 December to 3 January:** no Piccadilly line between Rayners Lane and Uxbridge; use the Metropolitan line. {until=2027-01-03}
 > - **Paddington, 27 December to 3 January:** no Great Western trains. Bristol and South Wales trains use Euston; most others start from Reading ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). {until=2027-01-03}
 > - **Liverpool Street, 27 December to 3 January:** no Greater Anglia trains to Shenfield and beyond, and no Elizabeth line from Liverpool Street or Stratford to Romford. The Stansted Express runs. {until=2027-01-03}
 > - **Kew Gardens and Richmond, 16–17 and 23–24 January:** no District line or Overground trains; replacement buses run from Turnham Green. {until=2027-01-24}

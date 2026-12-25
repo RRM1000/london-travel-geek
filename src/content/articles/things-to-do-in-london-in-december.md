@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-12-19
+updatedAt: 2026-12-25
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -222,7 +222,7 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 
 **Daylight.** Sunset is **3.57pm on 1 December**, about **3.53pm from the 10th to the 15th**, **3.55pm on 21 December** and **4.02pm on the 31st**. Sunrise moves from 7.41am to 8.04am. **The shortest day is 21 December: sunrise at 8.01am, sunset at 3.55pm, 7 hours 54 minutes of daylight.**
 
-**Tube strikes.** The RMT called Tube driver strikes for 17 and 19 December 2026 and 4 and 6 January 2027, then suspended all four on 15 December after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel; the February dates are in our [February guide](/articles/things-to-do-in-london-in-february/).
+**Tube strikes.** None is left in December. The TSSA union's Piccadilly line strike for New Year's Eve was suspended on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). The RMT called Tube driver strikes for 17 and 19 December 2026 and 4 and 6 January 2027, then suspended all four on 15 December after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel; the February dates are in our [February guide](/articles/things-to-do-in-london-in-february/).
 
 **Working out which month suits you best?** [Best time to visit London](/articles/best-time-to-visit-london/) compares December against the rest of the year, and [November's guide](/articles/things-to-do-in-london-in-november/) covers the month before. With children, see [London with children](/articles/london-with-children/).
 

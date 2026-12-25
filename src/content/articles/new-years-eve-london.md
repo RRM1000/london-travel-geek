@@ -3,7 +3,7 @@ title: "New Year's Eve in London: Fireworks Tickets, the Parade and Getting Home
 seoTitle: "New Year's Eve London 2026: Fireworks and Tickets"
 description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 were released in two batches, and the final batch is on sale through Ticketmaster. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
 publishedAt: 2026-09-04
-updatedAt: 2026-12-23
+updatedAt: 2026-12-25
 reviewBy: 2027-01-02
 sites:
   - london
@@ -37,7 +37,7 @@ faq:
 
 **London's New Year's Eve fireworks are ticketed, paid and fenced, and they sell out.** [City Hall's page for the 2026 display](https://www.london.gov.uk/events/london-new-years-eve-2026) confirms the fireworks return on Thursday 31 December, running 8pm to 12.30am.
 
-> 💡 **The Short Version:** The fireworks are **not free and not open access** — six fenced viewing areas, tickets only, through Ticketmaster. **The final batch of tickets is on sale**. The 2026 prices are **£40 to £55**, with a **£20 discount** for London postcodes. There are **no free viewpoints in any Royal Park** — Primrose Hill is locked overnight. **Travel is not free**; that ended after 2019, but most TfL services run all night, and extra trains leave Waterloo, Charing Cross, Cannon Street, Victoria and Marylebone after midnight. No Tube strike is called for 31 December. The **London Parade on 1 January is confirmed, free to watch standing, 1pm to 4.30pm**.
+> 💡 **The Short Version:** The fireworks are **not free and not open access** — six fenced viewing areas, tickets only, through Ticketmaster. **The final batch of tickets is on sale**. The 2026 prices are **£40 to £55**, with a **£20 discount** for London postcodes. There are **no free viewpoints in any Royal Park** — Primrose Hill is locked overnight. **Travel is not free**; that ended after 2019, but most TfL services run all night, and extra trains leave Waterloo, Charing Cross, Cannon Street, Victoria and Marylebone after midnight. **The Piccadilly line strike planned for 31 December is off**, so trains run as planned. The **London Parade on 1 January is confirmed, free to watch standing, 1pm to 4.30pm**.
 
 ---
 
@@ -49,7 +49,7 @@ faq:
 | Fireworks tickets | £55 / £35 (Category A) and £40 / £20 (Category B); up to 4 per buyer; released in two batches, with the final batch on sale |
 | London Parade, 1 Jan 2027 | Confirmed. 1pm to 4.30pm, tickets on sale since 1 July 2026 |
 | Trains home | TfL runs most services through the night on New Year's Eve. [National Rail](https://www.nationalrail.co.uk/travel-information/new-years-eve-overnight-trains-from-london/) lists the extra trains, and they are [below](#trains-after-midnight) |
-| Tube strikes | None on 31 December or 1 January. The RMT suspended its December and January Tube strike dates on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)) |
+| Tube strikes | None on 31 December or 1 January. The TSSA union's 24-hour Piccadilly line strike, called for that night, was suspended on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). The RMT suspended its December and January Tube strike dates on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)) |
 | Royal Parks closures | Primrose Hill locked from 8pm on Wed 30 December to 6am on Fri 1 January 2027; the 2025 closures elsewhere are in the table below |
 | BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; BBC One from 23:30 on 31 December |
 | Thames boats for the fireworks | On sale for 31 December 2026: Uber Boat's cruise at £195 per person, party boats from £240. Both family cruises (the Emerald and the Sapphire of London) and Thames Rockets' speedboats are sold out |
@@ -208,7 +208,7 @@ On New Year's Eve **most TfL services run through the night** ([TfL](https://tfl
 | --- | --- |
 | Free travel after midnight | £0 of it. Last offered on 31 December 2019 |
 | All-night services | TfL: most services run through the night on 31 December, with the planned closures listed below |
-| Strikes | None. The RMT suspended its December and January Tube strike dates, including 4 and 6 January, on 15 December 2026 |
+| Strikes | None. The TSSA union called off its Piccadilly line strike of 31 December to 1 January on 24 December 2026, and the RMT suspended its December and January Tube strike dates, including 4 and 6 January, on 15 December 2026 |
 | Night Tube | Normally Friday and Saturday only, on 6 lines. 31 Dec 2026 is a Thursday |
 | Central London buses | Some on diversion because of road closures; contingency closures can start from 12:00 |
 | Vehicle access to the event area | Restricted from 14:00 on 31 Dec until about 06:00 on 1 Jan, per City Hall's 2026 notice |
