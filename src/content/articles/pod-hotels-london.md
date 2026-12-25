@@ -5,7 +5,7 @@ description: "A pod hotel in London means a capsule hotel, and six sell real cap
 heroImage: "../../assets/articles/pod-hotels-london/zedwell-capsule-corridor.jpg"
 heroImageAlt: "A corridor of sleeping capsules at a Zedwell capsule hotel, lit strips along the floor and signage reading Cocoon 5.163-5.164 and Toilets Showers"
 publishedAt: 2026-07-05
-updatedAt: 2026-12-09
+updatedAt: 2026-12-25
 reviewBy: 2027-03-09
 sites: [london]
 canonicalSite: london
@@ -48,6 +48,21 @@ Ordinary hostels with curtained "pod" bunks and small-room hotels such as YOTEL 
 > - **Bethnal Green:** **[The GreenHouse](hotel:greenhouse-capsules)**, small, unstaffed, £42 to £53.
 
 > 🛏️ **Want the kitchen and the bar instead?** That is a [hostel](/articles/best-hostels-london/), and our guide compares them: which dorms are en-suite, which have real female-only rooms, and the age limits that will refuse you at the desk. Beds start around £11.
+
+## A private room for a little more
+
+**Two of you? Price a private room first.** Two Zedwell capsules by Piccadilly Circus cost £66 to £136 a night. A windowless double at Zedwell Greenwich, with its own door and shower, was £66 to £145 on the same five dates.
+
+| Hotel | A night for two | Station | What you get |
+| --- | --- | --- | --- |
+| **[Zedwell Greenwich](hotel:zedwell-greenwich)** | £66 to £145 | Cutty Sark DLR | An en-suite room with no window, by the Cutty Sark |
+| **[Good Hotel London](hotelscom:522619328)** | £75 to £153 | Custom House, 9 min walk | A floating hotel at Royal Victoria Dock, with a roof terrace |
+| **[W12 Rooms](hotelscom:439133)** | £80 to £130 | Shepherd's Bush, next door | One of 19 rooms, 10 minutes from Bond Street on the Central line |
+| **[The Z Hotel Shoreditch](hotel:z-hotel-shoreditch)** | £95 to £201 | Old Street, 1 min walk | A small double; the cheapest have no window |
+
+*The cheapest double on five nights between October 2026 and April 2027, as quoted in September 2026. W12 Rooms had space on four of them.*
+
+More choice: [the best budget hotels in London](/articles/best-budget-hotels-london/), all £150 or less on a typical night, and [where to stay in Shoreditch](/articles/where-to-stay-shoreditch/), where most of the design hotels are £180 to £250.
 
 ## What a night in one is actually like
 
@@ -299,4 +314,4 @@ For a long layover or a late flight, a [day room](/articles/day-rooms-london/) i
 
 Zedwell calls both its capsule berths and its hotel rooms "Cocoons", so **"Capsule" in the property name** is what tells them apart. Our [windowless hotel rooms guide](/articles/windowless-hotel-rooms-london/) covers the rooms.
 
-*Prices are Hotels.com rates for one adult across five dates, sampled on 7 September 2026. Rates change nightly, so check your own dates.*
+*Capsule prices are Hotels.com rates for one adult across five dates, sampled on 7 September 2026. Rates change nightly, so check your own dates.*
