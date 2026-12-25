@@ -429,6 +429,19 @@ const jsonLd = JSON.stringify(
             el.setAttribute("data-gyg-number-of-items", "1");
           });
       }
+      // Local previews must not load GetYourGuide widgets: each load counts in the
+      // partner statistics. Add ?gyg=1 to a local address to see them.
+      if (
+        /^(localhost|127\.0\.0\.1)$/.test(location.hostname) &&
+        !/[?&]gyg=1/.test(location.search)
+      ) {
+        document
+          .querySelectorAll("[data-gyg-widget]")
+          .forEach(function (el) {
+            el.removeAttribute("data-gyg-widget");
+            el.removeAttribute("data-gyg-href");
+          });
+      }
     </script>
     <script
       is:inline
