@@ -569,6 +569,7 @@ The length and price are for the ISS experience, and the early arrival is for ch
 
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
+- 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)**
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the Friday lates and the quiet rooms for one
 - 👑 **[National Portrait Gallery Guide](/articles/national-portrait-gallery-guide/)**: Tim Walker, Peter Blake and the Tudor rooms, free to enter
 - 🎨 **[Royal Academy of Arts Guide](/articles/royal-academy-of-arts-guide/)**: Painting the French Riviera, Peggy Guggenheim, Rembrandt and the free Fine Rooms

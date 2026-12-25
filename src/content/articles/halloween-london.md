@@ -287,6 +287,8 @@ These places are unsettling all year round.
 
 **Bethlem Museum of the Mind**, Monks Orchard Road, Beckenham BR3 3BX — the museum of the former Bethlem Royal Hospital, the original "Bedlam." **Free**, Wednesday to Saturday. It is out in Beckenham, a deliberate trip rather than something to fold into a day elsewhere.
 
+More like these, open all year, are in our guide to [unusual museums in London](/articles/unusual-museums-london/).
+
 ---
 
 <div data-stay-strip></div>

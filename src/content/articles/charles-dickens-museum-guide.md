@@ -138,3 +138,4 @@ The British Museum is ten minutes' walk west, and Sir John Soane's Museum about 
 - 🎭 **[Christmas shows in London](/articles/christmas-shows-london/)**: other versions of *A Christmas Carol* and the pantomimes.
 - 🗺️ **[Bloomsbury area guide](/articles/bloomsbury-area-guide/)**: where to eat and stay around Doughty Street.
 - 🏛️ **[Best museums in London](/articles/best-museums-london/)**: the big free museums and the smaller ones.
+- 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)**: the small and specialist ones, with prices and opening days.

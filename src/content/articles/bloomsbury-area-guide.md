@@ -147,6 +147,7 @@ These are specialist dealers, not second-hand shops: prices run from a few pound
 ## Go deeper
 
 - **[The best museums in London](/articles/best-museums-london/)** — how to do the British Museum without the crush, and the smaller collections nearby.
+- **[Unusual museums in London](/articles/unusual-museums-london/)** — Novelty Automation's arcade machines and the Hunterian Museum are both near Holborn station.
 - **[London's blue plaques](/articles/london-blue-plaques/)** — Bloomsbury has a dense run of them, and a walkable route through them.
 
 ## Where to eat and drink

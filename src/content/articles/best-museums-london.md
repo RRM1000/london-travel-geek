@@ -527,6 +527,8 @@ There is no Tube: take the train from London Bridge to Forest Hill, about 20 min
 * **The Cartoon Museum**, Fitzrovia — three hundred years of British cartooning, with drawing tables.
 * **The Musical Museum**, Brentford — self-playing pianos and a Wurlitzer, actually demonstrated rather than displayed.
 
+The Cinema Museum, a Victorian operating theatre and a museum of hand fans are among the entries in our guide to [unusual museums in London](/articles/unusual-museums-london/).
+
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-museums-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
@@ -555,6 +557,7 @@ There is no Tube: take the train from London Bridge to Forest Hill, about 20 min
 - 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: the Horniman's Nature Gallery, the London Museum's Vaults and what else opens, with dates
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🎨 **[The Best Galleries in London](/articles/best-galleries-london/)**
+- 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)**: the small and specialist ones, with prices and opening days
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏛️ **[Historic Houses in London](/articles/historic-houses-london/)**
 - 👀 **[The Best Views in London](/articles/best-views-london/)**

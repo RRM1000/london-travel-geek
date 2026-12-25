@@ -178,6 +178,7 @@ London's two Westfield centres are fully roofed malls.
 
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for and the best day to go
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
+- 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)** — small ones to fill a wet hour, by area
 - 🎭 **[London Theatre: How to Choose a Show and Pay Less](/articles/london-theatre-guide/)**
 - 🎢 **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🎲 **[Board Game Cafés in London](/articles/board-game-cafes-london/)** — hours at a table for a table fee of £2 to £10 a head

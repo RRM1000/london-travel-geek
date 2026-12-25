@@ -543,6 +543,7 @@ Admission covers the cloisters, College Garden, Chapter House and Pyx Chamber; t
 ## Continue planning your London trip
 
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
+- 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)**: Dennis Severs' House, the Freud Museum and more
 - 🎨 **[The Best Art Galleries in London](/articles/best-galleries-london/)**
 - 🍺 **[Historic Pubs and Dining Rooms in London](/articles/historic-pubs-dining-rooms-london/)**
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**

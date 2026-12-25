@@ -128,7 +128,7 @@ Founded 1899 and run entirely by volunteers. **[Talks](https://www.hampsteadscie
 
 ## Museums after dark
 
-The collections are in the [museums guide](/articles/best-museums-london/). These are the things with a start time.
+The collections are in the [museums guide](/articles/best-museums-london/), and the small medical and engineering museums in [unusual museums in London](/articles/unusual-museums-london/). These are the things with a start time.
 
 **[Science Museum Lates](https://www.sciencemuseum.org.uk/see-and-do/lates)** are adults-only evenings from **6.30pm to 10pm**, with free general tickets and £12 VIP tickets. The museum announces new dates through its newsletter. Bags are discouraged and luggage is not allowed. Our [Science Museum guide](/articles/science-museum-guide/) has the rest.
 
