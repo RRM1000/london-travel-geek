@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "inProgress": [],
   "nextUp": [
     {
@@ -49,7 +49,10 @@
     "Check the best areas to stay guide against the budget hotels prices: it says moving further out saves too little, but the middle typical night further out was £141.50 against £179.50 in central London.",
     "Wire in Trainline links once you have joined its affiliate programme.",
     "Month guides for May to August 2027 (March and April done 16 Nov); outdoor cinema 2027 season dates in spring.",
-    "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why."
+    "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why.",
+    {
+      "what": "Craft workshops guide: 24 more GetYourGuide classes from the September list are left out until we can confirm who runs them and that they still run."
+    }
   ],
   "waitingOnRob": [
     "Go-ahead to push the 24 December London update (branch ltg-redesign, full build passed): 17 new guides, live travel panels, live Thames level, My Trip upgrades, one map style, red favicon, plaque map, booking button fixes.",
@@ -115,6 +118,30 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-27",
+      "what": "New guide: adrenaline activities in London, 18 things to do with every age, height and weight limit. 29 guides link to it, including the stag do and hen do pages. Not pushed."
+    },
+    {
+      "date": "2026-12-27",
+      "what": "New guide: craft workshops in London, 22 workshops with prices and what you take home. 18 guides link to it. Not pushed."
+    },
+    {
+      "date": "2026-12-27",
+      "what": "New guide: birthday ideas in London, 35 ideas by age and group size. Not pushed."
+    },
+    {
+      "date": "2026-12-27",
+      "what": "January restaurant deals added (1,451 deals in all). Limited-time offers now show first under each restaurant with their end date, and group offers reach every branch they cover. The database is live; the page changes are not pushed."
+    },
+    {
+      "date": "2026-12-27",
+      "what": "Film premieres, Stonehenge, Cotswolds and Harry Potter studio pages updated. Evergreen titles moved to 2027. The ArcelorMittal Orbit's closure from 4 January to 31 May 2027 is on every page that sends people there. Not pushed."
+    },
+    {
+      "date": "2026-12-27",
+      "what": "Fixed a full-build failure: the hotel offers file could not be found when the whole site was built."
+    },
     {
       "date": "2026-12-25",
       "what": "New guide: best bike tours in London, linked from the cycling, walking tours, bus tours, parks, Richmond and solo pages. The cycling page has a booking calendar. Not pushed."
