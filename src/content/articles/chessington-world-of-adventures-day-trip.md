@@ -194,6 +194,7 @@ The resort has two hotels next to the park, the **[Safari Resort Hotel and the A
 
 - 🎢 **[Theme parks near London](/articles/theme-parks-near-london/)** — every park within a day trip, compared on price, journey and season.
 - 🌀 **[Thorpe Park](/articles/thorpe-park-day-trip/)** — the thrill park, for teenagers and adults.
+- 🪂 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — treetop ropes, karting and indoor skydiving, with minimum ages.
 - 🧱 **[LEGOLAND Windsor](/articles/legoland-windsor-day-trip/)** — the other big park for under-12s.
 - 🐷 **[Paultons Park](/articles/paultons-park-day-trip/)** — Peppa Pig World, on the edge of the New Forest.
 - 👨‍👩‍👧 **[London with kids](/articles/london-with-children/)** — free farms, zoos and family days out in the city.

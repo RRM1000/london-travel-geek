@@ -174,7 +174,7 @@ GetYourGuide sells its own set of dining cruises:
 - [**Thames Barrier Voyage**](https://www.thamesrockets.com/thames-barrier-explorers-voyage/): 80 minutes out to the Barrier and back, **from £84.95**, child £64.95.
 - **Thames Lates**: 18 and over, with drinks served on board, from £64.95.
 
-The second operator, Thames RIB Experience, runs 12-seat RIBs from Tower, Westminster and Embankment piers from £37. Both operators' routes, rules and prices are compared in our [Thames speedboat and RIB rides](/articles/thames-speedboat-rib-rides/) guide.
+The second operator, Thames RIB Experience, runs 12-seat RIBs from Tower, Westminster and Embankment piers from £37. Both operators' routes, rules and prices are compared in our [Thames speedboat and RIB rides](/articles/thames-speedboat-rib-rides/) guide. For rafting and wakeboarding, see [adrenaline activities in London](/articles/adrenaline-activities-london/).
 
 A group of twelve can charter a boat privately for less per head than twelve public tickets; the [hen do guide](/articles/hen-do-london/) has the charter price.
 

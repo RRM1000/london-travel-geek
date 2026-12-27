@@ -102,5 +102,6 @@ Up at The O2 is at **The O2 in North Greenwich, postcode SE10 0DX**, with its ba
 - 🏨 **[Where to stay near The O2](/articles/where-to-stay-near-the-o2/)** — hotels by the dome.
 - 🚤 **[Thames speedboat and RIB rides](/articles/thames-speedboat-rib-rides/)** — the Rocket Up at the O2 package.
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — the other things to book, from the cable car to the Helix slide.
+- 🪂 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — indoor skydiving in the same building, and higher roof walks.
 
 <div data-stay-strip></div>

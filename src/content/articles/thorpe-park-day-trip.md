@@ -203,6 +203,7 @@ Every Fastrack is for one person, can be scanned once every three minutes, sells
 ## Continue planning your London trip
 
 - 🎢 **[Theme parks near London](/articles/theme-parks-near-london/)** — every park within a day trip, compared on price, journey and season.
+- 🪂 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — a bungee jump, speedboats and karting without leaving the city.
 - 🦁 **[Chessington World of Adventures](/articles/chessington-world-of-adventures-day-trip/)** — the family park in Zone 6, with a zoo in the ticket.
 - 🧱 **[LEGOLAND Windsor](/articles/legoland-windsor-day-trip/)** — for children under about 12.
 - 🐷 **[Paultons Park](/articles/paultons-park-day-trip/)** — Peppa Pig World, on the edge of the New Forest.

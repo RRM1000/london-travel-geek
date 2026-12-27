@@ -108,6 +108,8 @@ The grand hotels run £75 to well over £100 a head, and for twelve people that 
 
 > ⚠️ **Check this before you book a boat.** Thames Rockets prohibits pregnant passengers at any stage. On a hen weekend that is not a hypothetical, and it is not obvious until you are at the pier.
 
+For a flying trapeze class, a roof climb or indoor skydiving, see [adrenaline activities in London](/articles/adrenaline-activities-london/).
+
 ### Immersive games
 
 **An escape room works for a hen do of three to six per room**, and several operators let a larger party book more than one room and race. Mission: Breakout is from £28 a head, and our [escape rooms in London guide](/articles/escape-rooms-london/) compares it with clueQuest, AIM, Escape London and others on price, group size and age rules, including the horror rooms that suit a Friday night.
@@ -228,6 +230,7 @@ What you give up is the choice of venue and the off-peak pricing that does most 
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — packages compared on price per minute
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)** — boats, classes and drag brunch
+- 🎪 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — trapeze classes, roof climbs, indoor skydiving and rafting
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — packages, group sizes and cake rules for a birthday group
 - 🚇 **[Getting Around London: The Transport Guide](/articles/getting-around-london-transport-guide/)**
 

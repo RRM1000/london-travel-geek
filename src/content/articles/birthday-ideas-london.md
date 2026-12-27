@@ -522,7 +522,7 @@ Button: Visit the website | https://www.2020archery.co.uk/
 
 **2020 Archery** runs both. Tag is an hour and a half of running about, so choose the target range for a group with a bad knee in it.
 
-For a bigger gesture, there are shared and private [helicopter flights over London](/articles/london-helicopter-tours/), and a black cab [night tour](/articles/london-night-tours/) for up to six is £248 for the cab. [Unique experiences](/articles/unique-experiences-london/) has rafting, a velodrome session and the slide down the Orbit tower.
+For a bigger gesture, there are shared and private [helicopter flights over London](/articles/london-helicopter-tours/), and a black cab [night tour](/articles/london-night-tours/) for up to six is £248 for the cab. [Unique experiences](/articles/unique-experiences-london/) has rafting, a velodrome session and the slide down the Orbit tower, which is closed from 4 January to 31 May 2027.
 
 ## Children's birthday parties in London
 
@@ -681,6 +681,7 @@ There are no scares, and teams of up to seven race each other through the same m
 - **Treetop ropes:** Go Ape in Battersea Park, from £28.95, with height limits of 1.2m and 1.4m for the two courses.
 - **Football:** a [stadium tour](/articles/football-stadium-tours-london/) at Chelsea, Arsenal, Tottenham or Wembley.
 - **Roller coasters:** [Thorpe Park](/articles/thorpe-park-day-trip/) reopens on 19 March 2027, and most of the big rides need 1.4m.
+- **Something faster:** karting, rafting and indoor skydiving, with the minimum age and height for each, are in [adrenaline activities in London](/articles/adrenaline-activities-london/).
 
 ## Birthday ideas by age
 

@@ -134,5 +134,6 @@ The same trips are sold on GetYourGuide, with prices that can differ from the op
 - 🥂 **[Hen do in London](/articles/hen-do-london/)** — private speedboat hire for 12.
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — a private boat for twelve, and other ideas for a group
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — self-drive boats, paddling and mudlarking on the same river.
+- 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — rafting, roof climbs, karting and a bungee jump.
 
 <div data-stay-strip></div>

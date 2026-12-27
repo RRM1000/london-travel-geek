@@ -196,6 +196,7 @@ The Greenwich terminal is a few minutes from [the O2](/articles/the-o2-travel-gu
 
 - 🎤 **[The O2 travel guide](/articles/the-o2-travel-guide/)** — getting to and from a show, and where the cable car fits.
 - 🧗 **[Up at The O2](/articles/up-at-the-o2/)** — the climb over the roof, with 50% off walk-up cable car fares the same day.
+- 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — indoor skydiving at one end of the cable car and wakeboarding at the other.
 - 🏢 **[ExCeL London guide](/articles/excel-london-guide/)** — the halls at the Royal Docks end.
 - 🌆 **[Best views in London](/articles/best-views-london/)** — the city's viewpoints compared.
 - 🏛️ **[Greenwich area guide](/articles/greenwich-area-guide/)** — the town, the park and North Greenwich.

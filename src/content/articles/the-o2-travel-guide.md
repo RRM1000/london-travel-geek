@@ -225,7 +225,7 @@ The simpler recommendation is to stay on the **Jubilee line** and ride in. Our [
 
 Going for the **National Television Awards**? Seat prices, the red-carpet packages and the check-in times are in our [National Television Awards tickets guide](/articles/national-television-awards-tickets/).
 
-**[Up at The O2](/articles/up-at-the-o2/)** is a guided, 90-minute climb over the top of the dome's fabric roof, reaching 52 metres above ground with a 360-degree view of London. Pricing runs from **£37 for a weekday daytime climb** up to **£44 for a weekend sunset climb**, with twilight and sunset slots in between. Book well ahead of a big event, since a climb slot and a doors time rarely both fit into the same evening.
+**[Up at The O2](/articles/up-at-the-o2/)** is a guided, 90-minute climb over the top of the dome's fabric roof, reaching 52 metres above ground with a 360-degree view of London. Pricing runs from **£37 for a weekday daytime climb** up to **£44 for a weekend sunset climb**, with twilight and sunset slots in between. Book well ahead of a big event, since a climb slot and a doors time rarely both fit into the same evening. For iFLY, the indoor skydiving tunnel by the main entrance, see [adrenaline activities in London](/articles/adrenaline-activities-london/#indoor-skydiving-ifly-at-the-o2).
 
 The **Design District**, 16 low-rise studio buildings by eight architects, sits opposite the arena, about a minute from the station, and has its own canteen for a quieter meal before a show.
 

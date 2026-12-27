@@ -3,7 +3,7 @@ title: "Unique Experiences in London: Boats, Climbs, Classes and Other Things to
 seoTitle: "Unique Things to Do in London: Experiences to Book"
 description: "Unique things to do in London that you take part in rather than look at: self-drive boats, a roof climb, a tunnel slide, Olympic rapids, guided mudlarking, classes and drag brunch, with prices, age limits and how to book."
 publishedAt: 2026-11-30
-updatedAt: 2026-12-04
+updatedAt: 2026-12-27
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -12,15 +12,15 @@ tags: [unique experiences, things to do, activities, GoBoat, cable car, Helix sl
 draft: false
 faq:
   - q: "What are the most unusual things to do in London?"
-    a: "Guided mudlarking on the Thames foreshore (£30 for two hours with the Thames Explorer Trust), the Helix tunnel slide around the ArcelorMittal Orbit (from £19 plus a £5 booking fee), a harnessed walk over the roof of the Tottenham Hotspur Stadium and an escape room in a closed Tube station are four that need no skill (prices November 2026). Each is a booked, timed session."
+    a: "Guided mudlarking on the Thames foreshore (£30 for two hours with the Thames Explorer Trust), the Helix tunnel slide around the ArcelorMittal Orbit (from £19 plus a £5 booking fee), a harnessed walk over the roof of the Tottenham Hotspur Stadium and an escape room in a closed Tube station are four that need no skill (prices November 2026). The slide is closed from 4 January to 31 May 2027. Each is a booked, timed session."
   - q: "How much do experiences in London cost?"
     a: "From £7 for a one-way cable car crossing of the Thames, £10 a head for a full self-drive GoBoat, £30 for a guided mudlarking tour and £46 for a velodrome taster, about £55 a head for white water rafting on a full raft (4 December 2026). Roof climbs and the Helix slide sit between £19 and £44."
   - q: "Which London experiences need booking ahead?"
-    a: "Almost all of them. Helix tickets sell out and entry on the day is not guaranteed, GoBoat is often fully booked and has no waiting list, the Lee Valley White Water Centre and VeloPark refuse latecomers without a refund, and Thames Explorer Trust mudlarking tours sell out on the best low tides."
+    a: "Almost all of them. GoBoat is often fully booked and has no waiting list, the Lee Valley White Water Centre and VeloPark refuse latecomers without a refund, and Thames Explorer Trust mudlarking tours sell out on the best low tides."
   - q: "Can you go mudlarking in London without a permit?"
     a: "Not if you search. Anyone searching the tidal Thames foreshore between Teddington and the Thames Barrier needs a Port of London Authority permit, and it is not taking new waiting-list registrations. A guided tour such as the Thames Explorer Trust's takes you on to the foreshore without one because you do not keep what you find."
   - q: "What can children do?"
-    a: "The cable car, Tower Bridge and Kew all sell child tickets, and GoBoat takes children and babies. The Helix slide and the Dare Skywalk are 8 and over, the Thames Explorer Trust's foreshore tours are 8 and over, Mission: Breakout takes players from 9, and white water rafting and the velodrome taster are 12 and over."
+    a: "The cable car, Tower Bridge and Kew all sell child tickets, and GoBoat takes children and babies. The Dare Skywalk and the Helix slide (closed from 4 January to 31 May 2027) are 8 and over, the Thames Explorer Trust's foreshore tours are 8 and over, Mission: Breakout takes players from 9, and white water rafting and the velodrome taster are 12 and over."
 heroImage: "../../assets/articles/unique-experiences-london/ifs-cloud-cable-car.jpg"
 heroImageAlt: "Cabins of the IFS Cloud Cable Car hanging from cables between white pylons against a cloudy sky, with towers below"
 heroImageCredit: "David Martin"
@@ -34,7 +34,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 > 💡 **The Short Version.**
 > - **On the water:** a GoBoat for up to eight people is from £10 a head at Canary Wharf or Paddington, a wood-fired hot tub boat is from £45 a head at Canary Wharf, and the Thames Explorer Trust takes you mudlarking for £30.
 > - **Up high:** the **IFS Cloud Cable Car** is £13.50 return, and Tower Bridge's glass floor is part of an £18 ticket.
-> - **For adrenaline:** the **Helix slide** is from £19, and the **velodrome taster** is £46.
+> - **For adrenaline:** the **velodrome taster** is £46, and the **Helix slide** is from £19 but closed from 4 January to 31 May 2027.
 > - **To learn something:** book a class on GetYourGuide from £23.
 > - **With friends:** **Mission: Breakout** from £28 a player, or a **drag brunch** at £40.
 > - **Booking:** book every one in advance, as most are timed sessions that turn latecomers away.
@@ -50,7 +50,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 | Covered boat (Skuna Igloo Boat) | Canary Wharf | £54 a head with fondue | All ages; under-5s free |
 | Covered boat (GoBoat Winter Pod) | Canary Wharf | £99 a boat on GetYourGuide | Booker 18 |
 | IFS Cloud Cable Car | Greenwich Peninsula to the Royal Docks | £13.50 return | Child fares 5 to 15 |
-| Helix slide | Queen Elizabeth Olympic Park | £19 plus £5 booking fee | 8, and 1.3m tall |
+| Helix slide (closed 4 January to 31 May 2027) | Queen Elizabeth Olympic Park | £19 plus £5 booking fee | 8, and 1.3m tall |
 | The Dare Skywalk | Tottenham | £28 on GetYourGuide | 8, and 1.2m tall |
 | Tower Bridge | Tower Hill | £18 | Child fares 5 to 15 |
 | Kew Treetop Walkway | Kew Gardens | £17 online, off-peak, with garden entry | Child fares 4 to 15 |
@@ -203,9 +203,11 @@ Price: From £19 plus £5 booking fee
 Takes: About 45 minutes
 Good to know: Ages 8 and over, 1.3 metres, up to 130kg
 Where: Queen Elizabeth Olympic Park, Stratford
-Booking: ahead | Sells out quickly
+Booking: ahead | Closed 4 January to 31 May 2027
 Button: Book on Zip World | https://www.zipworld.co.uk/adventures/helix
 ```
+
+**The slide and the viewing platform close for refurbishment from 4 January to 31 May 2027 and reopen on 1 June.** Tickets for June are on sale.
 
 Zip World runs **Helix**, a 178-metre enclosed slide with 12 loops around Anish Kapoor's ArcelorMittal Orbit, which it bills as the world's longest and tallest tunnel slide. You take a lift to the top, ride at up to 15mph, and are done in about 45 minutes from start to finish. Wear closed flat shoes and no facial jewellery. The 34-second lift up can be swapped for 455 steps down instead of the slide. It is one slide per ticket, with more sold at the site if there is space. Zip World also sells the Orbit's viewing platform, Orbit 360, from £9. **The deciding fact is the ticket:** entry on the day is not guaranteed, and booking more than 30 days ahead saves 5%. Our [Stratford area guide](/articles/stratford-area-guide/) covers the rest of the park.
 
@@ -266,6 +268,8 @@ The shared flights leave from Battersea and the private ones from Redhill. Our [
 
 ## Adrenaline
 
+A bungee jump, indoor skydiving, karting and trapeze classes, with every age and weight limit, are in our guide to [adrenaline activities in London](/articles/adrenaline-activities-london/).
+
 ### Lee Valley White Water Centre rafting
 
 *Station Road, Waltham Cross, EN9 1AB · raft of up to 9 · from £495 a raft in winter*
@@ -279,7 +283,7 @@ Where: Station Road, Waltham Cross, EN9 1AB
 Button: Book a raft | https://www.better.org.uk/leisure-centre/lee-valley/white-water-centre/rafting
 ```
 
-The Olympic white water course sits at Waltham Cross, on the edge of London in Hertfordshire. Winter rafting runs from November to March, and the £495 raft takes up to nine. Group tickets for four or five are £220 and £275. 12 to 17-year-olds need a responsible adult on site, at one adult to four children. A separate Family Rafting session takes ages 8 and over on rafts of up to five, with at most two adults and three children. **The deciding fact is punctuality:** latecomers may not be allowed to take part and are not refunded, and a booking that does not reach the minimum number of participants can be rescheduled.
+The Olympic white water course sits at Waltham Cross, on the edge of London in Hertfordshire. Winter rafting runs from November to March, and the £495 raft takes up to nine. Group tickets for four or five are £220 and £275. Under-16s need a responsible adult on site, at one adult to four children. A separate Family Rafting session takes ages 8 and over on rafts of up to five, with at most two adults and three children. **The deciding fact is punctuality:** latecomers may not be allowed to take part and are not refunded, and a booking that does not reach the minimum number of participants can be rescheduled.
 
 ### Lee Valley VeloPark track cycling taster
 

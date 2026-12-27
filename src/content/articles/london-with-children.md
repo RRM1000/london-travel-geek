@@ -521,6 +521,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎳 **[Bowling in London](/articles/bowling-london/)**: which alleys have ramps and bumpers, and when under-18s must leave
 - 🤸 **[Trampoline parks in London](/articles/trampoline-parks-london/)**: Flip Out and Oxygen prices, grip-sock rules and when a grown-up must jump too
+- 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)**: what teenagers can do, with the minimum age and height for each
 - 🏨 **[Apartment hotels in London](/articles/aparthotels-london/#family-apartments-with-two-or-more-bedrooms)** — the two- and three-bedroom family apartments with a kitchen, cots and a washer-dryer
 - 🪡 **[Craft workshops in London](/articles/craft-workshops-london/)**: family woodwork from age 7, and spray painting from 10
 - 🎒 **[February Half Term in London](/articles/february-half-term-london/)** — 15 to 19 February 2027: the Imagine festival, what to book and the Tube strike day

@@ -140,6 +140,7 @@ Some lists still name **Junkyard Golf Club** in Shoreditch and Camden, which no 
 - 🎯 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: darts, shuffleboard, axe throwing and the other games bars
 - 🎳 **[Bowling in London](/articles/bowling-london/)**: which alleys have ramps and bumpers, and when under-18s must leave
 - 🛼 **[Roller skating in London](/articles/roller-skating-london/)**: Roller Nation's roller disco and the flat park roads
+- 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)**: karting, roof climbs and rafting for a group that wants more speed
 - 💘 **[Date ideas in London](/articles/date-ideas-london/)**: first dates, romantic restaurants and cheap evenings out
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🥂 **[Hen do ideas in London](/articles/hen-do-london/)**: group activities that book up first

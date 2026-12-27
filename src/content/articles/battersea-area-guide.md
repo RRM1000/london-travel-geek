@@ -157,7 +157,7 @@ The **boating lake** is ten acres with rowing and pedal boats from a kiosk by th
 
 The **Peace Pagoda** on the riverside path was built in 1985 by fifty monks, nuns and volunteers of the Nipponzan Myohoji order to mark forty years since Hiroshima and Nagasaki. A monk still tends it. **The upper platform is not open to the public.**
 
-Also here: the **Pump House Gallery** in an 1861 water tower, free and showing contemporary art; a Victorian **bandstand**; the **Children's Zoo** (adult £17.50, child £13.95, no booking needed); **Go Ape**, mini golf and a boules pitch; and the **Millennium Arena** for athletics.
+Also here: the **Pump House Gallery** in an 1861 water tower, free and showing contemporary art; a Victorian **bandstand**; the **Children's Zoo** (adult £17.50, child £13.95, no booking needed); **Go Ape**, mini golf and a boules pitch; and the **Millennium Arena** for athletics. On some dates from March to November there is a [160ft bungee jump](/articles/adrenaline-activities-london/#bungee-jump-battersea-park).
 
 The park's 1860s **Pulhamite cascades** have not run in nearly a century and are being restored with Heritage Fund money, to run on solar power.
 

@@ -194,7 +194,7 @@ Two miles north, and built around The O2, not around history. Match-day and even
 
 *The O2 from across the river at dusk.*
 
-**Outlet Shopping at The O2** wraps around the dome: over 60 discount and outlet stores (adidas, Nike, Calvin Klein, Tommy Hilfiger, Guess, Next and others), open the same hours as the rest of the complex. There are also more than 30 bars and restaurants, a **Cineworld cinema**, **bowling**, a **trampoline park** and the **Up at The O2** roof climb, so a day here needs no concert ticket.
+**Outlet Shopping at The O2** wraps around the dome: over 60 discount and outlet stores (adidas, Nike, Calvin Klein, Tommy Hilfiger, Guess, Next and others), open the same hours as the rest of the complex. There are also more than 30 bars and restaurants, a **Cineworld cinema**, **bowling**, a **trampoline park** and the **Up at The O2** roof climb, so a day here needs no concert ticket. iFLY's indoor skydiving is in the same building; prices and limits are in [adrenaline activities in London](/articles/adrenaline-activities-london/#indoor-skydiving-ifly-at-the-o2).
 
 ![A red and white IFS Cloud Cable Car cabin crossing high above the Thames, with the O2 dome and the Canary Wharf skyline behind](../../assets/articles/greenwich-area-guide/ifs-cloud-cable-car.jpg)
 

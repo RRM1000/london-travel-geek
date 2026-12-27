@@ -83,6 +83,8 @@ The karting venue that publishes a price and takes a group in central London is 
 
 **Gravity MAX in Wandsworth** suits a group that cannot agree. Karting is £15.25 a head, bowling £10.99, AR darts £11.25, urban street golf £12.25 — but **the MAX3 pass at £28.50 buys three activities**, which beats paying singly. Open to 11pm Friday and Saturday.
 
+For faster karts, a bungee jump or indoor skydiving, our guide to [adrenaline activities in London](/articles/adrenaline-activities-london/) has the prices, ages and weight limits.
+
 ### Throwing things
 
 **Rocket Room is on the second floor of Market Place, Leicester Square.** **Axe throwing is £12 a person an hour, £8 off-peak.** Interactive darts is £10 and £8, shuffleboard £20 an hour for the board (£18 off-peak) and beer pong a flat £30 an hour whenever you play.
@@ -124,6 +126,8 @@ The karting venue that publishes a price and takes a group in central London is 
 **A private Thames Rockets charter for twelve is £695 — £57.92 a head, less than the £59.95 each you would pay on a public sailing.** Sixty minutes out of London Eye Pier, Boarding Gate One, SE1 7PB, two minutes from Waterloo. **On a public departure a group of twelve will not always travel together unless it is pre-arranged**. Minimum eight passengers, lifejackets compulsory, and the named lead passenger carries responsibility for the party.
 
 > ⚠️ **The joint speedboat-and-axe-throwing package is no longer offered.** Thames Rockets has dropped its Axetravaganza. Book the two separately, or use Rocket Room.
+
+**White water rafting at Lee Valley** takes nine to a raft, from £495 a raft in winter. The limits are in [adrenaline activities in London](/articles/adrenaline-activities-london/#white-water-rafting-lee-valley).
 
 ---
 
@@ -238,6 +242,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — where the drinks are unlimited and where they are not
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)** — rafting, a velodrome taster and escape rooms
+- 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — bungee, rafting, karting and speedboats, with age and weight limits
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — group nights out with birthday packages and minimum spends
 - 🚇 **[Getting Around London: The Transport Guide](/articles/getting-around-london-transport-guide/)**
 

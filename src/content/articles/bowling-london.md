@@ -136,6 +136,7 @@ A six-lane alley in a Victorian building that belonged to Davy's, the wine merch
 - 🎯 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: darts, crazy golf and shuffleboard bars, if the group wants more than bowling
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🤸 **[Trampoline parks in London](/articles/trampoline-parks-london/)**: Flip Out and Oxygen prices, grip-sock rules and age limits
+- 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)**: karting, indoor skydiving and rafting, with age limits
 - 🎤 **[The best karaoke in London](/articles/best-karaoke-london/)**: private rooms to book after the lanes
 - 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)**: children's bowling parties and other birthday plans, with prices
 - 🌧️ **[London in the rain](/articles/london-in-the-rain/)**: indoor plans for a wet day

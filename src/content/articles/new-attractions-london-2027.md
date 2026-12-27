@@ -354,3 +354,4 @@ The park calls Escape the Nether the world's first Minecraft rollercoaster, and 
 - [The best museums in London](/articles/best-museums-london/): which to choose if you only have time for two or three.
 - [Best time to visit London](/articles/best-time-to-visit-london/): weather, prices and crowds by month.
 - [London with children](/articles/london-with-children/): what suits each age.
+- [Adrenaline activities in London](/articles/adrenaline-activities-london/): bungee, karting and roof climbs, with 2027 season dates.

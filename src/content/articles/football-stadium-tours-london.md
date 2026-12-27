@@ -133,3 +133,4 @@ If you would rather see a game than the empty ground, or want to base yourself n
 * **Cricket and tennis:** [the Lord's tour](/articles/lords-cricket-ground-tour/) takes in the Long Room and the MCC Museum, and [the Wimbledon museum and tour](/articles/wimbledon-museum-and-tour/) includes Centre Court.
 * **More tours:** [food tours in London](/articles/london-food-tours/) and [the best walking tours in London](/articles/best-walking-tours-london/).
 * **Other things to book:** [unique experiences in London](/articles/unique-experiences-london/), including the Dare Skywalk over Tottenham's roof.
+* **On the roof:** [adrenaline activities in London](/articles/adrenaline-activities-london/#the-dare-skywalk-tottenham) has the Skywalk's age and weight limits and the go-karts at Tottenham.

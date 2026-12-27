@@ -3,7 +3,7 @@ title: "Stratford Area Guide: The Olympic Park, East Bank and Westfield"
 seoTitle: "Stratford Guide: Olympic Park, Orbit Slide & Westfield"
 description: "Six lines meet at Stratford and the Elizabeth line reaches Liverpool Street in nine minutes. The Olympic Park, the Orbit slide, swimming in the Aquatics Centre pool, East Bank and Westfield — 560 acres that were contaminated industrial land until 2012."
 publishedAt: 2026-08-17
-updatedAt: 2026-10-26
+updatedAt: 2026-12-27
 reviewBy: 2027-01-26
 sites:
   - london
@@ -56,7 +56,7 @@ faq:
   - q: "Can you go inside the Olympic venues?"
     a: "Some of them. The **London Aquatics Centre** is a working public pool — you can swim in the Olympic pool for the price of a normal session. The **Lee Valley VeloPark** offers taster sessions on the Olympic track. The **London Stadium**, now West Ham's ground, runs guided tours on non-event days. The Copper Box Arena hosts community sport."
   - q: "What is the ArcelorMittal Orbit?"
-    a: "A 114.5-metre red steel sculpture by Anish Kapoor, the UK's tallest. Zip World runs it: Orbit 360 is the viewing platforms, and **Helix** is a 178-metre tunnel slide by Carsten Höller wrapped around the sculpture, billed as the world's longest. Both are ticketed; the slide has height and age restrictions."
+    a: "A 114.5-metre red steel sculpture by Anish Kapoor, the UK's tallest. Zip World runs it: Orbit 360 is the viewing platforms, and **Helix** is a 178-metre tunnel slide by Carsten Höller wrapped around the sculpture, billed as the world's longest. Both are ticketed; the slide has height and age restrictions. Both close for refurbishment from 4 January to 31 May 2027."
   - q: "Is Westfield Stratford City the biggest mall in Europe?"
     a: "It was billed as Europe's largest urban shopping centre when it opened in 2011, and has around 250 shops. It sits between Stratford station and the Olympic Park, so you walk through it to reach the park."
   - q: "What is East Bank?"
@@ -82,11 +82,11 @@ Stratford has its own share of the commemorative plaques marking where notable p
 ## Top sights and activities
 
 1. **Queen Elizabeth Olympic Park** — 560 acres, free and open daily. Waterways, wildflower meadows, play areas and the River Lea running through it.
-2. **ArcelorMittal Orbit and Helix** — Anish Kapoor's 114.5-metre sculpture, the UK's tallest, run by Zip World, which sells the viewing platforms (Orbit 360) and the slide (Helix) as separate tickets. Helix is Carsten Höller's 178-metre tunnel slide around the sculpture, billed as the world's longest and tallest. Height limits apply.
+2. **ArcelorMittal Orbit and Helix** — Anish Kapoor's 114.5-metre sculpture, the UK's tallest, run by Zip World, which sells the viewing platforms (Orbit 360) and the slide (Helix) as separate tickets. Helix is Carsten Höller's 178-metre tunnel slide around the sculpture, billed as the world's longest and tallest. Height limits apply. **Both close for refurbishment from 4 January to 31 May 2027.**
 3. **London Aquatics Centre** — Zaha Hadid's wave-roofed building. You can swim in the Olympic pool for the price of an ordinary session.
 4. **London Stadium** — Now West Ham's ground, with tours on non-event days including the pitch and the dressing rooms. Match-day transport and parking are in our [London Stadium guide](/articles/london-stadium-travel-guide/).
 5. **East Bank** — The cultural quarter: V&A East Museum and V&A East Storehouse (both free, open daily 10am to 6pm and until 10pm on Thursdays and Saturdays), Sadler's Wells East, and the London College of Fashion and UCL East campuses. BBC Music Studios are due in 2027.
-6. **Lee Valley VeloPark** — The Olympic velodrome, open for taster sessions on the boards, plus BMX and mountain bike tracks.
+6. **Lee Valley VeloPark** — The Olympic velodrome, open for taster sessions on the boards, plus BMX and mountain bike tracks. Age and height limits for it and the slide are in [adrenaline activities in London](/articles/adrenaline-activities-london/).
 7. **Hackney Wick and the canal** — West across the water. Warehouse studios and canal-side breweries, twenty minutes on foot.
 
 ![Wetland planting along the River Lea in the Queen Elizabeth Olympic Park, with the ArcelorMittal Orbit beyond](../../assets/articles/stratford-area-guide/olympic-park.jpg)
@@ -104,7 +104,7 @@ The busy half, built around the main waterways. **The ArcelorMittal Orbit** is h
 
 **The Aquatics Centre is open to the public to swim in**, in the Olympic pool, for the price of an ordinary leisure-centre session.
 
-**The park itself is free and always open.** The Orbit and the slide are ticketed, so book before making the trip for them.
+**The park itself is free and always open.** The Orbit and the slide are ticketed and closed from 4 January to 31 May 2027, so book before making the trip for them.
 
 ### The Olympic Park (north)
 Quieter parkland. The **VeloPark** is here, the Olympic velodrome, open for public track sessions and taster rides, along with the **Copper Box Arena**.
