@@ -580,7 +580,7 @@ Banksy has not sold new work through a London gallery since Pictures on Walls wo
 **Nothing.** Everything in this guide is on a public street.
 
 * **Walk it yourself.** Shoreditch, Hackney Wick, Camden, Brixton, Croydon and Penge all reward an aimless hour.
-* **Guided tours** run roughly £15–£30. The free walking tours are tip-based. Our [walking tours guide](/articles/best-walking-tours-london/#street-art) covers Alternative London's two, with and without a spray-painting workshop.
+* **Guided tours** run roughly £15–£30. The free walking tours are tip-based. Our [walking tours guide](/articles/best-walking-tours-london/#street-art) covers Alternative London's two, with and without a spray-painting workshop. To paint a piece yourself, compare the sessions in our [craft workshops guide](/articles/craft-workshops-london/#painting-and-graffiti).
 * **Leake Street tunnel** under Waterloo is legal, free, open all hours, and repainted constantly.
 * **The indoor Banksys are mostly the exception.** Moco Museum is from £17.90 and runs year-round; the London Transport Museum's rat needs a £27 annual pass. The piranhas at the London Museum are free.
 * **Buying it.** A print by a working street artist from a Shoreditch gallery runs from the low tens to a few hundred pounds. A resale Banksy starts around £2,450 for a Di-Faced Tenner. See **Where to buy it** above.

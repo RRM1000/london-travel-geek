@@ -117,6 +117,8 @@ The karting venue that publishes a price and takes a group in central London is 
 
 **Monopoly Lifesized at 213–215 Tottenham Court Road is from £54 and closes in January 2027.** Teams cap at six, and it has a no-latecomers rule, which is a real risk with twelve people and one taxi running late.
 
+**Forging a knife** takes a day at Stepney City Farm and costs £175 each, with no experience needed. Our [craft workshops guide](/articles/craft-workshops-london/) has the dates, and a 90-minute graffiti session under Waterloo.
+
 ### On the water
 
 **A private Thames Rockets charter for twelve is £695 — £57.92 a head, less than the £59.95 each you would pay on a public sailing.** Sixty minutes out of London Eye Pier, Boarding Gate One, SE1 7PB, two minutes from Waterloo. **On a public departure a group of twelve will not always travel together unless it is pre-arranged**. Minimum eight passengers, lifejackets compulsory, and the named lead passenger carries responsibility for the party.

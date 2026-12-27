@@ -446,7 +446,7 @@ Booking: ahead | 50% deposit on a private pottery party
 Button: Adult pottery birthdays | https://socialpottery.com/adult-birthdays/
 ```
 
-Social Pottery's Sip & Paint evenings are bring-your-own-drink, from £40 for two and a half hours, and you can bring a cake. MyChocolate's two-hour class in Shoreditch makes truffles and a slab of marbled bark. Compare the rest in our guides to [pottery classes](/articles/pottery-classes-london/), [chocolate-making classes](/articles/chocolate-making-classes-london/) and [cookery classes](/articles/cookery-classes-london/), where dinner is what you cook.
+Social Pottery's Sip & Paint evenings are bring-your-own-drink, from £40 for two and a half hours, and you can bring a cake. MyChocolate's two-hour class in Shoreditch makes truffles and a slab of marbled bark. Compare the rest in our guides to [pottery classes](/articles/pottery-classes-london/), [chocolate-making classes](/articles/chocolate-making-classes-london/) and [cookery classes](/articles/cookery-classes-london/), where dinner is what you cook. For candles, rugs, painting and silver rings, see [craft workshops](/articles/craft-workshops-london/).
 
 For a birthday with a partner, [date ideas](/articles/date-ideas-london/) has more for two. If you are spending it on your own, [things to do alone](/articles/things-to-do-alone-london/) picks out single seats and evening openings.
 

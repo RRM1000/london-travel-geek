@@ -91,7 +91,7 @@ faq:
 
 **The national museums are free and work at your own pace.** For an evening, go on a Friday, when the British Museum, the V&A, the National Gallery and Tate Modern stay open late ([best museums](/articles/best-museums-london/)). **Communal saunas** suit one: Community Sauna Baths charges from £11 an hour at Hackney Wick, and most people there come alone or with one friend ([saunas and cold plunge](/articles/saunas-cold-plunge-london/)). **Comedy** costs nothing at Angel Comedy, which runs free stand-up seven nights a week across two pubs ([comedy clubs](/articles/best-comedy-clubs-london/)). **A night bus tour** is sold by the seat, so going alone costs no more a head: the open-top tour from Green Park leaves at 7.30pm and 9.20pm in winter ([London night tours](/articles/london-night-tours/)).
 
-**For a quiet day between sights**, the British Library and the Barbican both have free space to sit and work, and the Barbican is open to everyone until 11pm ([laptop-friendly cafés](/articles/laptop-friendly-cafes-london/)). The full list is in [Things to do alone in London](/articles/things-to-do-alone-london/).
+**For a quiet day between sights**, the British Library and the Barbican both have free space to sit and work, and the Barbican is open to everyone until 11pm ([laptop-friendly cafés](/articles/laptop-friendly-cafes-london/)). To spend a day making something, see [craft workshops](/articles/craft-workshops-london/). The full list is in [Things to do alone in London](/articles/things-to-do-alone-london/).
 
 ![A woman with long dark hair in a dark coat standing at the rail of a boat on the Thames, looking at the towers of Canary Wharf at dusk](../../assets/articles/solo-travel-london/thames-boat-canary-wharf.jpg)
 

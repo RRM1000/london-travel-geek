@@ -105,6 +105,7 @@ The cheapest class here is the two-hour <a href="https://www.getyourguide.com/ac
 
 - 🍳 **[Cookery classes in London](/articles/cookery-classes-london/)** — pizza, pastry, Indian and scone classes.
 - 🏺 **[Pottery classes in London](/articles/pottery-classes-london/)** — wheel taster sessions and bring-your-own-drink painting.
+- 🪡 **[Craft workshops in London](/articles/craft-workshops-london/)** — candles, silver rings, screen printing and rugs.
 - ☕ **[The best hot chocolate in London](/articles/best-hot-chocolate-london/)** — where to drink it once you know how it is made.
 - 💘 **[Valentine's Day in London](/articles/valentines-day-london/)** — dinners and experiences for two.
 - 🥂 **[Hen do in London](/articles/hen-do-london/)** — group activities, prices and where to stay.

@@ -195,6 +195,7 @@ London's two Westfield centres are fully roofed malls.
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🫖 **[The Best Afternoon Tea in London](/articles/best-afternoon-tea-london/)**
 - 🍝 **[Cookery Classes in London](/articles/cookery-classes-london/)** — pasta, pies and scones, cooked and eaten indoors
+- 🪡 **[Craft Workshops in London](/articles/craft-workshops-london/)** — two hours to a full day indoors, making prints, candles or rugs
 - 🥃 **[Gin Distillery Tours in London](/articles/gin-distillery-tours-london/)** — tastings and tours by appointment
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — cookery classes, a distillery tour and a wine tasting, all indoors
 - 👨‍👩‍👧 **[London With Children](/articles/london-with-children/)**

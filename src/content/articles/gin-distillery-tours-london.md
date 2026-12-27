@@ -202,6 +202,6 @@ To drink gin rather than make it, or to find another kind of class:
 
 * **Cocktails:** [the best cocktail bars in London](/articles/best-cocktail-bars-london/) and [the best speakeasy bars](/articles/best-speakeasy-bars-london/).
 * **Other tastings and walks:** [food tours in London](/articles/london-food-tours/) includes more distillery and brewery tastings.
-* **A class that is not about drink:** [cookery classes in London](/articles/cookery-classes-london/) covers pasta, pies and scones.
+* **A class that is not about drink:** [cookery classes in London](/articles/cookery-classes-london/) covers pasta, pies and scones, and [craft workshops](/articles/craft-workshops-london/) covers glass, silver and printing.
 * **Other things to book:** [unique experiences in London](/articles/unique-experiences-london/) covers boats, climbs, classes and escape rooms.
 * **Gifts:** [London gifts and souvenirs](/articles/london-gifts-souvenirs/).

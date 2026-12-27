@@ -113,7 +113,7 @@ The map covers the Piazza, the Market Building and the streets north to Seven Di
 
 ### The Piazza and market halls
 
-Charles Fowler's 1828 market hall with its later glass roofs, split into the **Apple Market** for craft stalls and the **Jubilee Market** for the cheaper end.
+Charles Fowler's 1828 market hall with its later glass roofs, split into the **Apple Market** for craft stalls and the **Jubilee Market** for the cheaper end. To make something yourself, crochet, bookbinding and painting classes run in Maiden Lane and Goodwin's Court nearby ([craft workshops](/articles/craft-workshops-london/)).
 
 **The street performers are licensed**, and the two pitches inside the Market Building — the North Hall and the lower courtyard — are **auditioned by the estate four times a year**. The lower courtyard is reserved for opera singers and classically trained musicians. The West Piazza and James Street are licensed by Westminster City Council and are not part of that audition. **Free to watch; they pass a hat.**
 

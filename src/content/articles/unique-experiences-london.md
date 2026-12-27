@@ -311,7 +311,7 @@ GetYourGuide sells small-group classes across London, and these five have fixed 
 - <a href="https://www.getyourguide.com/activity/-t1039182?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kintsugi pottery class for beginners</a>: two hours making a ceramic piece to take home. £74.
 - <a href="https://www.getyourguide.com/activity/-t608869?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Traditional pork pie cookery class</a>: three hours in a small group. £60.
 - <a href="https://www.getyourguide.com/activity/-t928650?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Make your own gin workshop with a take-home bottle</a>: 2.5 hours. £68.
-**The deciding fact is the cut-off:** most need booking at least eight to ten hours ahead. For a wheel taster at a pottery studio, see [pottery classes in London](/articles/pottery-classes-london/). For more cookery, our [London food tours](/articles/london-food-tours/) guide covers tastings that move around the city.
+**The deciding fact is the cut-off:** most need booking at least eight to ten hours ahead. For a wheel taster at a pottery studio, see [pottery classes in London](/articles/pottery-classes-london/), and for glassblowing, knife forging and printing, [craft workshops in London](/articles/craft-workshops-london/). For more cookery, our [London food tours](/articles/london-food-tours/) guide covers tastings that move around the city.
 
 ### Gin distillery tours
 

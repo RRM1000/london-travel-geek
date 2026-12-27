@@ -84,6 +84,10 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 
 **The venue is not included.** They come to you or help you find a room, so budget a private area on top — which is why this works best bolted onto an apartment you have already booked, or a bar's function room, not as a standalone booking.
 
+### Making something to take home
+
+**A craft class suits a mixed group, because nobody has to drink.** Tea and Crafting in Covent Garden takes a £100 deposit for a private hen party, and rug or candle classes in Nine Elms take up to 20. Prices are in our [craft workshops guide](/articles/craft-workshops-london/).
+
 ### Ball pits, ping pong and mini golf
 
 **Ballie Ballerson on Curtain Road** is the one that has become shorthand for a Shoreditch hen do, and the pricing is unusually upfront about it. The ball pit — 100,000 clear balls over 20,000 LEDs, mirrored on every side — is **£8 a head Sunday to Thursday, £12 on Friday and £16 on Saturday**. Bottomless brunch is £45, £49 and £65 across the same three bands, and the private karaoke room, which holds ten and has a pole in it, is £19 to £39.

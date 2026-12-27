@@ -587,6 +587,7 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 - 🌧️ **[London in the rain](/articles/london-in-the-rain/)** — indoor plans when the weather turns
 - 🎲 **[Board game cafés](/articles/board-game-cafes-london/)** — a table, a library and a drink, with the fee for each
 - 🏺 **[Pottery classes in London](/articles/pottery-classes-london/)** — wheel tasters for two and bring-your-own-drink painting nights
+- 🪡 **[Craft workshops in London](/articles/craft-workshops-london/)** — carve each other a ring in wax, £90 for two
 - 🛼 **[Roller skating in London](/articles/roller-skating-london/)** — over-18s roller disco nights at Roller Nation from £12.50
 - ⛳ **[Crazy golf in London](/articles/crazy-golf-london/)** — Swingers West End and Puttshack for a night out, from £12 a round
 - 💷 **[London on a budget](/articles/london-on-a-budget/)** — what the rest of a trip costs

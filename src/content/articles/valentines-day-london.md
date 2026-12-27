@@ -115,6 +115,8 @@ GetYourGuide sells its own <a href="https://www.getyourguide.com/activity/-t5275
 
 MyChocolate in Shoreditch runs a two-hour **Tipsy Chocoholic** class for over-18s, with Prosecco, chocolate cocktails and a box of the truffles you make, at £140 for two. Melt in Notting Hill does a 1½-hour bean-to-bar workshop at £54.99 each. Both are compared in our [chocolate-making classes guide](/articles/chocolate-making-classes-london/).
 
+To make a present together, two people can carve rings in wax in Shoreditch for £90, or join a florist's Valentine's bouquet class for £250 a person. Both are in our [craft workshops guide](/articles/craft-workshops-london/).
+
 ### Ice skating
 
 The outdoor rinks at Somerset House, Hampton Court, Leicester Square, Battersea and the Queen's House have **all closed by mid-January**. In February, skate indoors at **Alexandra Palace**, **Queens** in Bayswater or **Lee Valley Ice Centre** in Leyton; our [ice skating guide](/articles/ice-skating-london/) has the details.
