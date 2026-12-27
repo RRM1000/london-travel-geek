@@ -3,7 +3,7 @@ title: "New Year's Eve in London: Fireworks Tickets, the Parade and Getting Home
 seoTitle: "New Year's Eve London 2026: Fireworks and Tickets"
 description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 were released in two batches, and the final batch is on sale through Ticketmaster. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
 publishedAt: 2026-09-04
-updatedAt: 2026-12-25
+updatedAt: 2026-12-27
 reviewBy: 2027-01-02
 sites:
   - london
@@ -49,7 +49,7 @@ faq:
 | Fireworks tickets | £55 / £35 (Category A) and £40 / £20 (Category B); up to 4 per buyer; released in two batches, with the final batch on sale |
 | London Parade, 1 Jan 2027 | Confirmed. 1pm to 4.30pm, tickets on sale since 1 July 2026 |
 | Trains home | TfL runs most services through the night on New Year's Eve. [National Rail](https://www.nationalrail.co.uk/travel-information/new-years-eve-overnight-trains-from-london/) lists the extra trains, and they are [below](#trains-after-midnight) |
-| Tube strikes | None on 31 December or 1 January. The TSSA union's 24-hour Piccadilly line strike, called for that night, was suspended on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). The RMT suspended its December and January Tube strike dates on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)) |
+| Tube strikes | None on 31 December or 1 January. The TSSA union's 24-hour Piccadilly line strike, called for that night, has been suspended, and TfL says services will run as planned, including through the night ([TfL](https://tfl.gov.uk/status-updates/strikes)). The RMT suspended its December and January Tube strike dates on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)) |
 | Royal Parks closures | Primrose Hill locked from 8pm on Wed 30 December to 6am on Fri 1 January 2027; the 2025 closures elsewhere are in the table below |
 | BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; BBC One from 23:30 on 31 December |
 | Thames boats for the fireworks | On sale for 31 December 2026: Uber Boat's cruise at £195 per person, party boats from £240. Both family cruises (the Emerald and the Sapphire of London) and Thames Rockets' speedboats are sold out |
@@ -154,7 +154,7 @@ Boat parties on sale for 31 December 2026 (the sightseeing and dinner boats' New
 | [Uber Boat by Thames Clippers](https://www.thamesclippers.com/whats-on-and-offers/new-years-eve-cruise) | £195, with a glass of wine, Champagne at midnight and a snack box | 20:45 to 22:15 from 11 piers, including Greenwich, Canary Wharf, Tower, Battersea Power Station and Putney; back between 00:45 and 01:40 | See its terms |
 | London Party Boats — Jewel of London | £240 standard | 20:15 at Bankside Pier, back by 01:30 | 21 and over |
 | London Party Boats — Pearl of London | £250 standard | 19:30 at Bankside Pier, back by 01:00 | 18 and over |
-| <a href="https://www.getyourguide.com/activity/-t1521257?partner_id=WWP7I0R&amp;cmp=new-years-eve-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Pukka Up: The Masked Ball, on the Dutchmaster</a> | From £246 on GetYourGuide; £200.34 for a final-release ticket from [DesignMyNight](https://www.designmynight.com/london/whats-on/boat-party/pukka-up-nye-london-fireworks-boat-party-the-masked-ball) | 20:15 at Greenwich Pier, sailing at 20:45, ends 01:30 | 18 and over |
+| <a href="https://www.getyourguide.com/activity/-t1521257?partner_id=WWP7I0R&amp;cmp=new-years-eve-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Pukka Up: The Masked Ball, on the Dutchmaster</a> | Sold out on [DesignMyNight](https://www.designmynight.com/london/whats-on/boat-party/pukka-up-nye-london-fireworks-boat-party-the-masked-ball); from £246 on GetYourGuide if the calendar below still shows places | 20:15 at Greenwich Pier, sailing at 20:45, ends 01:30 | 18 and over |
 
 **The Masked Ball** is a masquerade house music party with DJs. The boat runs up from Greenwich past Canary Wharf and under Tower Bridge, turns near the London Eye at about 11pm and moors for the fireworks. The ticket includes one welcome drink, photo ID is checked at the door, and tickets have been non-refundable since 18 December.
 
@@ -205,7 +205,7 @@ For a free spot, follow the organisers' own advice. **Green Park and the Piccadi
 
 ## Transport: what runs, and what it costs
 
-On New Year's Eve **most TfL services run through the night** ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)), central London is busy, and some stations may be closed or exit-only at short notice. **Christmas Day is the exception**: only taxis, private hire, Santander Cycles, coaches and some buses run by other operators are available.
+On New Year's Eve **most TfL services run through the night** ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)), central London is busy, and some stations may be closed or exit-only at short notice.
 
 **Travel is not free.** Free travel from 23:45 to 04:30 last ran on **31 December 2019** and has not returned.
 
@@ -218,7 +218,7 @@ On New Year's Eve **most TfL services run through the night** ([TfL](https://tfl
 | Central London buses | Some on diversion because of road closures; contingency closures can start from 12:00 |
 | Vehicle access to the event area | Restricted from 14:00 on 31 Dec until about 06:00 on 1 Jan, per City Hall's 2026 notice |
 | Black cabs | £4 extra on every fare from 20:00 on 31 December to 06:00 on 2 January |
-| Congestion Charge | Not charged from 25 December 2026 to 1 January 2027 inclusive. The ULEZ is off on Christmas Day only |
+| Congestion Charge | Not charged until 1 January 2027 inclusive. The ULEZ charge applies every day over New Year |
 
 The Night Tube (Central, Jubilee, Northern, Piccadilly, Victoria and Windrush) runs on Friday and Saturday nights only, and **New Year's Eve 2026 is a Thursday**, so check TfL Go on the day for your line.
 
@@ -266,7 +266,7 @@ New Year's Day 2027 is a **Friday**, so a bank holiday runs straight into a full
 
 Two of the big free museums are open on 1 January: the **[British Museum](/articles/british-museum-guide/)** and the **Natural History Museum** both close only on 24, 25 and 26 December. The **National Gallery** is closed. Our guide to the [best museums in London](/articles/best-museums-london/) has more.
 
-A New Year's Day walk along the river is the classic; our [Thames walks guide](/articles/london-walks-along-the-thames/) has routes. The January sales are running by then, though the serious discounting starts on Boxing Day; see [shopping in London](/articles/shopping-in-london/). [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) runs until 3 January.
+A New Year's Day walk along the river is the classic; our [Thames walks guide](/articles/london-walks-along-the-thames/) has routes. The January sales, which start on Boxing Day, are still running; see [shopping in London](/articles/shopping-in-london/). [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) runs until 3 January.
 
 Or book a table for 7pm, walk home and have a lie-in; our [cocktail bars](/articles/best-cocktail-bars-london/) and [budget London](/articles/london-on-a-budget/) guides help.
 
