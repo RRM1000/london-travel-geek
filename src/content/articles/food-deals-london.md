@@ -3,7 +3,7 @@ title: "London Food Deals: 2-for-1, Percentage Off, Student Discounts and Offers
 seoTitle: "London Food Deals 2027: 2-for-1, Discounts & Offers"
 description: "Restaurant offers across London: 2-for-1 deals, percentage-off offers, student and Blue Light discounts, deals for each day of the week, BYO nights, app sign-up rewards and birthday freebies, with the days, times and conditions."
 publishedAt: 2026-11-11
-updatedAt: 2026-12-07
+updatedAt: 2026-12-27
 reviewBy: 2027-01-11
 sites:
   - london
@@ -26,7 +26,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 faq:
   - q: "Which London restaurants do 2-for-1 deals?"
-    a: "The Waterway in Little Venice, Made in Italy on the King's Road and The Mayfair Chippy have 2-for-1 offers on food. Big Easy, Sticks'n'Sushi, Turtle Bay, TGI Fridays and Banana Tree do 2-for-1 on cocktails. Each has its own condition, from a free app to a particular day."
+    a: "The Waterway in Little Venice, Made in Italy on the King's Road, Shiro at Broadgate Circle and Sambrook's Brewery Taproom in Wandsworth have 2-for-1 offers on food. Big Easy, Sticks'n'Sushi, Turtle Bay, TGI Fridays and Banana Tree do 2-for-1 on cocktails. Each has its own condition, from a free app to a particular day."
   - q: "Do London restaurants give student discounts?"
     a: "Many do, most of them as a percentage off food. Las Iguanas, Shoryu Ramen, Côte, Yo! Sushi, Bone Daddies, Pho, Franco Manca and Rosa's Thai all run one. You need student ID or a verified UNiDAYS or Student Beans account, and several apply only on certain days or exclude set menus."
   - q: "Can I use a Blue Light Card in London restaurants?"
@@ -49,7 +49,9 @@ London restaurant offers fall into a few types: two meals for the price of one, 
 >
 > On First Table and EatClub, the service charge is worked out on the bill before the discount.
 
-*Offers as listed by each restaurant, November 2026.*
+> 🥂 **January 2027 offers.** Ten Three Cheers pubs take 50% off food from Monday to Wednesday, Carluccio's takes 50% off mains, and Prezzo takes 40% off food from 4 January. Each needs a voucher or code first: see [January restaurant deals](/articles/january-restaurant-deals-london/). {until=2027-01-31}
+
+*Offers as listed by each restaurant, December 2026.*
 
 ---
 
@@ -150,7 +152,7 @@ Offers that run on one named day are below, with the deals that run on a handful
 - 🍽️ **[Where to Eat in London](/articles/eat-in-london-guide/)**
 - 🎓 **[London Student Discounts](/articles/london-student-discounts/)**: theatre, cinema, gym and travel prices for students
 - 🎟️ **[London Deals This Month](/articles/london-deals-this-month/)**: theatre, museum, day-trip and travel offers for the month ahead
-- 🥂 **[January Restaurant Deals](/articles/january-restaurant-deals-london/)**: set lunches, Dry January and Veganuary offers
+- 🥂 **[January Restaurant Deals](/articles/january-restaurant-deals-london/)**: half-price food, set menus, Dry January and Veganuary offers
 - 🥞 **[Pancake Day in London](/articles/pancake-day-london/)**: races, pancakes and offers for Tuesday 9 February 2027
 - 💐 **[Mother's Day in London](/articles/mothers-day-london/)**: lunch, afternoon tea and when each table opens for Sunday 7 March 2027
 - 🧭 **[London on a Budget](/articles/london-on-a-budget/)**

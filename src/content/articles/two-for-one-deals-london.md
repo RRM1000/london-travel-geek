@@ -3,8 +3,8 @@ title: "2-for-1 Restaurant and Cocktail Deals in London"
 seoTitle: "2-for-1 Deals London: Restaurants and Cocktails"
 description: "Every London restaurant and bar running a 2-for-1 offer on food or cocktails, with the day, the hours, the branch and the condition that decides whether you get it."
 publishedAt: 2026-11-23
-updatedAt: 2026-12-23
-reviewBy: 2027-03-23
+updatedAt: 2026-12-27
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -39,6 +39,11 @@ Two-for-one in London is mostly a drinks offer: cocktail chains run it every day
 **The Mayfair Chippy** in Mayfair and Knightsbridge gives a second Mayfair Classic fish and chips free on weekdays if you arrive by black cab and show a same-day receipt for £20 or more. The offer ends on 31 December. {until=2026-12-31}
 
 **The Waterway's Sunday two-for-one doesn't run in December.** Its Winter Club card works again from 1 January to 31 March 2027. {until=2027-01-31}
+
+**In January 2027 there are two more.** {until=2027-01-31}
+
+- **[BrewDog](https://brewdog.com/pages/jan-offer)** at Waterloo, Canary Wharf and Paddington: buy a main or a drink and the second is £1, from 4 to 24 January. Book it as the January offer, because walk-ins don't get it. {until=2027-01-24}
+- **[Prezzo](https://prezzo.co.uk/about/offers/)**: 2-for-1 on low and alcohol-free drinks, Lucky Saint and Crodino among them, when you order a main, from 4 to 31 January with a code. It leaves out Prezzo's branches around the West End, Victoria, Kensington and Euston. {until=2027-01-31}
 
 ---
 

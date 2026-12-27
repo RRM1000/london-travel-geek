@@ -3,7 +3,7 @@ title: "Restaurant Discount Cards in London: Tastecard vs Gourmet Society vs Mee
 seoTitle: "Best Restaurant Discount Card London 2027, Compared"
 description: "Every paid restaurant discount card tested against the London list — real prices, the exclusions in the small print, how many restaurants actually take each one in W1, WC2, SE1, E1 and SW1, and which is worth it."
 publishedAt: 2026-07-04
-updatedAt: 2026-10-26
+updatedAt: 2026-12-27
 reviewBy: 2027-01-26
 sites:
   - london
@@ -235,7 +235,7 @@ Students have their own list: [student restaurant discounts in London](/articles
 
 Every scheme here says some version of the same thing. Ello Group's terms: offers "may not be available for use in conjunction with any other offers at participating venues". Dine Club: "only one Dine Membership can be used per visit". NeoTaste: "a 2:1 Deal cannot be combined with a direct discount". Meerkat Meals: "restrictions may apply to special menus".
 
-So a card will not usually come off a restaurant's own fixed-price lunch — ask before ordering, not at the till. A £16.95 two-course lunch at Brasserie Zédel or £20 for a course at Hawksmoor beats 25% off dinner, needs no membership and is open to everyone: the full list is on our [set lunch and pre-theatre page](/articles/restaurant-deals-london/).
+So a card will not usually come off a restaurant's own fixed-price lunch — ask before ordering, not at the till. A £16.95 two-course lunch at Brasserie Zédel or £30 for two courses and a side at Hawksmoor beats 25% off dinner, needs no membership and is open to everyone: the full list is on our [set lunch and pre-theatre page](/articles/restaurant-deals-london/).
 
 ---
 

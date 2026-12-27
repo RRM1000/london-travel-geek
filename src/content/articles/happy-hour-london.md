@@ -3,8 +3,8 @@ title: "Happy Hour in London: Drink and Food Deals by Area"
 seoTitle: "Happy Hour London 2027: Food and Drink Deals by Area"
 description: "London happy hours by area, with the days, times and prices as each venue lists them: £2 oysters, £5 pints and 2-for-1 cocktails, from Soho to Battersea."
 publishedAt: 2026-11-11
-updatedAt: 2026-12-23
-reviewBy: 2027-02-01
+updatedAt: 2026-12-27
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -33,7 +33,7 @@ London happy hours mostly run from 3pm to 7pm on weekdays. Every entry below set
 > 💡 **The Short Version.**
 > - **Oysters:** **Manzi's** in Soho, daily from 3pm to 7pm and all day Sunday, with oysters at £2 each and martinis at £10. **Plaquemine Lock** in Islington has oysters at £1.
 > - **The longest weekday windows:** **Ippudo** and **Simmons**, five hours each. Simmons does 2-for-1 cocktails.
-> - **All day:** **Las Iguanas** and **Frankie & Benny's** run their cocktail offers all day.
+> - **All day:** **Las Iguanas** and **Frankie & Benny's** run their cocktail offers all day, though Las Iguanas stops from 7pm to 9pm on Fridays and Saturdays.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 
@@ -279,12 +279,12 @@ Called Ni-bai, at the Battersea restaurant only.
 
 ```venue-card
 Deal: Two cocktails £18; two alcohol-free spritzes £14
-When: Monday to Friday until 7pm
+When: Monday to Friday before 7pm, with a voucher
 Where: Camden Town station
 Button: Visit the website | https://purezza.co.uk/current-offers/
 ```
 
-The alcohol-free price makes it the one for a table where some aren't drinking.
+Sign up on the offers page for the voucher, which comes by email and lasts a week, and show it before you order. Both drinks have to be the same.
 
 ![Three vegan pizzas seen from above on Purezza-branded paper, with a board of vegan cheeses and dips between them](../../assets/articles/best-vegetarian-vegan-restaurants-london/purezza.jpg)
 *Pizzas at Purezza.*
@@ -317,7 +317,7 @@ Button: Visit the website | https://herarestaurant.co.uk/whats-on/
 
 *Inside Hera, Arber Way, Stratford. Photo: [HERA](https://maps.google.com/maps/contrib/110912675195336532369) on Google Maps.*
 
-Mahou, Prosecco, house spirits and wine, or an Aperol or Hugo spritz, on the terrace and at the bar of a Greek restaurant, with mezze to go with them. Not in the main dining room, and not in December 2026.
+Mahou, Prosecco, house spirits and wine, or an Aperol or Hugo spritz, on the terrace and at the bar of a Greek restaurant, with mezze to go with them. Not in the main dining room, and not in December.
 
 ### [Rick Stein, Barnes](https://rickstein.com/restaurants/rick-stein-barnes/)
 
@@ -423,7 +423,9 @@ Button: Visit the website | https://www.simmonsbar.co.uk/event/happy-hour/
 
 *Simmons, Wardour Street, Soho. Photo: [Simmons Bar](https://maps.google.com/maps/contrib/109346423792330920078) on Google Maps.*
 
-Five hours of 2-for-1 cocktails, £2.50 spirit and mixer, £3 glasses of wine and bottles of beer, £4 pints of lager and £12 bottles of wine. On Saturdays only the 2-for-1 cocktails and £18 cocktail teapots run, until 9pm (8pm in the West End). It is a cocktail bar chain, so the deal is drinks only.
+**In January 2027 happy hour runs until 10pm every day**, Saturdays included, with £4 pints of Guinness and £5 Aperol Spritzes added ([Simmons](https://www.simmonsbar.co.uk/event/january/)). {until=2027-01-31}
+
+Five hours of 2-for-1 cocktails, £3.50 spirit and mixer, glasses of wine and bottles of beer, £4 pints of lager, £14 bottles of wine and £20 bottles of Prosecco. On Saturdays only the 2-for-1 cocktails and £18 cocktail teapots run, until 9pm (8pm in the West End). It is a cocktail bar chain, so the deal is drinks only.
 
 ### [Be At One](https://www.beatone.co.uk/offers)
 
@@ -484,10 +486,10 @@ Take a stool rather than a table.
 ### [Las Iguanas](https://www.iguanas.co.uk/offers)
 
 ```venue-card
-Deal: Two classic cocktails from £13
-When: Daily, all day
+Deal: Two classic cocktails or mocktails from £13
+When: Daily, all day, except 7–9pm on Fridays and Saturdays
 Where: All branches
-Button: Visit the website | https://www.iguanas.co.uk/offers
+Button: Visit the website | https://www.iguanas.co.uk/happy-hour-offer
 ```
 
 ![The glass front of a Las Iguanas restaurant with its neon sign and orange and green terrace chairs](../../assets/articles/kids-eat-free-london/las-iguanas.jpg)
@@ -542,4 +544,4 @@ These run on Saturday or Sunday.
 
 {deals list=happy-hour-london#happy-hours-at-the-weekend}
 
-*Times and prices as listed by each venue, November 2026.*
+*Times and prices as listed by each venue, December 2026.*

@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftes
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
-updatedAt: 2026-12-23
-reviewBy: 2027-01-05
+updatedAt: 2026-12-27
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -27,11 +27,11 @@ faq:
     a: "Mostly not. LEGOLAND Windsor and Chessington both close after 3 January 2027 and reopen for February half term. Thorpe Park is closed until 19 March 2027."
 ---
 
-<!-- Monthly page: refreshed near the end of each month for the next. This edition covers January 2027, rechecked on 23 December 2026; the research is in data/january-deals/. Swap the dated sections, the H1, description, Short Version and FAQ each month. -->
+<!-- Monthly page: refreshed near the end of each month for the next. This edition covers January 2027, rechecked on 27 December 2026; the research is in data/january-deals/. Swap the dated sections, the H1, description, Short Version and FAQ each month. -->
 
 **January 2027.** London's January deals fall into three kinds: sales with a 2027 date already set, offers that run all year, and sales that ran in January 2026 and may come back.
 
-> 💡 **The Short Version:** In January 2027, **the West End New Year Sale opens at 10am on Tuesday 5 January** at [Official London Theatre](https://officiallondontheatre.com/sale/), with Wicked, The Lion King and more than 40 other shows signed up. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel from 13 January to 6 April, and **LNER's £19 London to Newcastle fares come back from 4 January**. **Hampton Court Palace is half price for visits from 6 to 24 January** with the code HCP50, booked online a day ahead. Under-30s and anyone on Universal Credit get the deepest cuts: **£1 at Hampton Court Palace**, **£5 at Tate exhibitions** for 16 to 25s. **LEGOLAND, Chessington and Thorpe Park are shut for most of the month.**
+> 💡 **The Short Version:** In January 2027, **the West End New Year Sale opens at 10am on Tuesday 5 January** at [Official London Theatre](https://officiallondontheatre.com/sale/), with Wicked, The Lion King and more than 40 other shows signed up. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **anyone who visited the Roman Baths in November or December can go back in January or February for £1**. **Ten Three Cheers pubs take 50% off food** from Monday to Wednesday, 4 to 27 January. **Eurostar Standard fares start at £39 each way** on a return for travel from 13 January to 6 April, and **LNER's £19 London to Newcastle fares come back from 4 January**. **Hampton Court Palace is half price for visits from 6 to 24 January** with the code HCP50, booked online a day ahead. Under-30s and anyone on Universal Credit get the deepest cuts: **£1 at Hampton Court Palace**, **£5 at Tate exhibitions** for 16 to 25s. **LEGOLAND, Chessington and Thorpe Park are shut for most of the month.**
 
 ---
 
@@ -84,10 +84,15 @@ These ran in January 2026, on these terms. Watch the operators' sites in the fir
 
 ## Eating out in January 2027
 
-Our [food deals in London](/articles/food-deals-london/) page has every restaurant offer by day of the week, and the [restaurant deals](/articles/restaurant-deals-london/), [2-for-1 deals](/articles/two-for-one-deals-london/) and [cheap eats](/articles/cheap-eats-london/) pages go deeper. Our [January restaurant deals](/articles/january-restaurant-deals-london/) page has the set lunches, Dry January drinks and Veganuary restaurants for the month. Two offers are built around winter:
+Our [food deals in London](/articles/food-deals-london/) page has every restaurant offer by day of the week, and the [restaurant deals](/articles/restaurant-deals-london/), [2-for-1 deals](/articles/two-for-one-deals-london/) and [cheap eats](/articles/cheap-eats-london/) pages go deeper. Our [January restaurant deals](/articles/january-restaurant-deals-london/) page has the codes, conditions and dates for these, with the set lunches, Dry January drinks and Veganuary restaurants:
 
+- **Three Cheers pubs**, ten of them from Clapham to Shepherd's Bush: **50% off food**, Monday to Wednesday, 4 to 27 January, with a [voucher](https://www.theavalonlondon.com/discount/) and a table booked 24 hours ahead. {until=2027-01-28}
+- **[Carluccio's](https://www.carluccios.com/pages/offers)**, South Kensington and St Pancras: **50% off mains**, 1 to 31 January, with an emailed voucher.
+- **[Prezzo](https://prezzo.co.uk/about/offers/)**: **40% off food**, 4 January to 11 February, with a code and a drink. Its branches around the West End, Victoria, Kensington and Euston are left out.
+- **[Sexy Fish](https://sexyfish.com/january/)**, Mayfair: **two courses for £26**, Monday to Friday from 12pm to 5pm, from 4 January.
+- **[Bluebird, Skylon, German Gymnasium and sister restaurants](https://evolvcollection.com/celebration-menus/)**: **two courses and a glass of Champagne from £30**, until 31 January.
 - **[The Waterway](https://www.thewaterway.co.uk/winter-club)**, Little Venice: a free Winter Club card gives **15% off food Tuesday to Friday** and **two à la carte mains for the price of one on Sunday evenings**, at The Waterway and The Summerhouse, until 31 March 2027. It is not valid in December, so January is when it starts working again.
-- **[Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)**: the classic bottomless brunch, two hours of unlimited drinks with a brunch dish, is **from £39.95** and bookable from 1 January 2027.
+- **[Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)**: the classic bottomless brunch, two hours of unlimited drinks with a brunch dish, is **from £39.95**, or **£29.95** for the alcohol-free version.
 
 Students should check the [student restaurant discounts](/articles/student-discounts-london/), and families [where kids eat free](/articles/kids-eat-free-london/).
 
@@ -105,10 +110,10 @@ Every current gym deal is in our [London gyms guide](/articles/best-gyms-london/
 
 > ⚠️ **Closed in January.** [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/) and [Chessington](/articles/chessington-world-of-adventures-day-trip/) both close after 3 January 2027 and reopen for February half term. [Thorpe Park](/articles/thorpe-park-day-trip/) reopens on 19 March 2027. [Leeds Castle](/articles/leeds-castle-day-trip/) opens at weekends only from 4 January to 11 February. [Highclere Castle](/articles/downton-abbey-highclere-castle-day-trip/) has no public opening until March, only booked Wintertime guided tours, and Sudeley Castle in the Cotswolds reopens in March 2027.
 
-- **[Roman Baths, Bath](/articles/bath-day-trip/)**: **visit between 1 November and 31 December 2026, then go back between 1 January and 28 February 2027 for £1**, which includes the Coins, Kings and Conquests exhibition that opens on 8 January. The first visit has to be by 31 December. Book it online; the discount code comes in the confirmation email. It is not valid on walk-up tickets, groups or guided tours ([Roman Baths](https://www.romanbaths.co.uk/visit-november-or-december-and-come-back-1-pound)).
+- **[Roman Baths, Bath](/articles/bath-day-trip/)**: **visit between 1 November and 31 December 2026, then go back between 1 January and 28 February 2027 for £1**, which includes the Coins, Kings and Conquests exhibition that opens on 8 January. Book the first visit online; the discount code comes in the confirmation email. It is not valid on walk-up tickets, groups or guided tours ([Roman Baths](https://www.romanbaths.co.uk/visit-november-or-december-and-come-back-1-pound)).
 - **[Dover Castle](/articles/canterbury-dover-day-trip/)**: **20% off if you arrive by train, bus or bike**, and up to 15% off booked early ([English Heritage](https://www.english-heritage.org.uk/visit/places/dover-castle/)). [Stonehenge](/articles/stonehenge-day-trip/) has the same up to 15% for booking early ([English Heritage](https://www.english-heritage.org.uk/visit/places/stonehenge/)).
 - **Warwick Castle**: **up to 46% off** general admission online, valid for 90 days ([Warwick Castle](https://www.warwick-castle.com/offers/discount-offers/)).
-- **[Bicester Village](/articles/bicester-village-day-trip/)**: up to 40% off original retail prices every day, and **its Extraordinary Sale runs to 17 January 2027**, with up to 60% off, rising to 70% from 28 December ([Bicester Village](https://www.thebicestercollection.com/bicester-village/en/offers/the-extraordinary-sale/)). Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the other shops.
+- **[Bicester Village](/articles/bicester-village-day-trip/)**: up to 40% off original retail prices every day, and **its Extraordinary Sale runs to 17 January 2027**, with up to 60% off, rising to 70% from 28 December ([Bicester Village](https://www.thebicestercollection.com/bicester-village/en/offers/the-extraordinary-sale/)). Our [January sales guide](/articles/boxing-day-sales-london/) has the other shops, with end dates.
 - **[Evan Evans Tours](https://evanevanstours.com/en-gb/our-tours/special-offers)**: lower prices on selected dates for its Stonehenge, Windsor, Oxford and Bicester trips, shown on the date picker with no code.
 - **[Bruges](/articles/bruges-day-trip/)**: the free Winter Glow festival runs to 31 January 2027 ([Visit Bruges](https://www.visitbruges.be/en)).
 - **[Paris](/articles/paris-day-trip/)**: the Louvre's free first-Friday evening skips January in 2027, because 1 January is a closed day; the next is Friday 5 February, after 6pm ([Louvre](https://www.louvre.fr/en/visit/hours-admission)).
@@ -117,7 +122,7 @@ Every current gym deal is in our [London gyms guide](/articles/best-gyms-london/
 
 ## Getting there and around in January 2027
 
-⚠️ **Over Christmas and New Year:** no TfL services run on Christmas Day, almost no National Rail trains run on Boxing Day, and engineering work affects Paddington and Liverpool Street until Sunday 3 January. Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the closures. {until=2027-01-03}
+⚠️ **Until Sunday 3 January**, engineering work affects trains from Paddington and Liverpool Street. Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the closures. {until=2027-01-03}
 
 - **Eurostar**: **Standard tickets from £39 each way** on a return between London and Paris, Brussels, Lille, Amsterdam or Rotterdam, for travel from 13 January to 6 April 2027 ([Eurostar](https://www.eurostar.com/uk-en/find-lowest-fares)). [Eurostar Snap](https://snap.eurostar.com/uk-en) sells Standard seats at **up to 50% off**, booked from 10 days to one day before you travel; you pick a time slot and Eurostar picks the train.
 - **LNER**: the **£19 London to Newcastle fare** (£12.60 with a Railcard, £9.50 for a child) comes back on selected trains **from 4 January 2027**, and the 04:40 York to King's Cross is from £14 Monday to Thursday ([LNER](https://www.lner.co.uk/news/lner-extends-new-super-low-fares-to-more-destinations-on-its-route/)). Advance tickets booked four weeks ahead save up to 45% ([LNER](https://www.lner.co.uk/)). **No LNER trains run to or from King's Cross on the weekends of 16–17, 23–24 and 30–31 January**: the line is closed south of Grantham, and diverted trains run from Bedford instead ([LNER](https://www.lner.co.uk/news/lner-to-run-additional-diverted-trains-to-keep-customers-moving-smoothly-during-january-engineering-work/)). See our [Edinburgh day trip](/articles/edinburgh-day-trip/).
@@ -143,7 +148,7 @@ Every student and under-25 scheme for theatre, cinema, gyms and travel is in our
 
 - 🏷️ **[All London deals](/articles/london-deals/)**: food, theatre, days out, gyms and spas, with the offers ending soonest at the top
 - 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first
-- 🛍️ **[Boxing Day and January sales](/articles/boxing-day-sales-london/)** — shop hours and the sales running into January
+- 🛍️ **[January sales](/articles/boxing-day-sales-london/)** — shop hours and the sales running into January
 - 📅 **[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)** — the Parade, the darts, the art fair and what closes
 - 🍽️ **[Food Deals in London](/articles/food-deals-london/)** — every restaurant offer by day of the week
 - 🆕 **[New Restaurants in London](/articles/new-restaurants-london/)** — the month's openings, soft-launch discounts and closures
@@ -155,4 +160,4 @@ Every student and under-25 scheme for theatre, cinema, gyms and travel is in our
 
 ---
 
-*Prices and dates as listed by each operator between 23 November and 23 December 2026.*
+*Prices and dates as listed by each operator between 23 November and 27 December 2026.*

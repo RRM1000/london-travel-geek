@@ -3,8 +3,8 @@ title: "Bottomless Brunch in London: Deals Compared by Price and Time"
 seoTitle: "Bottomless Brunch London 2027: Prices & Time Limits"
 description: "London bottomless brunch prices side by side: the cost, the time limit, what the drinks list covers and the small print that shortens your session."
 publishedAt: 2026-09-04
-updatedAt: 2026-12-14
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -88,13 +88,17 @@ The cheapest headline numbers are almost all drinks-only packages, and the food 
 
 **Megan's Classic at £25 for ninety minutes** is drinks only and must be paired with a main meal; add a main and you are realistically at £40. You get unlimited Prosecco, mimosas, bellinis, spritzes and draught beer, served all day every day, across Clapham, Islington, Notting Hill and a dozen more.
 
+**In January 2027 the Megan's Classic is £20.27**, any day and any time, at every branch ([Megan's](https://megans.co.uk/offers/)). {until=2027-01-31}
+
 **The Little Yellow Door in Notting Hill** runs the same model: buy any brunch dish and add ninety minutes of bottomless drinks for £23.50, every Saturday. For groups of ten or more it switches to a family-style set menu with drinks included at £38.50 a head.
 
-**Slug & Lettuce**: **two hours** with a brunch dish included, seven days a week, at Waterloo, Clapham Junction, Islington and Fulham. The regular brunch returns on 2 January 2027 after the festive one, which starts at £40.95. An upgrade is £5. Prices vary by site and day, so check the branch.
+**Slug & Lettuce**: **two hours** with a brunch dish included, seven days a week, at Waterloo, Clapham Junction, Islington and Fulham. An upgrade is £5. Prices vary by site and day, so check the branch.
+
+**The Slug & Lettuce upgrade is free in January** at the bars taking part, if you pre-book between 4 and 28 January 2027 ([Slug & Lettuce](https://www.slugandlettuce.co.uk/offers/bottomless-brunch)). It adds espresso martinis, pornstar martinis and Guinness to the list. {until=2027-01-28}
 
 **[Turo Turo](https://www.turoturo.co.uk/brunch) in Tooting** adds ninety minutes of bottomless drinks to its Filipino brunch for £25 a head, on Saturdays and Sundays from 10.30am to 2.30pm. The brunch is ordered separately.
 
-**Two more.** Las Iguanas runs a **student session at £24.95** for two hours, Monday to Thursday, with a main dish. **Mr Bao in Peckham prices bottomless drinks by the hour at £24** — prosecco, mimosas, spicy Bloody Marys and Bloody Marias — so you extend rather than get cut off. Food is separate.
+**Two more.** Las Iguanas runs a **student session at £24.95** for two hours, Sunday to Thursday, with a main dish. **Mr Bao in Peckham prices bottomless drinks by the hour at £24** — prosecco, mimosas, spicy Bloody Marys and Bloody Marias — so you extend rather than get cut off. Food is separate.
 
 ---
 

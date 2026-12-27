@@ -3,8 +3,8 @@ title: "London Student Discounts: Theatre, Cinema, Travel and More"
 seoTitle: "London Student Discounts: Theatre, Cinema & Travel"
 description: "Every student and under-25 discount worth having in London: £5 to £10 theatre seats, £4 cinema tickets, 30% off Travelcards with an 18+ Student Oyster, half-price karaoke and the restaurant offers."
 publishedAt: 2026-11-24
-updatedAt: 2026-12-04
-reviewBy: 2027-01-15
+updatedAt: 2026-12-27
+reviewBy: 2027-01-28
 sites:
   - london
 canonicalSite: london
@@ -140,7 +140,7 @@ Day passes, joining-fee offers and the full price bands are in our [London gyms 
 
 ## Karaoke and activities
 
-- **[Lucky Voice](https://www.luckyvoice.com/student-night):** half-price karaoke on student nights, Mondays at Liverpool Street and Wednesdays at Holborn, when one person in the group shows a student card. Paused from 26 November to 23 December 2026.
+- **[Lucky Voice](https://www.luckyvoice.com/student-night):** half-price karaoke on student nights, Mondays at Liverpool Street and Wednesdays at Holborn, when one person in the group shows a student card.
 - **[Tenpin](https://www.tenpin.co.uk/deals/):** 15% off an escape room game for students, Monday to Friday.
 
 The rest of London's karaoke rooms, with off-peak prices, are in our [karaoke guide](/articles/best-karaoke-london/).

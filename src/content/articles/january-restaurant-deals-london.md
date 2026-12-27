@@ -5,8 +5,8 @@ description: "Where to eat and drink for less in London in January 2027: set lun
 heroImage: "../../assets/articles/january-restaurant-deals-london/the-gate.jpg"
 heroImageAlt: "Three crisp-fried golden cubes on a bed of quinoa with a green herb sauce and micro leaves, on a long white plate at The Gate"
 publishedAt: 2026-11-24
-updatedAt: 2026-12-19
-reviewBy: 2027-02-01
+updatedAt: 2026-12-27
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -14,20 +14,22 @@ tags: [January, restaurant deals, food deals, Dry January, Veganuary, set menus,
 draft: false
 faq:
   - q: "Are there restaurant deals in London in January?"
-    a: "Yes. The standing set lunches carry on through January, from £12.50 for a pizza and a drink at Franco Manca to £16 for two courses at Manzi's in Soho. The Waterway in Little Venice gives free Winter Club card holders 15% off food Tuesday to Friday and 2-4-1 main courses on Sunday evenings until 31 March 2027. Official London Theatre's New Year Sale, which launches on 5 January 2027, includes dining deals."
+    a: "Yes. In January 2027, ten Three Cheers pubs take 50% off food from Monday to Wednesday, Carluccio's takes 50% off mains, and Prezzo takes 40% off food from 4 January to 11 February. Sexy Fish has two courses for £26 at weekday lunch from 4 January, and Smith's Bar & Grill in Paddington has two courses for £26 at dinner from 2 to 17 January. Standing set lunches start at £12.50 for a pizza and a drink at Franco Manca."
+  - q: "Which London restaurants have half-price food in January 2027?"
+    a: "The Three Cheers pubs in Clapham, Battersea, Balham, Dulwich, Kennington, Chelsea and Shepherd's Bush, with a voucher and a booking 24 hours ahead. Carluccio's at South Kensington and St Pancras takes 50% off mains with an emailed voucher, and The Mayfair Chippy in Knightsbridge sells its fish and chips at £13.63 instead of £27.25, both from 1 to 31 January."
   - q: "Where can I drink alcohol-free in London for Dry January?"
-    a: "The Lucky Saint in Marylebone is a pub run by an alcohol-free beer brand, at 58 Devonshire Street, closed on Sundays. Purezza in Camden sells two alcohol-free spritzes for £14 on weekdays until 7pm, and Slug & Lettuce, TGI Fridays and Banana Tree include mocktails in their 2-for-1 cocktail offers."
+    a: "The Lucky Saint in Marylebone is a pub run by an alcohol-free beer brand, at 58 Devonshire Street, closed on Sundays. Purezza in Camden sells two alcohol-free spritzes for £14 on weekdays before 7pm with a voucher it emails you, and Slug & Lettuce, TGI Fridays and Banana Tree include mocktails in their 2-for-1 cocktail offers."
   - q: "Where should I eat in London for Veganuary?"
-    a: "Mildreds has been on Lexington Street in Soho since 1988 and is fully vegan, with four other London sites. Purezza in Camden is a vegan pizzeria that makes its own cashew and rice-milk mozzarella, and Temple of Seitan is a vegan fried chicken shop with meals under £12."
+    a: "Mildreds has been on Lexington Street in Soho since 1988 and is fully vegan, with four other London sites. Purezza in Camden is a vegan pizzeria that makes its own cashew and rice-milk mozzarella, and Temple of Seitan is a vegan fried chicken shop in Camden and Hackney, open 12pm to 10pm every day."
   - q: "When are Dry January and Veganuary 2027?"
     a: "Both run for the 31 days of January, from Friday 1 to Sunday 31 January 2027. Dry January is run by the charity Alcohol Change UK, which has a free Try Dry app; Veganuary's free sign-up sends meal plans and daily coaching emails."
 ---
 
-London's standing restaurant offers run through January: set lunches, weekday discounts and mocktail deals, plus a winter card at The Waterway that pauses for December. **Dry January** and **Veganuary** both run from **Friday 1 to Sunday 31 January 2027**.
+January 2027 brings half-price food at pubs and chains, cheap set menus at expensive restaurants, and happy hours that run until 10pm. London's standing set lunches carry on alongside them. **Dry January** and **Veganuary** both run from **Friday 1 to Sunday 31 January 2027**.
 
-> 💡 **The Short Version:** The **set lunches** keep running through January, from **£12.50 for a pizza and a soft drink at Franco Manca** to **£16 for two courses at Manzi's**. **The Waterway** in Little Venice gives **15% off food Tuesday to Friday** and **2-4-1 mains on Sunday evenings** with its free Winter Club card, which works again from 1 January after its December break. **Mildreds** pours a **free carafe of house wine** with its sharing menu Monday to Wednesday from 5pm. For **Dry January**, **The Lucky Saint** is a Marylebone pub run by an alcohol-free brewer, and **Purezza** sells **two alcohol-free spritzes for £14** on weekdays until 7pm. For **Veganuary**, **Mildreds**, **Purezza** and **Temple of Seitan** are vegan every day of the year. **The West End New Year Sale launches on Tuesday 5 January** with dining deals alongside the theatre seats.
+> 💡 **The Short Version:** The biggest cuts are **50% off food at the Three Cheers pubs**, Monday to Wednesday from 4 to 27 January, **50% off mains at Carluccio's** all month, and **40% off food at Prezzo** from 4 January to 11 February. All three need a voucher or code from the restaurant's own site. For a smarter meal, **Sexy Fish** in Mayfair has **two courses for £26** at weekday lunch from 4 January, and **Bluebird, Skylon and German Gymnasium** have **two courses and a glass of Champagne for £30** until 31 January. The cheapest standing lunch is **£12.50 for a pizza and a soft drink at Franco Manca**. For **Dry January**, **The Lucky Saint** is a Marylebone pub run by an alcohol-free brewer, and **Prezzo** has 2-for-1 on alcohol-free drinks. For **Veganuary**, **Mildreds**, **Purezza** and **Temple of Seitan** are vegan all year. **The West End New Year Sale launches on Tuesday 5 January** with dining deals alongside the theatre seats.
 
-*Offers as at 19 December 2026.*
+*Offers as at 27 December 2026.*
 
 > 🧭 **Plan the rest of January:** [Things to do in London in January](/articles/things-to-do-in-london-in-january/) · [London deals this month](/articles/london-deals-this-month/) (theatre, museums and trains) · [Food deals by day of the week](/articles/food-deals-london/)
 
@@ -35,22 +37,78 @@ London's standing restaurant offers run through January: set lunches, weekday di
 
 | When | What |
 | --- | --- |
-| Fri 1 Jan | Dry January and Veganuary start; Las Iguanas' classic bottomless brunch becomes bookable; The Waterway's Winter Club discounts apply again |
+| Thu 31 Dec | Last day to buy the £50-for-£30 vouchers at Ayllu and Smith's, and to book Theo Randall's 25% off {until=2026-12-31} |
+| Fri 1 Jan | Dry January and Veganuary start; offers open at Carluccio's, The Mayfair Chippy, BOXHALL and Comptoir Libanais; The Waterway's Winter Club discounts apply again |
+| Sat 2 Jan | Heartwood Inns' discount on mains starts; Ayllu and Smith's in Paddington reopen with their January set menus |
+| Mon 4 Jan | Prezzo's 40% off, the Three Cheers pubs' half-price food, BrewDog's £1 offer and Sexy Fish's £26 lunch start |
 | Tue 5 Jan | Official London Theatre's New Year Sale launches, with dining deals |
-| Sun 31 Jan | Dry January and Veganuary end |
+| Sun 17 Jan | Last day of the £29 dinner at Ayllu and the £26 dinner at Smith's |
+| Sun 24 Jan | BrewDog's £1 offer ends |
+| Wed 27 Jan | Last half-price day at most Three Cheers pubs |
+| Sun 31 Jan | Dry January and Veganuary end, with most of the month's offers |
+| Thu 11 Feb | Last day of the discounts at Prezzo and Heartwood Inns |
 | Wed 31 Mar | Last day of The Waterway's Winter Club card |
+
+## Half-price food and money off in January
+
+**Most of these need a voucher, a code or a booking made in advance**, so sort that out before you set off. All dates are 2027.
+
+| Where | Offer | Dates and days | How to get it |
+| --- | --- | --- | --- |
+| [Three Cheers pubs](https://www.theavalonlondon.com/discount/), ten in London | 50% off food | 4–27 Jan, Mon–Wed; Princess Victoria to 28 Jan, Mon–Thu | Fill in the voucher form and book at least 24 hours ahead. Everyone orders a main from the à la carte menu. Some pubs start on 6 January |
+| [Carluccio's](https://www.carluccios.com/pages/offers), South Kensington and St Pancras | 50% off mains | 1–31 Jan, daily | Sign up for an emailed voucher. Eat in only, and not with set menus |
+| [Comptoir Libanais](https://www.comptoirlibanais.com/promotions/) | Sharing Feast for two, £29.95 instead of £59.95 | 1–31 Jan, daily | Show the voucher code, one per table. Not at the Westfield branch |
+| [The Mayfair Chippy](https://www.mayfairchippy.com/knightsbridge-january-sale), Knightsbridge | Fish, chips, mushy peas and sauces, £13.63 instead of £27.25 | 1–31 Jan, daily | Book 24 hours ahead, up to six people. Not for takeaway or at the Mayfair branch |
+| [Prezzo](https://prezzo.co.uk/about/offers/) | 40% off food | 4 Jan–11 Feb, daily | Sign up for a code and buy a drink. Not at its Strand, Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue branches |
+| [Prezzo](https://prezzo.co.uk/about/offers/) | Classic pizza for £5 | Tuesdays, 5–26 Jan, from 12pm | Code in the Club Prezzo app, with a drink. The same central branches are left out |
+| [Heartwood Inns](https://whitebearruislip.com/blog/enjoy-50-off-in-january/), including Ruislip, Teddington, Southgate and Upminster | 25%, 35% or 50% off mains | 2 Jan–11 Feb, Mon–Fri all day, Sat to 5pm | Order two courses. Sign up before 1 January for 35%, after it for 25%; app members with three visits in a year get 50% |
+| [BrewDog](https://brewdog.com/pages/jan-offer), Waterloo, Canary Wharf and Paddington | Buy one main or drink, get a second for £1 | 4–24 Jan, daily | Book it as the January offer; walk-ins don't count. Wings, platters, brunch and Sunday roasts are left out |
+| [BOXHALL](https://www.boxhall.co.uk/blog/january-offers), Liverpool Street | Lunch and a soft drink, £10 | 1–31 Jan, 12pm–4pm | Order from the QR code at your table; 11 kitchens take part, including Burger & Beyond |
+| [Leadbelly's](https://leadbellysbar.co.uk/january-offer/), Canada Water | 20% off a main meal and a drink | All January | No booking needed |
+| [Zizzi](https://www.zizzi.co.uk/zizzi-bites/news/quitters-day) | Free Classico pasta with a drink | Fri 8 Jan only | Show your progress learning Italian and order in Italian. The first 30 people at each restaurant {until=2027-01-08} |
+| [Theo Randall](https://www.theorandall.com/), Park Lane | 25% off the à la carte menu | January and February | Book by 31 December with the code MY25%OFF in the notes {until=2026-12-31} |
+
+The Three Cheers pubs are The Abbeville, The Avalon, The Bedford, The Bolingbroke, The Latchmere, The Princess Victoria, The Rosendale, The Stonhouse, The Tommyfield and The Trafalgar.
+
+## January set menus
+
+### Sexy Fish, Mayfair
+
+*£££ · Berkeley Square · two courses £26*
+
+An Asian seafood restaurant on Berkeley Square. **Two courses cost £26, Monday to Friday from 12pm to 5pm, from 4 January 2027**, with miso soup and edamame included; the glazed pork belly and the grilled sea bass are on the menu. **Three courses are £36**, all day Monday to Wednesday, 12pm to 5pm Thursday to Saturday and from 6pm on Sunday. Cocktails from the Depths list, **alcohol-free ones included, are half price** with a set menu at weekday lunch ([Sexy Fish](https://sexyfish.com/january/)).
+
+### Bluebird, Skylon, Quaglino's and their sister restaurants
+
+*£££ · two courses and a glass of Champagne from £30 · until 31 January*
+
+The Evolv Collection's [Celebration Menus](https://evolvcollection.com/celebration-menus/) are **two or three courses with a glass of Piper-Heidsieck Champagne**, served until **31 January 2027**. It is **£30 or £35** at Bluebird in Chelsea, Skylon in the Royal Festival Hall, German Gymnasium at King's Cross, Fiume in Battersea and Butler's Wharf Chop House, and **£35 or £40** at Quaglino's, Le Pont de la Tour, Sartoria on Savile Row and Madison, on the roof by St Paul's. Bluebird and Madison serve it all day, every day except New Year's Eve.
+
+### Smith's and Ayllu, Paddington
+
+*££ · 25 Sheldon Square, W2 6EY · dinner from £26, 2 to 17 January*
+
+Two restaurants in Paddington Central that serve their weekday lunch menus in the evening too. **[Smith's Bar & Grill](https://www.smithsbarandgrill.co.uk/whats-on/january)** charges **£26 for two courses or £29 for three**. **[Ayllu](https://www.ayllu.co.uk/news-offers/january)**, which is Japanese-Peruvian, serves **five courses for £29**, with sea bass ceviche and a main of short rib, yasai katsu curry or salmon. Both run **at dinner every day from 2 to 17 January 2027**, last booking 9pm, and at weekday lunch from 4 January. Neither serves lunch on 11 or 12 January, and both are closed on New Year's Day.
+
+**Both sell a £50 voucher for £30 until 31 December 2026**, to spend from 2 to 17 January, with two at most per table. {until=2026-12-31}
+
+### Clos Maggiore, Covent Garden
+
+*£££ · 33 King Street · two courses and a glass of bubbles £29.50*
+
+**The weekday set lunch drops from £34.50 to £29.50 for two courses on 1 January 2027**, or £34.50 for three, with a glass of bubbles. It is served Monday to Friday from 12pm to 2.15pm. The pre-theatre version, 5pm to 5.45pm daily, is £32.50 or £39.50. Neither runs from 12 to 14 February ([Clos Maggiore](https://www.closmaggiore.com/menus)).
 
 ## Set lunches that run through January
 
-These are standing menus rather than January promotions, so they run every week of the month. Most are weekday-only and finish mid-afternoon. Our [set lunch and pre-theatre guide](/articles/restaurant-deals-london/) has the full list, including the Michelin-starred rooms.
+These are standing menus, so they run every week of the month. Most are weekday-only and finish mid-afternoon. Our [set lunch and pre-theatre guide](/articles/restaurant-deals-london/) has the full list, including the Michelin-starred rooms.
 
 | Restaurant | Price | When | What you get |
 | --- | --- | --- | --- |
-| [Franco Manca](https://www.francomanca.co.uk/whats-on/lunch-deal-menu/) | £12.50 | Mon–Fri, 12pm–4pm | A sourdough pizza and a soft drink; dessert £2.50 more. Paused in December, back in January |
+| [Franco Manca](https://www.francomanca.co.uk/whats-on/lunch-deal-menu/) | £12.50 | Mon–Fri, 12pm–4pm | A sourdough pizza and a soft drink; a dessert or bite is £2.50 more. Not served in December |
 | [Manzi's](https://manzis.co.uk/set-menus/), Soho | £16 / £20 | Tue–Sun, 12pm–5pm | Two or three courses at a Soho seafood restaurant |
 | [Dishoom](https://www.dishoom.com/menu/lunch-set-menu/) | £16 / £20 a head | Mon–Fri, 12pm–5pm | Swift Vitality or Prompt Replenishment, a lunch for two to share, and it can be booked |
 | [Blanchette](https://www.blanchettesoho.co.uk/menu), Soho | £19.50 / £23 | Mon–Sat | Two or three courses; the same menu runs as a pre-theatre menu |
-| [Hawksmoor](https://thehawksmoor.com/) | £21 / £26 / £30 | Lunch | One, two or three courses at the steak restaurant, with a two- or three-course early evening version |
+| [Hawksmoor](https://thehawksmoor.com/set-menus/) | £30 / £35 | Mon–Sat, 12pm–5pm | Two or three courses with a side at the steak restaurant, for up to six or seven people |
 | [Babur](https://www.babur.info/menus/daily-set-lunch), Forest Hill | £24.95 | Mon–Sat, 12pm–2pm | The daily set lunch; £29.95 with a 100ml glass of house wine |
 | [Llama Inn](https://www.llamainnlondon.com/whats-on), Shoreditch | £25 / £29 | Mon–Fri, 12pm–4pm | A Peruvian set lunch running from ceviche to tres leches |
 | [Chez Bruce](https://www.chezbruce.co.uk/special-offers/), Wandsworth Common | £40.50 / £48.50 | Tue–Fri lunch | The "Brucie Bonus" weekday set lunch, on Bellevue Road, Wandsworth Common |
@@ -61,17 +119,27 @@ These are standing menus rather than January promotions, so they run every week 
 
 *££ · canalside at Little Venice · free Winter Club card*
 
-A restaurant and bar on the canal at Little Venice. **Sign up for the free [Winter Club card](https://www.thewaterway.co.uk/winter-club)** and show it on arrival for **15% off food in the restaurant Tuesday to Friday**, **2-4-1 on à la carte main courses on Sunday evenings** (the cheapest mains are free) and complimentary tasters for the table. The card is valid from 1 October to 31 March but **cannot be used in December**, so January is the first month it works after Christmas.
+A restaurant and bar on the canal at Little Venice. **Sign up for the free [Winter Club card](https://www.thewaterway.co.uk/winter-club)** and show it on arrival for **15% off food in the restaurant Tuesday to Friday**, **2-4-1 on à la carte main courses on Sunday evenings** (the cheapest mains are free), **half-price food on Mondays** and half-price tea and coffee from 2pm to 5.30pm on weekdays. The card is valid from 1 October to 31 March but **cannot be used in December**, so January is the first month it works after Christmas.
 
-### Las Iguanas: bottomless brunch from 1 January
+### Las Iguanas: bottomless brunch from £29.95
 
-*££ · Latin American chain · from £39.95*
+*££ · Latin American chain · from £29.95 alcohol-free, £39.95 with alcohol*
 
-The festive brunch ends on 30 December, and the **classic bottomless brunch, from £39.95, is bookable from 1 January 2027**: a brunch dish and two hours of unlimited cocktails, mocktails, beer and fizz ([Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)). The mocktails count as the drinks, so a Dry January table pays the same price as everyone else. For a cheaper weekday meal, its [£10 meal deal](https://www.iguanas.co.uk/offers) is a main course with a soft drink or a mocktail, Monday to Friday until 5pm. More packages are compared on our [bottomless brunch page](/articles/bottomless-brunch-london/).
+**The [alcohol-free brunch](https://www.iguanas.co.uk/alcohol-free-bottomless-brunch) is two hours of bottomless mocktails and a brunch dish from £29.95**, £10 less than the **classic bottomless brunch, from £39.95**, which has two hours of cocktails, beer and fizz ([Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)). Both must be booked ahead. For a cheaper weekday meal, its [£10 meal deal](https://www.iguanas.co.uk/offers) is a main course with a soft drink or a mocktail, Monday to Friday until 5pm. More packages are compared on our [bottomless brunch page](/articles/bottomless-brunch-london/).
 
 ### The West End New Year Sale
 
 **Official London Theatre's New Year Sale launches on Tuesday 5 January 2027, with tickets on sale from 10am**, with special offers, exclusive ticket prices and **dining deals**. The restaurants taking part are listed on the [sale page](https://officiallondontheatre.com/new-year-sale/) when it opens; our [London deals this month](/articles/london-deals-this-month/) page covers the theatre sale and the month's other offers.
+
+## Happy hours and cheap drinks in January
+
+- **[Simmons](https://www.simmonsbar.co.uk/event/january/)**, 14 bars: happy hour runs **until 10pm every day in January**, Saturdays included, with 2-for-1 cocktails, £4 pints and Guinness, and £5 Aperol Spritzes. Bookings of four or more get a free sharing teapot if you pick the offer when you book.
+- **[Cosy Club](https://cosyclub.co.uk/location/stratford/)**, Westfield Stratford City: two signature or seasonal cocktails for **£15.95**, 3pm to close every day from 4 to 31 January 2027.
+- **[BOXHALL](https://www.boxhall.co.uk/blog/january-offers)**, Liverpool Street: £4 pints of Caffrey's or Madrí, Monday to Thursday from 4pm to 6pm.
+- **[Megan's](https://megans.co.uk/offers/)**: 90 minutes of bottomless drinks for **£20.27** instead of £25 at every branch, any time of day, all January.
+- **[Slug & Lettuce](https://www.slugandlettuce.co.uk/offers/bottomless-brunch)**: pre-book a bottomless brunch between 4 and 28 January 2027 and the drinks upgrade is free, which adds espresso martinis, pornstar martinis and Guinness. Not every bar takes part.
+
+Every bar's normal hours are on our [happy hour page](/articles/happy-hour-london/).
 
 ## Dry January: where to drink alcohol-free
 
@@ -83,19 +151,21 @@ The festive brunch ends on 30 December, and the **classic bottomless brunch, fro
 
 **A restored historic pub run by Lucky Saint, an alcohol-free beer brand.** Order the brand's own **Superior Unfiltered Lager**, and the bar stocks both alcohol-free and alcoholic drinks, so a mixed group can go. The food is a light menu of pub classics. It opens **11am to 11pm Tuesday to Friday, 11am to 10pm on Monday and 3pm to 11pm on Saturday**, and it is **closed on Sundays** ([The Lucky Saint](https://luckysaint.co/pages/the-lucky-saint-pub-london-w1)).
 
-### 2-for-1 mocktails
+### 2-for-1 alcohol-free drinks
 
-Three chains put their mocktails into a 2-for-1 cocktail offer:
+One chain has a Dry January offer, and four put their mocktails into a standing offer:
 
+- **[Prezzo](https://prezzo.co.uk/about/offers/)**: 2-for-1 on Lucky Saint, Crodino, Noughty wines and other low and alcohol-free drinks when you order a main, with a code, from **4 to 31 January 2027**. Its branches around the West End, Victoria, Kensington and Euston are left out.
 - **[Slug & Lettuce](https://www.slugandlettuce.co.uk/offers/2-for-1-cocktails)**: 2-for-1 on cocktails and mocktails every day, **when you order two of the same drink** (on Mondays and Tuesdays you can mix them). Its bottomless brunch has an alcohol-free version.
-- **[TGI Fridays](https://www.tgifridays.co.uk/)**: 2-for-1 cocktails and mocktails, all day.
+- **[TGI Fridays](https://www.tgifridays.co.uk/promotions/drink-deals)**: 2-for-1 cocktails and mocktails, all day, every day.
+- **[Las Iguanas](https://www.iguanas.co.uk/happy-hour-offer)**: two classic cocktails or mocktails for £13, all day except 7pm to 9pm on Fridays and Saturdays.
 - **[Banana Tree](https://bananatree.co.uk/)**: 2-for-1 on cocktails, mocktails included, at its Southeast Asian restaurants.
 
 Every 2-for-1 offer in London, with its branch and condition, is on our [2-for-1 deals page](/articles/two-for-one-deals-london/).
 
 ## Veganuary: vegan restaurants and offers
 
-[Veganuary](https://veganuary.com/) is a free 31-day pledge; signing up gets you meal plans, a recipe book and a coaching email every day of January. These places are vegan or vegetarian all year, so nothing depends on a January promotion. More are in our [vegetarian and vegan restaurants guide](/articles/best-vegetarian-vegan-restaurants-london/).
+[Veganuary](https://veganuary.com/) is a free 31-day pledge; signing up gets you meal plans, a recipe book and a coaching email every day of January. These places are vegan or vegetarian all year. More are in our [vegetarian and vegan restaurants guide](/articles/best-vegetarian-vegan-restaurants-london/).
 
 ### Mildreds, Soho
 
@@ -107,13 +177,13 @@ Every 2-for-1 offer in London, with its branch and condition, is on our [2-for-1
 
 *££ · entirely vegan · happy hour Monday to Friday until 7pm*
 
-**A vegan pizzeria that makes its own cashew and rice-milk mozzarella** rather than buying a substitute. The dough is a long-fermented Neapolitan base with a hemp-flour option; order the **parmigiana pizza**, layered with aubergine. Its happy hour, **Monday to Friday until 7pm**, prices **two alcohol-free spritzes at £14** and two cocktails at £18 ([Purezza offers](https://purezza.co.uk/current-offers/)), so it covers Dry January and Veganuary at one table. It takes walk-ins and bookings, and weekends are the busiest ([Purezza](https://purezza.co.uk/)).
+**A vegan pizzeria that makes its own cashew and rice-milk mozzarella** rather than buying a substitute. The dough is a long-fermented Neapolitan base with a hemp-flour option; order the **parmigiana pizza**, layered with aubergine. Its happy hour, **Monday to Friday before 7pm**, prices **two alcohol-free spritzes at £14** and two cocktails at £18, both the same drink. **Get the voucher by email first** from [Purezza's offers page](https://purezza.co.uk/current-offers/) and show it before you order; it lasts a week. It takes walk-ins and bookings, and weekends are the busiest ([Purezza](https://purezza.co.uk/)).
 
 ### Temple of Seitan
 
-*£ · Hackney, Camden and other sites · walk-in*
+*£ · 43 Parkway, Camden, and 10 Morning Lane, Hackney · 12pm to 10pm daily*
 
-**A vegan fried chicken shop**: seitan, a wheat-gluten meat substitute, fried in a buttermilk-style batter as burgers, wings and tenders, at chicken-shop prices **under £12**. It is counter service and walk-in, and **some branches are takeaway only** ([Temple of Seitan](https://templeofseitan.co.uk/)).
+**A vegan fried chicken shop**: seitan, a wheat-gluten meat substitute, sold as burgers, wings and fillets. Order the **Temple Burger**, a fillet with bacon, pickles and ranch mayo. It is counter service, and both branches have seats ([Temple of Seitan](https://www.templeofseitan.co.uk/menu)).
 
 ### The Gate, Hammersmith
 
@@ -127,7 +197,7 @@ Every 2-for-1 offer in London, with its branch and condition, is on our [2-for-1
 
 ### Cheap vegan options with a student card
 
-- **[Pizza Pilgrims](https://www.pizzapilgrims.co.uk/student-offer/)**: a Margherita or Nduja pizza, both also made vegan, for **£7.50**, dine-in with valid student ID, at the Euston and Shoreditch pizzerias in London.
+- **[Pizza Pilgrims](https://www.pizzapilgrims.co.uk/student-offer/)**: a Margherita or Nduja pizza, both also made vegan, for **£7.50**, dine-in with valid student ID, **Monday to Thursday from 12pm to 5pm**, at the Euston and Shoreditch pizzerias in London.
 - **[Greggs](https://www.greggs.com/legals/promotions-and-offers)**: students get a free vegan sausage roll, among other choices, with a full Sandwich Deal.
 
 ## More ways to pay less
