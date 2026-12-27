@@ -59,8 +59,8 @@ January 2027 brings half-price food at pubs and chains, cheap set menus at expen
 | [Carluccio's](https://www.carluccios.com/pages/offers), South Kensington and St Pancras | 50% off mains | 1–31 Jan, daily | Sign up for an emailed voucher. Eat in only, and not with set menus |
 | [Comptoir Libanais](https://www.comptoirlibanais.com/promotions/) | Sharing Feast for two, £29.95 instead of £59.95 | 1–31 Jan, daily | Show the voucher code, one per table. Not at the Westfield branch |
 | [The Mayfair Chippy](https://www.mayfairchippy.com/knightsbridge-january-sale), Knightsbridge | Fish, chips, mushy peas and sauces, £13.63 instead of £27.25 | 1–31 Jan, daily | Book 24 hours ahead, up to six people. Not for takeaway or at the Mayfair branch |
-| [Prezzo](https://prezzo.co.uk/about/offers/) | 40% off food | 4 Jan–11 Feb, daily | Sign up for a code and buy a drink. Not at its Strand, Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue branches |
-| [Prezzo](https://prezzo.co.uk/about/offers/) | Classic pizza for £5 | Tuesdays, 5–26 Jan, from 12pm | Code in the Club Prezzo app, with a drink. The same central branches are left out |
+| [Prezzo](https://prezzo.co.uk/about/offers/) | 40% off food | 4 Jan–11 Feb, daily | Sign up for a code, book ahead and buy a drink. Not at its Strand, Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue branches |
+| [Prezzo](https://prezzo.co.uk/about/offers/) | Classic pizza for £5 | Tuesdays, 5–26 Jan, from 12pm | Code in the Club Prezzo app, with a drink. The same central branches are left out, apart from the Strand |
 | [Heartwood Inns](https://whitebearruislip.com/blog/enjoy-50-off-in-january/), including Ruislip, Teddington, Southgate and Upminster | 25%, 35% or 50% off mains | 2 Jan–11 Feb, Mon–Fri all day, Sat to 5pm | Order two courses. Sign up before 1 January for 35%, after it for 25%; app members with three visits in a year get 50% |
 | [BrewDog](https://brewdog.com/pages/jan-offer), Waterloo, Canary Wharf and Paddington | Buy one main or drink, get a second for £1 | 4–24 Jan, daily | Book it as the January offer; walk-ins don't count. Wings, platters, brunch and Sunday roasts are left out |
 | [BOXHALL](https://www.boxhall.co.uk/blog/january-offers), Liverpool Street | Lunch and a soft drink, £10 | 1–31 Jan, 12pm–4pm | Order from the QR code at your table; 11 kitchens take part, including Burger & Beyond |
@@ -135,7 +135,7 @@ A restaurant and bar on the canal at Little Venice. **Sign up for the free [Wint
 
 - **[Simmons](https://www.simmonsbar.co.uk/event/january/)**, 14 bars: happy hour runs **until 10pm every day in January**, Saturdays included, with 2-for-1 cocktails, £4 pints and Guinness, and £5 Aperol Spritzes. Bookings of four or more get a free sharing teapot if you pick the offer when you book.
 - **[Cosy Club](https://cosyclub.co.uk/location/stratford/)**, Westfield Stratford City: two signature or seasonal cocktails for **£15.95**, 3pm to close every day from 4 to 31 January 2027.
-- **[BOXHALL](https://www.boxhall.co.uk/blog/january-offers)**, Liverpool Street: £4 pints of Caffrey's or Madrí, Monday to Thursday from 4pm to 6pm.
+- **[BOXHALL](https://www.boxhall.co.uk/blog/january-offers)**, Liverpool Street: £4 pints of Caffrey's or Madrí, Monday to Thursday from 4pm to 6pm, from 4 to 28 January.
 - **[Megan's](https://megans.co.uk/offers/)**: 90 minutes of bottomless drinks for **£20.27** instead of £25 at every branch, any time of day, all January.
 - **[Slug & Lettuce](https://www.slugandlettuce.co.uk/offers/bottomless-brunch)**: pre-book a bottomless brunch between 4 and 28 January 2027 and the drinks upgrade is free, which adds espresso martinis, pornstar martinis and Guinness. Not every bar takes part.
 

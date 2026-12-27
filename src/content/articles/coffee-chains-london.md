@@ -5,7 +5,7 @@ description: "Starbucks, Costa, Caffè Nero, Pret, Black Sheep, Blank Street, Ga
 heroImage: "../../assets/articles/coffee-chains-london/watchhouse-bermondsey-exterior.jpg"
 heroImageAlt: "The cream-painted former watch house on Bermondsey Street that holds the original WatchHouse, with one customer walking past and another stepping in"
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-27
 reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
@@ -14,9 +14,9 @@ tags: [coffee, cafes, chains, matcha, deals, cheap eats, dining]
 draft: false
 faq:
   - q: "What is the cheapest coffee chain in London?"
-    a: "The saving is in the schemes more than the shelf price. Club Pret is £5 a month for half price on up to five barista-made drinks a day, and Pret says a large latte is £4.35 in the vast majority of its shops. Knoops takes 50% off selected coffees before midday through its app. Costa's breakfast deal is a bap, a coffee and a 250ml juice from £7.74 before 11am in participating shops."
+    a: "The saving is in the schemes more than the shelf price. Club Pret is £5 a month (£6.95 from 11 January 2027) for half price on up to five barista-made drinks a day, and Pret says a large latte is £4.35 in the vast majority of its shops. Knoops takes 50% off selected coffees before midday through its app. Costa's breakfast deal is a bap, a coffee and a 250ml juice from £7.74 before 11am in participating shops."
   - q: "Does Pret's coffee subscription save money?"
-    a: "Yes, from the third large drink of the month. Club Pret costs £5 a month and takes 50% off up to five hot or iced barista-made drinks a day. At Pret's own figure of £4.35 for a large latte in the vast majority of shops, half price saves £2.18 a drink, so two drinks save £4.35 and three save £6.53. Blended drinks such as frappés and smoothies are excluded, and redemptions must be 30 minutes apart."
+    a: "Yes, from the third large drink of the month, or the fourth once the price goes from £5 to £6.95 a month on 11 January 2027. Club Pret takes 50% off up to five hot or iced barista-made drinks a day. At Pret's own figure of £4.35 for a large latte in the vast majority of shops, half price saves £2.18 a drink, so two drinks save £4.35, three save £6.53 and four save £8.70. Blended drinks such as frappés and smoothies are excluded, and redemptions must be 30 minutes apart."
   - q: "Which London coffee chain has free oat milk?"
     a: "Pret says soya, coconut and oat milk are available in all its shops at no extra charge. Paul's loyalty terms say oat, soya and almond milk are included at no extra cost on the free drink. Costa charges for a dairy alternative, though its app lets you swap 2 Beans for one."
   - q: "Where can I get matcha in a London coffee chain?"
@@ -28,7 +28,7 @@ faq:
 London's coffee chains sell nearly the same drinks, so the choice comes down to the loyalty scheme, the milk and what else the shop does well. This page compares the ones you will meet on most high streets.
 
 > 💡 **The Short Version.**
-> - **Most savings for a daily drinker:** **Club Pret**, £5 a month for 50% off up to five barista-made drinks a day. On Pret's £4.35 large latte it pays for itself on the third drink of the month.
+> - **Most savings for a daily drinker:** **Club Pret**, £5 a month, or £6.95 from 11 January 2027, for 50% off up to five barista-made drinks a day. On Pret's £4.35 large latte it pays for itself on the third drink of the month, or the fourth at the new price.
 > - **Fewest purchases to a free drink:** **Paul** (sixth drink free after five) and **WatchHouse** (one free coffee per six stamps). **Caffè Nero** and **Costa** both make the 10th drink free.
 > - **Half price before noon:** **Knoops** Coffee Club takes 50% off selected coffees before midday, ordered through its app.
 > - **A set breakfast:** **Costa**'s bap, coffee and juice deal starts at £7.74 before 11am in participating shops.
@@ -46,7 +46,7 @@ London's coffee chains sell nearly the same drinks, so the choice comes down to 
 | **Starbucks** | Matcha range on the menu | – | 10 Stars per £1, free items from 150 Stars |
 | **Costa** | Matcha latte, hot and iced | Extra; swap 2 Beans for it in the app | A Bean per drink, 10 Beans for a free drink |
 | **Caffè Nero** | Seasonal matcha lattes | – | A stamp per handmade drink, the 10th free in any size |
-| **Pret A Manger** | Iced matcha | Soya, coconut, oat at no extra charge | Club Pret: £5 a month for 50% off up to five drinks a day |
+| **Pret A Manger** | Iced matcha | Soya, coconut, oat at no extra charge | Club Pret: £5 a month (£6.95 from 11 January 2027) for 50% off up to five drinks a day |
 | **Black Sheep Coffee** | Ceremonial grade, by its own description | – | App points and rewards |
 | **Blank Street** | The core of the menu | – | 1 point per £1, a discount at 25 points |
 | **Gail's** | White chocolate matcha latte | Dairy-free milks free on a reward drink | 9 stamps for a free drink or loaf |
@@ -127,12 +127,12 @@ Water and juice do not count towards the card, and the free drink expires 18 mon
 
 ### Pret A Manger
 
-*Large latte £4.35 · soya, coconut and oat free · Club Pret £5 a month*
+*Large latte £4.35 · soya, coconut and oat free · Club Pret £5 a month, £6.95 from 11 January 2027*
 
 ```venue-card
 What to order: A flat white or an iced matcha
 Price: Large latte £4.35
-Loyalty: Club Pret, £5 a month
+Loyalty: Club Pret, £5 a month (£6.95 from 11 January 2027)
 Plant milk: Soya, coconut and oat free
 Button: See Club Pret | https://www.pret.co.uk/en-GB/club-pret
 ```
@@ -143,7 +143,7 @@ Button: See Club Pret | https://www.pret.co.uk/en-GB/club-pret
 
 Pret says its baristas train for twelve weeks before they serve in a shop.
 
-The £4.35 is for a large (16oz) latte or cappuccino in the vast majority of shops. Pret says a mocha is £4.60 and an americano £4.00, so Club Pret pays for itself by the third large latte of the month. Frappés and smoothies are excluded and redemptions must be 30 minutes apart. See [Club Pret](https://www.pret.co.uk/en-GB/club-pret).
+The £4.35 is for a large (16oz) latte or cappuccino in the vast majority of shops. Pret says a mocha is £4.60 and an americano £4.00, so Club Pret pays for itself by the third large latte of the month, or the fourth at £6.95. Frappés and smoothies are excluded and redemptions must be 30 minutes apart. See [Club Pret](https://www.pret.co.uk/en-GB/club-pret).
 
 ### Gail's
 

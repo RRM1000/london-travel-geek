@@ -40,11 +40,6 @@ Two-for-one in London is mostly a drinks offer: cocktail chains run it every day
 
 **The Waterway's Sunday two-for-one doesn't run in December.** Its Winter Club card works again from 1 January to 31 March 2027. {until=2027-01-31}
 
-**In January 2027 there are two more.** {until=2027-01-31}
-
-- **[BrewDog](https://brewdog.com/pages/jan-offer)** at Waterloo, Canary Wharf and Paddington: buy a main or a drink and the second is £1, from 4 to 24 January. Book it as the January offer, because walk-ins don't get it. {until=2027-01-24}
-- **[Prezzo](https://prezzo.co.uk/about/offers/)**: 2-for-1 on low and alcohol-free drinks, Lucky Saint and Crodino among them, when you order a main, from 4 to 31 January with a code. It leaves out Prezzo's branches around the West End, Victoria, Kensington and Euston. {until=2027-01-31}
-
 ---
 
 ## Every 2-for-1 deal

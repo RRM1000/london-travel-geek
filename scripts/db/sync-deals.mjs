@@ -40,22 +40,22 @@ if (pids.length) {
 }
 await client.query("delete from deals");
 const ins = await client.query(`
-  insert into deals (place_id, place_name, type, offer, price, days, times, conditions, branches, ends_on, source_url, quote, attributes, last_checked)
+  insert into deals (place_id, place_name, type, offer, price, days, times, conditions, branches, ends_on, source_url, quote, attributes, last_checked, starts_on)
   select coalesce(
            t.pid,
            (select id from places p where p.slug = t.slug),
            (select id from places p where p.duplicate_of is null and p.parent_id is null and name_core(p.name) = name_core(t.name)
               order by p.recommended desc, p.id limit 1),
            (select id from places p where p.slug = 'deal-' || t.dslug)),
-         t.name, t.type, t.offer, t.price, t.days, t.times, t.conditions, t.branches, t.ends_on, t.source_url, t.quote, t.attrs, t.checked
+         t.name, t.type, t.offer, t.price, t.days, t.times, t.conditions, t.branches, t.ends_on, t.source_url, t.quote, t.attrs, t.checked, t.starts_on
   from unnest($1::text[], $2::text[], $3::text[], $4::text[], $5::text[], $6::text[], $7::text[], $8::text[], $9::text[], $10::date[],
-              $11::text[], $12::text[], $13::jsonb[], $14::date[], $15::text[], $16::bigint[])
-    as t(slug, name, type, offer, price, days, times, conditions, branches, ends_on, source_url, quote, attrs, checked, dslug, pid)
+              $11::text[], $12::text[], $13::jsonb[], $14::date[], $15::text[], $16::bigint[], $17::date[])
+    as t(slug, name, type, offer, price, days, times, conditions, branches, ends_on, source_url, quote, attrs, checked, dslug, pid, starts_on)
   returning id`,
   [deals.map((d) => s(d.slug)), deals.map((d) => s(d.name)), deals.map((d) => s(d.type)), deals.map((d) => s(d.offer)),
    deals.map((d) => s(d.price)), deals.map((d) => s(d.days)), deals.map((d) => s(d.times)), deals.map((d) => s(d.conditions)),
    deals.map((d) => s(d.branches)), deals.map((d) => date(d.endDate)), deals.map((d) => s(d.sourceUrl)), deals.map((d) => s(d.quote)),
-   deals.map((d) => JSON.stringify(d)), deals.map((d) => date(d.checked)), deals.map((d) => slugify(d.name)), deals.map((d) => d.placeId ?? null)]);
+   deals.map((d) => JSON.stringify(d)), deals.map((d) => date(d.checked)), deals.map((d) => slugify(d.name)), deals.map((d) => d.placeId ?? null), deals.map((d) => date(d.startDate))]);
 await client.query("commit");
 const c = await client.query("select count(*)::int deals, count(place_id)::int linked, count(*) filter (where ends_on < current_date)::int ended from deals");
 console.log(`replaced the deals table with ${ins.rowCount} deals from ${FILE}`);
