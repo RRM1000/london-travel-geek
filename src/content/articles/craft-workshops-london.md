@@ -1,7 +1,7 @@
 ---
 title: "Craft Workshops in London: Glass, Silver, Print, Textiles and Knife Forging"
 seoTitle: "Craft Workshops London: Glass, Silver, Print & Rugs"
-description: "Craft workshops in London with prices, ages and group sizes: carve a silver ring from £45, forge a knife for £175, print a poster, tuft a rug or blow glass, and what you take home from each."
+description: "Craft workshops in London with prices, ages and group sizes: carve a ring in wax for £45, forge a knife for £175, print a poster, tuft a rug or blow glass, and what you take home from each."
 publishedAt: 2026-12-27
 updatedAt: 2026-12-27
 reviewBy: 2027-01-24
