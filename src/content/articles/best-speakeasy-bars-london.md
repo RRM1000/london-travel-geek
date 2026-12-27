@@ -493,6 +493,7 @@ These are named by the same lists, often near the top, but each has its name ove
 - 🍷 **[The Best Wine Bars in London](/articles/best-wine-bars-london/)**
 - 🌙 **[Late-Night Eating in London](/articles/late-night-eating-london/)**
 - 👰 **[Hen Do in London](/articles/hen-do-london/)**
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)**: private rooms, shows and boats, with prices and group sizes
 - 🎉 **[Stag Do in London](/articles/stag-do-london/)**
 - 🎭 **[Soho Area Guide](/articles/soho-area-guide/)**
 - 🏙️ **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**

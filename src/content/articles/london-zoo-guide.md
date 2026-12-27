@@ -241,6 +241,7 @@ See [Step-Free London](/articles/step-free-london/) for accessible stations near
 - 🚶 **[Regent's Park and Marylebone Walk](/articles/regents-park-marylebone-walk/)** — the park the zoo sits in, walked south to Marylebone.
 - 🌊 **[Best Canal Walks in London](/articles/best-canal-walks-london/)** — Little Venice to Camden, past the Snowdon Aviary.
 - 👨‍👩‍👧 **[London with Children](/articles/london-with-children/)** — city farms, Battersea Park Children's Zoo and the other family days out.
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — children's parties, including one at Battersea Park Children's Zoo
 - 🚆 **[National Rail 2FOR1 London Attractions](/articles/national-rail-2for1-london-attractions/)** — how the train-ticket deal works here and at a hundred other places.
 - 🎟️ **[The London Pass Guide](/articles/london-pass-guide/)** — whether the pass beats paying for the zoo and the rest.
 - 🌳 **[London's Best Parks and Gardens](/articles/best-parks-gardens-london/)** — Regent's Park, Primrose Hill and the rest.
