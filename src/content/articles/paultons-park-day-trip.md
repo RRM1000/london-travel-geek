@@ -1,10 +1,10 @@
 ---
 title: "Paultons Park from London: Peppa Pig World, Tickets, Trains and Height Limits"
 seoTitle: "Paultons Park from London: Tickets, Trains, Rides"
-description: "Paultons Park, home of Peppa Pig World, is £29 a person booked ahead on its November weekends and £41 on Christmas days, with under-1m children free and parking free. The train and bus from Waterloo, every height limit, the new Valgard coasters and the closed dates."
+description: "Paultons Park, home of Peppa Pig World, is from £41 a person booked ahead, with under-1m children free and parking free. The train and bus from Waterloo, every height limit, the new Valgard coasters and the closed dates."
 publishedAt: 2026-10-03
-updatedAt: 2026-11-02
-reviewBy: 2027-01-03
+updatedAt: 2026-12-27
+reviewBy: 2027-01-18
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -18,7 +18,7 @@ tags: [day trips, Hampshire, New Forest, Peppa Pig, theme parks, family, kids, t
 draft: false
 faq:
   - q: "How much are Paultons Park tickets?"
-    a: "£41 a person booked online ahead for the Christmas event days (5 December 2026 to 3 January 2027), or £55 on the day; two consecutive days are £61.50 ahead. The October 2026 Halloween dates were £46.75 ahead and £61.50 on the day. Adults and children pay the same; children under 1 metre, measured in shoes, are free and need no ticket."
+    a: "From £41 a person booked online ahead. That is the price for the Christmas event days, 5 December 2026 to 3 January 2027, against £55 on the day; October half-term 2026 was £46.75 ahead and £61.50 on the day. Adults and children pay the same; children under 1 metre, measured in shoes, are free and need no ticket."
   - q: "How do you get to Paultons Park from London by train?"
     a: "Direct train from Waterloo to Southampton Central, about 1 hour 20 minutes on the fastest trains, then the X7 bus towards Salisbury from stop SB on Wyndham Place, about 20 to 25 minutes, £2 single in 2027. The X7 runs roughly hourly Monday to Saturday and not at all on Sundays or bank holidays; Radio Taxis charge a set £20 from the station if you pre-book."
   - q: "Is Peppa Pig World included in the Paultons Park ticket?"
@@ -31,11 +31,11 @@ faq:
     a: "Only inside its VIP packages, from £285 a person, which add a host, priority parking and unlimited fast-track ride access. It cannot be bought on its own. Average queues are short: about 5 to 12 minutes a ride across 2025."
 ---
 
-**Paultons Park costs £41 a person booked ahead on its Christmas days, children under 1 metre go free, and parking is free.** Book on the day and the same ticket is £55. Adults and children pay the same, so a family of two adults and two children over 1m pays £164 for a Christmas day booked ahead. School-holiday dates cost more: October 2026 was £46.75 ahead.
+**Paultons Park costs from £41 a person booked ahead, children under 1 metre go free, and parking is free.** At Christmas the same ticket is £55 if you book on the day. Adults and children pay the same, so a family of two adults and two children over 1m pays £164 at that price. School-holiday dates can cost more: October 2026 was £46.75 ahead.
 
 It is a family-run park of more than 70 rides and attractions on 140 acres at the edge of the New Forest, near Romsey, and it is home to Peppa Pig World. It is not owned by Merlin, so a Merlin Annual Pass does not get you in.
 
-> 💡 **The Short Version:** **Built for families with children under 14**: Peppa Pig World is aimed at ages 1 to 6, and the new **Valgard** coasters give older children something bigger. **Christmas-day tickets £41 online in advance, £55 booked on the day; under 1m free.** By **train from Waterloo to Southampton Central (about 1 hour 20) and the X7 bus (£2 in 2027)**, or a **£20 pre-booked taxi**. **Parking is free.** **The traps: the X7 does not run on Sundays**, and the park is shut on the days between its Christmas dates, from **4 January to 5 February 2027**, and on most term-time weekdays in February and March.
+> 💡 **The Short Version:** **Built for families with children under 14**: Peppa Pig World is aimed at ages 1 to 6, and the new **Valgard** coasters give older children something bigger. **Tickets from £41 online in advance, and more on the day; under 1m free.** By **train from Waterloo to Southampton Central (about 1 hour 20) and the X7 bus (£2 in 2027)**, or a **£20 pre-booked taxi**. **Parking is free.** **The traps: the X7 does not run on Sundays**, and the park is shut from **4 January to 5 February 2027** and on most term-time weekdays in February and March.
 
 ## What tickets cost
 
@@ -103,13 +103,13 @@ The postcode is **SO51 6AL**, just off **junction 2 of the M27**; from London, t
 
 | Period | Days | Hours |
 | --- | --- | --- |
-| **A Celebration of Christmas** | 5–6, 12–14 and 18–24 December 2026, 27–31 December, 2–3 January 2027 | 10:00 to 16:30 |
+| **A Celebration of Christmas** | 27–31 December 2026, 2–3 January 2027 | 10:00 to 16:30 {until=2027-01-03} |
 | **February and March 2027** | 6–7 February, then Fridays to Mondays from 12 February; daily 13 to 22 February | 10:00 or 10:30 to 16:30 |
 | **2027 main season** | Daily from 25 March 2027, apart from some term-time weekdays | 10:00 to 16:30–17:30 |
 
 *From [Paultons' opening times calendar](https://paultonspark.co.uk/info/opening-times). The 2027 term-time closures are mostly Wednesdays in April and May, Tuesdays and Wednesdays in September and early October, and several days between 29 June and 13 July.*
 
-> ⚠️ **Paultons is closed from 4 January to 5 February 2027**, and on the December days outside its Christmas dates.
+> ⚠️ **Paultons is closed on New Year's Day and from 4 January to 5 February 2027.**
 
 ## Rides, and who they suit
 
@@ -189,11 +189,11 @@ Across 2025, queue-times.com, which logs each park's official wait times, record
 
 **Halloween Spooktacular ran from 9 October to 2 November 2026**, included in the normal ticket. It was pitched at families rather than scare fans: Peppa and George in Halloween costumes, The Great Halloween Mystery show, the Ghostly Manor dark ride, and Viking characters, magic and storytelling in Valgard from 15:00, with a fire show on selected dates. Our [Halloween in London guide](/articles/halloween-london/) covers the scare events closer to town.
 
-**A Celebration of Christmas runs on the dates in the opening table, 5 December 2026 to 3 January 2027.** Peppa Pig World, Valgard, Tornado Springs and Lost Kingdom's rides run; Edge, Cat-O-Pillar, the water rides and a few others close for winter maintenance. Santa's Storytime runs until 24 December, and Santa's Grotto is an extra booked with your ticket before the day. More festive days out are in our [Christmas in London guide](/articles/christmas-in-london/). {until=2027-01-03}
+**A Celebration of Christmas runs on selected days in December and early January; the 2026 event is 5 December to 3 January 2027.** Peppa Pig World, Valgard, Tornado Springs and Lost Kingdom's rides run; Edge, Cat-O-Pillar, the water rides and a few others close for winter maintenance. Santa's Storytime runs until Christmas Eve, and Santa's Grotto is an extra booked with your ticket before the day.
 
 ## Staying over
 
-**There is no hotel at Paultons.** Its official short breaks, sold as [Paultons Breaks](https://www.paultonsbreaks.com/) and run by Holiday Extras, package a nearby hotel with park tickets and add **a second park day free**. They start **from £48 a person a night**. The partner hotels range from 3 to 37 miles from the park, from Southampton and the New Forest to Winchester and Basingstoke, so check the distance before you pick one.
+**There is no hotel at Paultons.** Its official short breaks, sold as [Paultons Breaks](https://www.paultonsbreaks.com/) and run by Holiday Extras, package a nearby hotel with park tickets and add **a second park day free**. They start **from £47 a person a night**. The partner hotels range from 3 to 37 miles from the park, from Southampton and the New Forest to Winchester and Basingstoke, so check the distance before you pick one.
 
 Southampton is the base if you arrive by train: the X7 leaves beside Southampton Central.
 
@@ -202,8 +202,8 @@ Southampton is the base if you arrive by train: the X7 leaves beside Southampton
 ## What people get wrong
 
 - **Planning a Sunday by bus.** The X7 does not run on Sundays or bank holidays.
-- **Booking on the morning of the visit.** Same-day tickets cost £55 on a Christmas day, against £41 booked ahead.
-- **Going in winter on a weekday.** Closed on the December days outside the Christmas dates and from 4 January to 5 February 2027.
+- **Booking on the morning of the visit.** Same-day tickets are £55 at Christmas, against £41 booked ahead.
+- **Going in winter on a weekday.** Closed from 4 January to 5 February 2027, then on most term-time weekdays until late March.
 - **Bringing a Merlin pass.** Paultons is independent; Merlin passes are not accepted.
 - **Expecting to buy fast track.** It only comes inside VIP packages.
 - **Measuring a toddler barefoot.** The 1 metre free-entry line is measured in shoes.

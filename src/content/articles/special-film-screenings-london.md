@@ -3,8 +3,8 @@ title: "Special Film Screenings in London: January 2027, Q&As, 70mm, Live Music 
 seoTitle: "Special Film Screenings in London: January 2027"
 description: "The January 2027 screenings worth a trip: The Odyssey and 2001 in 70mm at the Prince Charles, a Lynch day on 35mm, Rocky Horror and all-night marathons, silent film with live music at the Barbican, and the London Short Film Festival."
 publishedAt: 2026-12-05
-updatedAt: 2026-12-05
-reviewBy: 2027-01-01
+updatedAt: 2026-12-27
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -20,7 +20,7 @@ faq:
   - q: "Where can I see a film in 70mm in London in January 2027?"
     a: "The Prince Charles Cinema off Leicester Square shows Christopher Nolan's The Odyssey in 70mm on seven dates from 15 to 31 January, and 2001: A Space Odyssey in 70mm on 3, 8 and 9 January, with an overture and an intermission."
   - q: "Which London cinemas have film Q&As in January 2027?"
-    a: "The London Short Film Festival, from 22 to 31 January 2027, puts filmmaker Q&As into BFI Southbank, the Garden Cinema, the Rio, the ICA, Curzon Soho and others. The Garden Cinema also screens the Greek film Broken Vein on 22 January with a live Zoom Q&A with its director, Yannis Economides."
+    a: "The London Short Film Festival, from 22 to 31 January 2027, puts filmmaker Q&As into BFI Southbank, the Garden Cinema, the Rio, the ICA, Curzon Soho and others. The Garden Cinema's screening of the Greek film Broken Vein on 22 January, with a live Zoom Q&A with its director, Yannis Economides, has sold out."
   - q: "Is there an all-night film marathon in London in January 2027?"
     a: "Yes, two on Saturday 30 January at the Prince Charles Cinema: a Mystery Movie Marathon of five unnamed films from 11.45pm, at £22 (£20 for members), and a marathon of Matt Johnson's films from 11.15pm. No one is admitted after midnight."
   - q: "Where can I see a silent film with live music in London in January 2027?"
@@ -33,13 +33,13 @@ faq:
 
 > 💡 **The Short Version.**
 > - **Biggest picture:** [The Odyssey in 70mm](#the-odyssey-in-70mm-prince-charles-cinema) at the Prince Charles on seven dates from 15 to 31 January, and [2001: A Space Odyssey in 70mm](#2001-a-space-odyssey-in-70mm-prince-charles-cinema) on 3, 8 and 9 January.
-> - **Q&As:** the [London Short Film Festival](#london-short-film-festival-22-to-31-january) runs from 22 to 31 January with filmmaker Q&As at BFI Southbank, the Garden Cinema, the Rio and the ICA, and the Garden has a [director Q&A](#broken-vein-with-a-live-qa-garden-cinema) on 22 January. BFI Southbank has [Ildikó Enyedi](#silent-friend-preview-with-director-ildikó-enyedi-bfi-southbank) on 5 January and [script supervisor Angela Allen](#angela-allen-the-woman-who-saw-everything-with-angela-allen-bfi-southbank) on 14 January.
+> - **Q&As:** the [London Short Film Festival](#london-short-film-festival-22-to-31-january) runs from 22 to 31 January with filmmaker Q&As at BFI Southbank, the Garden Cinema, the Rio and the ICA, and the Garden has a [director Q&A](#broken-vein-with-a-live-qa-garden-cinema) on 22 January that has sold out. BFI Southbank has [Ildikó Enyedi](#silent-friend-preview-with-director-ildikó-enyedi-bfi-southbank) on 5 January and [script supervisor Angela Allen](#angela-allen-the-woman-who-saw-everything-with-angela-allen-bfi-southbank) on 14 January.
 > - **A season:** [David Cronenberg](#david-cronenberg-mind-body-reality-bfi-southbank-and-bfi-imax) at BFI Southbank from 1 January, with *Videodrome* and *The Fly* on the BFI IMAX screen and a live podcast recording on 13 January.
 > - **All-night:** two [marathons](#sing-alongs-and-all-nighters) at the Prince Charles on Saturday 30 January, plus the Rocky Horror sing-along on 29 January.
-> - **Live music:** Hitchcock's [The Lodger](#the-lodger-on-35mm-with-live-piano-bfi-southbank) with live piano at BFI Southbank on 17 January, and Buster Keaton's [The General](#the-general-with-live-music-barbican) at the Barbican on 31 January, with a live electronic score. The Royal Albert Hall's [films with a live orchestra](#films-in-concert-royal-albert-hall) run until 31 December, then return on 29 March.
+> - **Live music:** Hitchcock's [The Lodger](#the-lodger-on-35mm-with-live-piano-bfi-southbank) with live piano at BFI Southbank on 17 January, and Buster Keaton's [The General](#the-general-with-live-music-barbican) at the Barbican on 31 January, with a live electronic score. The Royal Albert Hall's [films with a live orchestra](#films-in-concert-royal-albert-hall) return on 29 March.
 > - **Book early:** BFI and Barbican members book before everyone else. The Prince Charles lets anyone book anything in its programme now.
 
-*Dates, times and prices are each cinema's or festival's own, as at 5 December 2026. This is the January 2027 edition; the February edition replaces it.*
+*Dates, times and prices are each cinema's or festival's own, as at December 2026. This is the January 2027 edition; the February edition replaces it.*
 
 ## Where they are
 
@@ -47,19 +47,11 @@ faq:
 | --- | --- | --- |
 | **Leicester Square** | Prince Charles Cinema: 70mm, 35mm, sing-alongs, marathons | Throughout January |
 | **Waterloo & South Bank** | BFI Southbank: director Q&As and previews, The Lodger with live piano, the Cronenberg and Merle Oberon seasons, London Short Film Festival Q&As; BFI IMAX: Cronenberg on the big screen | From 1 January |
-| **Holborn & Covent Garden** | Garden Cinema: Broken Vein Q&A, festival Q&As | 22 and 24 January |
+| **Holborn & Covent Garden** | Garden Cinema: Broken Vein Q&A (sold out), festival Q&As | 22 and 24 January |
 | **Barbican & Moorgate** | Barbican Cinema 1: silent film with live music, a panel screening, the Planets with film | 23 and 31 January |
 | **Dalston** | Rio Cinema: festival late-night shorts with Q&As | 24 to 30 January |
 | **The Mall** | ICA: Pascale Bodet season | 3 to 24 January |
-| **South Kensington** | Royal Albert Hall: films with a live orchestra | 12 and 28 to 31 December, then 29 March |
-
-## Still in December at BFI Southbank
-
-- **Dune in Conversation, Friday 11 December at 6.15pm.** Denis Villeneuve, Timothée Chalamet, Hans Zimmer and producers Mary Parent, Tanya Lapointe and Cale Boyter talk about the series and show a first look at *Dune: Part Three*. 75 minutes; £35, concessions £30. Tickets go on sale on Monday 7 December at 11am to BFI Patrons, 12pm to Members and 4pm to everyone else, two per person during priority booking.
-- **Paper Tiger preview with director James Gray, Monday 7 December at 8.30pm.** Adam Driver and Miles Teller as brothers drawn into a job for the Russian mob in 1980s New York. £17, concessions £14. Few seats are left.
-- **Far North on 35mm with director Asif Kapadia, Sunday 13 December at 3pm.** His 2007 Arctic drama with Michelle Yeoh and Sean Bean. Few seats are left.
-
-Richard Curtis's *Love Actually* Q&A on 15 December has sold out.
+| **South Kensington** | Royal Albert Hall: films with a live orchestra | From 29 March |
 
 ## 70mm and 35mm
 
@@ -99,7 +91,7 @@ BFI and Barbican members book first for these, and most festival Q&As are with t
 
 ### Mark Kermode Live in 3D, BFI Southbank
 
-**The critic's monthly live show in NFT1: an evening of reviews of new and upcoming releases, film news and audience questions, with surprise guests from the film industry.** The January show is on Monday 11 January at 6.30pm, and it has sold out, as has the 14 December show. Tickets are £22.50, concessions £19.50, and BFI Members pay £2.50 less. Dates are on the [BFI's Kermode page](https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=kermode-live-jan-2027). **Decider:** the December show sold out during Members' priority booking, so for the next date, BFI membership (from £44) is the way in.
+**The critic's monthly live show in NFT1: an evening of reviews of new and upcoming releases, film news and audience questions, with surprise guests from the film industry.** The January show is on Monday 11 January at 6.30pm, and it has sold out. Tickets are £22.50, concessions £19.50, and BFI Members pay £2.50 less. Dates are on the [BFI's Kermode page](https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=kermode-live-jan-2027). **Decider:** the December show sold out during Members' priority booking, so for the next date, BFI membership (from £44) is the way in.
 
 ### Woman with a Movie Camera Summit, BFI Southbank
 
@@ -107,7 +99,7 @@ BFI and Barbican members book first for these, and most festival Q&As are with t
 
 ### Broken Vein with a live Q&A, Garden Cinema
 
-**Greece's entry for Best International Feature at the 2027 Academy Awards, in its London premiere.** Friday 22 January at 8pm. Director Yannis Economides joins by Zoom for a Q&A after the film, and strand curator Erifili Missiou introduces it. It is part of the Greek Salad strand. The Garden Cinema is at 39-41 Parker Street, near Holborn and Covent Garden stations. Members of the Garden can join a waiting list if a show sells out. **Decider:** one screening only.
+**Greece's entry for Best International Feature at the 2027 Academy Awards, in its London premiere.** Friday 22 January at 8pm. Director Yannis Economides joins by Zoom for a Q&A after the film, and strand curator Erifili Missiou introduces it. It is part of the Greek Salad strand. The Garden Cinema is at 39-41 Parker Street, near Holborn and Covent Garden stations. **Decider:** the one screening has sold out; members of the Garden can join a waiting list.
 
 ### London Short Film Festival, 22 to 31 January
 
@@ -165,7 +157,9 @@ The Prince Charles's sing-along price is £16 for members and £18.50 for non-me
 
 ### Films in Concert, Royal Albert Hall
 
-**The whole film on a big screen above the stage, with an orchestra playing the score live and the dialogue subtitled.** The Hall's Christmas run finishes before January: *Home Alone 2: Lost in New York* on Saturday 12 December (2.30pm and 7.30pm), *How to Train Your Dragon 2* on Monday 28 December (3pm and 7.30pm), *Pirates of the Caribbean: The Curse of the Black Pearl* with the Academy of St Martin in the Fields on Tuesday 29 December, *Casino Royale* on Wednesday 30 December and *La La Land* on New Year's Eve, all three at 1pm and 6pm. The Royal Philharmonic Concert Orchestra plays the rest. There are none in January or February. The next is *Wallace & Gromit: Vengeance Most Fowl* on Monday 29 March 2027 (2pm and 7pm), then the London Symphony Orchestra plays the original *Star Wars* trilogy from 29 April to 2 May. Each runs about two and a half hours with a 25-minute interval, and under-15s must come with an adult. Dates are on the Hall's [Films in Concert page](https://www.royalalberthall.com/tickets/series/films-in-concert/). The Hall is on Kensington Gore, a walk from South Kensington. **Decider:** Friends of the Hall, from £60 a year, book before general sale.
+**The whole film on a big screen above the stage, with an orchestra playing the score live and the dialogue subtitled.** There are none in January or February. The next is *Wallace & Gromit: Vengeance Most Fowl* on Monday 29 March 2027 (2pm and 7pm), then the London Symphony Orchestra plays the original *Star Wars* trilogy from 29 April to 2 May. Each runs about two and a half hours with a 25-minute interval, and under-15s must come with an adult. Dates are on the Hall's [Films in Concert page](https://www.royalalberthall.com/tickets/series/films-in-concert/). The Hall is on Kensington Gore, a walk from South Kensington. **Decider:** Friends of the Hall, from £60 a year, book before general sale.
+
+The Christmas run ends with *How to Train Your Dragon 2* on Monday 28 December (3pm and 7.30pm), *Pirates of the Caribbean: The Curse of the Black Pearl* on Tuesday 29 December, *Casino Royale* on Wednesday 30 December and *La La Land* on New Year's Eve, the last three at 1pm and 6pm. {until=2026-12-31}
 
 ## Seasons
 

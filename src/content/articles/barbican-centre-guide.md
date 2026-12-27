@@ -3,8 +3,8 @@ title: "What's On at the Barbican: Concerts, Theatre, Film and How to Visit"
 seoTitle: "What's On at the Barbican: Tickets, Food, Getting There"
 description: "Every upcoming concert, play, film event and talk at the Barbican, updated daily, plus the £4 booking fee you avoid by buying at the desk, the £6 tickets for 16 to 29s, the bag rule, and where to eat before a show."
 publishedAt: 2026-06-10
-updatedAt: 2026-12-24
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-03-01
 heroImage: "../../assets/articles/barbican-centre-guide/barbican-lakeside-terrace.jpg"
 heroImageAlt: "The Barbican Centre's Lakeside Terrace on a sunny day, with people at benches and tables beside the fountains and the long balconied block of Barbican flats behind"
 sites: [london]
@@ -18,11 +18,11 @@ faq:
   - q: "Is there a booking fee at the Barbican?"
     a: "£4 per transaction online or by phone, or £1.50 for cinema, the Art Gallery and The Pit. It's per booking, not per ticket, and there's no fee at all if you buy in person at the Ticket and Information Desk on Level G, open 10:00 to 19:30 every day. Members pay no booking fees."
   - q: "Are there cheap tickets at the Barbican?"
-    a: "If you're 16 to 29, Young Barbican is free to join and gives discounted tickets from £6 for films, exhibitions, concerts and shows, for you and a friend of the same age range, plus 20% off at Barbican Kitchen."
+    a: "If you're 16 to 29, Young Barbican is free to join and gives discounted tickets from £6 for films, exhibitions, concerts and shows, for you and a friend of the same age range, plus 10% off food and drink."
   - q: "Can I take a bag into the Barbican?"
-    a: "One reasonably sized handbag per person into the auditoria, and bags are searched. The Barbican suggests nothing bigger than 32 x 18 x 22cm. Anything larger goes in the free cloakroom on the Stalls floor (Level -1), open from 90 minutes before a performance; a £2 donation is asked for but voluntary."
+    a: "One reasonably sized handbag per person into the auditoria, and bags are searched. The Barbican suggests nothing bigger than 32 x 18 x 22cm. Anything larger goes in the free cloakroom on the Stalls floor (Level -1), open from 75 minutes before a performance; a £2 donation is asked for but voluntary."
   - q: "Is the Barbican Conservatory free?"
-    a: "Yes, but it's ticketed and only open on listed dates, to 3 January 2027. It then closes for restoration and reopens in 2030. Until then a limited number of day tickets go on sale at 9.30am each day it's open. Large bags, luggage, prams and buggies are not allowed inside."
+    a: "Entry is free and ticketed, but the Conservatory's last open day before a long restoration is Sunday 3 January 2027. It reopens in 2030."
   - q: "Where can I eat at the Barbican before a show?"
     a: "Barbican Kitchen on the ground floor serves all day, 9am to 8pm, with pizza, salads and small plates in the evening. The Barbican Bar & Grill on level 1 has a pre-theatre menu, with last orders at 9pm Monday to Saturday and 7pm on Sunday."
 ---
@@ -39,7 +39,7 @@ The Barbican's cinema programme in January includes a silent film with live musi
 
 Booking online or by phone costs **£4 per transaction**, or **£1.50** for cinema, the Art Gallery and The Pit, a studio theatre. It's charged once per booking however many tickets are in it; a basket with several events pays the highest single fee. In person there's no fee at all: the **Ticket and Information Desk on Level G** is open **10:00 to 19:30 every day** (12:00 to 19:30 on bank holidays).
 
-- **Young Barbican.** Free for anyone aged **16 to 29**, and signing up takes a minute. It gives discounted tickets **from £6** for films, exhibitions, concerts and shows, for you and one friend in the same age range, **20% off at Barbican Kitchen** and 10% off in the shop. [Sign up on the Barbican's site](https://www.barbican.org.uk/join-support/young-barbican).
+- **Young Barbican.** Free for anyone aged **16 to 29**, and signing up takes a minute. It gives discounted tickets **from £6** for films, exhibitions, concerts and shows, for you and one friend in the same age range, and **10% off food, drink and the shop**. [Sign up on the Barbican's site](https://www.barbican.org.uk/join-support/young-barbican).
 - **Can't go?** Tickets can be exchanged for Barbican credit, valid for a year, up to **24 hours** before the event, for a **£3 per ticket** admin fee. There are no refunds unless the event is cancelled.
 - **Resale.** Tickets bought from resale or auction sites aren't valid for entry. Buy from the Barbican or one of its approved agents.
 
@@ -70,7 +70,7 @@ All the Barbican's recommended routes lead to the main entrance on **Silk Street
 
 The **153** bus stops on Silk Street itself; the 4 and 56 stop at Barbican station. On the Elizabeth line, use the Moorgate exit of Liverpool Street station.
 
-**Driving.** The Barbican's car parks are open 24 hours. Evenings after 4pm on weekdays (leaving before 6am) and all weekend are a fixed **£13**; weekdays before 4pm are charged by the hour. A limited number of spaces can be booked ahead through SABA, and **Blue Badge holders park free** if they book. Drop-offs for any venue on Level G or above use the Silk Street entrance.
+**Driving.** The Barbican's car parks are open 24 hours. Evenings after 4pm on weekdays (leaving before 6am) and all weekend are a fixed **£15**; weekdays before 4pm are charged by the hour. A limited number of spaces can be booked ahead through SABA, and **Blue Badge holders park free** if they book. Drop-offs for any venue on Level G or above use the Silk Street entrance.
 
 ![The Barbican Centre's Lakeside Terrace on a sunny day, with people at benches and tables beside the fountains and the long balconied block of Barbican flats behind](../../assets/articles/barbican-centre-guide/barbican-lakeside-terrace.jpg)
 
@@ -86,7 +86,7 @@ The Centre is spread over many levels, and it helps to know three of them. **Lev
 
 ## Bags and the cloakroom
 
-Only **one reasonably sized handbag per person** goes into the auditoria, and all bags may be searched. The Barbican suggests nothing larger than **32 x 18 x 22cm**. Anything bigger goes in the **free cloakroom on Level -1**, open from **90 minutes before** a performance until 30 minutes after; a **£2 donation** is asked for but voluntary. In the galleries, small backpacks have to be worn on the front.
+Only **one reasonably sized handbag per person** goes into the auditoria, and all bags may be searched. The Barbican suggests nothing larger than **32 x 18 x 22cm**. Anything bigger goes in the **free cloakroom on Level -1**, open from **75 minutes before** a performance until 30 minutes after; a **£2 donation** is asked for but voluntary. In the galleries, small backpacks have to be worn on the front.
 
 ## Eating before a show
 
@@ -121,7 +121,8 @@ For other ways to split a trip between the City and the West End, see [where to 
 
 ## Free at the Barbican
 
-- **The Conservatory.** A tropical garden inside the Centre, which the Barbican bills as the second biggest conservatory in London. It opens on listed dates only, to **Sunday 3 January 2027**, then closes for restoration until **2030**. Entry is free but ticketed, and a limited number of day tickets go on sale online at **9.30am** each open day. Large bags, prams and buggies aren't allowed. [See dates and book](https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory).
+- **The Conservatory.** A tropical garden inside the Centre, which the Barbican bills as the second biggest conservatory in London. Its last open day is **Sunday 3 January 2027**; it is then shut for restoration until **2030**.
+- **Conservatory tickets to 3 January.** Entry is free but ticketed, and a limited number of day tickets go on sale online at **9.30am** each open day. Large bags, prams and buggies aren't allowed. [See dates and book](https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory). {until=2027-01-03}
 - **Concrete and Clay: Archiving the Barbican**, a free display in the foyers about the building's history, runs until **1 January 2027**. {until=2027-01-01}
 - **The Barbican Library**, a public lending library inside the Centre.
 
@@ -143,9 +144,9 @@ The Barbican runs **captioned**, **BSL-interpreted**, **audio-described** and **
 - 🎬 **[Best Cinemas in London](/articles/best-cinemas-london/)**
 - 🌙 **[Outdoor Cinema in London](/articles/outdoor-cinema-london/)**: the Barbican's August screenings in the Sculpture Court, and the other open-air screens
 - 🖼️ **[Best Galleries in London](/articles/best-galleries-london/)**
-- 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the Conservatory, the British Library and other places to go on your own
+- 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the British Library and other places to go on your own
 - ☔ **[London in the Rain](/articles/london-in-the-rain/)**
 - 💻 **[Laptop-Friendly Cafés in London](/articles/laptop-friendly-cafes-london/)**: where to work, with hours and laptop rules, and the free alternatives
 - 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts
 
-*Prices and opening hours correct as of November 2026. The listings are read from the Barbican's box office and refresh daily.*
+*Prices and opening hours correct as of December 2026. The listings are read from the Barbican's box office and refresh daily.*
