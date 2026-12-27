@@ -15,6 +15,7 @@ import NewsletterPrompts from "../components/NewsletterPrompts.astro";
 import TableOfContents from "../components/TableOfContents.astro";
 import SidebarActivities from "../components/SidebarActivities.astro";
 import SidebarHotels from "../components/SidebarHotels.astro";
+import SidebarReadNext from "../components/SidebarReadNext.astro";
 import SidebarStay from "../components/SidebarStay.astro";
 import LineStatus from "../components/LineStatus.astro";
 import { isAdFree } from "../data/adFreePages";
@@ -40,7 +41,7 @@ import ListHotels from "../components/ListHotels.astro";
 import PublicToiletsMap from "../components/PublicToiletsMap.astro";
 import AreaPlanLinks from "../components/AreaPlanLinks.astro";
 import { articleScore } from "../lib/pageAnalytics";
-import { outOfSeason } from "../lib/season";
+import { monthJustGone, outOfSeason } from "../lib/season";
 import CombineWith from "../components/CombineWith.astro";
 import ArticleFaq from "../components/ArticleFaq.astro";
 import ShareButton from "../components/ShareButton.astro";
@@ -250,8 +251,13 @@ const shownTags = tags.filter(
     (tagCounts.get(tagToSlug(tag)) ?? 0) >= MIN_TAG_GUIDES &&
     tags.findIndex((t) => tagToSlug(t) === tagToSlug(tag)) === i,
 );
-const relatedArticles = siteArticles
-  .filter((article) => article.id !== articleId && !outOfSeason(article.id))
+// How often this guide links to each other guide in its own text: the writer's own view of what belongs with it.
+const ownLinks = new Map<string, number>();
+for (const [, id] of (siteArticles.find((a) => a.id === articleId)?.body ?? "").matchAll(/\]\(\/articles\/([a-z0-9-]+)\//g)) {
+  ownLinks.set(id, (ownLinks.get(id) ?? 0) + 1);
+}
+const rankedRelated = siteArticles
+  .filter((article) => article.id !== articleId && !outOfSeason(article.id) && !monthJustGone(article.id))
   .map((article) => {
     // A rare tag in common ("Stonehenge") says far more than a common one ("things to do"), so each shared
     // tag counts for less the more guides carry it. How well read a guide is decides between close matches.
@@ -262,10 +268,12 @@ const relatedArticles = siteArticles
       score:
         shared.reduce((sum, tag) => sum + 4 / Math.log2(1 + (tagCounts.get(tag) ?? 1)), 0) +
         (article.data.category === category ? 0.75 : 0) +
+        // A guide the text links to belongs with it more surely than one that only shares a tag.
+        (ownLinks.has(article.id) ? 1 + Math.min(ownLinks.get(article.id)! - 1, 2) / 4 : 0) +
         // Next door beats alike: an Islington reader can walk to King's Cross.
         (area?.nearby.some((n) => n.slug === article.id) ? 2 : 0) +
         Math.log10(1 + articleScore(article.id)) / 4,
-      linked: shared.length > 0 || article.data.category === category,
+      linked: shared.length > 0 || article.data.category === category || ownLinks.has(article.id),
     };
   })
   .filter(({ linked }) => linked)
@@ -273,9 +281,22 @@ const relatedArticles = siteArticles
     (a, b) =>
       b.score - a.score ||
       b.article.data.publishedAt.valueOf() - a.article.data.publishedAt.valueOf(),
-  )
-  .slice(0, 6)
-  .map(({ article }) => article);
+  );
+const relatedArticles = rankedRelated.slice(0, 6).map(({ article }) => article);
+// The sidebar's "Read next": the three closest matches, plus the closest page that sells tours or tickets
+// (the ad-free list), since those earn most. The text has to link to it, or it has to be a fair match;
+// otherwise the fourth closest takes the place.
+const sellsTours = (id: string) => isAdFree(`/articles/${id}/`);
+const topRelated = rankedRelated.slice(0, 3);
+const seller = topRelated.some(({ article }) => sellsTours(article.id))
+  ? undefined
+  : rankedRelated
+      .slice(3)
+      .find(
+        ({ article, score }) =>
+          sellsTours(article.id) && (ownLinks.has(article.id) || score >= (rankedRelated[0]?.score ?? 0) * 0.4),
+      );
+const readNext = [...topRelated, ...(seller ? [seller] : rankedRelated.slice(3, 4))].map(({ article }) => article);
 const breadcrumbs = [
   { label: "Home", href: "/" },
   { label: "All guides", href: "/guides/" },
@@ -491,6 +512,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
             for the column (see SidebarStay). Not where the hotels card already
             holds the slot. */}
         {!hotelsComAreaLink(articleId) && STAY_STRIP_CATEGORIES.has(category) && <SidebarStay />}
+        {hasAds && <SidebarReadNext articles={readNext} />}
         {hasAds && showContents && (
           <TableOfContents headings={contentsHeadings} variant="desktop" />
         )}

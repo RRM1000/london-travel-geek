@@ -376,6 +376,11 @@ const jsonLd = JSON.stringify(
             });
           } else if (a.hasAttribute("data-toc-link")) {
             track("toc_click", { section: a.hash.slice(1) });
+          } else if (a.closest(".sidebar-next, .related-guides")) {
+            // The sidebar's "Read next" against the related guides under the article.
+            track(a.closest(".sidebar-next") ? "read_next_click" : "related_click", {
+              href: a.getAttribute("href"),
+            });
           } else if (a.closest("[data-site-header]") && !a.classList.contains("skip-link")) {
             track("nav_click", {
               label: (a.textContent || "").trim().replace(/\s+/g, " ").slice(0, 60),
