@@ -9,14 +9,16 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Odeon_Leicester_Square
 heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 publishedAt: 2026-10-03
-updatedAt: 2026-12-23
-reviewBy: 2027-01-31
+updatedAt: 2026-12-27
+reviewBy: 2027-01-20
 sites: [london]
 canonicalSite: london
 category: "Things to do"
 tags: [film premieres, Leicester Square, red carpet, film, free London, things to do]
 draft: false
 faq:
+  - q: "What film premieres are coming up in London in 2027?"
+    a: "The horror film Hang has its London premiere at Vue West End in Leicester Square on Tuesday 19 January 2027, with a red carpet, a Q&A and tickets on public sale. The next big red carpet is the BAFTA Film Awards on Sunday 21 February, with free fan-pen places through Applause Store. Narnia: The Magician's Nephew, The Legend of Zelda, Star Wars: Starfighter, Shrek 5 and Man of Tomorrow all open in UK cinemas between February and July."
   - q: "When was the Avengers: Doomsday London premiere?"
     a: "Marvel's London stop on its Doomsday Global Tour was a UK fan event at Olympia London on Monday 7 December 2026, not a Leicester Square premiere. Robert Downey Jr, Florence Pugh, Pedro Pascal, Anthony Mackie, Vanessa Kirby, Channing Tatum and Simu Liu walked the carpet, with the directors Anthony and Joe Russo. The film opened in UK cinemas on Wednesday 16 December 2026, two days before the US."
   - q: "Can I still get tickets to the Avengers: Doomsday premiere in London?"
@@ -43,19 +45,38 @@ faq:
 
 **Most London film premieres are invitation only, and a few are not.**
 
-> 💡 **The Short Version:** The free route in is **Applause Store**, which posts **fan-pen invitations beside the red carpet**. Register interest there and follow each film's official accounts, where a studio ballot would be announced. **Photo ID** is usually checked for **everyone in the party**, and the London examples were **16+ or 18+**. To see the film too, the **Royal Film Performance** (from **£150**) and the **London Film Festival galas** (**£21 to £30**) sell tickets. For the **2027 BAFTA Film Awards**, Applause Store is **taking registrations of interest** in the red carpet fan pens.
+> 💡 **The Short Version:** The free route in is **Applause Store**, which posts **fan-pen invitations beside the red carpet**. Register interest there and follow each film's official accounts, where a studio ballot would be announced. **Photo ID** is usually checked for **everyone in the party**, and the London examples were **16+ or 18+**. To see the film too, the **Royal Film Performance** (from **£150**) and the **London Film Festival galas** (**£21 to £30**) sell tickets. **Next up:** free red carpet places for the **BAFTA Film Awards on Sunday 21 February 2027** can be requested now.
 
 *Prices, ages and ID rules are the 2026 figures.*
 
 ---
 
-## The next red carpet
+## The next red carpets in 2027
 
-**The 2027 EE BAFTA Film Awards.** Applause Store has the [fan-pen listing](https://www.applausestore.com/book-2027-ee-bafta-film-awards-red-carpet) up: register your interest and it emails you when the event date is released. The [BAFTA red carpet guide](/articles/bafta-red-carpet/) has the age rule and what to bring.
+| Date | Event | How to get in |
+| --- | --- | --- |
+| **Tue 19 January** | *Hang*, a British folk horror: London premiere at Vue West End, Leicester Square, with a red carpet and a cast Q&A | [Tickets on public sale](https://filmdaily.co/news/folk-horror-movie-hang-premieres-in-london-on-19-january/). Certificate 15 |
+| **Sun 21 February** | EE BAFTA Film Awards red carpet | [Request a free fan-pen place](https://www.applausestore.com/book-2027-ee-bafta-film-awards-red-carpet) from Applause Store. The date is open, with limited availability. Age 12 and over, under-18s with an adult |
 
-For film premieres, register interest on any Applause Store premiere listing and it emails you when more red carpet events are released.
+The [BAFTA red carpet guide](/articles/bafta-red-carpet/) covers the application and what you can't take in.
 
-### London premieres at the end of 2026
+### The big 2027 films, and when a premiere is likely
+
+A big film's London red carpet tends to come a week or two before it opens. *Dune: Part Three* had its London premiere ten days before release, and the *Avengers: Doomsday* event was nine days before. Notice is short: the *Digger* premiere on 22 September 2026 was [announced on 18 August](https://www.businesswire.com/news/home/20260818741409/en/Warner-Bros.-Pictures-Legendary-Pictures-and-The-Film-and-TV-Charity-Announce-the-Royal-Film-Performance-of-DIGGER), five weeks ahead.
+
+| Film | Opens in UK cinemas | Start checking |
+| --- | --- | --- |
+| *Narnia: The Magician's Nephew* | From 10 February, IMAX first | Now |
+| *The Legend of Zelda* | 30 April | Late March |
+| *Star Wars: Starfighter* | 28 May | Late April |
+| *Spider-Man: Beyond the Spider-Verse* | 18 June | Mid-May |
+| *Shrek 5* | [30 June](https://www.universalpictures.co.uk/movies/shrek-5/) | Late May |
+| *Man of Tomorrow* (Superman) | 9 July | Early June |
+| *Avengers: Secret Wars* | 17 December | November |
+
+These are cinema release dates, and studios move them. Not every film gets a London premiere. To hear first, register interest on any Applause Store premiere listing and it emails you when more red carpet events are released.
+
+### London premieres in late 2026
 
 - **Dune: Part Three**: UK premiere in Leicester Square on 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy and Jason Momoa ([Evening Standard](https://www.standard.co.uk/culture/film/denis-villeneuve-timothee-chalamet-london-leicester-square-zendaya-b1308423.html)).
 - **Avengers: Doomsday**: a UK fan event at Olympia London on 7 December 2026, the London stop of Marvel's nine-city Doomsday Global Tour, with Robert Downey Jr, Florence Pugh, Pedro Pascal, Anthony Mackie, Vanessa Kirby, Channing Tatum, Simu Liu and the Russo brothers ([The Argus, from PA](https://www.theargus.co.uk/leisure/national/26796897.florence-pugh-pedro-pascal-lead-stars-avengers-doomsday-fan-event/)). Disney moved the [UK release forward to 16 December](https://www.empireonline.com/movies/news/avengers-doomsday-officially-sets-earlier-uk-cinema-release/), two days before the US.
@@ -140,12 +161,9 @@ Premiere nights run late, with the stars on the carpet from about 5.45pm, so a b
 
 The TKTS booth, the Society of London Theatre's official discount ticket booth, is in the Clocktower building on the south side of Leicester Square, so a premiere day pairs with a show. Our [London theatre guide](/articles/london-theatre-guide/) covers TKTS, day seats and the cheaper nights, and [Where to Eat in London](/articles/eat-in-london-guide/) covers the meal first. London Theatre Geek lists [cheap theatre tickets](https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets).
 
-## Finding the next one
+## Screenings you can simply book
 
-For screenings you can simply book, such as 70mm prints, Q&As and live-music nights, see [special film screenings in London](/articles/special-film-screenings-london/).
-
-- **Applause Store**: register interest on every premiere listing, and on the BAFTA red carpet listing.
-- **The film's official accounts**: the place to catch a studio ballot.
+For 70mm prints, Q&As and live-music nights, see [special film screenings in London](/articles/special-film-screenings-london/).
 
 More London ceremonies and big nights, and which ones the public can get into, are in [award ceremonies in London](/articles/award-ceremonies-london/).
 

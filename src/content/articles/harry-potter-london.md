@@ -1,9 +1,9 @@
 ---
 title: "Harry Potter in London: Everything a Fan Can Actually Do"
 seoTitle: "Harry Potter London 2027: Prices & What to Skip"
-description: "Studio Tour tickets are £58.50 for 2026 dates and cannot be bought on the door. Cursed Child is now one play. The Cauldron has closed. Prices, addresses and what to skip."
+description: "Studio Tour tickets are £61 for 2027 dates and cannot be bought on the door. Cursed Child is now one play. The Cauldron has closed. Prices, addresses and what to skip."
 publishedAt: 2026-09-05
-updatedAt: 2026-12-25
+updatedAt: 2026-12-27
 reviewBy: 2027-01-15
 sites:
   - london
@@ -21,7 +21,7 @@ heroImage: "../../assets/articles/harry-potter-london/cursed-child-palace-theatr
 heroImageAlt: "The stage of the Palace Theatre set for Harry Potter and the Cursed Child, gothic arches and clock faces above a pile of trunks and suitcases lit by a blue shaft of light"
 faq:
   - q: "How much is the Warner Bros. Studio Tour and can you buy tickets on the day?"
-    a: "£58.50 for an adult on 2026 dates and £61 on 2027 dates, £47 for a child aged 5-15 and £188 for a family of four. You cannot buy on the day: every ticket must be pre-booked into a 30-minute timed slot, and none are sold by phone or at the door. The shuttle bus from Watford Junction is included."
+    a: "£61 for an adult, £48 for a child aged 5-15 and £192 for a family of four on 2027 dates. You cannot buy on the day: every ticket must be pre-booked into a 30-minute timed slot, and none are sold by phone or at the door. The shuttle bus from Watford Junction is included."
   - q: "Is Harry Potter and the Cursed Child still two plays?"
     a: "No. The two-part production ended its London run on 20 September 2026. Since 9 October 2026 the play has run as a single show of about 2 hours 55 minutes including an interval, at the Palace Theatre, booking through late June 2027. Prices start at £25."
   - q: "Is Platform 9¾ free?"
@@ -34,9 +34,9 @@ faq:
     a: "No. It is served at The Hogwarts Table, a dining room in the entrance hub, as the operator's booking page says. It costs from £42.50 per adult, is an add-on that cannot be booked without a tour ticket, and comes with a 90-minute table slot."
 ---
 
-**A ticket to the Warner Bros. Studio Tour costs £58.50 for an adult on 2026 dates (£61 for 2027), and you cannot buy one at the door.** Everything else in this guide is cheaper than that, and roughly half of it is free.
+**A ticket to the Warner Bros. Studio Tour costs £61 for an adult on 2027 dates, and you cannot buy one at the door.** Everything else in this guide is cheaper than that, and roughly half of it is free.
 
-> 💡 **The Short Version:** **Studio Tour £58.50 adult (£61 for 2027 dates), pre-booked only, allow four hours.** **Cursed Child is now one play, seats from £25.** **Platform 9¾ is free and needs no ticket.** **House of MinaLima has moved to 157 Wardour Street.** **The Cauldron has closed.** And **the Great Hall was never filmed anywhere in London** — it is a set at Leavesden.
+> 💡 **The Short Version:** **Studio Tour £61 adult, pre-booked only, allow four hours.** **Cursed Child is now one play, seats from £25.** **Platform 9¾ is free and needs no ticket.** **House of MinaLima has moved to 157 Wardour Street.** **The Cauldron has closed.** And **the Great Hall was never filmed anywhere in London** — it is a set at Leavesden.
 
 > ⚠️ **Official, licensed and unofficial are three different things.** Warner Bros. runs the Studio Tour and exactly three UK shops. The Palace Theatre production is licensed. Everything else in this guide — the themed teas, the wizard hotel rooms, the immersive bars — is somebody's own idea, trading near the theme without using its names. We say which is which.
 
@@ -53,7 +53,7 @@ faq:
 | Enigma Quests wizarding escape room | £35 | Unofficial |
 | Vintry & Mercer magic afternoon tea | £49.50 | Unofficial |
 | Hexmoor immersive cocktail experience | £56.50 | Unofficial |
-| Warner Bros. Studio Tour | £58.50 (£61 for 2027 dates) | Official |
+| Warner Bros. Studio Tour | £61 | Official |
 
 ## Warner Bros. Studio Tour London — The Making of Harry Potter
 
@@ -67,9 +67,9 @@ The real thing: two soundstages and a backlot of original sets, costumes and pro
 
 | Ticket | Price |
 | --- | --- |
-| Adult, 16 and over | £58.50 (£61 for 2027 dates) |
-| Child, 5 to 15 | £47.00 |
-| Family — 2 adults + 2 children, or 1 adult + 3 children | £188 |
+| Adult, 16 and over | £61 |
+| Child, 5 to 15 | £48 |
+| Family — 2 adults + 2 children, or 1 adult + 3 children | £192 |
 | Under 4s | £0, but still needs a ticket |
 | Essential companion / carer | £0 |
 | Afternoon tea add-on, adult | £42.50 |
@@ -98,7 +98,7 @@ Tickets are non-refundable but can be moved for a £10 admin fee, so **sold-out 
 
 **The shuttle bus is included in your entry ticket.** It runs at least every half hour from 9.20am, with earlier services from 8.15am on 9am-opening days, and the last one back leaves when the tour closes.
 
-Oyster and contactless are valid all the way to Watford Junction, which sits outside the London zones, so budget the return separately rather than assuming your daily cap covers it. **An off-peak return is £14.40, so a full adult day out is £72.90 on a 2026 ticket (£75.40 on a 2027 one) before food.** The official alternative is a Golden Tours ticket-and-transfer package by branded coach from central London, from £95.50 — about £23 more than doing it yourself.
+Oyster and contactless are valid all the way to Watford Junction, which sits outside the London zones, so budget the return separately rather than assuming your daily cap covers it. **An off-peak return is £14.40, so a full adult day out is £75.40 before food.** The official alternative is a Golden Tours ticket-and-transfer package by branded coach from central London, from £95.50 — about £20 more than doing it yourself.
 
 **Ticket and transport together**, for when the studio's own site has sold out of your date:
 
@@ -268,12 +268,12 @@ Day one as above without the theatre. Day two: Euston at 9am, Watford Junction, 
 | Day one, as above without theatre | £24.90 |
 | Euston to Watford Junction, off-peak return | £14.40 |
 | Shuttle bus both ways | £0.00 |
-| Studio Tour, adult, 2026 date | £58.50 |
+| Studio Tour, adult | £61.00 |
 | London travel on day two, daily cap | £8.90 |
 | Allow for food in the Food Hall | £15.00 |
-| Total per adult, two days | £121.70 (£124.20 with a 2027 ticket) |
+| Total per adult, two days | £124.20 |
 
-**For a family of four the Studio Tour ticket drops to £188** — £47 a head, not £58.50 — making the two-day version roughly £370 for two adults and two children including all transport and lunches. Add the theatre and you are near £470, since children need full-price seats and under-5s are not admitted at all.
+**For a family of four the Studio Tour ticket drops to £192** — £48 a head, not £61 — making the two-day version roughly £375 for two adults and two children including all transport and lunches. Add the theatre and you are near £475, since children need full-price seats and under-5s are not admitted at all.
 
 ## What is not worth it
 

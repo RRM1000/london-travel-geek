@@ -74,7 +74,7 @@ const RELATIVE = [
   [new RegExp(`\\blast (?:${PERIOD})\\b(?! of\\b)`, "gi"), "last + period"],
   // May is left out of PERIOD ("this may be", "the next may not"); the month is always capitalised.
   [/\b(?:[Tt]his|[Nn]ext|[Ll]ast) May\b(?! of\b)/g, "this/next/last May"],
-  [/\b(?:tomorrow|tonight|yesterday)\b/gi, "tomorrow / tonight / yesterday"],
+  [/(?<!Man of )\b(?:tomorrow|tonight|yesterday)\b/gi, "tomorrow / tonight / yesterday"],
   [/\b(?:coming soon|recently|currently|at the moment|at present|at the time of writing|these days|nowadays|right now|for now|just now)\b/gi, "time-of-writing adverb"],
   [new RegExp(`\\bnow ${NOW_STATE}\\b|\\b(?:is|are) now (?:${NOW_STATE}|£)`, "gi"), "'now' meaning at time of writing"],
   // Lower-case "today" only; the sentence-start "Today it houses..." is a historical contrast.

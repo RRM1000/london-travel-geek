@@ -329,7 +329,7 @@ Hayman's, in Balham, is the shorter visit, with three gins. At The Ginstitute, i
 ### The Harry Potter Studio Tour
 
 ```venue-card
-Price: £58.50 adult, £47 child on 2026 dates
+Price: £61 adult, £48 child on 2027 dates
 Booking: ahead | Saturdays sell out weeks out
 Button: Read the guide | /articles/harry-potter-studio-tour/
 ```

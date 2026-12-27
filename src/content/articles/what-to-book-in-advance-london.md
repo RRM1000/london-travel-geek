@@ -130,7 +130,7 @@ The national museums are free. These are the sights where booking decides whethe
 | What to book | How far ahead | The detail |
 | --- | --- | --- |
 | **[Ceremony of the Keys](/articles/tower-of-london-guide/)** | 13:00 on the first working day of the previous month | [Historic Royal Palaces](https://www.hrp.org.uk/tower-of-london/whats-on/ceremony-of-the-keys/) releases a whole month at once and says it "becomes fully booked very quickly". Pay what you choose from £10 to £50, £30 suggested; maximum six tickets; non-refundable and non-exchangeable |
-| **[Harry Potter Studio Tour](/articles/harry-potter-studio-tour/)** | Weeks ahead; longest for a Saturday | Nothing is sold on the door. £58.50 an adult for 2026 dates and £61 for 2027 |
+| **[Harry Potter Studio Tour](/articles/harry-potter-studio-tour/)** | Weeks ahead; longest for a Saturday | Nothing is sold on the door. £61 an adult for 2027 dates |
 | **[Sky Garden](/articles/sky-garden-guide/)** | Up to three weeks | Free, and [released weekly](https://skygarden.london/visit/) rather than all at once, so a date four weeks out is not bookable yet |
 | **[Westminster Abbey](/articles/westminster-abbey-guide/)** | Before you fly | A limited number of tickets may be sold on the door, but the Abbey advises booking online. £32 an adult and £14 for 6–17s, [on its own site](https://www.westminster-abbey.org/visit-us/opening-times-and-prices) |
 | **[Churchill War Rooms](/articles/churchill-war-rooms-guide/)** | A week ahead, more in school holidays | Timed entry: [IWM](https://www.iwm.org.uk/visits/churchill-war-rooms/booking) lets you arrive within 30 minutes of your slot and no earlier. £34 an adult, £17 for 5–15s |

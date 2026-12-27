@@ -3,8 +3,8 @@ title: "Stonehenge from London: What It Costs and How to Get There"
 seoTitle: "Stonehenge from London: Tickets, Trains and Tours"
 description: "Stonehenge admission is £27.20 to £32.30 in advance depending on the date. The train-and-bus route really works, but only five buses a day leave Salisbury in winter — and the Stone Circle Experience is the only way inside the stones."
 publishedAt: 2026-06-05
-updatedAt: 2026-10-26
-reviewBy: 2027-03-01
+updatedAt: 2026-12-27
+reviewBy: 2027-02-15
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -24,18 +24,20 @@ faq:
   - q: "Can you go inside the stone circle?"
     a: "Only on a Stone Circle Experience, which runs for an hour in the early morning or evening outside normal opening hours, from £70 adult and £40 child. Sessions take a maximum of 52 people, split into two groups of 26, and there are none in October or November. During normal opening hours everyone stays on the visitor path, which comes within about 5m of the stones."
   - q: "Is Stonehenge free at the solstice?"
-    a: "Yes. English Heritage gives free managed open access at both solstices and both equinoxes. After the winter solstice on 22 December 2026, the next is the spring equinox in March 2027. For the summer solstice the car park must be pre-booked and sells out, and no public transport runs for the equinoxes at all."
+    a: "Yes. English Heritage gives free managed open access at both solstices and both equinoxes. The next is the spring equinox in March 2027. For the summer solstice the car park must be pre-booked and sells out, and no public transport runs for the equinoxes at all."
   - q: "How long do you need at Stonehenge?"
     a: "Two hours is enough for the exhibition, the shuttle out and a full circuit of the stones. English Heritage also publishes half-day and full-day itineraries. Last admission is two hours before closing and the last ticket is sold at 14:30, or 16:30 in June, July and August."
+  - q: "What is the best time to visit Stonehenge?"
+    a: "Midweek, at 09:30 when it opens or in one of the last slots of the day. The middle of the day is when the coach parties are there. July and August are the busiest months; weekday tickets are cheapest from now until 16 March 2027."
   - q: "Do you have to take the shuttle bus to the stones?"
     a: "No. The shuttle runs every few minutes and takes 5 to 10 minutes, but there is a marked walking route across National Trust land instead — 25 to 40 minutes each way, about 2.6 miles round trip over fields and unmade paths. The shuttle also stops at Fargo Plantation, roughly halfway, if you want to walk only part of it."
 ---
 
-**Stonehenge admission is £27.20 to £32.30 for an adult booked ahead, and which of those you pay depends entirely on the date you pick.** English Heritage runs three price bands, and a weekday ticket is up to £5.10 cheaper than a peak weekend.
+**Stonehenge admission is £27.20 to £32.30 for an adult booked ahead, depending on the date.** A winter weekday is the cheapest.
 
 Stonehenge sits off the A303 with no station near it. The public transport route works, but depends on a bus from Salisbury that runs hourly and stops by mid-afternoon.
 
-> 💡 **The Short Version:** **Adult advance £27.20–£32.30** by date, **15% more on the day**, children half price, **members free** — and **National Trust England members free too**. **Open 09:30–17:00 daily**, shut only on Christmas Day, **last ticket sold 14:30**. Train **Waterloo to Salisbury, 1h23, from £16.40**, then the **Stonehenge Tour bus, £43.50 including admission** — but only **five buses out in winter, the last at 14:05**. **Inside the circle is the Stone Circle Experience only, from £70.** **Free at the solstices and equinoxes** — the next after 22 December 2026 is in **March 2027**. **Allow two hours** on site. Parking **£4**. **Or skip the once-an-hour bus from Salisbury** — a <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£66 coach tour with admission included</a> covers the transport and the ticket in one booking.
+> 💡 **The Short Version:** **Adult advance £27.20–£32.30** by date, **15% more on the day**, children half price, **members free** — and **National Trust England members free too**. **Open 09:30–17:00 daily**, shut only on Christmas Day, **last ticket sold 14:30**. Train **Waterloo to Salisbury, 1h23, from £16.40**, then the **Stonehenge Tour bus, £43.50 including admission** — but only **five buses out in winter, the last at 14:05**. **Inside the circle is the Stone Circle Experience only, from £70.** **Best time to visit: midweek, at 09:30 or late in the day.** **Free at the solstices and equinoxes**, the next in **March 2027**. **Allow two hours** on site. Parking **£4**. **Or skip the once-an-hour bus from Salisbury** — a <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£66 coach tour with admission included</a> covers the transport and the ticket in one booking.
 
 ```book-box
 Title: Ways to book Stonehenge
@@ -52,11 +54,11 @@ Note: Prices are for one adult. Going alone by train and bus costs about £80, m
 
 | Adult ticket | In advance | On the day |
 | --- | --- | --- |
-| **Super Saver** — weekdays, 28 Sep 2026 to 14 Mar 2027 | **£27.20** | £32.00 |
-| **Saver** — weekends, 28 Sep to 20 Dec 2026 | **£29.75** | £35.00 |
-| **Standard** — peak summer weekends (to 27 Sep in 2026) | **£32.30** | £38.00 |
+| **Super Saver** — weekdays to 16 March 2027 | **£27.20** | £32.00 |
+| **Saver** — weekends and New Year's Day, to 14 March 2027 | **£29.75** | £35.00 |
+| **Standard** — peak summer weekends in 2026 | **£32.30** | £38.00 |
 
-**Advance is exactly 15% below the door price in every band**, and you can book online until midnight the day before and still get it.
+**Booking ahead saves 15%**, and you can do it online until midnight the day before. Tickets are on sale for dates up to 16 March 2027.
 
 | Ticket, Super Saver band | In advance | On the day |
 | --- | --- | --- |
@@ -78,9 +80,69 @@ In the Standard band the same family ticket is £80.75, and the child is £16.15
 
 > ⚠️ **Last admission is two hours before closing, and the last ticket of the day is sold at 14:30** — 16:30 in June, July and August.
 
-**The only closure is Christmas Day.** Christmas Eve, Boxing Day, New Year's Eve and New Year's Day are all normal 09:30–17:00 days. Hours on the winter solstice, 22 December 2026, are subject to change.
+**The only closure is Christmas Day.** New Year's Eve and New Year's Day are normal 09:30–17:00 days.
 
 Tickets are valid all day, so you can arrive any time within opening hours and stay as long as you like. You are still given an arrival slot when you book, and if you turn up more than half an hour late you may be held to the next slot with space.
+
+## Best time to visit Stonehenge
+
+**Go midweek, and be there at 09:30 or in one of the last slots of the day.** The coaches from London arrive from mid-morning and the site is fullest from late morning to early afternoon.
+
+| When | What it's like |
+| --- | --- |
+| **January to mid-March** | The cheapest tickets, on weekdays, and the fewest people. There is no shelter at the stones, so dress for wind and rain |
+| **April to June, and September** | Longer days without the summer holiday crowds |
+| **July and August** | The busiest months. Open until 19:00, with the last ticket at 16:30, so go late in the afternoon |
+| **Before or after hours** | Only on a [Stone Circle Experience](#inside-the-circle-the-stone-circle-experience), from £70 |
+
+**Coming by train and bus?** The first bus from Salisbury leaves at 10:05 and arrives at about 10:40, so the opening slot needs a car, a taxi or an early coach tour.
+
+## Which Stonehenge tour to book
+
+**For the stones alone, book the £66 morning trip. For a full day out, book Stonehenge and Bath at £85.** Both include the entry ticket. Many others don't, so check before comparing prices: the ticket is £27.20 or more on its own.
+
+| The day | Hours | From | Stonehenge entry in that price? |
+| --- | --- | --- | --- |
+| **Stonehenge alone** | 6–7 | **£36.80** | **Yes** — all four tours |
+| **Stonehenge and Bath** | 10–12 | £69 | **One** of six tours |
+| **Windsor or Oxford, Stonehenge and Bath** | 10–12½ | £71.10 | **Rarely** — only the £135 tour includes it as standard |
+| **Stonehenge and the Cotswolds** | 10–11 | £85 | Yes on the minibus, no on the small-group day |
+| **Stonehenge with Avebury or Glastonbury** | 10–11 | £98 | **Yes** |
+| **Inside the circle** | 11–12 | £140 | Yes, and you stand among the stones |
+| **[Private car with driver](/articles/private-day-trips-from-london/)** | 8–12 | £330 | Only if the option you pick says so |
+
+### Stonehenge only: £66
+
+<a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Morning Day Trip with Admission</a> — **£66, 6½ hours, 4.8 from 3,952 reviews.** Entry to the stones and exhibition, transport, a driver-guide and the downloadable audio guide. Meets outside the Lycée Français, 29–35 Cromwell Road SW7 2DG.
+
+**Cheaper, with the entry still in it:** <a href="https://www.getyourguide.com/activity/-t657?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Morning or Afternoon Tour</a> at **£36.80** (4.4 from 4,747) lists the entrance fee and the site shuttle in both of its two options — but there is no live guide, only the audio guide on your own phone. <a href="https://www.getyourguide.com/activity/-t619?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Evan Evans' 7-hour half-day</a> at £65 and the <a href="https://www.getyourguide.com/activity/-t16096?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">6-hour half-day</a> at £69.30 both include it too.
+
+### Stonehenge plus Bath: £85
+
+<a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath Day Trip with Entry Ticket</a> — **£85, 11 hours, 4.8 from 3,158 reviews**, leaving opposite Gloucester Road station at 07:00. Express entry to Stonehenge, the shuttle, the audio guide and the exhibition are in the price; **the Roman Baths are in the exclusions list**, and cost from £24.50 bought separately.
+
+### Stonehenge plus Windsor: nothing includes both as standard
+
+Every two-stop Windsor-and-Stonehenge product makes one or both entry tickets a paid option. Start with <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> — **£82, 10 hours**, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House — and check which tickets each option carries. Otherwise go to <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £71.10 Windsor, Stonehenge and Oxford day</a> (4.4 from 5,876) and choose the option literally named "with Stonehenge and Windsor Castle Entry", not the cheapest one on the list. Check Windsor's Tuesday and Wednesday closures first.
+
+### Inside the circle: £140
+
+<a href="https://www.getyourguide.com/activity/-t11109?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Private Inner Circle Tour with Bath</a> — **£140, 12 hours, 4.8 from 231.** Access to the inner circle when the site is closed to the public, sunrise or sunset, plus Bath and a 14th-century pub in Lacock; Roman Baths entry is the one option. The most-reviewed is <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle and Windsor</a> at £189 (4.9 from 439) — the inner-circle visit is included, the Windsor Castle ticket is the option.
+
+Both are cheaper than doing it yourself only if you count the coach: English Heritage sells the Stone Circle Experience from £70, and you still have to get to Wiltshire at 05:00.
+
+### The other shapes of day
+
+- **With the Cotswolds** — <a href="https://www.getyourguide.com/activity/-t876613?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Cotswolds minibus</a>, **£85**, 10 hours, 4.7 from 113, early access to the stones and the exhibition included, then 1½ hours in Bourton-on-the-Water.
+- **With the other stone circles** — <a href="https://www.getyourguide.com/activity/-t1037768?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Avebury and Silbury Hill</a>, **£159**, 10 hours. <a href="https://www.getyourguide.com/activity/-t46107?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Glastonbury and Avebury</a> at £182 includes all three admissions outright, which almost nothing else does.
+- **With Oxford** — <a href="https://www.getyourguide.com/activity/-t234277?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Oxford with Admission</a>, **£79**, 4.7 from 613, small minibus from Cromwell Road, admission included and the title says so.
+- **Already in Bath?** A <a href="https://www.getyourguide.com/activity/-t525528?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Cotswolds day that starts in Bath</a> is listed at £95 with 4.8 from 775 reviews — useful if you are not coming out of London at all.
+
+> ⚠️ **Check that the entry ticket is really included.** Many tours name it in the title, then list it as **"if option selected"**. <a href="https://www.getyourguide.com/activity/-t945?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge, Bath and Roman Baths</a> — 5,821 reviews, near the top of most searches — names four things and lists "Admissions to Windsor Castle, Stonehenge and Roman Baths (if purchased)". <a href="https://www.getyourguide.com/activity/-t15627?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge &amp; Bath with Optional Roman Baths</a> flags one optional entry in the title and makes the Stonehenge ticket optional too. **At checkout, pick the option that names the ticket.**
+
+**Two small-group tours leave the ticket out and say so:** <a href="https://www.getyourguide.com/activity/-t602620?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Bath and the Cotswolds</a> at £154 (4.9 from 167) and <a href="https://www.getyourguide.com/activity/-t43772?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Bath and a secret site</a> at £143.10 (4.9 from 172). You buy the Stonehenge ticket from the guide on the day.
+
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="stonehenge-day-trip-inside-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="657,11109,320558"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Getting there without a tour
 
@@ -151,13 +213,13 @@ From the byways you are a few hundred metres from the stones and will want a zoo
 
 English Heritage opens the monument field free four times a year, and you can walk among the stones.
 
-**The usual shape of an opening** is car park entry from about 05:15, the field open as soon as there is light, and open access ending at about 08:30, with the car park cleared by 10:00. At the autumn equinox on 23 September 2026, sunrise was at about 06:54.
+**The usual shape of an opening** is car park entry from about 05:15, the field open as soon as there is light, and open access ending at about 08:30, with the car park cleared by 10:00.
 
 > ⚠️ **No public transport runs for the equinoxes at all.** Car, taxi, bike or on foot only, with the roads open as normal. For the **summer solstice** the opposite applies: car parking must be pre-booked and sells out well ahead, vehicles without a booking are turned away, and Salisbury Reds lays on special buses from Salisbury station and New Canal instead.
 
 The conditions are the same every time: do not touch or climb the stones, no alcohol or drugs, no glass, no drones, no naked flames including incense, no tents or sleeping bags, no amplified music, bags no bigger than about 30 × 25 × 15cm, assistance dogs only. Acoustic instruments are fine. It is dark, the ground is uneven, and you need a torch.
 
-**The next opening after the winter solstice on 22 December 2026 is the spring equinox in March 2027.** The summer solstice is on 21 June 2027: [Stonehenge summer solstice 2027](/articles/stonehenge-summer-solstice/) covers the night, the parking and the two tours from London.
+**The next opening is the spring equinox in March 2027.** The summer solstice is on 21 June 2027: [Stonehenge summer solstice 2027](/articles/stonehenge-summer-solstice/) covers the night, the parking and the two tours from London.
 
 ## On site: time, the shuttle and access
 
@@ -173,58 +235,7 @@ The conditions are the same every time: do not touch or climb the stones, no alc
 
 Bags may be searched and there is no cloakroom or left luggage, so travel light — drop a bag at [a London station or storage app](/articles/luggage-storage-london/) before you set off if you're travelling straight on from the coach. Assistance dogs go everywhere; other dogs are limited to the visitor centre and cannot board the shuttle or enter the stone circle field.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="stonehenge-day-trip-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
-
-## The coach tours
-
-Three products whose own inclusions list puts the admission in the price with no condition attached: a **6½-hour morning trip at £66**, a **6-hour half-day at £69.30**, and an **11-hour Stonehenge-and-Bath day at £85**.
-
-## Which Stonehenge tour to book
-
-Sixty GetYourGuide products leave London for the stones. They sort into seven kinds of day, and the thing that really separates them is not the headline price — it is whether the £27.20 gate ticket is inside it. We have read the includes and excludes lists on twenty-seven of them.
-
-| The day | Hours | From | Stonehenge entry in that price? |
-| --- | --- | --- | --- |
-| **Stonehenge alone** | 6–7 | **£36.80** | **Yes** — all four tours |
-| **Stonehenge and Bath** | 10–12 | £69 | **One** of six tours |
-| **Windsor or Oxford, Stonehenge and Bath** | 10–12½ | £71.10 | **Rarely** — only the £135 tour includes it as standard |
-| **Stonehenge and the Cotswolds** | 10–11 | £85 | Yes on the minibus, no on the small-group day |
-| **Stonehenge with Avebury or Glastonbury** | 10–11 | £98 | **Yes** |
-| **Inside the circle** | 11–12 | £140 | Yes, and you stand among the stones |
-| **[Private car with driver](/articles/private-day-trips-from-london/)** | 8–12 | £330 | Check the option list before booking |
-
-### Stonehenge only: £66
-
-<a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Morning Day Trip with Admission</a> — **£66, 6½ hours, 4.8 from 3,952 reviews.** Admission to the monument and exhibition, transport, driver-guide and the downloadable audio guide, all unconditional. Meets outside the Lycée Français, 29–35 Cromwell Road SW7 2DG.
-
-**Cheaper, with the entry still in it:** <a href="https://www.getyourguide.com/activity/-t657?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Morning or Afternoon Tour</a> at **£36.80** (4.4 from 4,747) lists the entrance fee and the site shuttle in both of its two options — but there is no live guide, only the audio guide on your own phone. <a href="https://www.getyourguide.com/activity/-t619?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Evan Evans' 7-hour half-day</a> at £65 and the <a href="https://www.getyourguide.com/activity/-t16096?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">6-hour half-day</a> at £69.30 both include it too.
-
-### Stonehenge plus Bath: £85
-
-<a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath Day Trip with Entry Ticket</a> — **£85, 11 hours, 4.8 from 3,158 reviews**, leaving opposite Gloucester Road station at 07:00. Express entry to Stonehenge, the shuttle, the audio guide and the exhibition are in the price; **the Roman Baths are in the exclusions list**, and cost from £24.50 bought separately. It is the only Stonehenge-and-Bath coach on GetYourGuide that commits to the Stonehenge ticket.
-
-### Stonehenge plus Windsor: nothing includes both as standard
-
-Every two-stop Windsor-and-Stonehenge product makes one or both entry tickets a paid option. Start with <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> — **£82, 10 hours**, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House — and check which tickets each option carries. Otherwise go to <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £71.10 Windsor, Stonehenge and Oxford day</a> (4.4 from 5,876, the most-booked of all sixty) and choose the option literally named "with Stonehenge and Windsor Castle Entry", not the cheapest one on the list. Check Windsor's Tuesday and Wednesday closures first.
-
-### Inside the circle: £140
-
-<a href="https://www.getyourguide.com/activity/-t11109?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Private Inner Circle Tour with Bath</a> — **£140, 12 hours, 4.8 from 231.** Access to the inner circle when the site is closed to the public, sunrise or sunset, plus Bath and a 14th-century pub in Lacock; Roman Baths entry is the one option. The most-reviewed is <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle and Windsor</a> at £189 (4.9 from 439) — the inner-circle visit is included, the Windsor Castle ticket is the option.
-
-Both are cheaper than doing it yourself only if you count the coach: English Heritage sells the Stone Circle Experience from £70, and you still have to get to Wiltshire at 05:00.
-
-### The other shapes of day
-
-- **With the Cotswolds** — <a href="https://www.getyourguide.com/activity/-t876613?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Cotswolds minibus</a>, **£85**, 10 hours, 4.7 from 113, early access to the stones and the exhibition included, then 1½ hours in Bourton-on-the-Water.
-- **With the other stone circles** — <a href="https://www.getyourguide.com/activity/-t1037768?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Avebury and Silbury Hill</a>, **£159**, 10 hours. <a href="https://www.getyourguide.com/activity/-t46107?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Glastonbury and Avebury</a> at £182 includes all three admissions outright, which almost nothing else does.
-- **With Oxford** — <a href="https://www.getyourguide.com/activity/-t234277?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Oxford with Admission</a>, **£79**, 4.7 from 613, small minibus from Cromwell Road, admission included and the title says so.
-- **Already in Bath?** A <a href="https://www.getyourguide.com/activity/-t525528?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Cotswolds day that starts in Bath</a> is listed at £95 with 4.8 from 775 reviews — useful if you are not coming out of London at all.
-
-> ⚠️ **The pattern that costs people money: the entry ticket is named in the title and then made conditional in the inclusions list.** The wording to look for is **"if option selected"**, and it is usually buried among included things like Wi-Fi and an audio headset. <a href="https://www.getyourguide.com/activity/-t945?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge, Bath and Roman Baths</a> — 5,821 reviews, near the top of most searches — names four things and lists "Admissions to Windsor Castle, Stonehenge and Roman Baths (if purchased)". <a href="https://www.getyourguide.com/activity/-t15627?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge &amp; Bath with Optional Roman Baths</a> flags one optional entry in the title and makes the Stonehenge ticket optional too. Thirteen of the twenty-seven pages we have read do this, including the two most-booked products of all sixty. **Open the inclusions list and check that "entry" or "admission" appears with no condition after it — then, at checkout, pick the option that names the ticket.**
-
-**Two small-group operators are clear about it:** <a href="https://www.getyourguide.com/activity/-t602620?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Bath and the Cotswolds</a> at £154 (4.9 from 167) and <a href="https://www.getyourguide.com/activity/-t43772?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, Bath and a secret site</a> at £143.10 (4.9 from 172) both state flatly that the Stonehenge ticket is not in the price, print the full English Heritage price table in their exclusions, and sell you the ticket from the guide on the day. No trap — just a number you have to add on.
-
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="stonehenge-day-trip-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="stonehenge-day-trip-combos" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="61147,234277,876613"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Does anything else fit in the same day?
 

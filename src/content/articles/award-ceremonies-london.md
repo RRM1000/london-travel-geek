@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:British_Academy_Film_A
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 publishedAt: 2026-10-03
-updatedAt: 2026-12-07
+updatedAt: 2026-12-27
 reviewBy: 2027-01-25
 sites:
   - london
@@ -55,7 +55,7 @@ These are the events with a route for the public, in calendar order from Decembe
 | --- | --- | --- | --- | --- | --- |
 | [Film premieres](/articles/film-premieres-london/) | Through the year | Leicester Square cinemas and others | Free fan-pen places through Applause Store | Free. Resellers quote £1,999 to £4,000 for a place, and are not an official route | Photo ID for every guest at most premieres. Places are over-allocated |
 | Fashion Awards | Late Nov or Dec 2027 (2026: Mon 30 Nov) | Royal Albert Hall in 2026 | General admission through the [Fashion Awards tickets page](https://www.fashionawards.com/tickets) | From £30 in 2026 | Red-carpet access comes only with a hospitality package, by email |
-| [EE BAFTA Film Awards](/articles/bafta-red-carpet/) | Feb 2027 | Royal Festival Hall in 2026 | Free fan-pen places by application through Applause Store | Free | Fan pens only, not the ceremony. Age 12 and over, under 18s with an adult |
+| [EE BAFTA Film Awards](/articles/bafta-red-carpet/) | Sun 21 Feb 2027 | Royal Festival Hall in 2026 | Free fan-pen places by application through Applause Store | Free | Fan pens only, not the ceremony. Age 12 and over, under 18s with an adult |
 | WhatsOnStage Awards | Sun 28 Feb 2027, 6.30pm | London Palladium | Tickets on public sale through LW Theatres | Seats priced on the LW Theatres page; Headliner Lounge £80 a person | Under 4s not admitted; 15 and under need an adult |
 | [Olivier Awards](/articles/olivier-awards-tickets/) | Apr 2027 (2026: Sun 12 Apr) | Royal Albert Hall | Free green-carpet fan pens through Applause Store | Free | Pens are outside, with no shelter and no chairs. Age 5 and over |
 | [BAFTA Television Awards](/articles/bafta-red-carpet/) | May 2027 (2026: Sun 10 May) | Royal Festival Hall in 2026 | Free fan-pen places through Applause Store | Free | Fan pens only, not the ceremony |
@@ -79,7 +79,7 @@ These are the events with a route for the public, in calendar order from Decembe
 
 Dates are the next confirmed ones. Where the 2027 date is not out, the 2026 date is shown as a guide.
 
-- **February 2027:** the BAFTA Film Awards, with a register-interest page for the 2027 fan pens on Applause Store (in 2026 applications closed on 8 February for the ceremony on 22 February). The BRITs are in Manchester on Saturday 27 February. The WhatsOnStage Awards are at the Palladium on Sunday 28 February.
+- **February 2027:** the BAFTA Film Awards on Sunday 21 February, with free fan-pen places open to request on Applause Store now (in 2026 applications closed two weeks before the ceremony). The BRITs are in Manchester on Saturday 27 February. The WhatsOnStage Awards are at the Palladium on Sunday 28 February.
 - **April 2027:** the Olivier Awards. The 2026 ceremony was on Sunday 12 April.
 - **May 2027:** the BAFTA Television Awards (2026: Sunday 10 May). The Ivor Novello Awards are on Thursday 20 May, an industry event. The Last Night of the Proms ballot opened on 16 May in 2026 and the Festival of Remembrance ballot on 27 May.
 - **June to August 2027:** in 2026 the Last Night of the Proms open ballot closed on 9 July, and the Festival of Remembrance draws were on 8 and 9 July.

@@ -3,7 +3,7 @@ title: "The Cotswolds from London: Which Villages You Can Actually Reach"
 seoTitle: "Cotswolds Day Trip from London: Trains and Buses"
 description: "The Cotswolds is not one place and it has almost no buses between villages. Paddington to Moreton-in-Marsh is £54 return and the 801 bus gets you to Stow and Bourton hourly, including Sundays. Bibury and Broadway have no Sunday service at all."
 publishedAt: 2026-09-15
-updatedAt: 2026-12-25
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -16,6 +16,8 @@ heroImageLicenseUrl: "https://www.pexels.com/license/"
 tags: [day trips, Cotswolds, trains, villages, driving, things to do]
 draft: false
 faq:
+  - q: "What is the best time to visit the Cotswolds?"
+    a: "A weekday in late April, May, June or September. The gardens and houses are open, the days are long, and you miss the summer weekend crowds in Bourton-on-the-Water and Bibury. In winter the villages are quiet, but Sudeley Castle and Snowshill Manor are closed."
   - q: "Can you do the Cotswolds from London by train?"
     a: "Partly. Paddington to Moreton-in-Marsh is 1 hour 25 minutes and £54.00 off-peak return, and the Pulhams 801 bus calls at the station for Stow-on-the-Wold in 20 minutes and Bourton-on-the-Water in 40. That much works, and it works on Sundays too. Bibury, Broadway, Chipping Campden and Castle Combe are different."
   - q: "Which station is best for the Cotswolds?"
@@ -32,14 +34,14 @@ faq:
 
 **The Cotswolds is a range of hills across several counties**, with no railway between the villages and a bus network that largely stops on Sundays. Most people book a coach tour or hire a car. One train-and-bus day works, and it runs through Moreton-in-Marsh.
 
-> 💡 **The Short Version:** **Paddington to Moreton-in-Marsh, 1h25, £54.00 off-peak return** — and a single is £53.00, so always buy the return. The **Pulhams 801** leaves the station for **Stow in 20 minutes and Bourton in 40**, hourly, **including Sundays**. The **855 to Bibury runs Monday to Saturday and not at all on Sunday**; nor does the **606** to Broadway or the Stagecoach **1/2/3** to Chipping Campden. A **£8.50 day ticket** on the bus covers the lot. Driving is **2h14 and 88 miles** to Bourton, where 10 hours' parking is **£10.60** — against **free** at Stow Fosseway and **free** at Burford. **Bibury has no car park.** Nothing in the Cotswolds needs a ticket, so the paid attractions are all optional. **Or skip the buses** — the <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£89 small-group tour</a> covers Burford, Bibury, Bourton and Stow in 9½ hours from South Kensington.
+> 💡 **The Short Version:** **Paddington to Moreton-in-Marsh, 1h25, £54.00 off-peak return** — and a single is £53.00, so always buy the return. The **Pulhams 801** leaves the station for **Stow in 20 minutes and Bourton in 40**, hourly, **including Sundays**. The **855 to Bibury runs Monday to Saturday and not at all on Sunday**; nor does the **606** to Broadway or the Stagecoach **1/2/3** to Chipping Campden. **Each bus ride is £2 at most from 1 January 2027.** Driving is **2h14 and 88 miles** to Bourton, where 10 hours' parking is **£10.60** — against **free** at Stow Fosseway and **free** at Burford. **Bibury has no car park.** **Best time to visit: a weekday from late April to June, or in September.** The villages are free to walk round. **Or skip the buses** — the <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£89 small-group tour</a> covers Burford, Bibury, Bourton and Stow in 9½ hours from South Kensington.
 
 ```book-box
 Title: Ways to book the Cotswolds
 Option: Small group | Burford, Bibury, Bourton and Stow | £89 | No more than 16 people, 9½ hours from South Kensington. No children under seven. | Check dates | 215430
 Option: Stonehenge as well | Stonehenge and Bourton by minibus | £85 | Stonehenge entry included, with early access, then 1½ hours in Bourton. | Check dates | 876613
 Option: Cheapest coach | Burford, Bibury and Bourton | £74 | Full-size coach from Paddington, 10 hours, with 2h20 in Bourton. | Check dates | 795342
-Option: Cheapest | Train and the 801 bus | £54 plus £8.50 | Return train to Moreton and a bus day ticket, for Bourton and Stow. Also runs on Sundays. | See how it works | #the-one-day-pairings-that-work
+Option: Cheapest | Train and the 801 bus | £54 plus £6 | Return train to Moreton and three £2 bus rides, for Bourton and Stow. Also runs on Sundays. | See how it works | #the-one-day-pairings-that-work
 Note: Prices are for one adult. The villages are free to walk round, so there is no entry ticket to add.
 ```
 
@@ -47,13 +49,28 @@ Note: Prices are for one adult. The villages are free to walk round, so there is
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="215430" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-The tours are compared further down by villages visited, time in each, group size and departure point.
+[Compare all the tours](#the-coach-tours-compared) by villages, time in each and group size.
 
 ## First, which Cotswolds
 
 The northern Cotswolds — Moreton-in-Marsh, Stow, Bourton, Broadway, Chipping Campden — is one cluster, and the Cotswold Line from Paddington runs along its eastern edge. The southern Cotswolds — Bibury, Cirencester, Burford, Castle Combe — is a different cluster reached from a different set of stations, and Castle Combe is so far south it is a Bath trip, not a Cotswolds one. See [Bath from London](/articles/bath-day-trip/) for that end.
 
 **Choose one cluster. Doing both in a day is a coach tour's job.**
+
+## Best time to visit the Cotswolds
+
+**Go on a weekday from late April to June, or in September.** The gardens and houses are open, the days are long enough for three villages, and you miss the summer weekend crowds.
+
+| When | What you get |
+| --- | --- |
+| **Late April to June** | Gardens in flower and everything open |
+| **July and August** | Everything open and the villages at their busiest. Go on a weekday and arrive before 10:00 |
+| **September and October** | Quieter, with the main attractions still open |
+| **November to March** | Quiet villages, short days and several attractions shut |
+
+**Avoid Bourton on a summer weekend.** Its parish council said in September 2025 that visitor numbers had *"placed significant pressure not only on the village centre but also on surrounding residential and commercial areas"*. If a weekend is your only option, start in Stow or Burford and leave Bourton until late afternoon.
+
+**Winter closes a specific list.** Sudeley Castle shuts entirely from 2 November to 13 March. Snowshill Manor closed for the winter on 29 November. The Model Village switches to 10:00–15:30 and shuts in snow. Hidcote, Birdland, the Motoring Museum and Broadway Tower stay open, at winter prices where there are any; from November to March the Broadway Tower museum opens 10:30–16:00 on weekdays and 10:00–16:30 at weekends.
 
 ## By train
 
@@ -98,15 +115,13 @@ The **801** calls at Moreton-in-Marsh Railway Station, and on a weekday leaves a
 
 **The X52** starts in [Oxford](/articles/oxford-day-trip/) and runs through Witney to Burford, Northleach and Cheltenham every two hours, with five journeys on a Sunday, which makes Burford the one southern village you can reach on a Sunday without a car. Oxford is 55 minutes from Paddington by train, and a coach runs back to London from there through the night.
 
-> 💡 **Get the day ticket.** Every Pulhams single is capped at **£3**, falling to **£2** on 1 January 2027 under the national cap, and a **CotswoldZone day ticket is £8.00 in the Pulhams app or £8.50 on the bus**, £6.50 for 18s and under, £22 for a group of up to five on the bus. Two hops pay for it.
+> 💡 **Singles are £2 at most from 1 January 2027** under the national bus fare cap (£3 until then), so for two or three rides pay as you go. A **CotswoldZone day ticket is £8.00 in the Pulhams app or £8.50 on the bus**, £6.50 for 18s and under and £22 for a group of up to five, and only pays off from the fifth ride.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-cotswolds" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="215430,795342,593863"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## The coach tours, compared
 
-To see Bibury **and** Bourton **and** Broadway in one day you need a vehicle, and hiring one for a day out of London rarely beats a seat on a tour. Every village on these itineraries is free to walk round, so **entry tickets only matter on the tours that add Blenheim Palace, the Roman Baths or Stonehenge**.
-
-The tours differ in village line-up, time on the ground in each village, group size and starting point in London.
+To see Bibury **and** Bourton **and** Broadway in one day you need a vehicle, and hiring one for a day out of London rarely beats a seat on a tour. The villages are free, so **entry tickets only matter on the tours that add Blenheim Palace, the Roman Baths or Stonehenge**.
 
 | Tour | Villages, and time on the ground | Group | Hours | From | Entry included |
 | --- | --- | --- | --- | --- | --- |
@@ -115,7 +130,7 @@ The tours differ in village line-up, time on the ground in each village, group s
 | <a href="https://www.getyourguide.com/activity/-t1124804?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Villages by Minibus</a> 4.6 (46) | **Burford 1h15, Bibury 1h15, Bourton 2h** | Minibus | 10 | £75 | Nothing needs one |
 | <a href="https://www.getyourguide.com/activity/-t1037852?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Guided Cotswolds Day Trip by Luxury Coach</a> | Burford, Stow and Bourton, at your own pace | Luxury coach | 10 | £132 | Nothing needs one |
 | <a href="https://www.getyourguide.com/activity/-t221805?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Villages Small Group</a> 4.5 (283) | Burford 45m, **Bourton 2h with a guided walk**, Bibury 30m | Minibus | 9 | £89 | Nothing needs one |
-| <a href="https://www.getyourguide.com/activity/-t927065?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">7 Unmissable Cotswolds Stops</a> **4.8 (712)** | **Chipping Campden 50m**, Stow 30m, Bourton 1h, Bibury 25m, Snowshill 20m, Broadway Tower and Cotswold Lavender 10m each | 16-seat | 10 | from £79 | Nothing needs one |
+| <a href="https://www.getyourguide.com/activity/-t927065?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">7 Unmissable Cotswolds Stops</a> **4.8 (1,079)** | **Chipping Campden 50m**, Stow 30m, Bourton 1h, Bibury 25m, Snowshill 20m, Broadway Tower and Cotswold Lavender 10m each | 16-seat | 10 | from about £120 | Nothing needs one |
 | <a href="https://www.getyourguide.com/activity/-t365450?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Small Group Cotswolds Villages Tour</a> 4.3 (915) | Bourton 1h30, Bibury 1h, **Burford 2h** | Minibus, headsets | 10 | £96.75 | Nothing needs one |
 | <a href="https://www.getyourguide.com/activity/-t1301?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Tour with Optional Lunch</a> 4.6 (1,682) | Burford 1h30, Bibury 1h15, **Stow 2h** | Coach | 11 | £99 | Lunch only if you pay for it |
 | <a href="https://www.getyourguide.com/activity/-t60796?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds and Oxford</a> 4.6 (4,442) | Burford 30m, Bourton 1h, **Oxford 2h30** | **Up to 53** | 10½ | £79 | Nothing — no Oxford college either |
@@ -134,9 +149,9 @@ The tours differ in village line-up, time on the ground in each village, group s
 
 **For the cheapest credible coach, the <a href="https://www.getyourguide.com/activity/-t795342?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Villages Group Tour at £74</a>** — Burford, Bibury and Bourton with **4 hours 20 minutes out of the vehicle**, from **Paddington, Eastbourne Terrace, Stop E**. It is a full-size coach rated 4.3, against 4.8 for the £89 tour. The <a href="https://www.getyourguide.com/activity/-t1124804?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">minibus version at £75</a> from **Euston** gives the same three villages with longer stops in Burford and Bibury, on 46 reviews, not 932.
 
-**For the widest line-up, the <a href="https://www.getyourguide.com/activity/-t927065?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">7 Unmissable Cotswolds Stops, from £79</a>** in a 16-seat minibus from Paddington, 4.8 from 712 reviews. It is the only tour here that reaches **Chipping Campden and Snowshill**, and it pays for that with ten-minute stops at Broadway Tower and the lavender farm. Seven stops in ten hours means four of them last 25 minutes or less. Its sibling swaps the lavender for **<a href="https://www.getyourguide.com/activity/-t595854?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">an hour in Stratford-upon-Avon</a>** at the same price, and will pick you up at **Moreton-in-Marsh** if you have already taken the train out.
+**For the widest line-up, the <a href="https://www.getyourguide.com/activity/-t927065?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">7 Unmissable Cotswolds Stops, from about £120</a>** in a 16-seat minibus from Paddington, 4.8 from 1,079 reviews. It reaches **Chipping Campden and Snowshill**, but four of its seven stops last 25 minutes or less. Its sibling swaps the lavender for **<a href="https://www.getyourguide.com/activity/-t595854?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">an hour in Stratford-upon-Avon</a>** and will pick you up at **Moreton-in-Marsh** if you have already taken the train out.
 
-**For a Cotswolds day that also takes in Bath**, the <a href="https://www.getyourguide.com/activity/-t593863?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£119 Bath and the Cotswolds tour</a> is the one whose inclusions carry **Roman Baths entry with no conditions attached** — worth £24.50 or more, and a 12-hour day from Victoria for one village and one city. Two cheaper-looking £102 versions of the same trip print the Roman Baths in the title and "only if purchased" in the inclusions; both have no reviews at all. If Stonehenge is the bolt-on you want, the <a href="https://www.getyourguide.com/activity/-t876613?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Cotswolds minibus</a> includes early access to the stones and 90 minutes in Bourton; the better-rated <a href="https://www.getyourguide.com/activity/-t602620?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£154 small group</a> adds Bath but leaves the Stonehenge ticket out, as the price table on the page states.
+**For a Cotswolds day that also takes in Bath**, the <a href="https://www.getyourguide.com/activity/-t593863?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£119 Bath and the Cotswolds tour</a> is the one whose inclusions carry **Roman Baths entry with no conditions attached** — worth £24.50 or more, and a 12-hour day from Victoria for one village and one city. Two cheaper-looking £102 versions of the same trip print the Roman Baths in the title and "only if purchased" in the inclusions; both have no reviews at all. If Stonehenge is the bolt-on you want, the <a href="https://www.getyourguide.com/activity/-t876613?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Cotswolds minibus</a> includes early access to the stones and 90 minutes in Bourton; the better-rated <a href="https://www.getyourguide.com/activity/-t602620?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£154 small group</a> adds Bath but leaves the Stonehenge ticket out.
 
 **For Blenheim Palace, the <a href="https://www.getyourguide.com/activity/-t2259?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£77 Cotswolds and Blenheim tour</a> — on the option that includes the ticket.** Two hours at the palace, 75 minutes in Stow and the Downton Abbey village of Bampton thrown in, from Victoria Coach Station. For Downton proper, only the <a href="https://www.getyourguide.com/activity/-t123059?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£209 Highclere Castle tour</a> gets you inside the house, and its price carries all three admissions — Highclere, Cogges Manor Farm and Bampton Library — with no option boxes.
 
@@ -144,9 +159,9 @@ The tours differ in village line-up, time on the ground in each village, group s
 
 **Staying in Bath?** <a href="https://www.getyourguide.com/activity/-t474919?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds and Oxford from Bath</a> is from £58 for the day, rated 4.8 from 281 reviews, and saves the trip back through London.
 
-**If you only want Bourton, Stow and the Slaughters, you don't need a tour.** Moreton-in-Marsh and the 801 cost **£54 plus £8.50** and run on Sundays, less than any coach seat here. The tours earn their money once **Bibury, Burford or Broadway** joins the list, because no bus links those to each other.
+**If you only want Bourton, Stow and the Slaughters, you don't need a tour.** Moreton-in-Marsh and the 801 cost **£54 plus about £6** and run on Sundays, less than any coach seat here. The tours earn their money once **Bibury, Burford or Broadway** joins the list, because no bus links those to each other.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-small-groups" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="927065,221805,1153007"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Driving, and where you can put the car
 
@@ -227,13 +242,7 @@ National Trust prices are the without-Gift-Aid ones. Snowshill and Hidcote are f
 
 **Do not attempt** Bourton and Bibury and Broadway in one self-driven day. That is a 10-hour coach itinerary with a professional driver, and you will spend it in the car.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
-
-## When to go, and when not to
-
-**Not a summer weekend in Bourton.** Its parish council said in September 2025 that visitor numbers had *"placed significant pressure not only on the village centre but also on surrounding residential and commercial areas"*. An experimental traffic order restricting coaches on Meadow Way has run since August 2025. Go on a weekday, or go early.
-
-**Winter closes a specific list.** Sudeley Castle shuts entirely from 2 November to 13 March. Snowshill Manor closed for the winter on 29 November. The Model Village switches to 10:00–15:30 and shuts in snow. Hidcote, Birdland, the Motoring Museum and Broadway Tower stay open, at winter prices where there are any; from November to March the Broadway Tower museum opens 10:30–16:00 on weekdays and 10:00–16:30 at weekends.
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-combos" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="876613,2259,60796"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## What people get wrong
 

@@ -3,7 +3,7 @@ title: "How Much Does London Public Transport Cost? 2027 Fares Guide"
 seoTitle: "London Bus and Tube Fares 2027: Daily Caps and Singles"
 description: "A London bus costs £1.85, capped at £5.55 a day. A Zone 1 Tube single is £3.10 at peak, and Zones 1–2 cap at £8.90 a day."
 publishedAt: 2026-07-30
-updatedAt: 2026-12-17
+updatedAt: 2026-12-27
 reviewBy: 2027-01-31
 sites:
   - london
@@ -35,16 +35,20 @@ faq:
   - q: "How much is the Tube from Heathrow to central London?"
     a: "The Piccadilly line costs £5.90 at any time from Heathrow to Zone 1 with contactless or Oyster. The Elizabeth line costs £14.60 to Paddington and £15.50 to Tottenham Court Road, and Heathrow Express charges £26.00 pay as you go to Paddington."
   - q: "Are TfL fares going up in 2027?"
-    a: "TfL had not announced 2027 fares by 9 December 2026. Tube caps and Travelcards are frozen until March 2027; bus and tram fares have been £1.85 a journey since 1 November 2026."
+    a: "Probably, in March. TfL's draft budget assumes a 4.2% rise from March 2027, but the Mayor had not confirmed it by late December 2026. Tube caps and Travelcards are frozen until then, and bus and tram fares went up to £1.85 on 1 November 2026."
   - q: "How much is a monthly bus pass in London?"
-    a: "The Monthly Bus & Tram Pass costs £100.30, loaded on an Oyster card. The 7 Day pass is £26.10."
+    a: "The Monthly Bus & Tram Pass costs £100.30, loaded on an Oyster card. It pays off from 55 bus rides in the month, about two a day."
+  - q: "How much is a weekly bus pass in London?"
+    a: "The 7 Day Bus & Tram Pass costs £26.10. Contactless and Oyster stop charging at the same £26.10 from Monday to Sunday, so most people don't need to buy one."
+  - q: "How much is a day bus pass in London?"
+    a: "You don't need a pass: contactless and Oyster stop charging at £5.55 a day on buses and trams, which is three £1.85 fares."
   - q: "What is the daily cap in London?"
     a: "The Zones 1–2 daily cap is £8.90 on any mix of Tube, bus, tram, DLR, Overground and Elizabeth line, and the bus and tram only cap is £5.55. Use the same card or device all day, and the day runs from 04:30 to 04:29."
   - q: "Do children pay on London buses and the Tube?"
     a: "Under-11s travel free on buses and trams, and on the Tube with a fare-paying adult. Visitors aged 11–15 pay half the adult fare for up to 14 days once staff add the Young Visitor discount to an Oyster card."
 ---
 
-> 💡 **The Short Version:** **A London bus fare is £1.85 a journey** (since 1 November 2026) and the **daily bus cap is £5.55**. **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak** (Zones 1–2: £3.60 and £3.10). **The Zones 1–2 daily cap is £8.90** across Tube, bus, tram, DLR, Overground and Elizabeth line, as long as you tap the same contactless card, phone or Oyster every time. A paper single costs £7.00 and a Zones 1–2 Day Travelcard £16.60, so buy neither. Under-11s travel free and 11–15s pay half. Tube caps and Travelcards are frozen until March 2027, and TfL had not announced 2027 fares by 9 December 2026.
+> 💡 **The Short Version:** **A London bus fare is £1.85 a journey** (since 1 November 2026) and the **daily bus cap is £5.55**. **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak** (Zones 1–2: £3.60 and £3.10). **The Zones 1–2 daily cap is £8.90** across Tube, bus, tram, DLR, Overground and Elizabeth line, as long as you tap the same contactless card, phone or Oyster every time. A paper single costs £7.00 and a Zones 1–2 Day Travelcard £16.60, so buy neither. Under-11s travel free and 11–15s pay half. Tube caps and Travelcards are frozen until March 2027, when TfL's draft budget assumes [fares go up by 4.2%](https://www.london.gov.uk/tfl-fares-increase-expected-soon).
 
 Contactless or Oyster pay as you go is normally the cheapest choice for an adult visitor, because eligible journeys are capped automatically.
 
@@ -59,7 +63,7 @@ This is the price companion to our [complete London transport overview](/article
 
 ## How much is a bus fare in London?
 
-**A London bus or tram fare is £1.85 a journey, and the daily cap is £5.55.** The Hopper fare makes every further bus or tram you board within one hour free, the 7-Day Bus & Tram Pass costs £26.10 and the monthly pass £100.30. The single fare rose from £1.75 and the cap from £5.25 on 1 November 2026. Buses and trams charge one flat fare at any time of day, however far you ride. They don't take cash: pay with contactless or Oyster.
+**A London bus or tram fare is £1.85 a journey, and the daily cap is £5.55.** It is the same flat fare at any time of day, however far you ride, and any further bus or tram you board within an hour is free. Buses don't take cash: pay with contactless or Oyster.
 
 | Ticket or cap | Adult price |
 | --- | ---: |
@@ -70,7 +74,19 @@ This is the price companion to our [complete London transport overview](/article
 | Monthly Bus & Tram Pass | **£100.30** |
 | Annual Bus & Tram Pass | **£1,044.00** |
 
-The passes load onto an Oyster card; a contactless bank card pays the single fare and the daily cap. For boarding instructions, live arrivals, and key routes, read our complete guide to [How to Use London Buses and Trams](/articles/how-to-use-london-buses-and-trams/). The new prices are on [TfL's bus and tram fares page](https://tfl.gov.uk/fares/find-fares/bus-and-tram-fares).
+### Do you need a daily, weekly or monthly bus pass?
+
+**Most visitors don't.** Tap the same contactless card or Oyster each time and the caps do the work of a pass.
+
+| Pass | Price | Worth buying? |
+| --- | ---: | --- |
+| **One day** | £5.55 cap | Nothing to buy. You stop paying after three £1.85 fares |
+| **One week** | **£26.10** | Only if your seven days don't run Monday to Sunday. Contactless and Oyster cap at the same £26.10 from Monday to Sunday |
+| **One month** | **£100.30** | From 55 bus rides in the month, about two a day. Four weekly caps come to £104.40 |
+
+The weekly, monthly and annual passes load onto an Oyster card, not a bank card. They cover buses and trams only, not the Tube.
+
+For boarding instructions, live arrivals, and key routes, read our complete guide to [How to Use London Buses and Trams](/articles/how-to-use-london-buses-and-trams/). The prices are on [TfL's bus and tram fares page](https://tfl.gov.uk/how-to-pay/check-travel-costs/bus-and-tram-fares).
 
 ### How the Hopper Fare works
 

@@ -5,7 +5,7 @@ description: "Lunar New Year in Chinatown from 6 February, England v France at T
 heroImage: "../../assets/articles/soho-chinatown-walk/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Newport Place in Chinatown, with market-stall canopies below and red-brick buildings behind"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -98,7 +98,7 @@ Gates open three and a half hours before an England international. Near the stat
 
 ### The BAFTA Film Awards
 
-**BAFTA holds its Film Awards in February; the 2026 ceremony was on Sunday 22 February at the Royal Festival Hall.** Free places in the red-carpet fan pens are allocated through Applause Store, and in 2026 applications closed two weeks before the ceremony. How to apply, and what a fan-pen place gets you, is in our [BAFTA red carpet guide](/articles/bafta-red-carpet/).
+**The 2027 BAFTA Film Awards are on Sunday 21 February.** Free places in the red-carpet fan pens can be requested through Applause Store now; in 2026 applications closed two weeks before the ceremony. How to apply, and what a fan-pen place gets you, is in our [BAFTA red carpet guide](/articles/bafta-red-carpet/).
 
 ### The WhatsOnStage Awards — Sunday 28 February
 
