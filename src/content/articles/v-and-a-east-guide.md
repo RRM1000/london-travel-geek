@@ -3,8 +3,8 @@ title: "V&A East: the Museum, the Storehouse and How to Order an Object"
 seoTitle: "V&A East: Museum or Storehouse, Tickets and Hours"
 description: "V&A East is two free buildings in the Olympic Park at Stratford: a museum with exhibitions and a warehouse you can walk through. Which to choose, how to order an object, what the Bowie Centre costs and how to get to each."
 publishedAt: 2026-12-24
-updatedAt: 2026-12-24
-reviewBy: 2027-01-01
+updatedAt: 2026-12-27
+reviewBy: 2027-01-11
 sites:
   - london
 canonicalSite: london
@@ -37,7 +37,7 @@ faq:
 
 The Storehouse opened in May 2025, in part of what was the media centre for the London 2012 Olympics. The Museum followed on 18 April 2026, across the River Lea on East Bank. They have the same opening hours, but separate addresses and different nearest stations.
 
-*Hours, prices and exhibition dates as of 24 December 2026.*
+*Hours, prices and exhibition dates as of 27 December 2026.*
 
 ---
 
@@ -45,7 +45,7 @@ The Storehouse opened in May 2025, in part of what was the media centre for the 
 
 | | V&A East Storehouse | V&A East Museum |
 | :--- | :--- | :--- |
-| **Address** | Parkes Street, E20 3AX | 107 Carpenters Road, E20 2AR |
+| **Address** | 2 Parkes Street, E20 3AX | 107 Carpenters Road, E20 2AR |
 | **Nearest station** | Hackney Wick, 8 minutes' walk | Stratford, 15–20 minutes' walk |
 | **Opening hours** | Daily 10am–6pm, Thursday and Saturday to 10pm | Daily 10am–6pm, Thursday and Saturday to 10pm |
 | **Entry** | Free, no booking | Free |
@@ -116,7 +116,7 @@ For Bowie's 80th birthday, the Storehouse has a free drop-in session with object
 
 ## V&A East Museum
 
-The museum has five floors on East Bank, facing the River Lea. An 18-foot figure by Thomas J Price, *A Place Beyond*, stands by the entrance.
+The museum has five floors on East Bank, facing the River Lea. An 18-foot figure by Thomas J Price, *A Place Beyond*, stands by the entrance. The outdoor terraces on levels 1 and 3 are closed until further notice.
 
 ![The pale angular front of V&A East Museum with a tall dark figure of a standing woman beside the entrance](../../assets/articles/v-and-a-east-guide/va-east-museum-entrance-a-place-beyond.jpg)
 
@@ -135,13 +135,13 @@ On **Thursday evenings** a DJ plays an extended set on the upper ground floor, i
 
 | Exhibition | Dates | Price |
 | :--- | :--- | :--- |
-| **The Music is Black: A British Story** | To Sunday 10 January 2027 | £22.50 weekdays, £24.50 weekends; £11 for under-26s and students; £10 with a National Art Pass |
+| **The Music is Black: A British Story** | To Sunday 10 January 2027 | £22.50 weekdays, £24.50 weekends; £11 for under-26s and students; £10 with a National Art Pass {until=2027-01-10} |
 | **wheeloffortune, R.I.P. Germain** | To Sunday 20 June 2027 | Free |
 | **South Asia Now: Fashion. Art. Design.** | From Saturday 24 April 2027 | Ticketed |
 
-*The Music is Black* covers 125 years of Black music-making in Britain, with more than 120 tracks playing through a headset as you walk. Joan Armatrading's guitar and stage clothes worn by Skin are among the objects. [Book on the V&A's site](https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story).
+*The Music is Black* covers 125 years of Black music-making in Britain, with more than 120 tracks playing through a headset as you walk. Joan Armatrading's guitar and stage clothes worn by Skin are among the objects. [Book on the V&A's site](https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story). {until=2027-01-10}
 
-*South Asia Now* follows with more than 200 works of fashion, art, architecture and design. Our [2027 exhibitions guide](/articles/london-exhibitions-2027/) has the rest of the year's shows.
+*South Asia Now* has more than 200 works of fashion, art, architecture and design. Our [2027 exhibitions guide](/articles/london-exhibitions-2027/) has the rest of the year's shows.
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "Charles Dickens Museum: Tickets, Opening Hours and Christmas at 48 Doughty Street"
 seoTitle: "Charles Dickens Museum: Tickets, Hours, Christmas"
-description: "The Charles Dickens Museum at 48 Doughty Street is £14 for an adult and open Wednesday to Sunday. The house is dressed for a Victorian Christmas to 3 January 2027, with A Christmas Carol performed in the house and a £25 Christmas Eve opening."
+description: "The Charles Dickens Museum at 48 Doughty Street is £14 for an adult and open Wednesday to Sunday. What is in the house, the guided tours, how to get there and what the museum puts on at Christmas."
 publishedAt: 2026-12-13
-updatedAt: 2026-12-25
-reviewBy: 2027-01-01
+updatedAt: 2026-12-27
+reviewBy: 2027-02-28
 sites:
   - london
 canonicalSite: london
@@ -29,15 +29,15 @@ faq:
   - q: "When is the Charles Dickens Museum open?"
     a: "Normally Wednesday to Sunday, 10am to 5pm, last entry 4pm. It is closed on 25 and 26 December and 1 January."
   - q: "Is the Charles Dickens Museum decorated for Christmas?"
-    a: "Yes. The house is dressed for a Victorian Christmas from 11 November 2026 to 3 January 2027. The decorations come down after 3 January."
+    a: "Yes, from November to early January. For Christmas 2026 the dates are 11 November to 3 January 2027."
   - q: "What is on at the Charles Dickens Museum at Christmas?"
-    a: "James Swanton performs A Christmas Carol in the house at 4pm and 6pm on most days to 23 December 2026, from £25, for ages 12 and up. Christmas with the Dickens, a £59 evening with Dickens's great-great-great-granddaughter Lucinda Dickens Hawksley, runs on Wednesdays. The Christmas Eve opening is £25 for an adult and includes a drink and a mince pie."
+    a: "In December 2026 James Swanton performed A Christmas Carol in the house at 4pm and 6pm on most days to 23 December, from £25, for ages 12 and up. Christmas with the Dickens was a £59 evening with Dickens's great-great-great-granddaughter Lucinda Dickens Hawksley, and the Christmas Eve opening was £25 for an adult with a drink and a mince pie."
   - q: "What is the nearest station to the Charles Dickens Museum?"
     a: "Russell Square, on the Piccadilly line, five minutes' walk. Chancery Lane is ten minutes; King's Cross St Pancras and Farringdon are about 15."
 ---
 
 > 💡 **The Short Version:**
-> The Charles Dickens Museum is the Bloomsbury terraced house where Dickens lived from 1837 to 1839 and wrote *Oliver Twist* and *Nicholas Nickleby*, furnished as a Victorian family home. **Adults £14, children 6–16 £8.** It is open **Wednesday to Sunday, 10am to 5pm**. Until **3 January 2027** the house is decorated for a Victorian Christmas, with *A Christmas Carol* performed in the house most days to 23 December. Russell Square station is five minutes away.
+> The Charles Dickens Museum is the Bloomsbury terraced house where Dickens lived from 1837 to 1839 and wrote *Oliver Twist* and *Nicholas Nickleby*, furnished as a Victorian family home. **Adults £14, children 6–16 £8.** It is open **Wednesday to Sunday, 10am to 5pm**. Russell Square station is five minutes away.
 
 ---
 
@@ -62,11 +62,7 @@ Entry is in 15-minute slots. You can buy at the door, but if the house is full y
 | Dates | Hours |
 | :--- | :--- |
 | **Usually** | Wednesday to Sunday, 10am–5pm, last entry 4pm. Closed Mondays and Tuesdays. |
-| **1–23 December 2026** | Tuesday to Sunday, 10am–6pm (Friday 4 December to 5pm). Closed Mondays. |
-| **24 December** | Christmas Eve event tickets only |
-| **25 and 26 December** | Closed |
-| **27 December–3 January** | 10am–5pm, including Monday 28 December. Closed 1 January. |
-| **From 6 January 2027** | Back to Wednesday to Sunday, 10am–5pm |
+| **27 December–3 January** | 10am–5pm, including Monday 28 December. Closed 1 January. {until=2027-01-03} |
 
 *From [the museum's Christmas opening hours](https://dickensmuseum.com/pages/christmas-opening-hours), 13 December 2026.*
 
@@ -80,17 +76,19 @@ Entry is in 15-minute slots. You can buy at the door, but if the house is full y
 
 *A bookcase in the study. Photo: [Ijon](https://commons.wikimedia.org/wiki/File:Dickens_Museum_--_Study_18.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-From 11 November 2026 to 3 January 2027 the house is decorated for a Victorian Christmas, with holly garlands up the staircase. *A Christmas Carol*, published in 1843, is the book most credited with popularising Christmas in Britain and America, and the museum's December events are built around it. Event tickets are separate from admission, non-refundable, and the popular ones sell out.
+The house is still decorated for a Victorian Christmas until Sunday 3 January 2027, with holly garlands up the staircase. {until=2027-01-03}
 
-| Event | Price | When (December 2026) | Details |
+*A Christmas Carol*, published in 1843, is the book most credited with popularising Christmas in Britain and America, and the museum's December events are built around it. The decorations go up in November. Event tickets are separate from admission, non-refundable, and the popular ones sell out. These were the events of December 2026:
+
+| Event in December 2026 | Price | When | Details |
 | :--- | :--- | :--- | :--- |
-| ***A Christmas Carol*, performed by James Swanton** | From £25 | 4pm and 6pm most days to 23 December | Performed in the house by the actor, for ages 12 and up. Swanton also performs *The Haunted Man* and *The Signal-Man & The Trial for Murder* at 4pm on some dates. |
+| ***A Christmas Carol*, performed by James Swanton** | From £25 | 4pm and 6pm most days to 23 December | Performed in the house by the actor, for ages 12 and up. Swanton also performed *The Haunted Man* and *The Signal-Man & The Trial for Murder* at 4pm on some dates. |
 | **Christmas with the Dickens** | £59 | Wednesdays 16 and 23 December, 5pm | 60–75 minutes with Lucinda Dickens Hawksley, Dickens's great-great-great-granddaughter: a tour of the house, then Christmas pudding at the table. 16 guests, ages 8 and up. |
-| **Christmas Eve opening** | Adult £25, child £14 | 24 December, 10am–6pm, last entry 5pm | The only way in that day. Includes the house and exhibition, a mulled wine or soft drink, a mince pie, and *A Christmas Carol* films in the museum's tiny theatre. Book a 15-minute slot. |
+| **Christmas Eve opening** | Adult £25, child £14 | 24 December, 10am–6pm, last entry 5pm | The only way in that day. Included the house and exhibition, a mulled wine or soft drink, a mince pie, and *A Christmas Carol* films in the museum's tiny theatre. |
 
 *From [the museum's Christmas 2026 events list](https://dickensmuseum.com/blogs/news/whats-on-at-the-museum-christmas-2026), 13 December 2026. [Book event tickets](https://dickensmuseum.digitickets.co.uk/tickets).*
 
-Art Fund and ICOM free entry does not cover Christmas Eve.
+Art Fund and ICOM free entry did not cover Christmas Eve.
 
 **A Dickens walk to go with it:** <a href="https://www.getyourguide.com/activity/-t1553750?partner_id=WWP7I0R&amp;cmp=charles-dickens-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">A Christmas Carol: Dickens' London walking tour</a> is from about £24, rated 4.9 from 53 reviews.
 

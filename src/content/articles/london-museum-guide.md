@@ -4,7 +4,7 @@ seoTitle: "London Museum Smithfield: Tickets, Hours, What to See"
 description: "The London Museum opened at Smithfield on 28 November 2026. Entry is free, with late opening to 11pm on Fridays and Saturdays. What is in each of its three spaces, what opens in 2027 and 2028, where to eat and how to get there."
 publishedAt: 2026-12-24
 updatedAt: 2026-12-24
-reviewBy: 2027-01-01
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london

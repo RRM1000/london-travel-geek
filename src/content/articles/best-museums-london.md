@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Great_Russell
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-08-28
-updatedAt: 2026-12-04
-reviewBy: 2027-01-01
+updatedAt: 2026-12-27
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -78,7 +78,7 @@ London's great museums are free at the door, and most visitors see three of them
 | **London Transport Museum** | Covent Garden | Ticketed; lasts a year | Daily 10am–6pm, last entry 5.15pm | Tube carriages and buses to climb into |
 | **Postal Museum and Mail Rail** | Mount Pleasant | Ticketed | Tuesday to Sunday 10am–5pm; last Mail Rail 4pm | The train through the Post Office tunnels |
 
-*Hours as published by each museum, November 2026. Most close 24–26 December.*
+*Hours as published by each museum, December 2026. Most close 24–26 December.*
 
 ---
 
@@ -308,7 +308,7 @@ The permanent displays sit alongside a rolling programme of exhibitions on medic
 ```venue-card
 Don't miss: The jar of moles and quagga skeleton
 Price: Free
-Opening times: Short, tied to the university term
+Opening times: Tuesday to Saturday, 1pm to 5pm
 How long: Half an hour
 Where: Gower Street, inside UCL
 ```
@@ -328,9 +328,9 @@ It is a working zoology collection: labels are handwritten and cases are crammed
 ```venue-card
 Don't miss: The Tarkhan Dress, around 5,000 years old
 Price: Free
-Opening times: Limited, tied to the university term
+Opening times: Tuesday to Saturday, 1pm to 5pm
 Where: Malet Place, inside UCL
-Button: Visit the website | https://www.ucl.ac.uk/culture/petrie-museum
+Button: Visit the website | https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology
 ```
 
 ![A narrow corridor lined with glass cases of ancient Egyptian pottery, bowls and tools at the Petrie Museum](../../assets/articles/best-museums-london/petrie-museum-display-cases.jpg)
@@ -341,7 +341,9 @@ Where the British Museum has the monuments, the Petrie has the **ordinary things
 
 The cases are dense, the lighting is dim enough that torches are handed out for some, and the effect is closer to a stockroom than a gallery.
 
-Both the Petrie and the Grant are inside UCL buildings, so follow the signs rather than expecting a grand entrance.
+Both the Petrie and the Grant are inside UCL buildings, so follow the signs rather than expecting a grand entrance. Last admission to both is 4.45pm.
+
+The two are closed over New Year and reopen at 1pm on Tuesday 5 January 2027. {until=2027-01-04}
 
 Sir John Soane's on Lincoln's Inn Fields, the Grant on Gower Street and the Petrie on Malet Place are within fifteen minutes of each other.
 
@@ -381,7 +383,7 @@ The **David Bowie Centre** opened inside it in September 2025, holding his perso
 *Free · opened April 2026 · open daily 10am–6pm, until 10pm on Thursdays and Saturdays*
 
 ```venue-card
-Don't miss: The Music is Black: A British Story
+Don't miss: The free Why We Make galleries
 Price: Free
 Opening times: 10am to 6pm, Thursdays and Saturdays to 10pm
 Where: East Bank, Olympic Park
@@ -405,7 +407,7 @@ Don't miss: The Cheapside Hoard, and trains passing the galleries
 Price: Free
 Opening times: 10am to 6pm, Fridays and Saturdays to 11pm
 Where: Smithfield General Market
-Booking: walk-in | A free timed ticket is recommended to 31 December
+Booking: walk-in | A free timed ticket guarantees a place on a busy day
 Button: Book a free ticket | https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/
 ```
 
@@ -508,7 +510,7 @@ There is no Tube: take the train from London Bridge to Forest Hill, about 20 min
 
 ## Specialist
 
-* **Bank of England Museum**, City — free, inside the Bank, and it **lets you lift a real gold bar**.
+* **Bank of England Museum**, City — free, inside the Bank, and it **lets you lift a real gold bar**. Open Monday to Friday, 10am to 5pm.
 
   ![A genuine gold bar in a display case at the Bank of England Museum, with a sign inviting visitors to try to lift it](../../assets/articles/best-museums-london/bank-of-england-museum-gold-bar.jpg)
 
@@ -526,6 +528,10 @@ There is no Tube: take the train from London Bridge to Forest Hill, about 20 min
 * **Fashion and Textile Museum**, Bermondsey — founded by Zandra Rhodes in a building she painted hot pink and orange.
 * **The Cartoon Museum**, Fitzrovia — three hundred years of British cartooning, with drawing tables.
 * **The Musical Museum**, Brentford — self-playing pianos and a Wurlitzer, actually demonstrated rather than displayed.
+
+The Bank of England Museum is closed to Friday 15 January 2027. {until=2027-01-17}
+
+The Cartoon Museum is closed until Wednesday 13 January 2027 and reopens on Thursday 14 January. {until=2027-01-13}
 
 The Cinema Museum, a Victorian operating theatre and a museum of hand fans are among the entries in our guide to [unusual museums in London](/articles/unusual-museums-london/).
 

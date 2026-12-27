@@ -3,8 +3,8 @@ title: "The View from The Shard: Tickets, Opening Hours and the View Guarantee"
 seoTitle: "The View from The Shard Tickets: From £28, Hours"
 description: "The View from The Shard tickets from £28 for adults and £10 for children. The View Guarantee, winter opening hours, closed Mondays and Tuesdays, discounts, sunset times and the bars in the building."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-23
-reviewBy: 2027-01-01
+updatedAt: 2026-12-27
+reviewBy: 2027-01-24
 sites:
   - london
 canonicalSite: london
@@ -28,7 +28,7 @@ faq:
   - q: "How much does The View from The Shard cost?"
     a: "Standard tickets for ages 13 and over start from £28, child tickets for ages 4 to 12 from £10, and children under 4 go free. The All Inclusive ticket, with a glass of Moët & Chandon champagne or a non-alcoholic cocktail and £5 to spend in the shop, starts from £38. Prices vary by day and time, so put your date into the booking page."
   - q: "Is The View from The Shard open on Mondays and Tuesdays?"
-    a: "Mostly not from November 2026 to March 2027. The operator's calendar shows it closed on Mondays and Tuesdays from November 2026 to March 2027, apart from a few dates: 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 24, 25 and 26 December."
+    a: "Mostly not until the end of March 2027. The operator's calendar shows it closed on Mondays and Tuesdays up to then, apart from 15 and 16 February and 29 and 30 March. It also closes on 24, 25 and 26 December."
   - q: "What is the View Guarantee at The Shard?"
     a: "If bad weather means you cannot see at least three of five landmarks (the London Eye, the Walkie Talkie, Tower Bridge, One Canada Square and St Paul's Cathedral), the duty manager gives you a revisit voucher as you leave. It is valid for at least three months and books a free standard ticket. You must claim it on the day, before you leave the building."
   - q: "Can you get a refund or change a Shard ticket?"
@@ -38,18 +38,18 @@ faq:
   - q: "What bags can you take into The Shard?"
     a: "Bags up to 55 x 38 x 20 cm (22 x 15 x 8 inches). Anything larger, including large backpacks, is not allowed, and there is no cloakroom. Folded pushchairs can be left in the booking hall free of charge."
   - q: "Is there a discount on The View from The Shard?"
-    a: "National Rail 2FOR1 is listed for general entry on visits to 31 December 2026 only, booked 24 hours ahead. The Go City London Pass includes entry, and Mastercard holders can book a Priceless VIP ticket from £45. Registered disabled visitors' carers go in free, and Blue Badge Guides go in free with their badge."
+    a: "The Go City London Pass includes entry, and Mastercard holders can book a Priceless VIP ticket from £45. Registered disabled visitors' carers go in free, and Blue Badge Guides go in free with their badge."
   - q: "What is the best time to visit The Shard?"
-    a: "Book a slot about an hour before sunset, which in December means about 14:55. You get daylight, sunset and the lit city in one visit, because there is no time limit."
+    a: "Book a slot about an hour before sunset, which in January means a slot between about 15:00 and 15:45. You get daylight, sunset and the lit city in one visit, because there is no time limit."
 ---
 
 > 💡 **The Short Version:**
 > - **Prices:** Standard (13 and over) is **from £28**, child (4 to 12) **from £10** with a scoop of ice cream, and under-4s go free. **All Inclusive from £38** adds a glass of Moët & Chandon champagne or a non-alcoholic cocktail and £5 to spend in the shop. Prices vary by day and time. [Check your date](https://www.theviewfromtheshard.com/ticket-types/).
 > - **What you get:** indoor platforms on levels 68 and 69 and the open-air deck on level 72, plus a two-photo digital package. No time limit: stay until closing.
 > - **View Guarantee:** if cloud hides more than two of five named landmarks, you get a free revisit voucher valid for at least three months. Claim it on the day, before you leave.
-> - **Closed Mondays and Tuesdays** from November 2026 to March 2027, except a handful of dates listed below. Otherwise open 11:00 to 19:00 (10:00 to 18:00 in January, 12:00 to 20:00 in March) and 10:00 to 22:00 on Saturdays. Last entry is an hour before closing.
-> - **Discounts:** <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The View from The Shard on GetYourGuide</a> for an instant-confirmation booking, National Rail 2FOR1 if you come by train by 31 December 2026, or the Go City London Pass.
-> - **Sunset:** in winter it falls between about 15:55 and 16:45, so a slot around 15:00 gets you daylight, dusk and the lit city.
+> - **Closed Mondays and Tuesdays** until the end of March 2027, except a handful of dates listed below. Otherwise open 11:00 to 19:00 (10:00 to 18:00 in January, 12:00 to 20:00 in March) and 10:00 to 22:00 on Saturdays. Last entry is an hour before closing.
+> - **Discounts:** <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The View from The Shard on GetYourGuide</a> for an instant-confirmation booking, or the Go City London Pass.
+> - **Sunset:** it falls at about 16:00 on 1 January and 16:45 on 1 February, so a slot an hour earlier gets you daylight, dusk and the lit city.
 > - **Bags:** nothing larger than 55 x 38 x 20 cm, and no cloakroom.
 
 ```book-box
@@ -57,11 +57,10 @@ Title: Ways to book the Shard
 Option: Booked direct | Standard ticket | From £28 | Levels 68, 69 and 72 for as long as you like, with the View Guarantee if cloud hides the landmarks. | See the official site | https://www.theviewfromtheshard.com/ticket-types/
 Option: With champagne | All Inclusive ticket | From £38 | Standard entry, a glass of champagne or a non-alcoholic cocktail, and £5 to spend in the shop. | See what is included | #ticket-prices
 Option: Through GetYourGuide | The View from The Shard | Priced by date | Instant confirmation. Check the listing for its cancellation terms and whether the View Guarantee applies. | Check dates | 24625
-Option: Two by train | National Rail 2FOR1 | Two for the price of one | Booked 24 hours ahead with rail tickets, for visits to 31 December 2026 only. | See the discounts | #discounts-that-apply
 Note: Prices are from November 2026 and move with the day and time. The Shard is closed on most Mondays and Tuesdays until March 2027.
 ```
 
-> ⚠️ **The Shard is shut on Mondays and Tuesdays from November 2026 to March 2027.** The operator's calendar runs to March 2027 and shows the gallery closed those two days, except 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 24, 25 and 26 December. Tickets are non-refundable, so check the date before you pay.
+> ⚠️ **The Shard is shut on Mondays and Tuesdays until the end of March 2027.** The operator's calendar shows the gallery closed those two days, except 15 and 16 February and 29 and 30 March. Tickets are non-refundable, so check the date before you pay.
 
 ---
 
@@ -117,7 +116,8 @@ Read the [full terms](https://www.theviewfromtheshard.com/view-guarantee/) befor
 
 ## Discounts that apply
 
-- **National Rail 2FOR1.** Two entries for the price of one full-price general ticket for visitors travelling by train. It is booked on the Shard's own site 24 hours ahead, with no paper voucher, and is listed for visits to 31 December 2026 only. The [Days Out Guide](https://www.daysoutguide.co.uk/the-view-from-the-shard) carries the listing, and our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) has the attractions that carry on in 2027.
+- **National Rail 2FOR1.** Two entries for the price of one full-price general ticket for visitors travelling by train. It is booked on the Shard's own site 24 hours ahead, with no paper voucher, and is listed for visits to 31 December 2026 only. The [Days Out Guide](https://www.daysoutguide.co.uk/the-view-from-the-shard) carries the listing. {until=2026-12-31}
+- **By train in 2027.** Our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) has the attractions where the offer carries on.
 - **The London Pass (Go City).** Entry is included, and holders reserve a slot through Go City. Whether it pays depends on what else you visit: our [London Pass guide](/articles/london-pass-guide/) does the sums. You can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Mastercard Priceless.** The VIP ticket in the table above is for cardholders only.
 - **GetYourGuide.** The <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">View from The Shard listing on GetYourGuide</a> lets you compare dates and prices against the official booking page; check its cancellation terms before you buy.
@@ -131,16 +131,17 @@ The operator's [opening times calendar](https://www.theviewfromtheshard.com/open
 
 | Period | Wed to Fri and Sun | Saturday | Mon and Tue |
 | :--- | :--- | :--- | :--- |
-| **November and December 2026** | 11:00 to 19:00 | 10:00 to 22:00 | Closed |
+| **December 2026** | 11:00 to 19:00 | 10:00 to 22:00 | Closed {until=2026-12-31} |
 | **January 2027** | 10:00 to 18:00 | 10:00 to 22:00 | Closed |
 | **February 2027** | 11:00 to 19:00 | 10:00 to 22:00 | Closed |
 | **March 2027** | 12:00 to 20:00 | 10:00 to 22:00 | Closed |
 
 Exceptions to the table, as listed by the operator:
 
-- **Open on a Monday or Tuesday:** 23 November (11:00 to 19:00), 22 December (11:00 to 19:00), 28 and 29 December (11:00 to 19:00), 15 and 16 February (11:00 to 19:00), and 29 to 31 March, the Easter holiday (13:00 to 21:00).
-- **Different hours:** 3 December closes at 17:00, 5 December at 20:00, 31 December runs 10:00 to 17:00, and 1 January is 11:00 to 19:00. Valentine's weekend, 12 and 14 February, runs 10:00 to 22:00.
-- **Closed:** 25 November, and 24, 25 and 26 December.
+- **Monday 28 and Tuesday 29 December:** open 11:00 to 19:00. {until=2026-12-29}
+- **New Year:** 10:00 to 17:00 on 31 December and 11:00 to 19:00 on 1 January. {until=2027-01-01}
+- **Open on a Monday or Tuesday:** 15 and 16 February (11:00 to 19:00), and 29 and 30 March in the Easter holiday (13:00 to 21:00, as is Wednesday 31 March).
+- **Valentine's weekend:** 12 and 14 February run 10:00 to 22:00.
 
 ---
 
@@ -166,14 +167,11 @@ Because there is no time limit and the gallery stays open after dark, the way to
 
 | Date | Sunset |
 | :--- | :--- |
-| 15 November | 16:10 |
-| 1 December | 15:55 |
-| 21 December | 15:55 |
 | 1 January | 16:00 |
 | 1 February | 16:45 |
 | 1 March | 17:40 |
 
-The Shard's own site shows the day's sunset on every page. In December a slot at about 15:00 gives you daylight, the colour at 15:55 and the lit city by 16:30, with the gallery open until 19:00 on most days.
+The Shard's own site shows the day's sunset on every page. In early January a slot at about 15:00 gives you daylight, the colour at 16:00 and the lit city by 16:45, with the gallery open until 18:00 on most days.
 
 ![Tower Bridge and the Thames curving east to Canary Wharf at dusk, seen from the viewing gallery](../../assets/articles/the-shard-guide/tower-bridge-canary-wharf-dusk.jpg)
 
@@ -191,13 +189,12 @@ Look west for the London Eye and Westminster, north for the City and east for To
 
 ---
 
-## Events, November 2026 to March 2027
+## Events to March 2027
 
-- **Silent Disco.** A ticketed headphone party for 18 and over, from £37.50, on Saturday 21 November and 5 December 2026, and 23 January, 27 February and 20 March 2027. Doors open at 21:30 and it ends at 01:00, with a cashless pay bar. See the [Silent Disco page](https://www.theviewfromtheshard.com/silent-disco).
-- **New Year's Eve.** The 2027 night at the gallery is sold to Mastercard cardholders through [Priceless](https://www.priceless.com/entertainment/product/234729/nye-view-from-the-shard-2026). The regular gallery closes at 17:00 on 31 December. Our [New Year's Eve in London](/articles/new-years-eve-london/) guide covers the rest of the night.
-- **Christmas.** The gallery is shut on 24, 25 and 26 December. Hutong, on level 33, serves a five-course Northern Chinese menu on Christmas Day and runs a New Year's Eve night with live entertainment. Our [Christmas Day restaurants guide](/articles/christmas-day-restaurants-london/) covers where else is open.
-- **The lights.** From dusk to 1am the top 20 storeys of the building mark each hour with a light display, free to watch from the street. For the other displays, see [Christmas in London](/articles/christmas-in-london/).
-- **Afternoon tea.** Shangri-La's TĪNG serves a Mary Poppins-inspired festive afternoon tea to 31 January 2027, and Aqua Shard a Peter Pan one to 31 December 2026.
+- **Silent Disco.** A ticketed headphone party for 18 and over, from £37.50, on Saturday 23 January, 27 February and 20 March 2027. Doors open at 21:30 and it ends at 01:00, with a cashless pay bar. See the [Silent Disco page](https://www.theviewfromtheshard.com/silent-disco).
+- **New Year's Eve.** The 2027 night at the gallery is sold to Mastercard cardholders through [Priceless](https://www.priceless.com/entertainment/product/234729/nye-view-from-the-shard-2026). The regular gallery closes at 17:00 on 31 December. Hutong, on level 33, has a night with live entertainment. Our [New Year's Eve in London](/articles/new-years-eve-london/) guide covers the rest. {until=2026-12-31}
+- **The lights.** From dusk to 1am the top 20 storeys of the building mark each hour with a light display, free to watch from the street. {until=2027-01-05}
+- **Afternoon tea.** Shangri-La's TĪNG serves a Mary Poppins-inspired festive afternoon tea to 31 January 2027. {until=2027-01-31}
 
 ---
 
