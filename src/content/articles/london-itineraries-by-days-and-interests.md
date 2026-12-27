@@ -3,8 +3,8 @@ title: "How to Plan a London Itinerary That Actually Works"
 seoTitle: "London Itinerary Planner: How Many Days You Need"
 description: "How many days London needs, what sells out and how far ahead, what a day costs, and the plan to follow once you know."
 publishedAt: 2026-08-07
-updatedAt: 2026-11-28
-reviewBy: 2027-01-03
+updatedAt: 2026-12-27
+reviewBy: 2027-02-28
 sites: [london]
 canonicalSite: london
 category: "London itineraries"
@@ -127,21 +127,22 @@ A good arrival day: drop the bag, have a full meal, walk one riverside stretch i
 | When | What changes | What it does to a day |
 | --- | --- | --- |
 | **Until summer 2027** | Buckingham Palace's State Rooms are closed to visitors; they reopen on 8 July 2027 | The summer-only sight is not an option on a winter trip |
-| **From 25 October 2026** | The clocks went back; sunset moved from about 5.50pm to 4.48pm overnight | Every outdoor plan loses its last hour. Move the viewpoint earlier |
-| **From 12 November 2026 to 3 January 2027** | Kew closes at **3.15pm**, last entry 2.30pm | Kew plus anything else in one day stops working {until=2027-01-03} |
+| **Late October** | The clocks go back on the last Sunday, 31 October in 2027, and sunset is an hour earlier overnight | Every outdoor plan loses its last hour. Move the viewpoint earlier |
+| **To 3 January 2027** | Kew closes at **3.15pm**, last entry 2.30pm | Kew plus anything else in one day stops working {until=2027-01-03} |
+| **11 to 24 January 2027** | The London Eye is closed for maintenance | Swap it for another viewpoint, or go from 25 January {until=2027-01-24} |
 | **Mid-December** | Under 8 hours of daylight — sunrise about 7.57am, sunset about 3.53pm | Two outdoor things a day, not three |
 | **25 December** | TfL runs no service at all: no Tube, bus, Overground, DLR, Elizabeth line, tram or river boat | Everything has to be walkable from your room |
 
 Against that, **mid-June gives nearly 17 hours of daylight**, sunrise about 4.40am and sunset about 9.21pm. The month-by-month detail — Met Office averages, school holidays, and every confirmed 2026–27 event date — is in [the best time to visit London](/articles/best-time-to-visit-london/), and [Christmas in London](/articles/christmas-in-london/) covers the festive weeks.
 
-Work from last entry, not closing time: the gap is usually 30 to 60 minutes, and Kew's last entry from 12 November is **2.30pm**.
+Work from last entry, not closing time: the gap is usually 30 to 60 minutes.
 
 ---
 
 ## Planning rules
 
 - **Group by neighbourhood, not by landmark.**
-- **Abbey in the morning, Tower after lunch.** Westminster Abbey says it is quietest on weekday mornings, particularly Tuesday to Thursday before midday. Historic Royal Palaces says the Tower is quieter in the afternoons, after midday. In the week of 26 October 2026 the Tower is open 09:00 to 16:30 daily, with last entry at 15:00 and the last Yeoman Warder tour at 14:30.
+- **Abbey in the morning, Tower after lunch.** Westminster Abbey says it is quietest on weekday mornings, particularly Tuesday to Thursday before midday. Historic Royal Palaces says the Tower is quieter in the afternoons, after midday.
 - **One timed attraction per half-day at most.**
 - **Treat meals as part of the itinerary.** Eating ten minutes' walk from a major sight is cheaper.
 - **Check closing days.** Borough Market is closed on Mondays and runs 10am–5pm Tuesday to Friday, 9am–5pm on Saturday and 10am–4pm on Sunday. Westminster Abbey opens for worship only on Sundays, with no sightseeing at all.
@@ -156,7 +157,7 @@ Work from last entry, not closing time: the gap is usually 30 to 60 minutes, and
 
 Most visitors need no ticket at all beyond the bank card in their pocket. Contactless taps in and out the same as an Oyster and hits the same **£8.90** Zones 1–2 daily cap. Use one card or one device all day; a phone and a plastic card count as two accounts and break the cap between them.
 
-- **[Transport costs and fares](/articles/london-public-transport-costs-and-fares/)** — every 2026 fare and cap, and the three rules that stop you overpaying
+- **[Transport costs and fares](/articles/london-public-transport-costs-and-fares/)** — every fare and cap, and the three rules that stop you overpaying
 - **[Oyster card guide](/articles/oyster-card-guide-london/)** — and when you need one, including the half-price Young Visitor discount for 11–15s
 - **[Getting around London](/articles/getting-around-london-transport-guide/)** — the overview, and every airport route
 - **[River boats](/articles/how-to-use-london-river-boats/)** — piers, fares and Thames Clipper routes, and the approach to Greenwich that arrives by water

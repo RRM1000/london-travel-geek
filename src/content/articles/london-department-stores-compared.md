@@ -3,7 +3,7 @@ title: "London's Department Stores Compared: Harrods, Fortnum & Mason, Selfridge
 seoTitle: "London Department Stores Compared: Which to Visit"
 description: "Which London department store to visit: Harrods for the Food Halls, Fortnum & Mason for edible gifts and afternoon tea, Selfridges for late opening, Liberty for the building. Hours, food halls, teas, stations and how to do two in a day."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-02-28
 sites:
   - london
@@ -171,8 +171,6 @@ Our [Christmas lights walk](/articles/christmas-lights-walk-london/) links Selfr
 ---
 
 ## The sales and tax-free shopping
-
-**On Boxing Day, Saturday 26 December 2026**, Selfridges opens 9am to 10pm and Liberty 10am to 8pm. **Fortnum & Mason and John Lewis are closed.** The Elizabeth line does not run that day. {until=2026-12-26}
 
 **The winter sales** started before Christmas 2026 at Selfridges (up to 50% off), Liberty (up to 40%) and online at Harvey Nichols (up to 50%). Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the other shops, and our [Black Friday guide](/articles/black-friday-london/) covers the November sales.
 

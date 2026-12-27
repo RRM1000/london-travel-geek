@@ -3,8 +3,8 @@ title: "Amsterdam from London by Eurostar: The Train, the Fares and a Day or a W
 seoTitle: "Day Trip to Amsterdam from London: 4h19, From £39"
 description: "A day trip to Amsterdam from London is possible but tight: 4h19 direct on Eurostar from £39 one-way, plus 75-90 minutes of border checks at each end. One night is better."
 publishedAt: 2026-06-15
-updatedAt: 2026-10-26
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-02-15
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -129,7 +129,7 @@ A **canal cruise** shows the ring from the water; book a time slot in advance. C
 
 All three sights need a timed-entry ticket, but they sell out at different rates.
 
-**Anne Frank House is the strictest.** Tickets go on sale **every Tuesday at 10am Amsterdam time, for a visit exactly six weeks later**, and only through the museum's own website — no reseller, including GetYourGuide, sells them. Adult admission is **€16.50** (including a €1 booking fee), €7.00 for ages 10–17, and €1.00 for under-10s. The museum is open daily, 9:00 to 22:00. If you miss a release, an Anne Frank–themed walking tour of the surrounding Jewish Quarter is the alternative.
+**Anne Frank House is the strictest.** Tickets go on sale **every Tuesday at 10am Amsterdam time, for a visit exactly six weeks later**, and only through the museum's own website — no reseller, including GetYourGuide, sells them. Adult admission is **€16.50**, or **€17.00** for visits from 1 January 2027 (both include a €1 booking fee), €7.00 for ages 10–17, and €1.00 for under-10s. The museum is open daily, 9:00 to 22:00. If you miss a release, an Anne Frank–themed walking tour of the surrounding Jewish Quarter is the alternative.
 
 ![The Anne Frank House's modern black entrance building beside the canal at dusk, with the original gabled canal house it adjoins lit up next door](../../assets/articles/amsterdam-from-london/anne-frank-house.jpg)
 

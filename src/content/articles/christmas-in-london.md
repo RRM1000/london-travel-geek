@@ -3,7 +3,7 @@ title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-25
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -318,12 +318,12 @@ Hotels run festive tea menus, usually from early November to the first week of J
 
 ## What's open on Christmas Day
 
-**Almost nothing opens on Friday 25 December 2026 and no TfL service runs, so pick things you can walk to.** Every market in this guide, Winter Wonderland, Christmas at Kew, Chelsea Winter Village and all six outdoor ice rinks are closed. This is what is open:
+**Almost nothing opens on Christmas Day and no TfL service runs, so pick things you can walk to.** Every market in this guide, Winter Wonderland, Christmas at Kew, Chelsea Winter Village and all six outdoor ice rinks close for the day. This is what opened in 2026:
 
 - **Six Vue cinemas, 2pm to 10pm** ([Vue](https://www.myvue.com/news-competitions/christmas-at-vue-2026)): Vue West End in Leicester Square, Westfield London in Shepherd's Bush, Westfield Stratford City, Finchley North, Croydon Purley Way and Romford. Vue West End is the one in walking distance of most central hotels.
 - **Restaurants and hotel dining rooms**, on a fixed menu paid in advance, from about £45 to £670 a head. [Christmas dinner in London, and what it costs →](/articles/christmas-day-restaurants-london/)
 - **Pubs with a booked Christmas Day lunch**, from £76.95 a head at the George in Southwark to £225 at the Cadogan Arms in Chelsea; most take a deposit. [The pubs serving Christmas Day lunch, and the ones decorated for December →](/articles/christmas-pubs-london/)
-- **St Paul's Cathedral** holds a Choral Eucharist at 11am and Festal Evensong at 3pm, free and unticketed.
+- **St Paul's Cathedral** held a Choral Eucharist at 11am and Festal Evensong at 3pm, free and unticketed.
 - **The Shard's festive light animations** run on its top 20 storeys from 25 December to 5 January, free to watch from the street; our [Christmas lights walk](/articles/christmas-lights-walk-london/#also-lit-off-the-route) has the detail.
 
 ---

@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Albert_Embank
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-05
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -192,8 +192,6 @@ Out of the Clive Steps, across Horse Guards Road, and into St James's Park. **Pe
 *The Household Cavalry, passing the Palace gates.*
 
 Out of the park at the western end, and the Victoria Memorial is in front of you with the Palace behind it.
-
-There is no ceremony at the Palace or Horse Guards on Friday 25 or Saturday 26 December 2026. {until=2026-12-26}
 
 **Changing the King's Guard happens on Monday, Wednesday and Friday**, and not on the other four days. The Household Division's own schedule puts the ceremony **in front of the Palace at 10.45**, running about **45 minutes**, with the soldiers gathering at St James's Palace and Wellington Barracks **from 10am**. On the days when there is no change, **the Guard is inspected by the Captain at 3pm** instead — a much shorter thing, and much less watched.
 

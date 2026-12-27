@@ -5,9 +5,9 @@ description: "Portobello Road, Carnaby Street and Neal's Yard are named by the m
 heroImage: "../../assets/articles/best-streets-london/portobello-road.jpg"
 heroImageAlt: "Shoppers on Portobello Road below a house painted as a Union Jack, with pastel terraces and shop fronts along the street"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-01
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-03
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -255,8 +255,6 @@ Where: Bethnal Green · Hoxton
 
 Flower sellers line a Victorian street, with more than 60 independent shops, cafés and galleries in the terraces behind. Between 10am and 1pm the street is too crowded to carry a plant.
 
-The shops open late on the Wednesdays before Christmas, 5pm to 9pm, with mulled wine; the last two of 2026 are 9 and 16 December. {until=2026-12-16}
-
 Our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/) names the shops and cafés; see also the [markets guide](/articles/best-london-markets/) and [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
 
 ---
@@ -431,7 +429,6 @@ A working Victorian street market running down to the Regent's Canal, with **Lon
 ```venue-card
 Good for: Antiques and vintage
 Best time: Saturday, Sunday or Wednesday
-Markets closed: After Christmas Eve, reopening on 2 January 2027
 Where: Islington · Angel
 ```
 
@@ -439,7 +436,9 @@ Where: Islington · Angel
 
 *Café tables down Camden Passage, Islington.*
 
-A car-free lane off Upper Street lined with antique, vintage and contemporary shops, outdoor markets and cafés. Other markets run on other days; the street's own site says to check before going, since weather can affect openings. The markets are due to open most days in December up to Christmas Eve. See the [Islington guide](/articles/islington-area-guide/).
+A car-free lane off Upper Street lined with antique, vintage and contemporary shops, outdoor markets and cafés. Other markets run on other days; the street's own site says to check before going, since weather can affect openings. See the [Islington guide](/articles/islington-area-guide/).
+
+The markets are closed over New Year and reopen on Saturday 2 January 2027. {until=2027-01-01}
 
 ### Golborne Road — Time Out's second-coolest street in the world
 

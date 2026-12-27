@@ -3,7 +3,7 @@ title: "Windsor from London: The Castle, the Trains and the Rest of the Day"
 seoTitle: "Windsor Day Trip from London: Trains and Tickets"
 description: "Windsor Castle is £33 in advance in 2027 and shut every Tuesday and Wednesday. Contactless works to both Windsor stations — £7.90 off-peak from Paddington — and St George's Chapel is closed to visitors on Sundays."
 publishedAt: 2026-07-12
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-03-12
 sites: [london]
 canonicalSite: london
@@ -168,8 +168,6 @@ And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partne
 | **1 November – 28 February** | 10:00 | **15:00** | 16:15 |
 
 The State Apartments stop admitting 30 minutes after the last admission time. Tickets carry a **timed entry slot**.
-
-**The Castle is shut from Thursday 24 to Saturday 26 December 2026.** {until=2026-12-26}
 
 The **Semi-State Rooms**, George IV's private rooms, are open until **22 March 2027**, except on 5 and 19 February 2027. On days when parts of the Castle are shut, a reduced admission price applies.
 

@@ -3,7 +3,7 @@ title: "Westminster Area Guide: Big Ben, the Abbey and Whitehall"
 seoTitle: "Westminster Guide: Big Ben, Westminster Abbey & Timings"
 description: "A complete Westminster guide: the best view of Big Ben, what to book ahead, Abbey opening days, the Churchill War Rooms and how to avoid the worst crowds."
 publishedAt: 2026-08-04
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-03-21
 sites:
   - london
@@ -134,8 +134,6 @@ The government spine running north from Parliament Square to Trafalgar Square, a
 **Downing Street is gated and has been since 1989** — you see the entrance and the police, not the door. The **Cenotaph** stands in the middle of the road, and the **Banqueting House**, the only surviving part of the old Whitehall Palace, has a Rubens ceiling and is ticketed.
 
 **Horse Guards is the free ceremony**, and in June the parade ground behind it holds [Trooping the Colour](/articles/trooping-the-colour-london/) (12 June in 2027). The full mounted **Changing of the King's Life Guard is at 11am on Monday, Wednesday and Friday** — Tuesday and Thursday get a Patrol instead, around 10.30 to 11.15, and the weekend an 11am inspection. It is far easier to see than the Buckingham Palace version — no crowd barriers, no railings, and you can stand a few feet away.
-
-There is no ceremony at Horse Guards or the Palace on Friday 25 or Saturday 26 December 2026. {until=2026-12-26}
 
 **There is also a free dismounted inspection at 4pm every day**, which takes about ten minutes and draws no crowd at all.
 
