@@ -334,7 +334,7 @@ Booking: ahead
 
 **Ping Pong X** is an AI-enabled, projection-mapped table running five interactive games with self-scoring. Beer pong runs alongside.
 
-The brunch is endless pizza with Prosecco or beer and a live DJ. Group packages including activity, food and drink start at **£20 a head with a minimum of six**.
+The brunch is endless pizza with Prosecco or beer and a live DJ. Group packages including activity, food and drink start at **£20 a head, off-peak, for two or more**.
 
 Battersea Power Station is on the Northern line extension.
 
@@ -616,6 +616,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 - 🏙️ **[Canary Wharf Area Guide](/articles/canary-wharf-area-guide/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)** — prices, group sizes and ages at clueQuest, Enigma Quests, AIM and more
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — which games bars sell birthday packages and allow a cake
 - 🎲 **[Board Game Cafés in London](/articles/board-game-cafes-london/)** — table fees, library sizes, booking and age rules
 - 🐈 **[Cat Cafes in London](/articles/cat-cafes-london/)** — entry fees, age limits and house rules
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**

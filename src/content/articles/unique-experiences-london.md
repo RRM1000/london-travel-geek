@@ -441,7 +441,7 @@ If none of these suits, there are more guides to browse:
 - **Off the usual route:** [hidden London and secret places](/articles/hidden-london-secret-places/) and [London food tours](/articles/london-food-tours/).
 - **Views without a harness:** [the best views in London](/articles/best-views-london/), [the Shard](/articles/the-shard-guide/) and [Thames river cruises](/articles/thames-river-cruises-london/).
 - **Beyond the studio:** [Harry Potter in London](/articles/harry-potter-london/) covers the filming locations and shops.
-- **By occasion:** [date ideas](/articles/date-ideas-london/), [a hen do](/articles/hen-do-london/), [a stag do](/articles/stag-do-london/), [things to do alone](/articles/things-to-do-alone-london/) and [the best comedy clubs](/articles/best-comedy-clubs-london/).
+- **By occasion:** [date ideas](/articles/date-ideas-london/), [a hen do](/articles/hen-do-london/), [a stag do](/articles/stag-do-london/), [a birthday](/articles/birthday-ideas-london/), [things to do alone](/articles/things-to-do-alone-london/) and [the best comedy clubs](/articles/best-comedy-clubs-london/).
 - **On the riverbed:** [mudlarking in London](/articles/mudlarking-london/), with permits, tides and £30 guided walks on the Thames foreshore.
 - **When it pours:** [London in the rain](/articles/london-in-the-rain/).
 - **Courtrooms and concerts:** [watch a trial](/articles/watch-a-trial-london/) at the Old Bailey or the Supreme Court, or [see ballet, opera and classical music cheaply](/articles/cheap-ballet-opera-classical-london/).

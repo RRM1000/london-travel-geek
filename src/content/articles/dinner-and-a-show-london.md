@@ -825,5 +825,6 @@ For a pre-theatre meal before a separate show, [our theatre guide](/articles/lon
 - 🎙️ **[The Best Karaoke in London](/articles/best-karaoke-london/)** — when you would rather sing than watch
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)**
 - 🥳 **[Special Occasion Restaurants in London](/articles/special-occasion-restaurants-london/)**
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — what else to book for a birthday, by age and group size
 - ⛴️ **[Thames River Cruises](/articles/thames-river-cruises-london/)**
 - 🗺️ **[The Soho Area Guide](/articles/soho-area-guide/)**

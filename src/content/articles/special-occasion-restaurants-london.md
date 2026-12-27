@@ -443,6 +443,7 @@ A starred restaurant's lunch is the same kitchen and room as dinner for less.
 - 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — chef's-choice counters from £25 to £420
 - 💌 **[Valentine's Day in London 2027](/articles/valentines-day-london/)** — Sunday 14 February: when these rooms open bookings, and the views and cruises to pair them with
 - 💐 **[Date Ideas in London](/articles/date-ideas-london/)** — first dates, cheaper romantic restaurants and proposal spots
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — parties, shows and days out to go with the dinner
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🫖 **[The Best Afternoon Tea in London](/articles/best-afternoon-tea-london/)**

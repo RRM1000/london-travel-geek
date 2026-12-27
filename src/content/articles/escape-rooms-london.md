@@ -317,6 +317,7 @@ The two games are from the King's Cross escape room company. **Mission Seven Dia
 - 🎭 **[Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**
 - 👪 **[London with Children](/articles/london-with-children/)**
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — clueQuest's party package and other ideas for children, teenagers and adults
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**
 - 💞 **[Date Ideas in London](/articles/date-ideas-london/)**
 

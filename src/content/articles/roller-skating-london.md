@@ -166,5 +166,6 @@ Some lists still name **Flipper's Roller Boogie Palace** at White City. It close
 - 🎯 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: crazy golf, darts and bowling bars for a group night out
 - 💘 **[Date ideas in London](/articles/date-ideas-london/)**: first dates, romantic restaurants and cheap evenings out
 - 🥂 **[Hen do ideas in London](/articles/hen-do-london/)**: group activities that book up first
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)**: Roller Nation's party packages and other birthday plans
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🏺 **[Mudlarking in London](/articles/mudlarking-london/)**: another way to spend a day outdoors by the Thames

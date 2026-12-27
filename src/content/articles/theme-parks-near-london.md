@@ -202,6 +202,7 @@ Fright Nights is for teenagers and adults, with scare mazes for 13 and over; the
 - 🧱 **[LEGOLAND Windsor](/articles/legoland-windsor-day-trip/)** — tickets, the train and bus from London, and what suits which age.
 - 🐷 **[Paultons Park](/articles/paultons-park-day-trip/)** — Peppa Pig World and how to reach it without a car.
 - 👨‍👩‍👧 **[London with kids](/articles/london-with-children/)** — free farms, zoos and family days out in the city.
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)** — children's and teenagers' parties in the city, with prices per head.
 - 🎃 **[Halloween in London](/articles/halloween-london/)** — Fright Nights, Howl'o'ween and the city's own scare attractions.
 - 🎟️ **[National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/)** — the Days Out Guide rules, and why contactless does not qualify.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — castles, cities and coast, with fares, journey times and closing days.

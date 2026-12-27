@@ -780,6 +780,7 @@ The history is played for laughs, with Jack the Ripper and Sweeney Todd as set p
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)**
 - 🗺️ **[Unusual Restaurants in London](/articles/unusual-restaurants-london/)**
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — the shows that suit a birthday group, and what else to book
 
 ---
 

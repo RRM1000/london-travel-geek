@@ -213,3 +213,4 @@ If you would rather eat than cook, or want a drink class instead:
 * **Walks that taste things:** [food tours in London](/articles/london-food-tours/).
 * **Make a bottle of gin instead:** [gin distillery tours in London](/articles/gin-distillery-tours-london/).
 * **Make something to keep:** [pottery classes in London](/articles/pottery-classes-london/).
+* **Plan a birthday:** [birthday ideas in London](/articles/birthday-ideas-london/), with classes, parties and dinners by age.

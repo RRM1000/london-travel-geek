@@ -135,6 +135,7 @@ A smaller operator sells a <a href="https://www.getyourguide.com/activity/-t1531
 - 🌃 **[London by night](/articles/london-night-tours/)** — the evening bus tours and the Illuminated River boat.
 - 🎭 **[Dinner and a show in London](/articles/dinner-and-a-show-london/)** — jazz clubs and cabaret dinners on land.
 - 💑 **[Date ideas in London](/articles/date-ideas-london/)** and **[Valentine's Day in London](/articles/valentines-day-london/)**.
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)** — boats, dinners and parties for a birthday.
 - 🫖 **[Afternoon tea bus tours](/articles/afternoon-tea-bus-tours-london/)** — Bustronome's tea and the Routemaster tea buses.
 - 🍸 **[Rooftop restaurants](/articles/best-rooftop-restaurants-london/)** — the river view without leaving dry land.
 

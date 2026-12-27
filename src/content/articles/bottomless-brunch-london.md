@@ -190,6 +190,7 @@ Book the **first sitting of the day**. And check the deposit before you commit: 
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**
 - 🎭 **[The Best Cabaret and Drag in London](/articles/best-cabaret-london/)**
 - 💐 **[Hen Do in London](/articles/hen-do-london/)** — activities, prices and the venues that turn groups away
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — what else to book for a birthday, by age and group size
 - 🍺 **[Stag Do in London](/articles/stag-do-london/)** — the same, with a different activity mix
 - 🗺️ **[The Best Areas to Visit in London](/articles/best-areas-to-visit-london/)**
 

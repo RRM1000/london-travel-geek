@@ -21,7 +21,7 @@ heroImage: "../../assets/articles/hen-do-london/cocktail-making.jpg"
 heroImageAlt: "A bartender pouring a measure into a cocktail shaker behind a bar lit pink and teal"
 faq:
   - q: "How much does a hen do in London cost per person?"
-    a: "Costed from operators' own prices, £100 a head covers a full day and evening with no hotel, £231 adds one night somewhere central, and £433 buys a private speedboat charter, a dinner show and two nights in an apartment. The activity is rarely the expensive part — a ball pit is £8 a head and darts is £10. Accommodation and drinks are what move the number."
+    a: "Costed from operators' own prices, £100 a head covers a full day and evening with no hotel, £231 adds one night somewhere central, and £435 buys a private speedboat charter, a dinner show and two nights in an apartment. The activity is rarely the expensive part — a ball pit is £8 a head and darts is £10. Accommodation and drinks are what move the number."
   - q: "Which London bars refuse hen parties?"
     a: "Swift says so in writing at all three of its bars — Soho, Borough and Shoreditch: \"we are unable to accommodate any stag or hen parties\". Swift Soho also caps bookings at six people and every Swift is 21 and over. Nightjar in Shoreditch takes groups of up to 20 but only Sunday to Thursday, so there is no weekend group booking there at all."
   - q: "What is the cheapest hen do activity in London?"
@@ -88,7 +88,7 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 
 **Ballie Ballerson on Curtain Road** is the one that has become shorthand for a Shoreditch hen do, and the pricing is unusually upfront about it. The ball pit — 100,000 clear balls over 20,000 LEDs, mirrored on every side — is **£8 a head Sunday to Thursday, £12 on Friday and £16 on Saturday**. Bottomless brunch is £45, £49 and £65 across the same three bands, and the private karaoke room, which holds ten and has a pole in it, is £19 to £39.
 
-**The number to plan around is the booth minimum spend: nothing for two to seven people, £100 for eight to fifteen, and £300 for sixteen or more.** A booth is free to reserve and you buy food and drink at the venue, so an organiser who does not fancy collecting £40 from twelve people six weeks early can book this without any admin at all.
+**The number to plan around is the booth minimum spend: nothing for two to seven people, £150 for eight to fifteen, and £300 for sixteen or more.** A booth is free to reserve and you buy food and drink at the venue, so an organiser who does not fancy collecting £40 from twelve people six weeks early can book this without any admin at all.
 
 **Bounce at Battersea Power Station is £6 a head**, the cheapest real activity in London, with bottomless brunch at £30 and group packages including food and drink from £20 a head for a minimum of six. **Puttshack at Bank is £9.50 off-peak and £14 at peak**, has no dress code whatsoever, and puts six people on a hole — so a twelve plays in two flights, one after the other, not together. Twelve is also its online ceiling; thirteen and up is an enquiry form. The [competitive socialising guide](/articles/competitive-socialising-london/) compares the whole category, including which rooms have closed.
 
@@ -96,7 +96,7 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 
 ### Afternoon tea, and where not to have it
 
-The grand hotels run £75 to well over £100 a head, and for twelve people that is a £1,200 morning. **The Wolseley is £46.50 and takes walk-ins more readily than any of them.** Better still, the museums do it for less: **the [British Museum](/articles/british-museum-guide/) is around £40 under the Foster roof, and Tate Modern around £30** with the river through the window. Under £30, the Memoir Club and the Chocolate Cocktail Club both start at £27.50. If you want the room, **Sketch** is the one — prices for it and the rest are in the [afternoon tea guide](/articles/best-afternoon-tea-london/).
+The grand hotels run £75 to well over £100 a head, and for twelve people that is a £1,200 morning. **The Wolseley is £48 and takes walk-ins more readily than any of them.** Better still, the museums do it for less: **the [British Museum](/articles/british-museum-guide/) is around £40 under the Foster roof, and Tate Modern around £30** with the river through the window. Under £30, the Memoir Club and the Chocolate Cocktail Club both start at £27.50. If you want the room, **Sketch** is the one — prices for it and the rest are in the [afternoon tea guide](/articles/best-afternoon-tea-london/).
 
 ### On the water
 
@@ -176,7 +176,7 @@ Per person, based on twelve people and the prices above. Travel assumes the £8.
 
 **The £231 Saturday with a bed.** Cocktail masterclass at The Cocktail Club (£40), an early Swingers slot (£12), dinner at about £35, BAM's Liquid Courage karaoke at £45 with the bride free, £8.90 of travel, £25 of drinks, and £65 a head for a private hostel room. **Total £230.90.** The bride going free at BAM saves the other eleven about £4 each.
 
-**The £433 premium weekend.** A private Thames Rockets charter at £57.92, afternoon tea at the Wolseley (£46.50), Mamma Mia! The Party off-peak (£120), £40 of drinks, £8.90 of travel and £160 a head for two nights in an apartment. **Total £433.32** — and the biggest line is the bed, not the activities, which is true of every version of the weekend.
+**The £435 premium weekend.** A private Thames Rockets charter at £57.92, afternoon tea at the Wolseley (£48), Mamma Mia! The Party off-peak (£120), £40 of drinks, £8.90 of travel and £160 a head for two nights in an apartment. **Total £434.82** — and the biggest line is the bed, not the activities, which is true of every version of the weekend.
 
 **On splitting it.** Nothing here takes a group payment as standard: the operator wants one card, so the organiser fronts the money unless they collect first. Collect at the point you book and treat deposits as spent — Clink's 20% is non-refundable, Swingers' online tickets are non-refundable outright, Rocket Room refunds nothing inside seven days, and Boom Battle Bar charges £10 a head if you cancel inside 24 hours or turn up fifteen minutes late.
 
@@ -224,6 +224,7 @@ What you give up is the choice of venue and the off-peak pricing that does most 
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — packages compared on price per minute
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)** — boats, classes and drag brunch
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — packages, group sizes and cake rules for a birthday group
 - 🚇 **[Getting Around London: The Transport Guide](/articles/getting-around-london-transport-guide/)**
 
 ---

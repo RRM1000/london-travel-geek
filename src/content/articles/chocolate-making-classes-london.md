@@ -108,6 +108,7 @@ The cheapest class here is the two-hour <a href="https://www.getyourguide.com/ac
 - ☕ **[The best hot chocolate in London](/articles/best-hot-chocolate-london/)** — where to drink it once you know how it is made.
 - 💘 **[Valentine's Day in London](/articles/valentines-day-london/)** — dinners and experiences for two.
 - 🥂 **[Hen do in London](/articles/hen-do-london/)** — group activities, prices and where to stay.
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)** — classes, parties and dinners for a birthday.
 - 🍽️ **[London food tours](/articles/london-food-tours/)** — tastings and food walks.
 
 <div data-stay-strip></div>

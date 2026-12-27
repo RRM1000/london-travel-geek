@@ -534,6 +534,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 - 🏛️ **[Houses of Parliament Tours](/articles/houses-of-parliament-tour-guide/)** — the family audio tour, one child free per paying adult, on Saturdays and in recess.
 - ☀️ **[Things to Do in London in August](/articles/things-to-do-in-london-in-august/)** — summer-holiday days out, places to cool off and what to do when it rains
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — children's parties at a zoo, a puppet theatre, an ice rink and more, with prices per child
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🖼️ **[National Gallery Guide](/articles/national-gallery-guide/)** — the free Welcome Space at weekends and Canvas Quest, a hide-and-seek game for ages 7 and over
 - ⚓ **[Cutty Sark and the National Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/)** — the Ahoy! gallery for under-7s, the Cove playground and the ship.

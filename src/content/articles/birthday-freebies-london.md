@@ -47,6 +47,7 @@ Birthday freebies in London come two ways: **a reward in a restaurant's app or m
 
 - 🏷️ **[London Food Deals](/articles/food-deals-london/)**: today's deals, offers by day, money off, BYO and app rewards
 - 🥂 **[Bottomless Brunch](/articles/bottomless-brunch-london/)**: packages for a birthday group, priced by the minute
+- 🎉 **[Birthday Ideas in London](/articles/birthday-ideas-london/)**: parties, dinners and days out by age and group size, with prices
 - 🍻 **[2-for-1 Deals in London](/articles/two-for-one-deals-london/)**: food and cocktails two for one
 - 🎓 **[Student Restaurant Discounts](/articles/student-discounts-london/)**: what UNiDAYS, Student Beans and a student card get you
 - 🍹 **[Happy Hour in London](/articles/happy-hour-london/)**: cocktails, beer and wine, with the hours for each bar

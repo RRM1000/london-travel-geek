@@ -859,6 +859,7 @@ Rooms the sources back that did not earn a full entry.
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🏛️ **[Historic Pubs and Dining Rooms in London](/articles/historic-pubs-dining-rooms-london/)**
 - 💐 **[Date Ideas in London](/articles/date-ideas-london/)** — tea at the Ritz for an occasion, and first dates, romantic restaurants and proposal spots
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — tea on a bus, dinner cruises and parties for every age
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — including the afternoon tea bus tours and a scone-making workshop
 - 🥩 **[The Best Sunday Roast in London](/articles/best-sunday-roast-london/)**
 - 🎭 **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**

@@ -591,3 +591,4 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 - ⛳ **[Crazy golf in London](/articles/crazy-golf-london/)** — Swingers West End and Puttshack for a night out, from £12 a round
 - 💷 **[London on a budget](/articles/london-on-a-budget/)** — what the rest of a trip costs
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — boats, a cable car, classes and other things to book together
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)** — birthday dinners, spa days and classes for two

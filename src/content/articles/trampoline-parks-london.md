@@ -103,6 +103,7 @@ Better's trampoline and play park in south London, with a free bounce area, a sl
 
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🎳 **[Bowling in London](/articles/bowling-london/)**: which alleys have ramps and bumpers, and when under-18s must leave
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)**: party packages at Flip Out, Oxygen and elsewhere, with prices per child
 - 🛼 **[Roller skating in London](/articles/roller-skating-london/)**: rinks, roller discos and parks
 - ⛸️ **[Ice skating in London](/articles/ice-skating-london/)**: the seasonal rinks and the year-round ones
 - 🌧️ **[London in the rain](/articles/london-in-the-rain/)**: indoor plans for a wet day

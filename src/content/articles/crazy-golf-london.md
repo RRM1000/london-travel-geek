@@ -143,3 +143,4 @@ Some lists still name **Junkyard Golf Club** in Shoreditch and Camden, which no 
 - 💘 **[Date ideas in London](/articles/date-ideas-london/)**: first dates, romantic restaurants and cheap evenings out
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🥂 **[Hen do ideas in London](/articles/hen-do-london/)**: group activities that book up first
+- 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)**: group activities by age, and where you can bring a cake

@@ -774,6 +774,7 @@ The Friday night is called **Sebright Karaoke**, and the pub has club nights too
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)** — darts, golf and the other games bars, several with karaoke
 - 👰 **[Hen Do in London](/articles/hen-do-london/)** — karaoke packages and the rest of the weekend
 - 🍻 **[Stag Do in London](/articles/stag-do-london/)**
+- 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — karaoke birthday packages, children's parties and other group ideas
 - 🇰🇷 **[The Best Korean Restaurants in London](/articles/best-korean-restaurants-london/)** — the grills around the noraebang rooms
 - 🌙 **[Late-Night Eating in London](/articles/late-night-eating-london/)** — for after the room time ends
 - 🎭 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
