@@ -3,7 +3,7 @@ title: "Harrods: Opening Hours, the Food Halls, Afternoon Tea, Dress Code and Ta
 seoTitle: "Harrods London: Hours, Food Halls, Dress Code & Tips"
 description: "Harrods is open 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday. The Food Halls, afternoon tea at The Georgian (£87), the restaurants, the dress code, Christmas, the sales and tax-free shipping."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -60,7 +60,9 @@ Harrods fills a block of Brompton Road in Knightsbridge, behind a terracotta fro
 
 *Hours from Harrods' [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit) and [Food Halls page](https://www.harrods.com/en-gb/c/departments/harrods-food-halls), 25 and 26 November 2026.*
 
-**Christmas and New Year:** check Harrods' [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit) for 24 December to 1 January. The Sunday rule for large shops applies to it as to every big store in England: six hours of trading, which is why the tills wait until noon.
+**New Year:** check Harrods' [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit) for 31 December and 1 January. {until=2027-01-01}
+
+The Sunday rule for large shops applies to Harrods as to every big store in England: six hours of trading, which is why the tills wait until noon.
 
 ---
 
@@ -154,11 +156,9 @@ Pay by card: the card reader shows the exchange rate, and Harrods' Bureau de Cha
 
 **The lights:** the whole Brompton Road front is outlined in bulbs, and the Christmas decorations go up across it in November. Hyde Park Winter Wonderland is a short walk north; our [Christmas in London guide](/articles/christmas-in-london/) has it and the West End lights.
 
-**Dior's Christmas pop-up** for 2026 is in Harrods' Exhibition Windows space, with displays based on Dior's Paris house and Harrods-only pieces from the Cruise 2027 collection.
-
 **Santa:** Harrods no longer runs its Christmas grotto.
 
-**The sales:** Harrods' online "Seasonal Reductions" were at up to 30% off on 25 November 2026, and its 2025 winter sale took up to 60% off selected lines. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has which London stores open when on 26 December and how to get there with the reduced train service.
+**The sales:** Harrods' online "Seasonal Reductions" were at up to 30% off on 25 November 2026, and its 2025 winter sale took up to 60% off selected lines. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has what is on sale across London and until when.
 
 ---
 
@@ -174,13 +174,9 @@ Our [tax-free shopping guide](/articles/tax-free-shopping-london/) has the shipp
 
 | Gift | Price | Where |
 | :--- | :--- | :--- |
-| **The Christmas Gift Box** | £40 | Hampers, or online |
-| **Festive Chocolate Gift Box** | £55 | Hampers |
 | **Tea & Biscuits Gift Box** | £60 | Hampers |
-| **Taste of Harrods Christmas Gift Box** | £65 | Hampers |
 | **Cheese & Cracker Hamper** | £95 | Hampers |
 | **The Brompton Hamper** | £250 | Hampers |
-| **The Celebration of Christmas Hamper** | £700 | Hampers |
 
 *Prices from Harrods' hamper edit, 1 December 2026.*
 
@@ -190,7 +186,7 @@ For something smaller, the Food Halls sell Harrods' own teas in the Roastery & B
 
 *A Harrods bear's dated paw. Photo: [Kalanna77](https://commons.wikimedia.org/wiki/File:Harrodsbear_leftpawlogo_(2).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-Buying a hamper in store over Christmas 2026 comes with the option of a voucher for afternoon tea at The Georgian. For a wider list, with Fortnum's, Liberty and the smaller shops, see our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
+For a wider list, with Fortnum's, Liberty and the smaller shops, see our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
 
 ---
 
@@ -221,6 +217,6 @@ For a hotel within walking distance, see [where to stay in South Kensington](/ar
 - 🌸 **[Liberty London guide](/articles/liberty-london-guide/)**: the Tudor-revival store off Regent Street.
 - 🛒 **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy.
 - 🧾 **[Tax-free shopping in London](/articles/tax-free-shopping-london/)**: how shipping abroad takes the VAT off.
-- 🏷️ **[Boxing Day sales](/articles/boxing-day-sales-london/)**: opening hours and the trains on 26 December.
+- 🏷️ **[Boxing Day and January sales](/articles/boxing-day-sales-london/)**: what is on sale, and until when.
 - 🍰 **[The best afternoon tea in London](/articles/best-afternoon-tea-london/)**: The Georgian against the Ritz and the hotels.
 - 🎁 **[Gifts and souvenirs from London](/articles/london-gifts-souvenirs/)**: what to bring home, by budget.

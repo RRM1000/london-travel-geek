@@ -3,7 +3,7 @@ title: "Shopping in London: Every Street, Market and Store Worth Your Time"
 seoTitle: "Shopping in London 2027: Best Areas, Markets & Prices"
 description: "Where to shop in London by what you want to buy: department stores, streets, markets, arcades and malls, with price guides and the two rules that catch every visitor out."
 publishedAt: 2026-07-01
-updatedAt: 2026-11-28
+updatedAt: 2026-12-27
 reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
@@ -269,7 +269,7 @@ Typical prices, December 2026.
 * **A book:** £9–£20 paperback
 * **Lunch while shopping:** £8–£15 at a market, £20+ sitting down
 
-**Sales:** the big ones are **late December to January** and **late June to July**; our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the opening hours and what runs on 26 December. **Bicester Village**, an hour out, is the outlet option and is extremely busy at weekends; our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the train, the £45 coach and the trips on GetYourGuide.
+**Sales:** the big ones are **late December to January** and **late June to July**; our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has what is on sale and until when. **Bicester Village**, an hour out, is the outlet option and is extremely busy at weekends; our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the train, the £45 coach and the trips on GetYourGuide.
 
 ---
 
@@ -283,7 +283,7 @@ Typical prices, December 2026.
 
 **Shop on a weekday morning.** Saturday afternoon on Oxford Street has the same shops as a weekday, with more people in them.
 
-**The next sales are on Boxing Day, 26 December 2026, followed by the January sales.** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours, and our [Black Friday guide](/articles/black-friday-london/) has Bicester Village and the outlets, and how to avoid the crowds.
+**The January sales come next.** Our [January sales guide](/articles/boxing-day-sales-london/) has the shops and the closing dates, and our [Black Friday guide](/articles/black-friday-london/) has Bicester Village and the outlets, and how to avoid the crowds.
 
 ---
 

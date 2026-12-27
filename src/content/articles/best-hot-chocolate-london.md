@@ -5,7 +5,7 @@ description: "Eight venues named by two or more independent sources, with what e
 heroImage: "../../assets/articles/best-hot-chocolate-london/italian-bear-chocolate-hero.webp"
 heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer"
 publishedAt: 2026-09-07
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 reviewBy: 2027-02-28
 sites: [london]
@@ -230,7 +230,7 @@ A small cup at the places on this page mostly sits in a **£4 to £6** band, whi
 - 💷 **[Knoops](#knoops)** — from **£4.20** at 28%, or **£3** for a child's size
 - 💷 **[Italian Bear Chocolate](#italian-bear-chocolate)** — **£4.90** for a small cup
 
-The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 72 St John Street, Farringdon, serves a chocolate afternoon tea with unlimited hot chocolate, tea or coffee at **£27 a head**, on Tuesdays, Fridays and selected weekends. It is an over-18s venue, and its festive chocolate afternoon tea and Christmas cocktails run from 24 November to 30 December 2026.
+The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 72 St John Street, Farringdon, serves a chocolate afternoon tea with unlimited hot chocolate, tea or coffee at **£27 a head**, on Tuesdays, Fridays and selected weekends. It is an over-18s venue.
 
 ---
 

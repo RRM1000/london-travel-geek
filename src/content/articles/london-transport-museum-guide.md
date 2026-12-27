@@ -3,7 +3,7 @@ title: "London Transport Museum: the Annual Pass, What's Inside, Hours and Chris
 seoTitle: "London Transport Museum: Tickets, Annual Pass, Hours"
 description: "London Transport Museum entry is a £27 annual pass, and under-18s go free. How the pass and the free timed ticket work, the galleries in order, the quiet times, the Christmas closure on 24 to 26 December, access and getting there."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -32,7 +32,7 @@ faq:
   - q: "Is the London Transport Museum free for children?"
     a: "Yes. Under-18s go free, but each child needs a free timed ticket booked with the adult's. Children aged 12 and over can visit on their own; under-12s must be with an adult."
   - q: "Is the London Transport Museum open at Christmas?"
-    a: "It is closed on 24, 25 and 26 December 2026 and open every other day, 10am to 6pm with last entry at 5.15pm. Santa is in the Museum until 23 December, and costumed characters are in the galleries daily from 21 December to 3 January."
+    a: "It is closed on 24, 25 and 26 December 2026 and open every other day, 10am to 6pm with last entry at 5.15pm. Costumed characters are in the galleries daily from 21 December to 3 January."
   - q: "When is the London Transport Museum quietest?"
     a: "The Museum recommends the afternoon, and says weekday afternoons in term time are usually the quietest. Levels 1 and 2 and the Global Poster Gallery are the quietest parts of the building."
   - q: "Is the London Transport Museum on the London Pass?"
@@ -43,7 +43,7 @@ faq:
 > - **What it is:** 200 years of London's buses, trams, trains and posters in the old Covent Garden flower market, with an 1866 Underground steam engine, a horse tram from 1882 and Tube carriages, several of which you can board.
 > - **The price:** an adult pays **£27**, which buys an **Annual Pass** for unlimited visits over 12 months. **Under-18s go free.** You also book a **free timed entry ticket** for each visit (7 December 2026). <a href="https://www.getyourguide.com/activity/-t300767?partner_id=WWP7I0R&amp;cmp=london-transport-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book London Transport Museum entry on GetYourGuide</a> or direct.
 > - **Allow an hour or two.** The galleries are open daily, 10am to 6pm, last entry 5.15pm.
-> - **What decides a visit:** it is **closed 24 to 26 December 2026**. For a quieter visit go in the afternoon; weekday afternoons in term time are the quietest.
+> - **What decides a visit:** the time of day. For a quieter visit go in the afternoon; weekday afternoons in term time are the quietest.
 
 ```book-box
 Title: Ways to book the Transport Museum
@@ -123,13 +123,7 @@ Some vehicles can be boarded and some can be sat in; those that cannot are barri
 
 *Metropolitan Railway No. 23. Photo: [The Basingstoker](https://commons.wikimedia.org/wiki/File:Metropolitan_Railway_A_class_4-4-0T_steam_locomotive_No23_at_the_London_Transport_Museum_at_Covent_Garden.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-### Christmas 2026 at the Museum
-
-- **Santa and his elves** are in the Transportorium until 23 December: weekdays 11am to 3pm (last entry 2.30pm), weekends and holidays 11am to 5pm (last entry 4.30pm). Book the Santa slot when you buy your pass and timed ticket.
-- **Costumed characters**, from a Victorian passenger to a wartime fire volunteer, are in the galleries daily from 21 December to 3 January, 11am to 4pm.
-- **Music in the Museum:** festive performances in the shop on Thursdays at 6pm until 17 December, and in the galleries on Fridays at 2pm until 18 December.
-
-Details are on the Museum's [Next stop, Christmas page](https://www.ltmuseum.co.uk/whats-on/next-stop-christmas).
+**Costumed characters**, from a Victorian passenger to a wartime fire volunteer, are in the galleries daily to 3 January, 11am to 4pm; details are on the Museum's [Next stop, Christmas page](https://www.ltmuseum.co.uk/whats-on/next-stop-christmas). {until=2027-01-03}
 
 ---
 
@@ -141,9 +135,8 @@ Details are on the Museum's [Next stop, Christmas page](https://www.ltmuseum.co.
 | **Shop** | Daily 10:00–18:15 |
 | **Museum café** | Daily 10:00–17:00 |
 | **Tuk Tuk café** | Daily 10:30–16:30 |
-| **24, 25 and 26 December 2026** | Closed |
 
-*Hours from [the Museum's opening times page](https://www.ltmuseum.co.uk/visit/opening-times). It is open 362 days a year, so 27 December to 31 January follows the daily hours above.*
+*Hours from [the Museum's opening times page](https://www.ltmuseum.co.uk/visit/opening-times). It is open 362 days a year, closing only on 24, 25 and 26 December.*
 
 > ⚠️ **Closed 24 to 26 December 2026.** It reopens on 27 December.
 

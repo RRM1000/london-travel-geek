@@ -3,7 +3,7 @@ title: "Oxford from London: The Day Trip, Priced and Timed"
 seoTitle: "Oxford Day Trip from London: Trains, Colleges, Costs"
 description: "An Off-Peak return to Oxford is £37.70 and the coach is £28 and runs all night. Which colleges charge, when they shut their halls, and what the free museums cost you — nothing."
 publishedAt: 2026-09-21
-updatedAt: 2026-12-21
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -20,7 +20,7 @@ faq:
   - q: "How do you get from London to Oxford, and what does it cost?"
     a: "Fastest is Great Western Railway from Paddington, 55 minutes direct. An Off-Peak return is £37.70 from either London terminus, and Advance singles start at £18 from Paddington and £15 from Marylebone. Cheapest is the Oxford Tube coach from Victoria, £28 return for an adult, which runs 24 hours a day."
   - q: "Which Oxford colleges charge, and how much?"
-    a: "Christ Church is £24.95 for an adult on a weekday to 31 December 2026, £25.95 from 1 to 9 January and £23.95 in Hilary term from 10 January 2027, less £2 if you book ahead. New College is £12, Magdalen £10, Trinity £7, Balliol £6 and Merton £5. Lincoln, Keble and St John's are free."
+    a: "Christ Church is £25.95 for an adult on a weekday from 1 to 9 January and £23.95 in Hilary term from 10 January 2027, less £2 if you book ahead. New College is £12, Magdalen £10, Trinity £7, Balliol £6 and Merton £5. Lincoln, Keble and St John's are free."
   - q: "Is the Harry Potter Great Hall at Christ Church?"
     a: "No. The Hogwarts Great Hall is a set at Leavesden. What is real at Christ Church is the Hall staircase in Bodley Tower, which the college itself lists among its film credits, and the Bodleian's Divinity School, which the library describes as the infirmary in the films."
   - q: "Can you see Oxford in one day from London?"
@@ -174,7 +174,7 @@ Two patterns catch people out: **halls close over lunch**, and **free colleges o
 
 | Christ Church, on the day | Weekday | Weekend |
 | --- | --- | --- |
-| Adult, Christmas vacation (13–31 Dec 2026) | £24.95 | £26.95 |
+| Adult, Christmas vacation (13–31 Dec 2026) | £24.95 | £26.95 {until=2026-12-31} |
 | Adult, 1–9 January 2027 | £25.95 | £27.95 |
 | **Adult, Hilary term** (10 Jan–20 Mar 2027) | **£23.95** | £25.95 |
 | Senior or student, Hilary term | £21.50 | £23.50 |
@@ -306,7 +306,7 @@ A working shape:
 
 **Last departures back**, on a weekday: Oxford to Paddington at **23:06**, arriving 00:12, with a **00:10** service arriving 01:16. Oxford to Marylebone, last direct at **22:44**, arriving 00:16. **The Oxford Tube has no last coach**, so take it if you want dinner in Oxford.
 
-> ⚠️ **Check the closures before you book a college.** Christ Church, Magdalen, New College and Merton each publish dated closure lists. Full-day closures ahead include Christ Church on 25 December. Balliol caps groups at eight in term, and New College closes on Mondays from 1 November to 8 March.
+> ⚠️ **Check the closures before you book a college.** Christ Church, Magdalen, New College and Merton each publish dated closure lists. Balliol caps groups at eight in term, and New College closes on Mondays from 1 November to 8 March.
 
 ## Continue planning your trip
 

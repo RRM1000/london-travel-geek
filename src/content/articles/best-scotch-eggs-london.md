@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Draft_House,_Tower_Bri
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 reviewBy: 2027-03-19
 sites: [london]
 canonicalSite: london
@@ -66,7 +66,6 @@ The Scotch Egg Challenge is a judged cook-off founded by the publican Oisín Rog
 ```venue-card
 The egg: Mutton and leek
 Opening times: From noon every day
-Closed: 24 to 26 December 2026
 Bar snacks: All day, Monday to Saturday
 Where: 86 Fulham Road, SW3 6HR · South Kensington
 Booking: easy
@@ -126,7 +125,6 @@ The food hall also has the pork pies and a butcher. See our [Fortnum & Mason gui
 The egg: Venison, or Glamorgan vegetarian
 Price: £12
 Opening times: Lunch Fri–Sun, dinner Mon–Sat
-Closed: 24 to 26 December 2026
 Where: Walham Grove, SW6 1QP · Fulham Broadway
 Booking: ahead | Tables open 90 days ahead
 Button: Visit the pub's site | https://www.harwoodarms.com/
@@ -262,7 +260,7 @@ Booking: easy
 Button: Book a table | https://www.sevenrooms.com/explore/thegeorgepub/reservations/create/search
 ```
 
-The Standard names the black pudding egg. Over Christmas 2026 the all-day menu carries a Christmas Scotch egg with cranberry chutney at the same price. An 18th-century, Grade II listed pub with a dark-panelled ground-floor bar, from the team behind The Cadogan Arms.
+The Standard names the black pudding egg. An 18th-century, Grade II listed pub with a dark-panelled ground-floor bar, from the team behind The Cadogan Arms.
 
 ### The Devonshire
 

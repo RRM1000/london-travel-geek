@@ -1,9 +1,9 @@
 ---
 title: "Fortnum & Mason, Piccadilly: Afternoon Tea, Hampers, the Food Hall and Christmas Hours"
 seoTitle: "Fortnum & Mason: Afternoon Tea, Hampers & Hours"
-description: "Fortnum & Mason on Piccadilly is open 10am to 8pm, and to 10pm from 14 to 23 December 2026. Afternoon tea at the Diamond Jubilee Tea Salon from £88, the hampers from £40, the floors, the clock and the Christmas windows."
+description: "Fortnum & Mason on Piccadilly is open 10am to 8pm Monday to Saturday and noon to 6pm on Sunday. Afternoon tea at the Diamond Jubilee Tea Salon from £88, the hampers from £40, the floors, the clock and the Christmas windows."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -26,13 +26,13 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 faq:
   - q: "What time does Fortnum & Mason open?"
-    a: "Normally 10am to 8pm Monday to Saturday and 12pm to 6pm on Sunday, with browsing from 11.30am. Before Christmas 2026 it opens 9am to 10pm Monday to Saturday from 14 to 23 December. It closes on 25 and 26 December."
+    a: "Normally 10am to 8pm Monday to Saturday and 12pm to 6pm on Sunday, with browsing from 11.30am. It closes on 25 and 26 December."
   - q: "How much is afternoon tea at Fortnum & Mason?"
     a: "The Christmas 2026 Classic Afternoon Tea in the Diamond Jubilee Tea Salon is £88 a head, the High Tea £90, and the children's tea, for ages 4 to 10, £60. A discretionary 12.5% service charge is added. Book through the salon's SevenRooms page."
   - q: "Is there a dress code at Fortnum & Mason?"
     a: "No. Fortnum's says it does not enforce a dress code in the Diamond Jubilee Tea Salon or any of its restaurants."
   - q: "How much is a Fortnum & Mason hamper?"
-    a: "From £40 for the Bellini Box and £50 for the Cream Tea Selection, through £120 for the Piccadilly Hamper, to £250 for the Burlington Hamper and £300 for the Magic of Christmas Hamper (7 December 2026). Hampers are on the third floor, where you can also build your own."
+    a: "From £40 for the Bellini Box and £50 for the Cream Tea Selection, through £120 for the Piccadilly Hamper, to £250 for the Burlington Hamper (December 2026). Hampers are on the third floor, where you can also build your own."
   - q: "What is the nearest station to Fortnum & Mason?"
     a: "Piccadilly Circus and Green Park are both a short walk. Green Park is step-free on the Jubilee, Piccadilly and Victoria lines; Piccadilly Circus is not."
   - q: "Does Fortnum & Mason take euros or dollars?"
@@ -41,10 +41,10 @@ faq:
 
 > 💡 **The Short Version:**
 > - **What it is for:** food and drink to give away. Tea (300 kinds), biscuits, preserves, chocolate and the hampers, across six floors at 181 Piccadilly, plus afternoon tea in the **Diamond Jubilee Tea Salon** on the fourth floor.
-> - **Hours:** **10am to 8pm Monday to Saturday**, **12pm to 6pm on Sunday**. From **14 to 23 December** it is open **9am to 10pm** (Sunday 12pm to 6pm). **Closed 25 and 26 December.**
+> - **Hours:** **10am to 8pm Monday to Saturday**, **12pm to 6pm on Sunday**. The New Year hours are [below](#opening-hours).
 > - **Getting there:** **Green Park** (step-free) or **Piccadilly Circus**, both about five minutes' walk.
-> - **Afternoon tea:** **£88 a head** for the Christmas Classic Afternoon Tea, **£60** for a child aged 4 to 10, plus 12.5% service. Book ahead for December.
-> - **What decides a visit:** the date. Fortnum's shuts on Christmas Day and Boxing Day, and the Parlour takes no bookings over the festive season.
+> - **Afternoon tea:** **£88 a head** for the Christmas Classic Afternoon Tea, **£60** for a child aged 4 to 10, plus 12.5% service. Book ahead.
+> - **What decides a visit:** the tea. Book the Diamond Jubilee Tea Salon ahead, and its last seating is 90 minutes before closing.
 
 ---
 
@@ -52,22 +52,18 @@ Fortnum & Mason has traded from Piccadilly since **1707**. The store's own histo
 
 ---
 
-## Opening hours, including Christmas 2026
+## Opening hours
 
 | Dates | Open |
 | :--- | :--- |
 | **Normal hours** | Monday to Saturday 10am–8pm; Sunday 12pm–6pm, browsing from 11.30am |
-| **14 to 23 December** | Monday to Saturday 9am–10pm; Sunday 12pm–6pm |
-| **Thursday 24 December** | 9am–6pm |
-| **25 and 26 December** | **Closed** |
-| **27 to 30 December** | 10am–9pm |
-| **Thursday 31 December** | 10am–6pm |
-| **Friday 1 January 2027** | 11am–7pm |
-| **From 2 January 2027** | Back to normal hours |
+| **28 to 30 December** | 10am–9pm {until=2026-12-30} |
+| **Thursday 31 December** | 10am–6pm {until=2026-12-31} |
+| **Friday 1 January 2027** | 11am–7pm {until=2027-01-01} |
 
 *Hours from [Fortnum & Mason's Piccadilly store page](https://www.fortnumandmason.com/piccadilly), 7 December 2026.*
 
-Sunday 27 December falls under the Sunday trading rules that limit big shops to six hours, so allow for Fortnum's usual Sunday opening of noon to 6pm that day. Its restaurants keep their own hours, below.
+The store is closed on 25 and 26 December. Its restaurants keep their own hours, below.
 
 ---
 
@@ -107,7 +103,7 @@ Queen Elizabeth II opened the salon on the fourth floor in **2012**, her Diamond
 *Prices from the [Diamond Jubilee Tea Salon's menus](https://www.fortnumandmason.com/diamond-jubilee-tea-salon), 7 December 2026. A discretionary 12.5% service charge is added.*
 
 - **Book:** [the Diamond Jubilee Tea Salon on SevenRooms](https://www.sevenrooms.com/reservations/diamondjubileeteasalon). For a large group, call 020 7734 8040 or email reservations@fortnumandmason.co.uk.
-- **Hours to 14 December:** 11am–8pm Monday to Thursday, 11am–8.30pm Friday and Saturday, 11.30am–7.30pm Sunday. **15 to 23 December:** to 9pm Monday to Saturday. **24 December:** 11am–5.30pm. Closed 25 and 26 December. Last seating is 90 minutes before closing.
+- **Last seating:** 90 minutes before closing.
 - **Dietary menus:** vegan, vegetarian, made without gluten (not suitable for coeliacs) and made without nuts. Tell the salon in advance.
 
 For how it compares with the Ritz, Claridge's and Harrods' Georgian, see our [afternoon tea guide](/articles/best-afternoon-tea-london/). Fortnum's also runs a bar and restaurant at the Royal Exchange in the City that serves afternoon tea.
@@ -133,7 +129,7 @@ For how it compares with the Ritz, Claridge's and Harrods' Georgian, see our [af
 
 **The clock** went up over the Piccadilly entrance in **1964**, with bells from the foundry that cast Big Ben's. Every 15 minutes it plays on 18 bells, and on the hour the two figures come out of their doors. Stand on the opposite pavement, by the Royal Academy.
 
-**The Christmas windows for 2026**, under the line "Make It Merrier", fill the Piccadilly front with mice building snowmen and playing chess, and a Fortnum's Fairy with a wand. The characters are by the illustrator Olaf Hajek, and the father-and-daughter prop makers at Mojo Creative, who have worked with Fortnum's for more than 40 years, built the scenes. The building is lit red after dark, with 2026 lit down its corner. Our [Christmas lights walk](/articles/christmas-lights-walk-london/) passes it on the way to Piccadilly Circus.
+**The Christmas windows for 2026**, under the line "Make It Merrier", fill the Piccadilly front with mice building snowmen and playing chess, and a Fortnum's Fairy with a wand. The characters are by the illustrator Olaf Hajek, and the father-and-daughter prop makers at Mojo Creative, who have worked with Fortnum's for more than 40 years, built the scenes. The building is lit red after dark, with 2026 lit down its corner. Our [Christmas lights walk](/articles/christmas-lights-walk-london/) passes it on the way to Piccadilly Circus. {until=2027-01-03}
 
 ![A Fortnum & Mason Christmas window: a cockerel and an owl in a jacket pulling a cracker in front of a wall of white clocks](../../assets/articles/fortnum-and-mason-guide/fortnum-and-mason-christmas-window.jpg)
 
@@ -143,7 +139,7 @@ For how it compares with the Ritz, Claridge's and Harrods' Georgian, see our [af
 
 ## The sales and tax-free shopping
 
-**Fortnum's is closed on Boxing Day**, so the 26 December sales happen elsewhere. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the stores that open, and when.
+**Fortnum's is closed on Boxing Day**, so the 26 December sales happen elsewhere. Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the shops and the closing dates.
 
 **Visitors cannot claim back the VAT** on what they carry home; the UK ended the refund in 2021. VAT comes off only when the shop itself ships the goods abroad. Fortnum's arranges international delivery from the **third floor**, so ask there before you pay. Most of what Fortnum's sells is food, and much food carries no VAT for anyone: our [tax-free shopping guide](/articles/tax-free-shopping-london/) explains which goods those are and what your own customs charge on arrival.
 
@@ -156,15 +152,11 @@ For how it compares with the Ritz, Claridge's and Harrods' Georgian, see our [af
 | **House biscuits**, 200g carton (stem ginger, Earl Grey, clotted cream and others) | £9.95 |
 | **Merry Go Round musical biscuit tin** | £30 |
 | **The Bellini Box** | £40 |
-| **The Festive Biscuit Tin Selection** | £40 |
 | **The Cream Tea Selection** | £50 |
-| **The Nice List Gift Box** | £50 |
 | **The Taste of Fortnum's Hamper** | £75 |
 | **The Piccadilly Hamper** | £120 |
-| **The Spirit of Christmas Hamper** | £150 |
 | **The Fortnum's Hamper** | £200 |
 | **The Burlington Hamper** | £250 |
-| **The Magic of Christmas Hamper** | £300 |
 
 *Prices from fortnumandmason.com, 7 December 2026.*
 

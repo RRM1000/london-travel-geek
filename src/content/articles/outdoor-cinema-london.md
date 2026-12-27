@@ -3,7 +3,7 @@ title: "Outdoor Cinema in London: Rooftops, Free Screens and the Winter Film Nig
 seoTitle: "Outdoor Cinema London: Rooftop, Free & Winter Screens"
 description: "Where to watch films outdoors in London: the two rooftop Christmas film nights in winter 2026–27, and the summer seasons from Rooftop Cinema Club to the free screen on the canal at King's Cross."
 publishedAt: 2026-11-16
-updatedAt: 2026-11-17
+updatedAt: 2026-12-27
 reviewBy: 2027-04-15
 sites: [london]
 canonicalSite: london
@@ -18,7 +18,7 @@ heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 faq:
   - q: "Is there any outdoor cinema in London in winter?"
-    a: "Yes, on hotel roofs before Christmas, sold with a meal. JOIA at the art'otel in Battersea Power Station shows a Christmas film every night from 19 November to 24 December, after dinner or Sunday lunch, from £75 a head. Kitchen at Holmes in Marylebone ran Thursday to Sunday from 26 November to 20 December 2026, with a cheese fondue and the film in two-person rooftop huts, at £75 a head sold in pairs."
+    a: "Yes, on hotel roofs before Christmas, sold with a meal. In 2026 JOIA at the art'otel in Battersea Power Station showed a Christmas film every night from 19 November to 24 December, after dinner or Sunday lunch, from £75 a head. Kitchen at Holmes in Marylebone ran Thursday to Sunday from 26 November to 20 December 2026, with a cheese fondue and the film in two-person rooftop huts, at £75 a head sold in pairs."
   - q: "When does outdoor cinema season start in London?"
     a: "The rooftops open first. Rooftop Cinema Club's Peckham and Stratford roofs run through the warmer months and say they will be back in spring 2027. In 2026 Adventure Cinema was at Kew from 18 to 21 June, Everyman on the Canal at King's Cross ran from 29 June to 16 August, and the Barbican's Sculpture Court screenings were from 19 to 30 August."
   - q: "Are there free outdoor cinemas in London?"
@@ -34,7 +34,7 @@ faq:
 ---
 
 > 💡 **The Short Version.**
-> - **In winter 2026-27:** [JOIA](#joia-rooftop-battersea-power-station) at Battersea Power Station shows Christmas films with dinner every night from 19 November to 24 December, from £75 a head.
+> - **In winter 2026-27:** [JOIA](#joia-rooftop-battersea-power-station) at Battersea Power Station showed Christmas films with dinner every night from 19 November to 24 December 2026, from £75 a head.
 > - **Also in winter:** [Kitchen at Holmes](#kitchen-at-holmes-marylebone) in Marylebone ran from 26 November to 20 December 2026, at £75 a head.
 > - **In summer:** [Rooftop Cinema Club](#rooftop-cinema-club-peckham-and-stratford) on two roofs, with deckchairs and wireless headphones, from £14. Adults only after 5pm.
 > - **The free screen:** [Everyman on the Canal](#everyman-on-the-canal-kings-cross) at King's Cross, late June to mid-August, on the steps down to the Regent's Canal.
@@ -62,7 +62,7 @@ faq:
 
 ## Winter 2026–27
 
-Both are dinner-and-a-film packages on a hotel roof, booked by the evening, and the films are Christmas ones.
+Both were dinner-and-a-film packages on a hotel roof, booked by the evening, with Christmas films. Both have finished for the season.
 
 ### JOIA Rooftop, Battersea Power Station
 
@@ -73,12 +73,12 @@ Season: 19 November to 24 December 2026
 Price: £75 on a chair, £95 on a sofa, with dinner
 What's on: A Christmas film every night
 Where: art'otel, 1 Electric Boulevard, SW11 8BJ
-Button: Book a table | https://www.designmynight.com/london/bars/battersea/joia/joia-rooftop-christmas-movie-pop-up-dinner-at-artotel-london-battersea-power-station-2?t=tickets
+Button: See the 2026 programme | https://www.designmynight.com/london/bars/battersea/joia/joia-rooftop-christmas-movie-pop-up-dinner-at-artotel-london-battersea-power-station-2?t=tickets
 ```
 
-**A Christmas film every night of the run, on the roof above JOIA, the Portuguese restaurant from chef Henrique Sá Pessoa**, looking across at the Power Station's chimneys. You eat first: dinner in JOIA Monday to Saturday, or Sunday lunch, then go up for the film with popcorn and a blanket. The programme runs from *It's a Wonderful Life* to *National Lampoon's Christmas Vacation* and *The Grinch*. On a few dates dinner is in TOZI Pizzeria and Cicchetti Bar instead; the ticket says which.
+**A Christmas film every night of the run, on the roof above JOIA, the Portuguese restaurant from chef Henrique Sá Pessoa**, looking across at the Power Station's chimneys. You ate first: dinner in JOIA Monday to Saturday, or Sunday lunch, then went up for the film with popcorn and a blanket. The programme ran from *It's a Wonderful Life* to *National Lampoon's Christmas Vacation* and *The Grinch*.
 
-Booking is through DesignMyNight, which adds a fee. The full film list is on [JOIA's site](https://www.joiabattersea.co.uk/event/joia-rooftop-christmas-movies/). For the rest of the estate, see the [Battersea guide](/articles/battersea-area-guide/).
+Booking was through DesignMyNight, which added a fee. The full film list is on [JOIA's site](https://www.joiabattersea.co.uk/event/joia-rooftop-christmas-movies/). For the rest of the estate, see the [Battersea guide](/articles/battersea-area-guide/).
 
 ### Kitchen at Holmes, Marylebone
 
@@ -93,7 +93,7 @@ Where: Holmes Hotel, Marylebone · Baker Street
 Button: See the 2026 programme | https://www.designmynight.com/uk/whats-on/christmas-themed/holmes-rooftop-festive-cinema
 ```
 
-**A cheese fondue made with La Fromagerie, a mulled wine on arrival, then a Christmas film on the roof**, watched from rooftop huts that seat two. Evening screenings run Thursday to Saturday, with Sunday afternoon films (*Home Alone*, *Home Alone 2*, *Elf*, *The Polar Express*) that take one child per adult. *Love Actually* screens every Saturday; *Die Hard* is on 11 December.
+**A cheese fondue made with La Fromagerie, a mulled wine on arrival, then a Christmas film on the roof**, watched from rooftop huts that seat two. Evening screenings ran Thursday to Saturday, with Sunday afternoon films (*Home Alone*, *Home Alone 2*, *Elf*, *The Polar Express*) that took one child per adult.
 
 Glühwein, Austrian beers and cocktails cost extra. The booking page lists every date and film. The [Marylebone guide](/articles/marylebone-area-guide/) covers the streets around it.
 

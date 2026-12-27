@@ -3,7 +3,7 @@ title: "Kids Eat Free in London: Every Restaurant Deal and Its Small Print"
 seoTitle: "Kids Eat Free London 2027: Every Deal"
 description: "Every kids-eat-free and kids-eat-for-£1 offer with a London branch: the exact terms, the adult spend you have to make, the age limits, and the ten central London Bella Italia branches excluded by name."
 publishedAt: 2026-09-05
-updatedAt: 2026-12-02
+updatedAt: 2026-12-27
 reviewBy: 2027-01-15
 sites:
   - london
@@ -275,7 +275,7 @@ Of the ten Morrisons nearest Covent Garden — Southwark, Camden, Camberwell, Ho
 
 ## The two that survive the school holidays
 
-Most of the big chains run kids-eat-free as a school-holiday campaign. **Kricket** gives under-10s a free Little Kricket Thali in every school holiday and half term, **Masala Zone** feeds children free in school and bank holidays for members of its loyalty club, and **Tower Bridge Collective** gives under-10s a free meal on weekdays in the local school holidays. The others appear a week or two before half term and are withdrawn the day term restarts. For autumn half term 2026 (most London boroughs ran **Monday 26 to Friday 30 October**), **ASK Italian** had kids eat free every day in October through the ASK Perks app and **Zizzi** gave a free Bambini meal with an adult main from **18 October to 1 November** (not Saturdays). **TGI Fridays** lists kids eat free for Stripes Rewards members for the festive season on its offers page. The next school holidays begin on **Saturday 19 December**, then **February half term is 15 to 19 February 2027**; our [February half-term guide](/articles/february-half-term-london/) has what's on that week. Academies and individual boroughs shift by a day or two.
+Most of the big chains run kids-eat-free as a school-holiday campaign. **Kricket** gives under-10s a free Little Kricket Thali in every school holiday and half term, **Masala Zone** feeds children free in school and bank holidays for members of its loyalty club, and **Tower Bridge Collective** gives under-10s a free meal on weekdays in the local school holidays. The others appear a week or two before half term and are withdrawn the day term restarts. For autumn half term 2026 (most London boroughs ran **Monday 26 to Friday 30 October**), **ASK Italian** had kids eat free every day in October through the ASK Perks app and **Zizzi** gave a free Bambini meal with an adult main from **18 October to 1 November** (not Saturdays). The next school holiday is **February half term, 15 to 19 February 2027**; our [February half-term guide](/articles/february-half-term-london/) has what's on that week. Academies and individual boroughs shift by a day or two.
 
 Two things run without a published end date.
 

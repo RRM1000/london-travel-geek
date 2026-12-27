@@ -3,7 +3,7 @@ title: "National Portrait Gallery: Free Entry, Opening Hours, Exhibitions and th
 seoTitle: "National Portrait Gallery London: Tickets, Hours, Tips"
 description: "The National Portrait Gallery is free and open until 21:00 on Fridays and Saturdays. Tim Walker, the Photo Portrait Prize and Peter Blake prices, where the Tudor portraits hang, bags, food and getting in."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-27
 reviewBy: 2027-01-11
 sites:
   - london
@@ -41,7 +41,7 @@ faq:
 ---
 
 > 💡 **The Short Version:**
-> The National Portrait Gallery is **free**, and open **Sunday to Thursday 10:30 to 18:00** and **Friday and Saturday until 21:00** (closed 24 to 26 December). Book a free admission ticket to guarantee entry, and go in by the **Ross Place** entrance on the north side, not St Martin's Place. The portraits run in date order from the **Tudors on Floor 3** down to the present on Floor 0, so take the escalator to the top and walk down. Two paid exhibitions are on in December 2026: **Tim Walker's Fairyland** (to 7 February 2027, £23 to £25) and the **Winston Taylor Photo Portrait Prize 2026** (to 17 January 2027, £10 to £12).
+> The National Portrait Gallery is **free**, and open **Sunday to Thursday 10:30 to 18:00** and **Friday and Saturday until 21:00** (closed 24 to 26 December). Book a free admission ticket to guarantee entry, and go in by the **Ross Place** entrance on the north side, not St Martin's Place. The portraits run in date order from the **Tudors on Floor 3** down to the present on Floor 0, so take the escalator to the top and walk down. Two paid exhibitions are on: **Tim Walker's Fairyland** (to 7 February 2027, £23 to £25) and the **Winston Taylor Photo Portrait Prize 2026** (to 17 January 2027, £10 to £12).
 
 *Hours, prices and exhibition dates as of 8 December 2026.*
 

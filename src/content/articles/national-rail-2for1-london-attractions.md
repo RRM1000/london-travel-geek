@@ -3,7 +3,7 @@ title: "National Rail 2FOR1: How to Actually Get Two-for-One on London Attractio
 seoTitle: "2 for 1 London Attractions by Train: How It Works"
 description: "2FOR1 in London: show a National Rail ticket for a free second entry at the Tower of London, Kew and Westminster Abbey. Oyster does not count; the London Eye is a third off."
 publishedAt: 2026-07-02
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-02-15
 sites:
   - london
@@ -23,7 +23,7 @@ faq:
   - q: "Can I use Oyster or contactless for 2FOR1?"
     a: "No. Days Out Guide lists Oyster cards, contactless bank cards and payment apps, Freedom Passes, and Travelcards bought at Underground or DLR stations as invalid. The one exception is a Gold Card record card for an Annual Season ticket held on Oyster. There is no way to print a TfL journey history as a substitute — that route does not exist, despite being widely repeated online."
   - q: "Do I need to print the voucher?"
-    a: "No. The voucher is an eVoucher, shown on your phone with your train tickets. Paper vouchers stopped being issued at the end of March 2026, and the last day to use one is 31 December 2026."
+    a: "No. The voucher is an eVoucher, shown on your phone with your train tickets. Paper vouchers stopped being issued at the end of March 2026, and they cannot be used after 31 December 2026."
   - q: "Is the London Eye 2FOR1?"
     a: "No. The London Eye is one third off, not two-for-one, and it requires advance booking. The same applies to Madame Tussauds, SEA LIFE London Aquarium, the London Dungeon and Shrek's Adventure — all Merlin attractions, all a third off rather than 2FOR1."
   - q: "Is 2FOR1 worth it if I already live in London?"

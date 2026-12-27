@@ -3,7 +3,7 @@ title: "London Zoo: Tickets, Discounts, Hours and What to See"
 seoTitle: "London Zoo Tickets 2027: Prices, Discounts, What to See"
 description: "London Zoo tickets run from £27.70 to £34.50 for an adult online before 10am on the day, more at the gate. Which discounts apply, the winter 4pm closing, the daily talks and the habitats worth the walk."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -46,11 +46,11 @@ faq:
 > - **Winter hours:** **10am to 4pm, last entry 3pm**, until 12 February 2027.
 > - **Don't miss:** Land of the Lions, Gorilla Kingdom, Tiger Territory, Penguin Beach and the walk-through Rainforest Life. The daily talks run from 10.45am to 3.30pm; the gibbons eat breakfast at the first and the penguins are fed at the last.
 > - **Getting there:** Camden Town is a 16-minute walk; the **274 bus** stops outside on Prince Albert Road.
-> - **Christmas:** The Magic of Christmas runs **21 November 2026 to 3 January 2027**; Meet Santa is a separate ticket from **£19.50 a child**. {until=2027-01-03}
+> - **Christmas:** The Magic of Christmas runs **21 November 2026 to 3 January 2027**. {until=2027-01-03}
 
 ---
 
-London Zoo opened in Regent's Park in 1828 as the Zoological Society of London's scientific collection, and ZSL still runs it as a conservation charity. More than 8,000 animals live on the site, which has 12 listed buildings. In 2026 ZSL marks its 200th anniversary with an exhibition free with entry until 31 December.
+London Zoo opened in Regent's Park in 1828 as the Zoological Society of London's scientific collection, and ZSL still runs it as a conservation charity. More than 8,000 animals live on the site, which has 12 listed buildings. ZSL marked its 200th anniversary in 2026.
 
 ---
 
@@ -184,18 +184,11 @@ The talks run from 10.45am to 3.30pm, so seeing most of them fills a day. A **mu
 
 ---
 
-## Christmas 2026
+## Christmas at the zoo
 
 **The Magic of Christmas** runs from **21 November 2026 to 3 January 2027**. A Christmas forest leads to a North Pole HQ with letter-writing to Santa and cracker-making, and the keepers give festive versions of their talks. On peak days (21, 22, 28 and 29 November, 5 and 6 December, and 12 to 24 December), there are elf game shows at 11am, 2pm and 3pm, Mrs Claus storytime, live Christmas music at lunch and Santa's "Santa-Mobile" through the zoo at about 12.30pm and 1.30pm. {until=2027-01-03}
 
-**Meet Santa** is a separate ticket on top of zoo entry:
-
-| Session | Price | Length |
-| :--- | :--- | :--- |
-| Meet Santa (also as a Relaxed session) | £19.50 a child | About 30 minutes, with crafts and a gift |
-| Meet Santa Penguin Feed (also Relaxed) | £40 a child, £20 an adult | About an hour: fish slid down a tube to the penguins, a short zoo tour, then Santa. Ages 3 and up, no seafood allergies |
-
-Each booking takes up to three children. [ZSL's Meet Santa page](https://www.londonzoo.org/plan-your-visit/events/meet-santa-london-zoo) shows which sessions are left. More festive days out are in [Christmas in London](/articles/christmas-in-london/).
+**Meet Santa** is a separate ticket on top of zoo entry, sold before Christmas. In 2026 it was £19.50 a child for about 30 minutes with crafts and a gift, or £40 a child and £20 an adult for an hour that began with feeding the penguins. More festive days out are in [Christmas in London](/articles/christmas-in-london/).
 
 ---
 

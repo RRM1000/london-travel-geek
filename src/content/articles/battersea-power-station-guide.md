@@ -3,7 +3,7 @@ title: "Battersea Power Station: The Chimney Lift, Turbine Halls, Arches Lane an
 seoTitle: "Battersea Power Station: Chimney Lift, Shops & Food"
 description: "Battersea Power Station is free to enter: the Chimney Lift up the north-west chimney from £16, Turbine Halls A and B, Control Room B, Arches Lane, the riverside, Glide and Christmas events, and how to get there."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -45,11 +45,11 @@ faq:
 > - **Free to enter:** both turbine halls, more than 50 places to eat and drink, the shops and the riverside. Open **10:00 to 20:00 Monday to Saturday, 12:00 to 18:00 on Sunday**.
 > - **The Chimney Lift** takes you 109 metres up the north-west chimney: **from £16 online** for adults against £24 on the day, **from £12** for children. Allow 45 to 50 minutes. [Book on the Chimney Lift's site](https://thechimneylift.co.uk/tickets/) or <a href="https://www.getyourguide.com/activity/-t517553?partner_id=WWP7I0R&amp;cmp=battersea-power-station-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">book on GetYourGuide</a>.
 > - **Explore it in 3D:** the [3D map below](#explore-it-in-3d) shows the building, the chimneys and the lift.
-> - **Winter 2026–27:** the Glide ice rink on the riverbank until 3 January 2027, Santa's Workshop until 24 December, and Christmas huts in Malaysia Square until 3 January. {until=2027-01-03}
+> - **Winter 2026–27:** the Glide ice rink on the riverbank until 3 January 2027, and food and drink huts in Malaysia Square until 3 January. {until=2027-01-03}
 > - **Getting there:** Battersea Power Station station on the Northern line (Charing Cross branch), or the river bus to Battersea Power Station Pier.
 > - **Next door:** Arches Lane under the railway, the Circus West Village riverside, and Battersea Park about ten minutes' walk west.
 
-> ⚠️ **The Chimney Lift is closed on Christmas Day, and on 11, 12, 18 and 19 January 2027.** It closes at 16:30 on 24 and 31 December. There is no cloakroom, so bags bigger than 32 x 15 x 45 cm stay behind.
+> ⚠️ **The Chimney Lift is closed on 11, 12, 18 and 19 January 2027, and every Christmas Day.** There is no cloakroom, so bags bigger than 32 x 15 x 45 cm stay behind.
 
 ---
 
@@ -88,7 +88,9 @@ The visit starts with an exhibition on the power station in Turbine Hall A, then
 
 Online prices change with the date and how far ahead you book. Entry with a drink starts at £21 online, and an Exhibition Pass without the ride costs £10. [The Chimney Lift's booking page](https://thechimneylift.co.uk/tickets/) has every ticket type.
 
-**Opening hours:** 10:00 to 18:00 Sunday to Wednesday and 10:00 to 20:00 Thursday to Saturday. From 20 to 30 December it opens 10:00 to 20:00 every day. The closing time is the last entry, and late arrivals are not admitted.
+**Opening hours:** 10:00 to 18:00 Sunday to Wednesday and 10:00 to 20:00 Thursday to Saturday. The closing time is the last entry, and late arrivals are not admitted.
+
+To 30 December it opens 10:00 to 20:00 every day, and on 31 December it closes at 16:30. {until=2026-12-31}
 
 **Rules that catch people out:** under-16s must come with an adult aged 18 or over. Pushchairs, umbrellas and mobility scooters cannot go up; there is a buggy park in the shop. Dogs are not allowed, apart from assistance dogs.
 
@@ -174,24 +176,18 @@ The Power Station lists more than 50 places to eat and drink. These are the ones
 
 *The boating lake in Battersea Park. Photo: [Ricardalovesmonuments](https://commons.wikimedia.org/wiki/File:Battersea_Park_Boating_Lake_(1).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-## What's on, December 2026 to January 2027
+## What's on, winter 2026–27
 
-| Event | Dates | Where and what |
-|---|---|---|
-| [Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/) | Until 3 January 2027 | Three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). {until=2027-01-03} |
-| [Santa's Workshop](https://batterseapowerstation.co.uk/events/santas-workshop-at-battersea-power-station/) | Until 24 December | Check in on the Upper Ground Floor of Turbine Hall A, outside Starbucks. |
-| Curated Makers Christmas Market | Until 22 December | Stalls from independent makers. |
-| London Children's Ballet: The Nutcracker | 5 to 13 December | The company's Christmas production. |
-| Baubles on Battersea | Until 24 December | Projections on the building. |
-| Winter Warmers | Until 3 January 2027 | Food and drink huts in Malaysia Square. {until=2027-01-03} |
-| Horrible Histories Live at the Museum | Until 3 January 2027 | At NEON, 2 Circus Road East. {until=2027-01-03} |
-| New Year's Eve | 31 December | Control Room B's Silent Disco Ball and Joia's Cirque de JOIA party. |
+- **[Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/), until 3 January 2027:** three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). {until=2027-01-03}
+- **Winter Warmers, until 3 January 2027:** food and drink huts in Malaysia Square. {until=2027-01-03}
+- **Horrible Histories Live at the Museum, until 3 January 2027:** at NEON, 2 Circus Road East. {until=2027-01-03}
+- **New Year's Eve, 31 December:** Control Room B's Silent Disco Ball and Joia's Cirque de JOIA party. {until=2026-12-31}
 
 ![A Christmas tree with red, gold and silver baubles at the foot of the Power Station's brick towers and two chimneys](../../assets/articles/battersea-power-station/christmas-tree.jpg)
 
 *The Christmas tree at the foot of the chimneys. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_Christmas_Tree_2024-12-23.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-The full programme is on the Power Station's [events page](https://batterseapowerstation.co.uk/events/), and the rest of the city's December is in [things to do in London in December](/articles/things-to-do-in-london-in-december/).
+The full programme is on the Power Station's [events page](https://batterseapowerstation.co.uk/events/), and the rest of the city's month is in [things to do in London in January](/articles/things-to-do-in-london-in-january/).
 
 ## A short history
 

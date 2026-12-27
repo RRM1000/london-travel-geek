@@ -3,7 +3,7 @@ title: "Camden Market Guide: Where to Eat, What to See and How to Find Your Way"
 seoTitle: "Camden Market guide: food stalls, shops and hours"
 description: "Camden Market explained: Camden Lock, the Stables, Hawley Wharf and BOXPARK, the food stalls to queue for and what to order, the shops worth finding, opening hours and toilets."
 publishedAt: 2026-11-26
-updatedAt: 2026-12-21
+updatedAt: 2026-12-27
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -421,7 +421,7 @@ The stock leans to the classics, with music on the stereo. If they do not have s
 | North Yard restaurants | Every evening |
 | BOXPARK Camden | Mon–Thu 10am–11pm, Fri–Sat 10am–11.30pm, Sun 10am–9pm |
 
-**The market is closed only on Christmas Day.** Individual traders set their own hours, so check the listing before travelling for one stall. On **Thursdays in the run-up to Christmas 2026**, the Stables and North Yard stay open until 9pm for a night market with a brass band.
+**The market is closed only on Christmas Day.** Individual traders set their own hours, so check the listing before travelling for one stall.
 
 **Go before noon or on a weekday.** TfL's crowding figures for Camden Town station show Saturday traffic building from 11am and staying near its peak from 1pm until 7pm; Sundays follow the same pattern a little lower. The food stalls are there all week, so a weekday lunch gets the same choice with shorter queues.
 

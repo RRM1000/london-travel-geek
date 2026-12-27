@@ -3,7 +3,7 @@ title: "The Best Sunday Roast in London, Cross-Referenced Across Every Guide, Aw
 seoTitle: "Best Sunday Roast London 2027: Pubs, Prices and Booking"
 description: "The Devonshire in Soho is the UK's top-ranked gastropub and London's most-cited roast: rib of beef at £33, tables released Thursdays at 10.30am. Plus the Michelin-starred, walk-in, cheap, bottomless and children's roasts, with prices."
 publishedAt: 2026-08-20
-updatedAt: 2026-12-17
+updatedAt: 2026-12-27
 lastFullCheck: 2026-11-03
 fullCheckMonths: 3
 reviewBy: 2027-02-01
@@ -572,7 +572,7 @@ Venues the sources back that did not earn a full entry. Names link to a booking 
 | **[CUT at 45 Park Lane](https://www.sevenrooms.com/explore/cut45parklane/reservations/create/search)** | Mayfair | ££££ | 2 | Wolfgang Puck's first restaurant in Europe, in the Dorchester Collection's Park Lane hotel, with a Sunday roast sitting from 12pm |
 | **[The Audley](https://theaudleypublichouse.com/)** | Mayfair | ££ | 1 · London Pub of the Year 2024 | A Thomas Verity pub of 1888 on Mount Street with a Phyllida Barlow ceiling and meat from the owners' Somerset farm: sirloin £36, half chicken £30. No reservations at all; roasts until 5pm |
 | **[The Golden Tooth](https://www.goldentooth.co.uk/)** | Green Lanes | ££ | 1 · Time Out #8 | From the team behind Papi: Dexter picanha, pork loin, hogget belly or poussin, with the kitchen open until 7pm on Sundays |
-| **[Clapton Country Club](https://www.claptoncountryclub.co.uk/sunday-roast-bookings)** | Clapton | ££ | 1 | Sunday lunch with live jazz in an old tram shed: chicken £26.80, rib-eye £30.80. A £46 festive menu replaces it on 6, 13 and 20 December |
+| **[Clapton Country Club](https://www.claptoncountryclub.co.uk/sunday-roast-bookings)** | Clapton | ££ | 1 | Sunday lunch with live jazz in an old tram shed: chicken £26.80, rib-eye £30.80 |
 | **[The Parakeet](https://theparakeetpub.com/the-dining-room/)** | Kentish Town | ££ | Estrella Damm #61 | A Kentish Town Road pub that cooks over flame: hay-smoked chicken £26.50, roast beef £28.50, in the dining room until 7pm |
 | **[The Hero of Maida](https://www.sevenrooms.com/explore/thehero/reservations/create/search/?venues=thehero%2Cthepelicanw11%2Cthehartuk%2Cthefatbadger)** | Maida Vale | ££ | Estrella Damm #24 · Michelin Bib Gourmand | A Shirland Road pub since 1878, with the dining room upstairs. The kitchen serves until 10pm on Sundays, and the menu runs to beef rump with peppercorn sauce at £30 and a chicken and tarragon pie at £56. Bookings up to 10; dogs in the ground-floor pub only. [More in the gastropubs guide](/articles/best-gastropubs-london/) |
 | **[The Kerfield Arms](https://www.sevenrooms.com/explore/thekerfieldarms/reservations/create/search/)** | Camberwell | ££ | Estrella Damm #25 | The higher-ranked Camberwell pub, and the less famous one: grilled Highland rump with Yorkshire pudding £29, Highland sirloin for two £78. Kitchen 12pm to 4pm |

@@ -3,7 +3,7 @@ title: "Eating Alone in London: Counters, Bars and Restaurants That Suit a Table
 seoTitle: "Eating Alone in London: Counters That Take Solo Diners"
 description: "London restaurants where one person sits at a counter or bar, with what to order and how each takes a solo diner: walk-in only, a queue, a booking for one, or a seat held back."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-22
+updatedAt: 2026-12-27
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -354,7 +354,7 @@ Button: Visit the website | https://boroughmarket.org.uk/
 
 *A stall at Borough Market. Photo: [Marie-Therese Pallut](https://maps.google.com/maps/contrib/115813432286279997018) on Google Maps.*
 
-Hot food stalls among the cheese, fish and produce traders under the railway. The bao is from **Bao Borough**. Eat standing up, since seating is scarce, then walk the stalls. **Saturday is heaving.** The rest of the year the market usually closes on Mondays. Hours and stalls are in our [street food guide](/articles/best-street-food-london/#borough-market-london-bridge).
+Hot food stalls among the cheese, fish and produce traders under the railway. The bao is from **Bao Borough**. Eat standing up, since seating is scarce, then walk the stalls. **Saturday is heaving.** The market is closed on Mondays except in December. Hours and stalls are in our [street food guide](/articles/best-street-food-london/#borough-market-london-bridge).
 
 ### Canopy Market, King's Cross
 

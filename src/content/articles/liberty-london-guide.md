@@ -3,7 +3,7 @@ title: "Liberty London: the Tudor-Revival Store, Opening Hours, Liberty Prints, 
 seoTitle: "Liberty London: Store Guide, Hours, Prints & Tea"
 description: "Liberty on Great Marlborough Street floor by floor: the 1924 building made from two warships' timbers, the scarf hall, Tana Lawn fabric and haberdashery, Seventy Five restaurant, opening hours and how tax works for visitors."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-01-31
 sites:
   - london
@@ -37,7 +37,7 @@ faq:
   - q: "Can tourists get a VAT refund at Liberty?"
     a: "No. Liberty offers no VAT refund on in-store purchases. Ordering online for delivery abroad takes UK VAT off the price, with your own country's duties included at checkout."
   - q: "Does Liberty do afternoon tea?"
-    a: "Yes, at Seventy Five, its restaurant on the second floor, from 2.30pm Monday to Saturday and 1pm on Sunday. The 2026 festive afternoon tea, served to 3 January 2027, is £50 a head. Book on OpenTable."
+    a: "Yes, at Seventy Five, its restaurant on the second floor, from 2.30pm Monday to Saturday and 1pm on Sunday. Scones alone are £12. Book on OpenTable."
 ---
 
 > 💡 **The Short Version:**
@@ -150,7 +150,7 @@ For gifts, a one-metre bundle of Tana Lawn is £29.95, a Strawberry Thief sewing
 
 ## Seventy Five restaurant
 
-*Floor 2.* Liberty's restaurant, run by head chef Joe Holness. Brunch is 10am to 11.30am, then lunch, and **afternoon tea from 2.30pm Monday to Saturday and 1pm on Sunday**: scones alone are £12, and the 2026 festive afternoon tea, served to 3 January 2027, is £50 a head. From 4pm Monday to Saturday an early-evening menu is **£29 for two courses or £35 for three**. On the main menu, order the **Devonshire crab Caesar (£28)** or the chalk-stream trout gravlax (£16 or £22), and the sticky toffee pudding (£13). Bollinger is £18 a glass.
+*Floor 2.* Liberty's restaurant, run by head chef Joe Holness. Brunch is 10am to 11.30am, then lunch, and **afternoon tea from 2.30pm Monday to Saturday and 1pm on Sunday**: scones alone are £12. From 4pm Monday to Saturday an early-evening menu is **£29 for two courses or £35 for three**. On the main menu, order the **Devonshire crab Caesar (£28)** or the chalk-stream trout gravlax (£16 or £22), and the sticky toffee pudding (£13). Bollinger is £18 a glass.
 
 - **Hours:** 10am to 8pm Monday to Saturday, noon to 6pm Sunday. Last food orders are 6.45pm, or 4.45pm on Sunday.
 - **Booking:** [book on OpenTable](https://www.opentable.co.uk/booking/restref/availability?lang=en-GB&restRef=374439) or call 020 8159 6586.

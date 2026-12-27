@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Beer_garden_of_the_Peo
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
-updatedAt: 2026-12-01
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 reviewBy: 2027-03-15
 sites: [london]
@@ -561,7 +561,7 @@ Button: Book for 8 or more | https://bookings.designmynight.com/book?venue_id=68
 
 *Inside The Black Eel, Kingsland High Street, Dalston. Photo: [Helen Hood](https://maps.google.com/maps/contrib/112351904913334076672) on Google Maps.*
 
-Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop, with the garden out the back. **The group rule does not apply on Sundays**, and when the garden is full it is one in, one out. **Closed 24 to 26 December 2026.**
+Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop, with the garden out the back. **The group rule does not apply on Sundays**, and when the garden is full it is one in, one out.
 
 
 ### Bank of Friendship and The Chesham Arms — no bookings

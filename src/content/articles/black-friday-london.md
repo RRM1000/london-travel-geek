@@ -3,7 +3,7 @@ title: "Black Friday in London 2026: Where to Shop, Late Hours and Deals"
 seoTitle: "Black Friday London 2026: Deals, Shops & Late Hours"
 description: "Black Friday 2026 has finished; the next one is Friday 26 November 2027. Where to shop in London on the day, which stores open late, the outlets, when the crowds peak, and where the sales are now."
 publishedAt: 2026-11-08
-updatedAt: 2026-12-09
+updatedAt: 2026-12-27
 reviewBy: 2027-10-15
 sites:
   - london
@@ -20,7 +20,7 @@ tags:
 draft: false
 faq:
   - q: "Is Black Friday 2026 over in London?"
-    a: "Yes. Black Friday was Friday 27 November 2026 and Cyber Monday 30 November; the shop and outlet offers ended on 30 November and the theatre offers on 7 December. The next sales are on Boxing Day, 26 December, followed by the January sales."
+    a: "Yes. Black Friday was Friday 27 November 2026 and Cyber Monday 30 November; the shop and outlet offers ended on 30 November and the theatre offers on 7 December. The January sales come next."
   - q: "When is Black Friday 2027?"
     a: "Friday 26 November 2027, the day after US Thanksgiving, with Cyber Monday on 29 November 2027. In 2026 many London shops and both big outlets started their offers two weeks earlier, and Bicester Village ran its event from 12 to 30 November."
   - q: "Which London shops open late on Black Friday?"
@@ -33,7 +33,7 @@ heroImage: "../../assets/articles/black-friday-london/black-friday-sale-window.j
 heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offering up to 50% off, beside three mannequins in winter jackets"
 ---
 
-> 💡 **The Short Version:** **Black Friday 2026 has finished.** It was Friday 27 November; the shop and outlet offers ended with Cyber Monday on 30 November, and the theatre ticket sales on 7 December. **The next sale is Boxing Day, Saturday 26 December**, then the January sales: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours and the start dates, and our [London deals page](/articles/london-deals-this-month/) has the offers running now. **Black Friday 2027 is Friday 26 November**, and the shops below are where to be on the day.
+> 💡 **The Short Version:** **Black Friday 2026 has finished.** It was Friday 27 November; the shop and outlet offers ended with Cyber Monday on 30 November, and the theatre ticket sales on 7 December. **The January sales come next**: our [January sales guide](/articles/boxing-day-sales-london/) has the shops, the discounts and the closing dates, and our [London deals page](/articles/london-deals-this-month/) has the offers running now. **Black Friday 2027 is Friday 26 November**, and the shops below are where to be on the day.
 
 *Updated 9 December 2026.*
 
@@ -120,7 +120,7 @@ Oxford Street describes Black Friday as one of the busiest shopping days of the 
 
 ## Continue planning your London trip
 
-- 🎁 **[Boxing Day sales](/articles/boxing-day-sales-london/)**: the hours on 26 December and when the January sales start
+- 🎁 **[Boxing Day and January sales](/articles/boxing-day-sales-london/)**: what is on sale, and until when
 - 🏷️ **[All London deals](/articles/london-deals/)**: food, theatre, days out, gyms and spas, with the offers ending soonest at the top
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy
 - 🏬 **[Oxford Street](/articles/oxford-street-guide/)**: the traffic-free stretch, the department stores and the streets off it

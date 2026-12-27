@@ -3,7 +3,7 @@ title: "V&A South Kensington: Free Entry, Opening Hours, Exhibitions & Highlight
 seoTitle: "V&A Museum London 2027: Hours, Exhibitions, What to See"
 description: "How to visit the V&A in South Kensington: free entry and when to book, Friday late opening, paid exhibition dates and prices, the Cast Courts, Raphael Cartoons and Jewellery galleries, cafés, cloakrooms and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-21
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -76,12 +76,11 @@ The V&A also runs its own [self-guided trails](https://www.vam.ac.uk/info/va-tra
 
 ---
 
-## Friday Lates and Festive Fridays
+## Friday Lates
 
 **The V&A is open until 22:00 every Friday.** Shops stay open until 21:45 and cloakrooms until 21:30.
 
 - **[Friday Late](https://www.vam.ac.uk/info/friday-late):** the last Friday of every month except January, May and December. Free and drop-in, with live performance, film, installations, debate and DJs. Expect crowds and music, and the Quiet Space may not be available.
-- **[Festive Fridays](https://www.vam.ac.uk/event/ox3B2Zkmg7W/festive-friday-nov-dec-2026):** free, on **20 November and 4, 11 and 18 December**. Live music in the Dome includes the Rock Choir at 18:00, 19:00 and 20:00 and Freddie Mercury tribute performances at 18:30, 19:30 and 20:30. Seasonal drinks are sold at the Dome Bar.
 
 ---
 

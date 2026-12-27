@@ -3,7 +3,7 @@ title: "Science in London: The Lectures, Lates and Days the Engines Run"
 seoTitle: "Science Events in London: Lectures, Lates and Expos"
 description: "A Royal Institution Discourse is £20 and starts at 7.30pm without an introduction. Gresham College has been free since 1597. And the Victorian beam engines at Crossness, Kempton and Kew Bridge only turn on published dates."
 publishedAt: 2026-07-21
-updatedAt: 2026-12-15
+updatedAt: 2026-12-27
 reviewBy: 2027-01-20
 sites:
   - london
@@ -26,7 +26,7 @@ faq:
   - q: "Where can I see a free science lecture in London?"
     a: "Gresham College has given free public lectures since 1597 and still does, mostly at Barnard's Inn Hall in Holborn, with nearly all of them livestreamed too. The Royal Society's public lectures and prize lectures at 6–9 Carlton House Terrace are free and go out on YouTube. Imperial College's Inaugurals are free, term-time, 5.30pm on a Wednesday in South Kensington. The Hampstead Scientific Society meets on the third Thursday of the month, September to May, at 8pm in Hampstead Community Centre, free to members and non-members alike. Gresham, the Royal Society and Imperial all ask you to register in advance, and Gresham and the Royal Society both deliberately issue more tickets than they have seats."
   - q: "How do you get tickets for the Royal Institution Christmas Lectures?"
-    a: "You cannot, unless you join. Tickets to the live filming in the Ri theatre go only to Ri Young Members, Members and Patrons, and membership starts at £35 a year. The audience is made up of young people aged 11 to 17. The 2026 Lectures are given by Jim Al-Khalili on the science of time; everyone else watches on BBC Four and iPlayer on 27, 28 and 29 December at 7pm."
+    a: "You cannot, unless you join. Tickets to the live filming in the Ri theatre go only to Ri Young Members, Members and Patrons, and membership starts at £35 a year. The audience is made up of young people aged 11 to 17. Everyone else watches on BBC Four and iPlayer. The 2026 Lectures, by Jim Al-Khalili on the science of time, were broadcast on 27, 28 and 29 December."
   - q: "Is the Peter Harrison Planetarium open?"
     a: "No. The planetarium at the Royal Observatory Greenwich is closed for renovation. Royal Museums Greenwich runs a replacement 30-minute show, presented live by its own astronomers, downstairs at the National Maritime Museum as part of Astronomers Take Over: £18 adult and £16 child with the planetarium, £8 for the interactive zones alone, and 25% off for Members. The Royal Observatory itself is closed from 2 November 2026 for the First Light refurbishment; the Meridian Courtyard reopens in summer 2027, with tickets on sale in January."
   - q: "When is New Scientist Live and what is on?"
@@ -84,7 +84,7 @@ The **[Faraday Museum](https://www.rigb.org/visit/faraday-museum) downstairs is 
 
 ### The Christmas Lectures are members-only
 
-The **2026 [Christmas Lectures](https://www.rigb.org/christmas-lectures) are given by Jim Al-Khalili on the science of time**, broadcast on BBC Four and iPlayer on **27, 28 and 29 December at 7pm**. The audience is **young people aged 11 to 17**, and [tickets to the filming](https://www.rigb.org/christmas-lectures/join-us-christmas-lectures-live-filming) go exclusively to Ri Young Members, Members and Patrons. Membership starts at **£35 a year**, with 20% off the first year by Direct Debit, and family membership improves the odds of a ticket.
+The **2026 [Christmas Lectures](https://www.rigb.org/christmas-lectures) were given by Jim Al-Khalili on the science of time**, broadcast on BBC Four and iPlayer on **27, 28 and 29 December**. The audience is **young people aged 11 to 17**, and [tickets to the filming](https://www.rigb.org/christmas-lectures/join-us-christmas-lectures-live-filming) go exclusively to Ri Young Members, Members and Patrons. Membership starts at **£35 a year**, with 20% off the first year by Direct Debit, and family membership improves the odds of a ticket.
 
 ### Gresham College — free since 1597
 

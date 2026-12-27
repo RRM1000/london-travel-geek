@@ -3,7 +3,7 @@ title: "The Best Indian Restaurants in London, Cross-Referenced Across Every Maj
 seoTitle: "Best Indian Restaurants in London 2027, Ranked"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-11
-updatedAt: 2026-12-04
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -332,7 +332,6 @@ What to order: The menu, printed daily
 Price: £100 and over a head
 Opening times: Monday to Saturday, dinner only
 Seats: 34 inside, 16 on the terrace, 14 at the kitchen counter
-Closed: 24 to 28 December
 Where: 6 min from Bond Street
 Booking: ahead | Weeks ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/bibi

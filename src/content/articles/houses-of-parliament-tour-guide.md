@@ -3,7 +3,7 @@ title: "Houses of Parliament Tours and Big Ben: Tickets, Dates and Free Ways In"
 seoTitle: "Houses of Parliament Tours 2027: Tickets, Big Ben, Tips"
 description: "Houses of Parliament tour prices from 1 September 2026, when guided and audio tours run (Saturdays and recess), the £55 Big Ben climb, free debates and PMQs, and the UK residents' free tour."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-04
+updatedAt: 2026-12-27
 reviewBy: 2027-01-06
 sites:
   - london
@@ -37,7 +37,7 @@ faq:
   - q: "Can overseas visitors watch Prime Minister's Questions?"
     a: "Free PMQs tickets (Wednesdays at 12 noon) are for UK residents, who request them through their MP. Overseas visitors and anyone without a ticket can queue at Cromwell Green and are admitted if there is space in the gallery, with no guarantee of entry."
   - q: "Do tours run over Christmas and February half-term?"
-    a: "Yes, because both fall in recess. The Commons Christmas recess runs from 17 December 2026 to 5 January 2027 and the February recess from 11 to 22 February 2027. Listed on 4 December 2026: guided and audio tours on 18, 19, 21, 22, 23, 29 and 30 December and 2 January, and on 12 and 15 to 20 February; none on 24 to 28 December, 31 December or 1 January."
+    a: "Yes, because both fall in recess. The Commons Christmas recess runs to 5 January 2027, with guided and audio tours on Saturday 2 January. The February recess is 11 to 22 February 2027, with tours on 12 February and 15 to 20 February."
   - q: "Can you take photos inside the Houses of Parliament?"
     a: "Only in Westminster Hall, St Stephen's Hall and the visitor area of New Palace Yard, for personal use. Cameras and phones are not allowed in the rest of the tour route or the public galleries, and no photography at all is allowed inside the Elizabeth Tower. Tripods are never allowed."
   - q: "What can't you take into the Houses of Parliament?"
@@ -84,8 +84,8 @@ Parliament sells guided and audio tours on Saturdays throughout the year and Mon
 
 **Winter 2026 to 2027, as listed on 4 December 2026:**
 
-- **Saturdays:** 12 and 19 December; 2, 9, 16, 23 and 30 January; 27 February; 6, 13, 20 and 27 March; 3 April.
-- **Christmas recess (Commons: 17 December to 5 January):** guided and audio tours on Friday 18, Saturday 19, Monday 21, Tuesday 22, Wednesday 23, Tuesday 29 and Wednesday 30 December, and Saturday 2 January. Nothing is on sale for 24 to 28 December, 31 December or 1 January.
+- **Saturdays:** 2, 9, 16, 23 and 30 January; 27 February; 6, 13, 20 and 27 March; 3 April.
+- **Christmas recess (Commons: 17 December to 5 January):** guided and audio tours on Tuesday 29 and Wednesday 30 December, and Saturday 2 January. Nothing is on sale for 31 December or 1 January. {until=2027-01-05}
 - **February half-term (Commons recess: 11 to 22 February):** Friday 12 and Monday 15 to Saturday 20 February (the guided tour skips Thursday 18).
 - **Big Ben:** Monday to Saturday on most dates to 31 March 2027, with no tours from 24 December to 3 January. Every day from Monday 15 to Saturday 20 February is on sale.
 - **Family Day:** Saturday 13 February 2027, 09:30 to 18:00, with a relaxed start from 09:30 to 10:30. Adults £31, concessions £24, children up to 15 free, with a family audio guide, a trail and craft activities.

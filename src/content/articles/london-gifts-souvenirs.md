@@ -3,7 +3,7 @@ title: "Souvenirs and Gifts from London: What to Buy, and Where to Buy It"
 seoTitle: "What to Buy in London: Gifts and Souvenirs by Budget"
 description: "What to buy in London and where, by budget: tea from £5.95, maps, toy theatres, a Liberty silk scarf from £95, and the museum shops you can enter without a ticket."
 publishedAt: 2026-11-01
-updatedAt: 2026-11-02
+updatedAt: 2026-12-27
 reviewBy: 2027-01-05
 sites:
   - london
@@ -336,10 +336,9 @@ The London Transport Museum's Underground posters, the V&A's three shops and the
 The dates below are for 2026.
 
 - **Royal Mews Christmas Shop:** 13 November 2026 to 4 January 2027, closed 24 to 26 December. Details are in the museum and palace table.
-- **Fortnum & Mason:** open 9am to 10pm from 14 to 23 December, 9am to 6pm on 24 December, and closed on 25 and 26 December. Its Christmas hampers include The Nice List Gift Box at £50 and the Burlington Hamper at £250.
 - **Liberty:** a Christmas Shop on the fourth floor and online. The shop is closed on Christmas Day.
 
-For the sales, see our [Boxing Day sales guide](/articles/boxing-day-sales-london/). For gifts from the stalls, see [Christmas markets in London](/articles/christmas-markets-london/). The lights, grottos and shows are in [Christmas in London](/articles/christmas-in-london/).
+For the sales, see our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/). For gifts from the stalls, see [Christmas markets in London](/articles/christmas-markets-london/). The lights, grottos and shows are in [Christmas in London](/articles/christmas-in-london/).
 
 ## What to skip
 

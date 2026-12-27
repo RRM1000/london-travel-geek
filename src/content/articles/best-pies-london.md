@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Pie_mash_and_liquor_Ma
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 publishedAt: 2026-12-19
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 reviewBy: 2027-03-19
 sites: [london]
 canonicalSite: london
@@ -111,7 +111,7 @@ Button: Visit the website | https://goddardsatgreenwich.co.uk/
 
 The pie and mash shop most visitors will pass: it is a minute from the Cutty Sark and its DLR station, and the family has made pies since 1890. Goddards also serves steak, chicken and lamb pies, and the Infatuation singles out a **chilli minced beef pie**. Eels come jellied or stewed. The room is wood-panelled over two floors and seats about 125.
 
-It is open later than any other shop on this page. On 24 December it closes at 4.30pm, and it is shut on 25 and 26 December. Our [Greenwich guide](/articles/greenwich-area-guide/) covers the rest of the day.
+It is open later than any other shop on this page. Our [Greenwich guide](/articles/greenwich-area-guide/) covers the rest of the day.
 
 ### Maureen's Pie and Mash
 
@@ -188,7 +188,7 @@ Button: Visit the website | https://armentspieandmash.com/
 
 The Arment family has made pies in Walworth since 1914 and moved to Westmoreland Road in 1979; Southwark has put a blue plaque on the building. From 1 August 2026 a **steak pie is £4.10**, steak and kidney £4.25, a vegan pie £4.10, mash £1.90, liquor 70p and eels £5.30. The room is cream tiles and wooden booths, and it is a 15-minute walk from Elephant and Castle.
 
-Over Christmas it closes from 25 to 28 December and on 1 January.
+It is closed on 1 January. {until=2027-01-01}
 
 ### Noted Eel & Pie House
 
@@ -286,7 +286,7 @@ Booking: ahead
 Button: Visit the website | https://holborndiningroom.com/
 ```
 
-The brasserie of the Rosewood hotel, and the restaurant most named for a plated pie. Its **Pie Room** makes the pastry, and the menu carries five pies, each cooked to order in about 30 minutes. Besides the beef rib and the vegan pie there are chicken and wild mushroom £29, cheese and potato £28, and a pie of the month, turkey and stuffing in December 2026, £28. The Good Food Guide picked its chicken pie in 2019.
+The brasserie of the Rosewood hotel, and the restaurant most named for a plated pie. Its **Pie Room** makes the pastry, and the menu carries five pies, each cooked to order in about 30 minutes. Besides the beef rib and the vegan pie there are chicken and wild mushroom £29, cheese and potato £28, and a pie of the month at £28. The Good Food Guide picked its chicken pie in 2019.
 
 A grand room of oak, mirrors and red leather banquettes. The Pie Room is also a private room for ten. Order the pie when you sit down.
 
@@ -471,7 +471,7 @@ Booking: ahead
 Button: Book a table | https://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308
 ```
 
-The bar is at the front of this Barnsbury pub and the dining room at the back. In December 2026 the pie is a **suet-crust turkey leg, bacon and mushroom** one. Check the menu before you cross town for it.
+The bar is at the front of this Barnsbury pub and the dining room at the back. The pie changes with the season; in December 2026 it was a suet-crust turkey leg, bacon and mushroom one. Check the menu before you cross town for it.
 
 #### The Parlour
 
@@ -502,7 +502,7 @@ Booking: walk-in | Groups under six
 Button: Visit the website | http://putneypies.co.uk/
 ```
 
-A pie restaurant and bar at the foot of Putney Bridge. Over Christmas it closes from 23 to 30 December.
+A pie restaurant and bar at the foot of Putney Bridge.
 
 #### Bistro Freddie
 

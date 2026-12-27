@@ -3,7 +3,7 @@ title: "Kew Gardens: Tickets, Hours and Which Gate to Use"
 seoTitle: "Kew Gardens 2027: Tickets, Route & Best Glasshouses"
 description: "Kew Gardens adult tickets are £25 online in peak season and £17 off-peak; children are £2 online from September 2026. Hours drop to 10am–4pm in late October and 10am–3.15pm from 12 November, and Lion Gate is weekends only that winter."
 publishedAt: 2026-09-19
-updatedAt: 2026-12-21
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -27,7 +27,7 @@ faq:
   - q: "How much are tickets to Kew Gardens in 2026?"
     a: "Adult admission is £25 online or £28 at the gate in peak season, 2 September to 31 October, dropping to £17 online or £20 at the gate off-peak from 1 November to 31 January. Children aged 4 to 15 are £2 online or £4 at the gate, and under-4s are free. Disabled visitors and over-65s get a concession rate: £23 online at peak, £15 off-peak."
   - q: "Is there a cheaper way to visit Kew Gardens?"
-    a: "Every Tuesday from 8 September to 29 December 2026, £10 Tuesdays brings adult entry down to £10 online. Universal Credit and Pension Credit claimants pay £1 for themselves, plus one adult guest and up to four children at the same price, and young adults aged 16 to 29 or students pay £10 online in peak season and £7 off-peak."
+    a: "Yes. Universal Credit and Pension Credit claimants pay £1 for themselves, plus one adult guest and up to four children at the same price, and young adults aged 16 to 29 or students pay £10 online in peak season and £7 off-peak."
   - q: "How long do you need at Kew Gardens?"
     a: "Budget at least four hours. Kew covers around 320 acres, and the glasshouses, the Treetop Walkway and the grounds take more than three hours without rushing."
   - q: "Which entrance gate is best for Kew Gardens?"
@@ -42,7 +42,7 @@ Kew Gardens is a 320-acre UNESCO World Heritage Site on the Thames in southwest 
 > - **Time needed:** Allow at least **4 hours**; Kew covers **320 acres**.
 > - **Which gate:** **Victoria Gate** for the Tube (District line) or the Mildmay line (London Overground) into **Kew Gardens station**, 500m away. **Elizabeth Gate** for South Western Railway into **Kew Bridge station**, 800m away. From **2 November 2026 to 29 January 2027**, **Lion Gate is open weekends only**.
 > - **2026 tickets:** Adult is **£25 online / £28 at the gate** in peak season (**2 September–31 October**), dropping to **£17 / £20** off-peak. Children (4–15) are **£2 online / £4 at the gate**; concessions for disabled visitors and over-65s are **£23 online peak / £15 off-peak**. Book direct or through <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>.
-> - **£10 Tuesdays:** Every **Tuesday from 8 September to 29 December 2026**, adult entry drops to **£10 online**.
+> - **£10 Tuesdays:** Every **Tuesday from 8 September to 29 December 2026**, adult entry drops to **£10 online**. {until=2026-12-29}
 > - **Winter warning:** From **12 November 2026**, last entry is **2.30pm** and the gates shut at **3.15pm**.
 
 ```book-box
@@ -68,7 +68,7 @@ Kew runs seasonal pricing: peak from 2 September to 31 October, off-peak from 1 
 | Universal Credit / Pension Credit | £1.00 | £1.00 | £1.00 | £1.00 | One per claimant, plus one adult guest and up to 4 children at £1 each |
 | Local resident | £23.00 | £26.00 | £15.00 | £18.00 | Richmond, Kingston, Hammersmith, Fulham, Wandsworth and Hounslow; proof of address checked at the gate |
 
-Every **Tuesday from 8 September to 29 December 2026**, £10 Tuesdays brings adult entry down to £10 online (£11 with the optional donation).
+Every **Tuesday from 8 September to 29 December 2026**, £10 Tuesdays brings adult entry down to £10 online (£11 with the optional donation). {until=2026-12-29}
 
 *Prices above exclude the optional Gift Aid donation at checkout. Add at least 10% and, if you're a UK taxpayer, Kew can reclaim tax on the whole amount you pay.*
 

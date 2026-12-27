@@ -3,7 +3,7 @@ title: "Cutty Sark and the National Maritime Museum: Tickets, Hours and How to D
 seoTitle: "Cutty Sark Tickets 2027: £22 Plus Two Free Museums"
 description: "Cutty Sark costs £22 for adults and £11 for children aged 4 to 15; the National Maritime Museum and Queen's House beside it are free. Hours, discounts, the Observatory closure and winter events."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-28
+updatedAt: 2026-12-27
 reviewBy: 2027-03-15
 sites:
   - london
@@ -50,7 +50,7 @@ faq:
 > - **Royal Observatory:** closed since 2 November 2026 for refurbishment. The Meridian Courtyard is due to reopen in summer 2027.
 > - **Hours:** all three open daily **10am to 5pm**, last entry 4.15pm, closed **24, 25 and 26 December**.
 > - **Cheaper:** National Rail 2FOR1 covers Cutty Sark if you travel by train; £3 tickets for benefit claimants; 10% off with a Max Card.
-> - **Winter 2026/27:** Santa's Grotto and an open-air ice rink at the Queen's House.
+> - **Winter 2026/27:** an open-air ice rink at the Queen's House, to 3 January 2027. {until=2027-01-03}
 
 ```book-box
 Title: What to book in maritime Greenwich
@@ -210,11 +210,9 @@ RMG's own family itinerary spends 10am to noon on Cutty Sark, then has lunch at 
 
 All dates and prices are as published by RMG:
 
-- **Sea shanty singers on board:** the first weekend of every month, included in a ship ticket (5 and 6 December; 2 and 3 January).
-- **Shipkeeping Wednesdays:** the second Wednesday of each month, 11am to 3pm, drop-in and free with a ship ticket (9 December; 13 January).
-- **Santa's Grotto at the Queen's House:** Saturday 14 November to Thursday 24 December. £30 per person, £27 for Family Members, plus a £3 booking fee per transaction; under-1s free. It is a Snow Queen storytelling route ending with Father Christmas. The entrance is from Romney Road, not King William Walk.
-- **Queen's House Ice Rink:** 18 November to 3 January, 10am to 9pm, run by Tamarisk Events. Book through RMG's ice rink page; our [ice skating guide](/articles/ice-skating-london/) compares it with the other rinks.
-- **Queen's House concerts:** Trinity Laban's Aúrion on Thursday 26 November, 7.30pm (adult £16); the Hithertones' Christmas concert on Saturday 12 December at 6pm and 7.30pm (adult £18, child £8).
+- **Sea shanty singers on board:** the first weekend of every month, included in a ship ticket.
+- **Shipkeeping Wednesdays:** the second Wednesday of each month, 11am to 3pm, drop-in and free with a ship ticket.
+- **Queen's House Ice Rink:** 18 November to 3 January, 10am to 9pm, run by Tamarisk Events. Book through RMG's ice rink page; our [ice skating guide](/articles/ice-skating-london/) compares it with the other rinks. {until=2027-01-03}
 - **Chuck Ragan on Cutty Sark:** Tuesday 26 January 2027, 7pm to 10pm, £30 adults.
 
 ---

@@ -3,7 +3,7 @@ title: "Battersea Area Guide: The Power Station, the Park and the Pagoda"
 seoTitle: "Battersea Guide: Power Station, Chimney Lift & the Park"
 description: "A complete Battersea guide: inside the restored Power Station, the Chimney Lift ride up the chimney, Battersea Park and the Peace Pagoda, and the new Tube link."
 publishedAt: 2026-08-18
-updatedAt: 2026-10-26
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -213,8 +213,6 @@ Bread Street Kitchen and Street Pizza, both Gordon Ramsay restaurants at the Pow
 **Best time:** Late afternoon, for the view across the river to Chelsea and Albert Bridge.
 
 **Book ahead:** the Chimney Lift is timed entry and sells out at weekends — and check it is open at all, as it closes for maintenance.
-
-**Before Christmas**, JOIA on the roof of the art'otel shows a Christmas film every night from 19 November to 24 December 2026, after dinner; our [outdoor cinema guide](/articles/outdoor-cinema-london/) has the prices.
 
 Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-to-visit-london/) sets them side by side by what each is best for, how long it takes and the best day to go.
 

@@ -3,7 +3,7 @@ title: "King's Cross Area Guide: Coal Drops Yard, the British Library and the Ca
 seoTitle: "King's Cross Guide: Coal Drops Yard, Platform 9¾, Canal"
 description: "Coal Drops Yard, Granary Square, the British Library's free Treasures Gallery, Platform 9¾ and the 30-minute canal walk to Camden, plus the two stations."
 publishedAt: 2026-08-16
-updatedAt: 2026-11-26
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites:
   - london
@@ -115,7 +115,7 @@ The centre of the redevelopment. **Granary Square has more than a thousand chore
 
 **Coal Drops Yard** is the shopping half, in Victorian arches built in the 1850s to drop coal from rail wagons into carts below, with Thomas Heatherwick's two roofs kissing in the middle. Free to walk through.
 
-**From 26 November 2026 to 3 January 2027 the square also holds the free King's Cross Winter Market**, new for 2026; the dates and hours are in our [Christmas markets guide](/articles/christmas-markets-london/).
+**From 26 November 2026 to 3 January 2027 the square also holds the free King's Cross Winter Market**, new for 2026; the dates and hours are in our [Christmas markets guide](/articles/christmas-markets-london/). {until=2027-01-03}
 
 **The canal steps below the square are free seating**: a wide flight of stone terraces down to the water, facing west, which fill on a warm evening. You can bring your own lunch and sit without buying anything. Our guide to [eating outside in London](/articles/eat-outside-london/) maps more places like it.
 
@@ -129,7 +129,7 @@ The centre of the redevelopment. **Granary Square has more than a thousand chore
 
 *Coal Drops Yard's upper level.*
 
-In December the King's Cross Winter Market fills Granary Square, to 3 January 2027, and Christmas Under the Canopy runs to 23 December; details are in our [London Christmas markets guide](/articles/christmas-markets-london/).
+The King's Cross Winter Market fills Granary Square to 3 January 2027; details are in our [London Christmas markets guide](/articles/christmas-markets-london/). {until=2027-01-03}
 
 ### The two stations
 

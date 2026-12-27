@@ -3,7 +3,7 @@ title: "Marylebone Area Guide: The High Street, the Wallace Collection and Baker
 seoTitle: "Marylebone Guide: High Street & Wallace Collection"
 description: "A complete Marylebone guide: the village high street, the free Wallace Collection, Daunt Books, the Sherlock Holmes museum and Regent's Park on the doorstep."
 publishedAt: 2026-08-20
-updatedAt: 2026-10-31
+updatedAt: 2026-12-27
 reviewBy: 2027-01-26
 sites:
   - london
@@ -194,8 +194,6 @@ Opso and Kima face each other on Paddington Street, Taverna Ermou is on James St
 **Best time:** Sunday morning for the farmers' market, then the Wallace Collection when it opens.
 
 **Note:** The high street is largely shut by early evening. Marylebone is a daytime area.
-
-**Before Christmas**, Kitchen at Holmes on Baker Street shows Christmas films on its roof with a cheese fondue, Thursday to Sunday from 26 November to 20 December 2026; see our [outdoor cinema guide](/articles/outdoor-cinema-london/).
 
 Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-to-visit-london/) sets them side by side by what each is best for, how long it takes and the best day to go.
 

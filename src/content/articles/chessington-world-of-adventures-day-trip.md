@@ -3,7 +3,7 @@ title: "Chessington World of Adventures from London: Tickets, Trains and Rides"
 seoTitle: "Chessington World of Adventures: Tickets and Trains"
 description: "Chessington tickets are from £32 online and £68 at the gate, with the zoo and SEA LIFE included and under-90cm children free. It is in Zone 6, 36 minutes from Waterloo on Oyster. Every ride's height limit, Fastrack prices, and the days it is shut."
 publishedAt: 2026-10-03
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -24,7 +24,7 @@ faq:
   - q: "Is Chessington in London?"
     a: "Yes. It is in Greater London, and Chessington South station is in Zone 6 of the London fare zones. Every entrance to the resort is also inside the ULEZ."
   - q: "Is Chessington open in winter?"
-    a: "Only on set dates. Christmas at Chessington runs on selected days from 21 November to 24 December, and from 27 December 2026 to 3 January 2027 (Twixmas) with selected rides. It is closed on 25 and 26 December."
+    a: "Only on set dates. It opens with selected rides from 27 December 2026 to 3 January 2027. Christmas at Chessington ran on selected days from 21 November to 24 December 2026."
   - q: "What age is Chessington best for?"
     a: "Roughly 3 to 12. Most rides need 0.9m to 1.2m, the zoo and aquarium are included, and only one ride, Rattlesnake, needs 1.4m. Teenagers after big coasters will get more from Thorpe Park."
   - q: "Can you take a picnic into Chessington?"
@@ -35,7 +35,7 @@ faq:
 
 It is a park for families with children of about 3 to 12. Only one ride needs 1.4m, and there are four rides from 0.9m in the World of PAW Patrol land that opened in 2026.
 
-> 💡 **The Short Version:** **Best for children of about 3 to 12.** **Book online**: from **£32**, against **£68** at the gate, with the **zoo and SEA LIFE included** and **under-90cm free**. **Waterloo to Chessington South, 36 minutes, every half hour, £5.20 off-peak on Oyster or contactless**, then a **10-minute walk**. Driving, park for **£13** booked ahead, and check the ULEZ. **Open only on set dates in winter**: **Christmas at Chessington** runs on selected days from 21 November 2026 to 3 January 2027. **Or book through GetYourGuide**: the <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">official day ticket</a> can be **cancelled free up to 24 hours before**.
+> 💡 **The Short Version:** **Best for children of about 3 to 12.** **Book online**: from **£32**, against **£68** at the gate, with the **zoo and SEA LIFE included** and **under-90cm free**. **Waterloo to Chessington South, 36 minutes, every half hour, £5.20 off-peak on Oyster or contactless**, then a **10-minute walk**. Driving, park for **£13** booked ahead, and check the ULEZ. **Open only on set dates in winter**, with selected rides to 3 January 2027. **Or book through GetYourGuide**: the <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">official day ticket</a> can be **cancelled free up to 24 hours before**.
 
 ```book-box
 Title: Ways to book Chessington
@@ -52,7 +52,6 @@ Note: Day tickets are from £32 online and £68 at the gate. Under-90cm children
 | **Day ticket: theme park, zoo and SEA LIFE** | **From £32** | **£68** |
 | **Under 90cm** | **Free** | Free |
 | Adult and Pre-Schooler, Monday to Friday in term time | £29 | — |
-| Christmas Village and park entry, 21 November to 24 December 2026 | From £32 | — |
 | Chessington Annual Pass | From £64 a year | — |
 
 **The price depends on the date**: the cheapest days are weekdays in term time, and booking ahead saves up to £33 a head. **There is no family ticket.** Everyone 90cm and over needs a ticket, booked online to guarantee entry, and that includes passholders and carers; carers go free with accepted documentation. **Under-12s must be with someone aged 18 or over.**
@@ -103,7 +102,7 @@ The postcode is **KT9 2NE**, on the A243 Leatherhead Road, two miles from the M2
 
 **The park opens at 10:00** and closes between 16:00 and 19:00 depending on the date.
 
-> ⚠️ **Chessington opens only on selected days over Christmas**: every day to 24 December, then 27 December to 3 January. It is closed on 25 and 26 December. Check the [opening calendar](https://www.chessington.com/plan-your-visit/before-you-visit/opening-hours/) before you book.
+> ⚠️ **Chessington opens only on set dates in winter**, with selected rides to 3 January 2027. Check the [opening calendar](https://www.chessington.com/plan-your-visit/before-you-visit/opening-hours/) before you book.
 
 ### Howl'o'ween
 
@@ -111,7 +110,9 @@ Howl'o'ween 2026 ran on 3–4 and 10–11 October, then every day from 17 Octobe
 
 ### Christmas at Chessington 2026
 
-**Selected days from 21 November to 24 December 2026.** The Christmas Village, with a visit to Father Christmas's grotto and a toy workshop, comes with park entry from £32; park entry on its own is from £24. Entry includes the Christmas panto (Cinderella in 2026) and carollers. **Only selected rides open.** The gates open at 09:00 on Christmas dates and rides from 10:00. It is open every day to 24 December, the last day to see Father Christmas. The park then opens with selected rides from 27 December 2026 to 3 January 2027, from £20 and without the Christmas Village; it is closed on 25 and 26 December. Tiger Rock, Vampire, River Rafts, Zufari, Barrel Bail Out!, Croc Drop and Seastorm are closed for maintenance over the festive period.
+Christmas at Chessington ran on selected days from 21 November to 24 December 2026. The Christmas Village, with a visit to Father Christmas's grotto and a toy workshop, came with park entry from £32; park entry on its own was from £24. Entry included a panto (Cinderella in 2026) and carollers, and only selected rides opened.
+
+The park opens with selected rides from 27 December 2026 to 3 January 2027, from £20. Tiger Rock, Vampire, River Rafts, Zufari, Barrel Bail Out!, Croc Drop and Seastorm are closed for maintenance. {until=2027-01-03}
 
 ### Coming in 2027: Minecraft World
 

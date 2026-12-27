@@ -3,7 +3,7 @@ title: "St Paul's Cathedral: Tickets, Opening Times, the Dome Climb and Free Eve
 seoTitle: "St Paul's Cathedral Tickets, Hours & Dome Climb"
 description: "St Paul's Cathedral tickets at £27, opening hours, the 528-step dome climb, the crypt, the Treasures tour and free Evensong, with bag, photography and step-free rules."
 publishedAt: 2026-11-01
-updatedAt: 2026-11-19
+updatedAt: 2026-12-27
 reviewBy: 2027-02-01
 sites:
   - london
@@ -182,7 +182,7 @@ Services are free to attend, with no ticket and, for most, no booking. About thi
 - **Rules:** stay in your seat, and take no photographs or video during a service. You pass through the same security check as sightseers.
 - **St Dunstan's Chapel:** open for private prayer and candles whenever the Cathedral is open, free, with no ticket. Photography is not allowed.
 
-Advent services, carol services and concerts run through December. The Advent Carol Services on 28 and 29 November 2026 are free. Family Carols on 19 December and the 16:00 carol services on 23 and 24 December need tickets, and Handel's *Messiah* on 2 December and *A Celebration of Christmas* on 10 December are paid concerts. Our [Christmas in London guide](/articles/christmas-in-london/) covers the rest.
+Advent services, carol services and concerts run through December. In 2026 the Advent Carol Services on 28 and 29 November were free, Family Carols on 19 December and the 16:00 carol services on 23 and 24 December needed tickets, and Handel's *Messiah* and *A Celebration of Christmas* were paid concerts. Our [Christmas in London guide](/articles/christmas-in-london/) covers the rest.
 
 Our [carol services and Evensong guide](/articles/carol-services-evensong-london/) compares St Paul's with Westminster Abbey, Southwark Cathedral and St Martin-in-the-Fields.
 
