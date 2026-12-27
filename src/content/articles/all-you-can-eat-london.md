@@ -3,7 +3,7 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2027: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-03-15
 sites:
   - london
@@ -126,8 +126,6 @@ Button: Visit the website | https://www.thened.com/london/restaurants/neds-feast
 ```
 
 Named by 11 sources: two eat-as-much-as-you-like Sunday feasts inside the former Midland Bank headquarters on Poultry. [**Ned's Feast**](https://www.thened.com/london/restaurants/neds-feast) is in Millie's Lounge and the booths of The Nickel Bar, among the marble columns of the old banking hall: lobster, oysters, roasts with all the trimmings, salads, then cheese and desserts. [**Cecconi's Feast**](https://www.thened.com/london/restaurants/cecconis-feast), in Cecconi's and Malibu Kitchen, swaps some of the roast for pasta and pizza and ends on Italian desserts; its £120 includes a glass of prosecco. The price is the same at both. The higher price has free-flowing Champagne. Of the reviewers, Rayscafe notes that the lobster is boiled in advance and served cold, and Gary Eats titled his video "I wasn't impressed".
-
-On Sunday 27 December the feast is £140, or £210 with Champagne. {until=2026-12-27}
 
 ### The Glasshouse at The Grove, near Watford
 
@@ -380,8 +378,6 @@ Button: Visit the website | https://sanshun.co.uk/
 
 [Hot pot and Korean barbecue](https://sanshun.co.uk/) in one buffet: beef, pork, lamb, seafood and chicken to grill, plus sushi, bibimbap and desserts. Children are measured at reception. It closes at 9.30pm Sunday to Thursday and 10.30pm on Friday and Saturday, with last entrance an hour before.
 
-It is closed on 24 and 25 December. {until=2026-12-25}
-
 ---
 
 ## Hot pot
@@ -509,8 +505,6 @@ Button: Visit the website | https://rodiziorico.com/rodizio-rico-london.html
 *Rodizio Rico at The O2. Photo: [Andy Martin](https://maps.google.com/maps/contrib/101832575045909613341) on Google Maps.*
 
 [Grilled meats carved at the table](https://rodiziorico.com/rodizio-rico-london.html) plus a hot dish and salad buffet.
-
-A December price list runs until 26 December 2026, with a one-price dinner of £39.10 (£44.10 with dessert) every day. {until=2026-12-26}
 
 ### Fogo de Chão, Bishopsgate
 
@@ -882,7 +876,7 @@ Button: Visit the website | https://www.iguanas.co.uk/bottomless-tapas
 
 It is dine-in only and the whole table must take part. Dishes arrive at most three per two people at a time, and sides and desserts are extra. It may not run on some days at event locations (The O2, Wembley, Royal Festival Hall).
 
-It also runs all day on 24, 26 and 27 December and 1 to 3 January. {until=2027-01-03}
+It also runs all day from 1 to 3 January. {until=2027-01-03}
 
 ### Pick & Cheese, Covent Garden
 

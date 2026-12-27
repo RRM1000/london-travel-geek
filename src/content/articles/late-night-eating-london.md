@@ -5,8 +5,8 @@ description: "A caff open 24 hours since 1953, Whitechapel lamb chops and a fry-
 heroImage: "../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg"
 heroImageAlt: "The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk"
 publishedAt: 2026-06-25
-updatedAt: 2026-12-07
-reviewBy: 2027-01-01
+updatedAt: 2026-12-27
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Food and drink"

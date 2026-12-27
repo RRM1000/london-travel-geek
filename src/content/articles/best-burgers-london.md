@@ -3,10 +3,10 @@ title: "The Best Burgers in London, Cross-Referenced Across Every Major List and
 seoTitle: "Best Burgers in London 2027: Ranked Across Every List"
 description: "Not our opinion. Every burger here is ranked by how many independent awards, critics and reviewers name it — and by what the National Burger Awards judges actually cooked against."
 publishedAt: 2026-08-31
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
-reviewBy: 2027-01-04
+reviewBy: 2027-03-16
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -20,7 +20,7 @@ faq:
   - q: "Do I need to book a table for a burger in London?"
     a: "Mostly no. Dumbo and Chuck's take no reservations, and Bleecker, Supernova, Manna and Jupiter Burger are counters. The exceptions are restaurants rather than burger shops: Dove, Blacklock, Dover Street Counter, Burger & Beyond, Heard, Black Bear's restaurants and Burger & Lobster all take bookings."
   - q: "Where can I get a cheap burger in London?"
-    a: "In November 2026 Supernova's two cheeseburgers are £10 each, Manna's single smash burger is £10.90 and its double £13.90, and Beer + Burger Store's single cheeseburger, with fries, is £12."
+    a: "In November 2026 Supernova's two cheeseburgers were £10 each, Manna's single smash burger was £10.90 and its double £13.90, and Beer + Burger Store's single cheeseburger, with fries, was £12."
   - q: "What is a smash burger, and is that all London does now?"
     a: "A thin patty pressed hard onto a hot surface so the crust caramelises across the whole face. It dominates — Supernova, Manna, Jupiter, Dumbo, Bake Street, Chuck's and Heard are all smash. The counterweight is the thick dry-aged patty: Dove and Blacklock cook that instead, and they are the ones worth booking."
 heroImage: "../../assets/articles/best-burgers-london/patty-and-bun.jpg"
@@ -82,6 +82,8 @@ Button: Visit the website | https://www.bleecker.co.uk/
 The menu is short: **a cheeseburger, a bacon cheeseburger, a double, a bacon double, a blue burger and a plant-based Symplicity burger**, on beef aged at least 40 days from UK native breeds. The cheeseburgers come with onion and house sauce and no lettuce or tomato. The **Bacon Double Cheeseburger** is what it took to the National Burger Awards 2026 final.
 
 Add a shake (vanilla, cherry, Oreo or chocolate), made with Bleecker's soft serve, to cut through the salt and fat. The shops are counters and paper, no ceremony.
+
+Every branch is closed on Monday 11 January 2027. {until=2027-01-11}
 
 ### The Plimsoll, Finsbury Park
 
@@ -325,7 +327,6 @@ A thick, dry-aged patty cooked pink. These are restaurants that make a burger, n
 What to order: 50-day dry-aged burger with gorgonzola
 Price: £18 a head as a supplement
 Opening times: Tue–Sat dinner, Thu–Sun lunch
-Closed: 21 to 27 December
 Where: 31 Kensington Park Road, off Portobello Road
 Booking: ahead | SevenRooms, or the walk-in waitlist
 Button: Book a table | https://www.sevenrooms.com/explore/Dove/reservations/create/search/

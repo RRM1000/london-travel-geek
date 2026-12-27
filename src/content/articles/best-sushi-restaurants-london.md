@@ -9,9 +9,9 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tu
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-10
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-04
+reviewBy: 2027-01-22
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -388,7 +388,7 @@ Nobuhisa Takahashi, previously at Nobu, and his wife Yuko opened in the winter o
 
 The price is for its winter menu. It cannot cater for intolerances either.
 
-**Bookings go through a request form only, not phone, email or Instagram. February 2027 opens at noon on Friday 1 January, and March on Monday 1 February.**
+**Bookings go through a request form only, not phone, email or Instagram. Each month opens at noon on the 1st of the month before, so March 2027 opens on Monday 1 February.**
 
 ### Cubé, Mayfair — omakase at a counter or a table
 
@@ -461,7 +461,6 @@ On Reddit one diner left hungry after the dinner menu; another calls it a specia
 What to order: The 12-course omakase
 Price: £230 a head, service included
 Sittings: Tue–Wed 7pm, Thu–Sat 6pm and 8.30pm
-Closed: 23 to 30 December and 1 January
 Age limit: 14 and over
 Where: 100 Liverpool Street, ninth floor, EC2M 2AT
 Booking: ahead | Weeks ahead; paid in advance
@@ -471,6 +470,8 @@ Button: Book a table | https://www.luna-omakase.com/reservations
 The second omakase from the team behind Juno, hidden inside Los Mochis above Liverpool Street, with 12 seats and a menu in a Sosaku style, meaning classic Edomae technique with unexpected ingredients. The Nudge picks it for the skyline.
 
 Service begins promptly for everyone at once.
+
+Luna is closed until 30 December and on 1 January. {until=2027-01-01}
 
 ### Kikuchi, Fitzrovia — a sushi bar since 1998
 

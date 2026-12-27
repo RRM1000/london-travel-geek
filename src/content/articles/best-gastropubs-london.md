@@ -9,10 +9,10 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_H
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-19
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
-reviewBy: 2027-01-05
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -215,7 +215,9 @@ Button: Visit the pub's site | https://www.harwoodarms.com/
 
 One of two London pubs with a **Michelin star**; the other is [The Kerfield Arms](/articles/michelin-star-restaurants-london/). Brett Graham of The Ledbury has been a director since 2009, and head chef Josh Cutress came from there too. **Game is the menu**: the **venison Scotch egg** is the thing to order at the bar (more in our [Scotch eggs guide](/articles/best-scotch-eggs-london/)), and Time Out's pick in the dining room was roast muntjac with celeriac and pickled pear. On a backstreet off Fulham Broadway.
 
-Lunch is also served on Thursday 3, 10 and 17 December 2026. It is closed from 24 to 26 December 2026 and reopens at 4pm on 27 December, and New Year's Eve is a three-course menu at £120. The largest table seats eight. You can bring one bottle of wine per person, at £40 corkage.
+The largest table seats eight. You can bring one bottle of wine per person, at £40 corkage.
+
+New Year's Eve is a three-course menu at £120. {until=2026-12-31}
 
 ---
 
@@ -283,7 +285,7 @@ Button: Visit the pub's site | https://www.theparakeetpub.com/
 
 A pub at the front and a dining room at the back. Chef **Ben Allen, previously at Brat**, runs a kitchen built around **cooking over flame**. The steaks and the fish are Hot Dinners' picks.
 
-Dinner starts at 6pm Monday to Thursday and 5.30pm on Friday and Saturday. In December only, there is lunch Tuesday to Friday from noon to 2.30pm. The pub is open noon to midnight Monday to Saturday.
+Dinner starts at 6pm Monday to Thursday and 5.30pm on Friday and Saturday. The pub is open noon to midnight Monday to Saturday.
 
 ### The Cadogan Arms, Chelsea — the award-winning restoration
 
@@ -387,7 +389,7 @@ Button: Visit the pub's site | https://www.anchorandhopepub.co.uk/
 
 A few doors from the Young Vic. The menu is European, **vitello tonnato one day, potted shrimps on toast the next**, with puddings Hot Dinners rates. The same team later opened The Clarence Tavern.
 
-It closes after lunch on 20 December 2026 and reopens for dinner on 4 January 2027.
+It is closed until dinner on 4 January 2027. {until=2027-01-03}
 
 ### The Pelican, Notting Hill — the steak that went viral
 
@@ -428,7 +430,9 @@ Button: Book a table | https://www.cantonarms.com/bookings/
 
 An old South Lambeth boozer **ranked eleventh in the country**. The menu is written daily, with big pots to share such as beef shin bourguignon and a seven-hour Salt Marsh lamb shoulder.
 
-The bar stays open when the kitchen is closed. The pub closes after lunch on 23 December 2026 and reopens on 5 January 2027.
+The bar stays open when the kitchen is closed.
+
+The pub is closed until 5 January 2027. {until=2027-01-04}
 
 ### The Drapers Arms, Islington — a pie that funds a charity
 

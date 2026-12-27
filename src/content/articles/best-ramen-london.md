@@ -3,8 +3,8 @@ title: "The Best Ramen in London: Tonkotsu, Chicken Broth and Brothless Bowls"
 seoTitle: "Best Ramen in London 2027: Tonkotsu to Abura Soba"
 description: "Where to eat ramen in London by broth style: pork-bone tonkotsu, chicken paitan, brothless abura soba, halal and vegan bowls, with menu prices and booking rules."
 publishedAt: 2026-10-28
-updatedAt: 2026-12-04
-reviewBy: 2027-01-04
+updatedAt: 2026-12-27
+reviewBy: 2027-03-20
 sites:
   - london
 canonicalSite: london
@@ -153,6 +153,8 @@ Ian Wheatley left an office job, worked six months at Ippudo and launched Monoho
 The **Shouyu Tonkotsu (£15.50, £16.50 large)** is soy seasoning in creamy pork soup with pork belly and wood ear mushrooms. The **Abura Soba (£16, £17)** is brothless: thick chewy noodles in a sesame-oil sauce with slow-cooked pork, fried shallots, cayenne and a very soft poached egg. The **Spicy Tonkotsu (£19, £20)** adds spicy miso pork mince, and the **Vegan Tan Tan Men (£18.50, £19.50)** has a creamy sesame soup with spicy miso-fried soy mince. A marinated egg is £2.50 extra on the soup bowls.
 
 Monohon is closed on bank holidays. The counter seats nine in a row, and there is one table for four or five, easiest to get if you arrive before the 17:00 opening.
+
+It is closed until Monday 4 January 2027. {until=2027-01-03}
 
 ### Ramen Moto
 

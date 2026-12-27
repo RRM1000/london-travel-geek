@@ -5,8 +5,8 @@ description: "All six of London's three-Michelin-star restaurants, the rooms wor
 heroImage: "../../assets/articles/special-occasion-restaurants-london/rules-exterior.jpg"
 heroImageAlt: "A vintage green Rolls-Royce parked outside Rules restaurant in Covent Garden, beneath red awnings reading Rules, Est 1798"
 publishedAt: 2026-06-25
-updatedAt: 2026-12-04
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -18,7 +18,7 @@ faq:
   - q: "How far ahead do I need to book?"
     a: "Months for the three-star rooms and for River Café's terrace. Weeks for most one-star restaurants. Sushi Tetsu releases seven seats in batches and they go in minutes."
   - q: "What is the cheapest way to eat at a Michelin-starred restaurant in London?"
-    a: "Lunch, and the gap is bigger than most people expect. Chez Bruce's weekday set lunch is £48.50 for three courses. Restaurant Gordon Ramsay's festive lunch is £175 against £190 à la carte, and The Ledbury's six-course lunch is £220 against £295 at dinner."
+    a: "Lunch, and the gap is bigger than most people expect. La Trompette in Chiswick serves three courses for £45, Wednesday to Friday, and The Ledbury's six-course lunch is £220 against £295 at dinner."
   - q: "Which London restaurant is best for a proposal?"
     a: "Clos Maggiore in Covent Garden: a blossom-covered conservatory with a fire. Book the conservatory specifically, well ahead, and say why."
   - q: "Is Dinner by Heston still open?"
@@ -60,8 +60,8 @@ London has **six three-Michelin-star restaurants** in the 2026 guide, and a seco
 *££££ · 68 Royal Hospital Road · book months ahead*
 
 ```venue-card
-What to order: The lunch menu, the cheapest way in
-Price: Festive lunch £175, à la carte £190
+What to order: The three-course à la carte
+Price: À la carte £190, Prestige menu £225
 Closed: Sunday and Monday
 Atmosphere: Small and quiet
 Where: 68 Royal Hospital Road, 14 min from Sloane Square
@@ -414,9 +414,8 @@ A starred restaurant's lunch is the same kitchen and room as dinner for less.
 **Set lunches, cheapest first:**
 
 * **La Trompette**, Chiswick — **£45** for three courses, Wednesday to Friday.
-* **Chez Bruce**, Wandsworth — **£48.50** for three courses on the weekday set lunch, Tuesday to Friday; the standard lunch is **£68.50**.
-* **Hélène Darroze at The Connaught** — à la carte is served **at lunch only**, and two courses start at about £70, against £230 for the five-course tasting menu: the cheapest three-star lunch on this page. It is not served in December.
-* **Restaurant Gordon Ramsay**, Chelsea — **£175** for the festive lunch menu dated 1 December 2026, Tuesday to Saturday, against £190 à la carte and £225 for the Prestige menu.
+* **Chez Bruce**, Wandsworth — **£68.50** for three courses at the standard lunch. The weekday set lunch, **£48.50** in 2026, returns in the new year. The restaurant is closed from 4 January until the evening of 19 January 2027.
+* **Hélène Darroze at The Connaught** — à la carte is served **at lunch only**, and two courses start at about £70, against £230 for the five-course tasting menu: the cheapest three-star lunch on this page.
 * **The Ledbury**, Notting Hill — **£220** for six courses at lunch against **£295** for dinner. A £75 saving on the same kitchen.
 
 **Where lunch does not help:** Core by Clare Smyth saves only £30 at lunch, and Alain Ducasse at The Dorchester publishes no set lunch at all — its cheapest route in is the £215 three-course menu.

@@ -5,7 +5,7 @@ description: "Michelin's African selection for London is three restaurants and a
 heroImage: "../../assets/articles/best-west-african-restaurants-london/chishuru-dining-room.jpg"
 heroImageAlt: "The dining room at Chishuru: green leather chairs at pale timber tables, a faceted wooden bar front, and glasses hanging above the open pass"
 publishedAt: 2026-06-11
-updatedAt: 2026-12-01
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-19
 sites: [london]
@@ -101,7 +101,7 @@ The kitchen cooks across three Nigerian traditions, Yoruba, Igbo and Hausa, and 
 
 Tables are inscribed with Nsibidi, the ideographic script of southeastern Nigeria, and the wine list is entirely French. The kitchen lists dietary requirements it cannot accommodate; read that page before booking a group.
 
-It closes on 24 and 25 December 2026, opens on New Year's Eve, then shuts for its holiday and reopens for dinner on Monday 18 January 2027. {until=2027-01-17}
+It opens on New Year's Eve, then shuts for its holiday and reopens for dinner on Monday 18 January 2027. {until=2027-01-17}
 
 ### Akoko, Fitzrovia — twelve courses and a hand-washing ritual
 

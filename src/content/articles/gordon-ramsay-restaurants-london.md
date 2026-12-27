@@ -5,8 +5,8 @@ description: "Every Gordon Ramsay restaurant open in London, from three Michelin
 heroImage: "../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg"
 heroImageAlt: "A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid with white cloths for service"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-09
-reviewBy: 2027-01-05
+updatedAt: 2026-12-27
+reviewBy: 2027-02-08
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -37,7 +37,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
 > - **A cheaper lunch:** **Pétrus** has a four-course lunch at £59, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
 > - **£20 or less:** **Street Pizza** is £20 bottomless, and **Street Burger** is £17.50 with fries.
-> - **A set menu under £35:** Heddon Street Kitchen, Gordon Ramsay Bar & Grill and Bread Street Kitchen St Paul's serve two festive courses for £29 or three for £34 (December 2026).
+> - **A set menu under £35:** Heddon Street Kitchen and Gordon Ramsay Bar & Grill serve two courses for £29 or three for £34, Monday to Friday until 5pm (December 2026).
 
 > 📊 **The evidence behind this guide.**
 > **27 independent sources carrying 52 citations** across **13 named restaurants**. **11 restaurants are named by two or more independent sources.**
@@ -243,7 +243,9 @@ Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat-bishops
 
 Asian-inspired plates and a raw bar with 360-degree views, on the same top floor of 22 Bishopsgate as High. Reviewers single out the Iberico pork chop ("a showstopper", Luxury London), padron peppers with a basil dip and a nori martini finished with soy sauce. Elite Traveler calls it the playful cousin of High, best as a social evening rather than a purist's one.
 
-It is a bar as much as a restaurant. **From 16 November to 30 December it closes at 2am every night.** Smart shorts, jeans and trainers are fine.
+It is a bar as much as a restaurant. On Sunday it closes at 11pm. Smart shorts, jeans and trainers are fine.
+
+It closes at 2am every night until 30 December. {until=2026-12-30}
 
 ### Bread Street Kitchen 22 Bishopsgate, The City
 
@@ -264,7 +266,9 @@ Button: Book a table | https://www.gordonramsayrestaurants.com/bread-street-kitc
 
 The brasserie one floor below Lucky Cat. Foodepedia called the pork chop "the best pork I've eaten outside of Spain"; the Australian wagyu sirloin is £72.
 
-**From 16 November to 30 December it closes at 2am.** The Beef Wellington is also a £115-a-head group menu.
+The Beef Wellington is also a £115-a-head group menu.
+
+It closes at 2am every night until 30 December. {until=2026-12-30}
 
 ---
 
@@ -290,7 +294,7 @@ Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat/book-a-
 
 The original, opened in 2019 and reviewed harshly at the time. Time Out's three-star review says "the food is excellent"; Country & Town House later titled its review "remains top of its game". The menu is meant to be shared: sushi and sashimi, bao, and robata-grilled meat and fish as well as the chicken.
 
-The express lunch is on the festive menu, and is £40 for three courses. The three tasting menus (the middle one is £100) must be ordered by the whole table, and a 15% service charge is added.
+The express lunch is £40 for three courses. The three tasting menus (the middle one is £100) must be ordered by the whole table, and a 15% service charge is added.
 
 ### The River Restaurant, The Savoy
 
@@ -386,7 +390,7 @@ Open since September 2026 in the Sea Containers hotel. The menu also covers oyst
 
 ```venue-card
 What to order: The Beef Wellington Experience
-Price: £95 a head for the Wellington; festive menu £29 or £34
+Price: £95 a head for the Wellington; set menu £29 or £34
 Opening times: Daily
 HDN bar: Wed–Sat 5pm to 1am, walk-in only
 Outside: A terrace
@@ -407,7 +411,7 @@ A two-floor brasserie off Regent Street. **The Beef Wellington Experience is for
 
 ```venue-card
 What to order: Beef Wellington for two, £130
-Price: £££; festive menu £29 or £34
+Price: £££; set menu £29 or £34
 Opening times: From 7am; to 10pm Sun–Thu, 10:30pm Fri–Sat
 Good for: Four or more, who can share Gordon's Cuts at £135 a head
 Where: 10–13 Grosvenor Square, W1K 6JP
@@ -445,7 +449,7 @@ Four more branches of the all-day brasserie. The roast board is for two or more,
 | --- | --- | --- | --- |
 | **Street Burger** (Charing Cross Road, Farringdon, The O2) | A burger and fries | From £17.50 | £20 at The O2 |
 | **Street Pizza** (St Paul's, Battersea) | Bottomless pizza | £20, every day | Walk-ins when there is room; 90 minutes of bottomless Prosecco is £24 extra at St Paul's |
-| **Heddon Street Kitchen, Bar & Grill Mayfair, Bread Street Kitchen St Paul's** | Festive set menu | £29 for two courses, £34 for three | December 2026 {until=2026-12-31} |
+| **Heddon Street Kitchen, Bar & Grill Mayfair** | Set menu, December 2026 | £29 for two courses, £34 for three | Monday to Friday until 5pm, up to six guests |
 | **Lucky Cat Mayfair** | Express lunch, two or three courses | £35 or £40 | Monday to Friday, noon to 6pm |
 | **The River Restaurant** | Two-course lunch | £44 | Lunch only |
 | **Pétrus** | Four-course lunch | £59 | Tuesday to Friday, pre-booked only |
@@ -486,7 +490,7 @@ Booking: walk-in | When there is room; booking recommended
 
 *A burger at Street Burger. Photo: [Miniscalco Marco](https://maps.google.com/maps/contrib/101920930319726181642) on Google Maps.*
 
-MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. Farringdon is a minute from the station and closes for the whole festive period, including Christmas Day and New Year's Eve; the Charing Cross Road branch has no wheelchair-accessible toilet.
+MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. Farringdon is a minute from the station; the Charing Cross Road branch has no wheelchair-accessible toilet.
 
 ### Plane Food, Heathrow Terminal 5
 
@@ -525,7 +529,6 @@ The group lists two Pizza East restaurants. The Stratford one is beside Queen El
 
 * **Book High by day and time, not by table.** It has one 7pm start, Tuesday to Saturday, and 12 seats.
 * **Know which room you are booking.** Lucky Cat and Restaurant Gordon Ramsay High share the 60th floor of 22 Bishopsgate, and Bread Street Kitchen is one floor below; Lucky Cat Mayfair and Lucky Cat 22 Bishopsgate are separate restaurants.
-* **Check the festive hours.** At 22 Bishopsgate the opening hours change from 16 November to 30 December.
 * **At the Savoy, three restaurants share one door.** Restaurant 1890, Savoy Grill and The River Restaurant each have their own booking page.
 * **Book through the restaurant's own page.** Michelin's entries for the starred restaurants say each one manages its own bookings.
 

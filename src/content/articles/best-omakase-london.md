@@ -5,8 +5,8 @@ description: "London omakase compared by price: what you get for £25, £60, £1
 heroImage: "../../assets/articles/best-sushi-restaurants-london/cube-mayfair-omakase-at-a-counter-or-a-table.jpg"
 heroImageAlt: "The timber-panelled room at Cubé in Mayfair, with chairs along a wooden counter that wraps around the open kitchen"
 publishedAt: 2026-12-24
-updatedAt: 2026-12-24
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-01-22
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -20,7 +20,7 @@ faq:
   - q: "What is the cheapest omakase in London?"
     a: "For a chef serving you at a counter, Sushi Kyu's seven-piece lunch at £51.80 and its pre-theatre menu at £59, then Sushi Atelier's 15 pieces at £62. Yashin Sushi and Dinings SW3 sell smaller omakase plates from £25 and £37."
   - q: "How far ahead do I need to book?"
-    a: "A few days for Sushi Kyu, Sushi Atelier, Cubé and Mayha. Juno and Luna need weeks. Sushi Tetsu releases its tables on Mondays at noon for the following week. Takahashi opens each month at noon on the 1st of the month before, so February 2027 opens on 1 January."
+    a: "A few days for Sushi Kyu, Sushi Atelier, Cubé and Mayha. Juno and Luna need weeks. Sushi Tetsu releases its tables on Mondays at noon for the following week. Takahashi opens each month at noon on the 1st of the month before, so March 2027 opens on 1 February."
   - q: "Can I have omakase if I have an allergy or don't eat fish?"
     a: "Often not. Takahashi and Humble Chicken do not adapt their menus at all, and everything at The Araki is fish or shellfish. Juno and Luna cook without gluten, nuts or celery, but cannot cater for anything else. Ask before you pay, because several counters take the money when you book."
   - q: "Do you tip at an omakase restaurant in London?"
@@ -174,7 +174,7 @@ Lunch is two starters, a salad, nigiri, a rice bowl and dessert. A £78 bento is
 
 ```venue-card
 What to order: The £100 lunch tasting menu
-Price: Lunch £100, pre-theatre £55; December dinner menus £150 and £200
+Price: Lunch £100, pre-theatre £55; dinner £150 and £200 (December 2026)
 What you get: Small dishes, tempura, a main course, sushi and dessert
 Also at lunch: Sushi set £39, chicken teriyaki set £29
 Corkage: £30 a bottle
@@ -200,7 +200,7 @@ Booking: hard | A month opens at noon on the 1st of the month before
 Button: Request a table | https://www.takahashi-restaurant.co.uk/rsvp
 ```
 
-Nobuhisa Takahashi, who used to cook at Nobu, and his wife Yuko serve eight people a night, a long way from the Mayfair counters and for about half the price of some of them. Small dishes come first, then nigiri one piece at a time. Bookings for February 2027 open at noon on Friday 1 January, and March on Monday 1 February. Requests go through the form on its site only.
+Nobuhisa Takahashi, who used to cook at Nobu, and his wife Yuko serve eight people a night, a long way from the Mayfair counters and for about half the price of some of them. Small dishes come first, then nigiri one piece at a time. Bookings for each month open at noon on the 1st of the month before, so March 2027 opens on Monday 1 February. Requests go through the form on its site only.
 
 ### Sushi Tetsu, Clerkenwell
 

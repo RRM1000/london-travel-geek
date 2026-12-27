@@ -5,9 +5,9 @@ description: "Duck pressed at your table, unapologetic bourgeois cooking above a
 heroImage: "../../assets/articles/best-french-restaurants-london/l-escargot.jpg"
 heroImageAlt: "The green awnings and frontage of L'Escargot on Greek Street"
 publishedAt: 2026-09-10
-updatedAt: 2026-12-01
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-04
+reviewBy: 2027-01-08
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -19,11 +19,11 @@ faq:
   - q: "Where can I eat classic French bistro food in London?"
     a: "Bouchon Racine in Clerkenwell does classic bistro cooking: escargots, duck confit and steak tartare. La Poule au Pot in Belgravia serves coq au vin and beef bourguignon in an interior little changed since the 1960s."
   - q: "What is canard à la presse?"
-    a: "A duck carved and then pressed at your table to extract the juices for the sauce, using a silver press. Otto's on Gray's Inn Road performs it as a five-course menu at £250 a head for a minimum of two, and it has to be pre-booked (checked 1 December 2026)."
+    a: "A duck carved and then pressed at your table to extract the juices for the sauce, using a silver press. Otto's on Gray's Inn Road performs it as a five-course menu at £250 a head for a minimum of two, and it has to be pre-booked (December 2026)."
   - q: "Which London restaurant is most romantic?"
     a: "La Poule au Pot in Belgravia has an interior of dried flowers and bric-à-brac that its own site says has changed little since the 1960s, and outdoor seating in the warmer months. Harden's guide has voted it best for romance."
   - q: "Is French food in London expensive?"
-    a: "The starred rooms are. For less, Galvin La Chapelle's Sunday lunch is £52 for two courses or £58 for three (checked 1 December 2026)."
+    a: "The starred rooms are. For less, Galvin La Chapelle's Sunday lunch is £52 for two courses or £58 for three (December 2026)."
 ---
 
 French cooking in London runs from two three-star hotel dining rooms to a Farringdon pub upstairs doing bourgeois classics.
@@ -34,7 +34,7 @@ French cooking in London runs from two three-star hotel dining rooms to a Farrin
 > - **The bistro revival:** **Bouchon Racine** above a Clerkenwell pub, named best restaurant in the UK at the 2026 National Restaurant Awards. Closed Sunday and Monday.
 > - **The duck:** **Otto's** on Gray's Inn Road, which presses duck at your table as a £250-a-head menu for two or more. Pre-booking is required.
 > - **The cheaper way in:** **Pique-Nique** in Bermondsey (four sources), a rotisserie from the Casse-Croûte team, and it takes bookings on OpenTable where Casse-Croûte takes walk-ins and phone calls.
-> - **Lunch:** Galvin La Chapelle's Sunday lunch is £52 for two courses (checked 1 December 2026).
+> - **Lunch:** Galvin La Chapelle's Sunday lunch is £52 for two courses (December 2026).
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 114 citations** across **72 named restaurants**. **19 restaurants are named by two or more independent sources; 27 carry a dated Good Food Guide listing.**
@@ -171,7 +171,7 @@ The house dish is on the menu alongside **coq au vin**, **bœuf bourguignon** an
 What to order: Pressed duck, five courses
 Duck menu: £250 a head, for two or more
 Opening times: Lunch Tue–Fri, dinner Tue–Sat
-Christmas: Shuts after lunch on 23 December, reopens 8 January 2027
+Closed: Until 8 January 2027
 Where: Gray's Inn Road
 Booking: ahead | Duck by pre-booking only; £50 a head to cancel inside a week
 Button: Visit the website | https://www.ottos-restaurant.com/
@@ -401,7 +401,7 @@ Button: Visit the website | https://galvinrestaurants.com/s/galvin-la-chapelle
 
 **A Michelin-starred dining room in a Grade II listed former school**, with soaring stone ceilings and arched windows.
 
-The Michelin Guide calls the cooking classically French; Galvin's own site calls the menu Mediterranean. Besides the raviolo, expect wood-fired Anjou pigeon and barbecued Cornish monkfish. The tasting menu price was checked on 1 December 2026.
+The Michelin Guide calls the cooking classically French; Galvin's own site calls the menu Mediterranean. Besides the raviolo, expect wood-fired Anjou pigeon and barbecued Cornish monkfish. The tasting menu price is from December 2026.
 
 ![Sliced duck breast with red cabbage and a dark sauce](../../assets/articles/best-french-restaurants-london/galvin-la-chapelle.jpg)
 *Galvin La Chapelle, Spitalfields. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/4286655868), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -422,7 +422,7 @@ Button: Visit the website | https://www.chezbruce.co.uk/
 
 **A neighbourhood restaurant that the Michelin Guide credits with a standard of cooking held for over 20 years.**
 
-The Michelin Guide describes traditional, carefully prepared dishes built on quality seasonal produce. The lunch price excludes service (checked 1 December 2026).
+The Michelin Guide describes traditional, carefully prepared dishes built on quality seasonal produce. The lunch price excludes service (December 2026).
 
 After the January break it reopens on the evening of the 19th.
 
@@ -437,7 +437,7 @@ After the January break it reopens on the evening of the 19th.
 
 ### Borough Market
 
-The cheapest French lunch is at the stalls of **Borough Market**, where Camille sits on Stoney Street. Jumi Cheese sells raclette there. The market is open 10am to 5pm Tuesday to Friday, 9am to 5pm Saturday and 10am to 4pm Sunday, and on Mondays in December.
+The cheapest French lunch is at the stalls of **Borough Market**, where Camille sits on Stoney Street. Jumi Cheese sells raclette there. The market is open 10am to 5pm Tuesday to Friday, 9am to 5pm Saturday and 10am to 4pm Sunday.
 
 #### Pre-theatre and set lunch
 

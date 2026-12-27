@@ -3,7 +3,7 @@ title: "New Restaurants in London: What Opened from October to December 2026, an
 seoTitle: "New Restaurants in London: December 2026 Openings"
 description: "London's new restaurants, bars and cafés: Tom Booton's Ralphie's, Lenny's New Haven pizza, Dishoom Borough, Wright Brothers Covent Garden, Din Tai Fung King's Cross, and the closures."
 publishedAt: 2026-11-24
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-01-08
 sites: [london]
 canonicalSite: london
@@ -20,16 +20,16 @@ faq:
   - q: "Which new London restaurants opened in November 2026?"
     a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
-    a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, Planque in Haggerston served its last dinner on 19 December and e5 Bakehouse in London Fields traded for the last time on 20 December. Three more go in January 2027: Dinner by Heston Blumenthal on 9 January, Mambow in Clapton at the end of the month and Brooklands by Claude Bosi at The Peninsula."
+    a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, Planque in Haggerston served its last dinner on 19 December and e5 Bakehouse in London Fields traded for the last time on 20 December. Three more go in January 2027: Dinner by Heston Blumenthal on 9 January, Mambow in Clapton on 30 January and Brooklands by Claude Bosi at The Peninsula."
 ---
 
-<!-- Monthly page: refreshed near the end of each month. This edition (23 December 2026) covers openings from mid-October to December 2026, plus January and early 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
+<!-- Monthly page: refreshed near the end of each month. This edition (27 December 2026) covers openings from mid-October to December 2026, plus January and early 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
 
 **December 2026.** London's new restaurants, bars and cafés from mid-October to December 2026, the openings due in January and early 2027, and the notable closures. Each entry says what to order and whether you can book.
 
 > 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** opened its soup dumpling restaurant at King's Cross on 1 December. **[Tiernan & Sons](#tiernan--sons-highbury)** has turned the old Black Axe Mangal into an Irish pub, and **[The Hero's Return](#the-heros-return-battersea-power-station)** is a new riverside pub at Battersea Power Station. In January, **[Homer Lobster](#homer-lobster-soho)** opens in Soho on the 11th and **[Lucca](#lucca-chelsea)** in Chelsea on the 15th. **[Dinner by Heston Blumenthal](#dinner-by-heston-blumenthal-knightsbridge)** serves its last meal on 9 January.
 
-*Opening dates as announced by the restaurants and the trade press up to 23 December 2026. The page is refreshed at the end of each month.*
+*Opening dates as announced by the restaurants and the trade press up to 27 December 2026. The page is refreshed at the end of each month.*
 
 ---
 
@@ -50,8 +50,6 @@ Button: Visit the website | https://www.londonmuseum.org.uk/smithfield/
 ```
 
 The London Museum opened in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks. Our [London Museum guide](/articles/london-museum-guide/) covers the galleries upstairs and down.
-
-The museum is closed from 24 to 26 December. {until=2026-12-26}
 
 ### Wright Brothers, Covent Garden
 
@@ -105,7 +103,6 @@ Tom Booton ran the kitchen at The Dorchester's Grill; this is his first restaura
 ```venue-card
 What to drink: A Penicillin or a Hawaiian Stone Sour
 Opened: 23 November 2026
-Closed: 23 to 26 December, and 1 to 7 January
 Where: 1A Earlham Street, WC2H 9LL · Leicester Square
 Button: Visit the website | https://www.schofieldsbar.com/
 ```
@@ -610,7 +607,7 @@ Seating: Counter seats for a quick bowl
 Button: Visit the website | https://adeliarestaurant.com/
 ```
 
-Thomas Texido, formerly in operations at Big Mamma and MJMK, opens a pasta bar in the old Bistro Union space, with pasta shipped from Gragnano. [Hot Dinners lists](https://www.hot-dinners.com/2026111015515/Gastroblog/Latest-news/adelia-fresh-pasta-restaurant-abbeville-clapham) spaghetti al limone with butter, Parmigiano and basil, ziti alla genovese with slow-cooked beef shin and wild boar pappardelle, with meat from The Ginger Pig nearby. It is meant as a drop-in neighbourhood place, open from noon to 11pm and closed on Mondays and Tuesdays. Its site has a mailing list that announces when bookings open.
+Thomas Texido, formerly in operations at Big Mamma and MJMK, opens a pasta bar in the old Bistro Union space, with pasta shipped from Gragnano. [Hot Dinners lists](https://www.hot-dinners.com/2026111015515/Gastroblog/Latest-news/adelia-fresh-pasta-restaurant-abbeville-clapham) spaghetti al limone with butter, Parmigiano and basil, ziti alla genovese with slow-cooked beef shin and wild boar pappardelle, with meat from The Ginger Pig nearby. It is meant as a drop-in neighbourhood place, open from noon to 11pm Wednesday to Saturday and noon to 10pm on Sunday. Its site has a mailing list that announces when bookings open.
 
 ---
 
@@ -630,7 +627,7 @@ Heston Blumenthal's two-Michelin-star restaurant of historic British dishes, mea
 
 ### Mambow, Clapton
 
-Abby Lee and Vanessa Fernandes close their Malaysian restaurant at the end of January 2027 ([SquareMeal](https://www.squaremeal.co.uk/restaurants/news/london-restaurants-closed-2026_10675)).
+Abby Lee and Vanessa Fernandes close their Malaysian restaurant on 30 January 2027 ([SquareMeal](https://www.squaremeal.co.uk/restaurants/news/london-restaurants-closed-2026_10675)).
 
 ### Café TPT, Chinatown
 

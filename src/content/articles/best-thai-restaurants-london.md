@@ -9,9 +9,9 @@ heroImageSource: "https://www.pexels.com/photo/cooked-food-on-the-table-7521555/
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-29
-updatedAt: 2026-12-22
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-05
+reviewBy: 2027-02-08
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -331,8 +331,8 @@ The cooking is Thai-Chinese from Bangkok's Yaowarat district: Time Out picks **s
 
 ```venue-card
 What to order: The tasting menu
-Price: Festive menu £135, to the end of December 2026
-Lunch: From January, Wednesday to Saturday
+Price: £90 and over a head
+Lunch: Wednesday to Saturday
 Dinner: Tuesday to Saturday
 Where: 22–24 Seymour Place, Marylebone
 Booking: ahead
@@ -343,7 +343,9 @@ Button: Book a table | https://www.sevenrooms.com/explore/anglothai/reservations
 
 The cooking is Thai, built on **British seasonal produce** rather than imported substitutes. Run by Chantarasak with his wife Desiree.
 
-The festive menu runs at lunch and dinner. From January the full tasting menu is served at dinner and Saturday lunch.
+The lunch menu is served Wednesday to Friday. The full tasting menu is served at dinner and at Saturday lunch.
+
+Until the end of December the festive menu, £135, is served at lunch and dinner. {until=2026-12-31}
 
 ---
 
