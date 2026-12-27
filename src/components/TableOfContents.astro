@@ -7,7 +7,8 @@ interface Heading {
 
 interface Props {
   headings: Heading[];
-  variant: "mobile" | "desktop";
+  /** desktop: the pinned sidebar card. inline: the closed box in the text on desktop pages with ads. mobile: the phone's. */
+  variant: "mobile" | "desktop" | "inline";
 }
 
 const { headings, variant } = Astro.props;
@@ -16,7 +17,10 @@ const isDesktop = variant === "desktop";
 
 <details class:list={["toc", `toc--${variant}`]} open={isDesktop}>
   <summary>
-    <span>In this guide</span>
+    <span>
+      In this guide
+      {variant === "inline" && <span class="toc__count">{headings.length} sections</span>}
+    </span>
     <span class="toc__toggle" aria-hidden="true"></span>
   </summary>
   <nav aria-label="In this guide">
@@ -221,7 +225,64 @@ const isDesktop = variant === "desktop";
     margin-bottom: 2rem;
   }
 
+  /* In the text, under the Short Version, on desktop pages with ads (Rob, 27 December 2026). The sidebar scrolls
+     away on those pages, so a list there could not follow the reader and only held Mediavine's ad down.
+     Two columns, read down then across, and no scrollbar: opened, it shows everything. */
+  .toc--inline {
+    margin-block: 1.75rem;
+  }
+
+  .toc__count {
+    margin-left: 0.6rem;
+    color: var(--muted);
+    font-family: var(--body);
+    font-size: 0.92rem;
+    font-variation-settings: "wght" 500;
+  }
+
+  /* Doubled selectors: these sit inside .article__body, whose list and link rules would otherwise win. */
+  .toc.toc--inline nav ol {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border-left: 0;
+    columns: 2;
+    column-gap: 1.5rem;
+    list-style: none;
+  }
+
+  .toc.toc--inline nav li {
+    margin: 0;
+    padding: 0;
+    break-inside: avoid;
+  }
+
+  .toc.toc--inline nav li::marker,
+  .toc.toc--inline nav li::before {
+    content: none;
+  }
+
+  /* No current-section marker: it is closed or off the screen by the time it would move. */
+  .toc.toc--inline nav a {
+    margin: 0;
+    padding: 0.4rem 0.15rem;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font-variation-settings: "wght" 500;
+    text-decoration: none;
+  }
+
+  .toc.toc--inline nav a:hover {
+    color: var(--accent-deep);
+    text-decoration: underline;
+  }
+
   @media (max-width: 52rem) {
+    .toc--inline {
+      display: none;
+    }
+
     .toc--mobile {
       display: block;
     }

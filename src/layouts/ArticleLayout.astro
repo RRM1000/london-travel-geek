@@ -315,6 +315,13 @@ const formatDate = (d: Date) =>
 
 // Same test BaseLayout uses to load the Mediavine script.
 const hasAds = !isAdFree(Astro.url.pathname);
+
+// On pages with ads the desktop contents list is a closed box in the text, straight after the Short Version, or at
+// the top where a guide has none. The body arrives as one slot, so it is cut in two at that callout's end.
+const inlineContents = hasAds && showContents;
+const bodyHtml = inlineContents ? await Astro.slots.render("default") : "";
+const shortVersionAt = bodyHtml.search(/<blockquote[^>]*\bcallout--short\b/);
+const cut = shortVersionAt < 0 ? 0 : bodyHtml.indexOf("</blockquote>", shortVersionAt) + "</blockquote>".length;
 ---
 
 <BaseLayout
@@ -433,7 +440,15 @@ const hasAds = !isAdFree(Astro.url.pathname);
             scroll past 2,000 words of pricing policy first was the wrong shape,
             and the anchor link at the top of the markdown was a patch over it. */}
         {articleId === "public-toilets-london" && <PublicToiletsMap />}
-        <slot />
+        {inlineContents ? (
+          <>
+            <Fragment set:html={bodyHtml.slice(0, cut)} />
+            <TableOfContents headings={contentsHeadings} variant="inline" />
+            <Fragment set:html={bodyHtml.slice(cut)} />
+          </>
+        ) : (
+          <slot />
+        )}
         {/* Themed accommodation guides have no area, so AreaHotels cannot reach
             them and both pages were carrying no booking links at all. These select
             on the sheet's `lists` column instead. */}
@@ -491,8 +506,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
       </div>
       {/* On pages with ads the column does not pin: Mediavine puts its sticky
           sidebar unit at the end of this column, and asked for nothing else in
-          it to be sticky. The cards move above the contents so the ad sits
-          directly under "In this guide". Ad-free pages keep the pinned column. */}
+          it to be sticky. The contents list is in the text on those pages, so
+          the ad sits under the cards. Ad-free pages keep the pinned column. */}
       <aside class:list={["article__sidebar", { "article__sidebar--ads": hasAds }]}>
         {!hasAds && showContents && (
           <TableOfContents headings={contentsHeadings} variant="desktop" />
@@ -513,9 +528,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
             holds the slot. */}
         {!hotelsComAreaLink(articleId) && STAY_STRIP_CATEGORIES.has(category) && <SidebarStay />}
         {hasAds && <SidebarReadNext articles={readNext} />}
-        {hasAds && showContents && (
-          <TableOfContents headings={contentsHeadings} variant="desktop" />
-        )}
         {hasAds && showLineStatus && <LineStatus variant="desktop" />}
       </aside>
     </div>
