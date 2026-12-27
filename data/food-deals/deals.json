@@ -34880,22 +34880,6 @@
   "quote": "Sally’s 3-course set lunch – STILL only £45!"
  },
  {
-  "name": "Clos Maggiore",
-  "slug": null,
-  "site": "https://www.closmaggiore.com/",
-  "type": "set-menu",
-  "offer": "December weekday set lunch, including a glass of bubbles",
-  "price": "£34.50 two courses / £39.50 three",
-  "days": "Monday to Friday",
-  "times": "12 noon to 2.30pm",
-  "conditions": "Available 1 to 30 December 2026",
-  "branches": "all",
-  "endDate": "2026-12-30",
-  "sourceUrl": "https://www.closmaggiore.com/menus",
-  "checked": "2026-12-02",
-  "quote": "Two courses 34.50 including a glass of bubbles Three courses 39.50 including a glass of bubbles"
- },
- {
   "name": "Colbert",
   "slug": null,
   "site": null,
@@ -38567,7 +38551,7 @@
   "type": "set-menu",
   "offer": "Weekday set lunch with a glass of bubbles",
   "price": "£29.50 two courses / £34.50 three",
-  "days": "Monday to Friday",
+  "days": "Monday to Friday, from 1 January 2027",
   "times": "12pm to 2.15pm",
   "conditions": "Not 12 to 14 February",
   "branches": "all",
@@ -38592,7 +38576,68 @@
   "endDate": "2027-01-28",
   "sourceUrl": "https://www.theavalonlondon.com/discount/",
   "checked": "2026-12-27",
-  "quote": "You can enjoy our 50% off food offer, Monday-Wednesday , from 4th-27th January"
+  "quote": "You can enjoy our 50% off food offer, Monday-Wednesday , from 4th-27th January",
+  "venues": {
+   "The Avalon": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Bedford": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Latchmere": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Stonhouse": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Tommyfield": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Abbeville": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Bolingbroke": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Rosendale": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Trafalgar": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Princess Victoria": {
+    "offer": "50% off food in January",
+    "days": "Monday to Thursday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   }
+  }
  },
  {
   "name": "Carluccio's",
@@ -38813,7 +38858,54 @@
   "endDate": "2027-01-31",
   "sourceUrl": "https://evolvcollection.com/celebration-menus/",
   "checked": "2026-12-27",
-  "quote": "Enjoy two and three course menus from £30 with a complimentary glass of Piper Heidsieck Champagne until 31 st January"
+  "quote": "Enjoy two and three course menus from £30 with a complimentary glass of Piper Heidsieck Champagne until 31 st January",
+  "venues": {
+   "Bluebird": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Skylon": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "German Gymnasium": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Fiume": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Butler's Wharf Chop House": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Quaglino's": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   },
+   "Le Pont de la Tour": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   },
+   "Sartoria": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   },
+   "Madison": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   }
+  }
  },
  {
   "name": "Smiths Bar And Grill/Ayllu",

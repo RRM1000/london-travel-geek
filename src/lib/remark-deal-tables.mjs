@@ -269,7 +269,9 @@ const AREA_SKIP = new Set(["app-reward", "birthday", "discount-group"]);
 const AREA_RANK = ["happy-hour", "two-for-one", "set-menu", "pre-theatre", "day-deal", "percent-off", "all-you-can-eat", "bottomless", "kids-eat-free", "byo", "end-of-day", "meal-deal", "other"];
 // Walk-in offers first, then deals that say when they run, then by name.
 const areaRank = (d) => { const i = AREA_RANK.indexOf(d.type); return i === -1 ? AREA_RANK.length : i; };
-const areaOrder = (a, b) => areaRank(a) - areaRank(b) || !when(a) - !when(b) || a.name.localeCompare(b.name);
+// A limited-time offer (it has a start and an end date) goes before a standing one.
+const limited = (d) => !!(d.startDate && d.endDate);
+const areaOrder = (a, b) => limited(b) - limited(a) || areaRank(a) - areaRank(b) || !when(a) - !when(b) || a.name.localeCompare(b.name);
 const MONTH = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)(uary|ruary|ch|il|e|y|ust|tember|ober|ember)?\b/i;
 let places = null;
 function areaIndex() {
@@ -345,6 +347,7 @@ export function remarkAreaDeals() {
       { type: "heading", depth: 3, children: [{ type: "text", value: `Food deals in ${area}` }] },
       ...table(header, deals.map((d) => {
         const c = cellsFor(d, header);
+        c[0] = nameCell(d); // the header is "Pub" or "Bar" on some guides, which cellsFor doesn't know
         c[1] = c[1].charAt(0).toUpperCase() + c[1].slice(1);
         if (d.endDate) c[c.length - 1] += ` {until=${d.endDate}}`;
         return c;
@@ -428,6 +431,8 @@ export function topicDeals(data, spec, onPage = { slugs: new Set(), names: new S
     const v = venue(d.name);
     return (d.slug && onPage.slugs.has(d.slug)) || [...onPage.names].some((n) => n === v || (n.length >= 8 && v.startsWith(n)));
   };
+  // A coffee guide keeps its coffee deals first: a chain's half-price mains must not push them out.
+  const dated = (r) => !spec.dealLoyalty && limited(r.d);
   const pick = new Map();
   for (const d of data.live) {
     const loyal = spec.dealLoyalty && LOYALTY.has(d.type) && /\bfree\b/i.test(d.offer);
@@ -455,7 +460,7 @@ export function topicDeals(data, spec, onPage = { slugs: new Set(), names: new S
     const cur = pick.get(k);
     if (!cur || (inOffer && !cur.inOffer) || (inOffer === cur.inOffer && areaOrder(d, cur.d) < 0)) pick.set(k, { d, inOffer });
   }
-  return [...pick.values()].sort((a, b) => b.inOffer - a.inOffer || areaOrder(a.d, b.d)).slice(0, TOPIC_MAX).map((r) => r.d);
+  return [...pick.values()].sort((a, b) => dated(b) - dated(a) || b.inOffer - a.inOffer || areaOrder(a.d, b.d)).slice(0, TOPIC_MAX).map((r) => r.d);
 }
 
 export function remarkTopicDeals() {
@@ -486,13 +491,15 @@ export function remarkTopicDeals() {
       { type: "paragraph", children: [{ type: "text", value: `Some ${place}s above show their own deal under their entry. These places aren't in the ranking, but they have ${/^[aeiou]/i.test(spec.dealLabel) ? "an" : "a"} ${spec.dealLabel} deal on too.` }] },
       ...table(header, deals.map((d) => {
         const c = cellsFor(d, header);
+        c[0] = nameCell(d); // the header is "Pub" or "Bar" on some guides, which cellsFor doesn't know
         c[1] = c[1].charAt(0).toUpperCase() + c[1].slice(1);
         // Where it runs, when that is one place: "Shiro, Broadgate Circle". "Selected branches"
         // and the like go after the offer; text that only says the branch is unknown goes.
         const b = branches(d.branches).replace(/\s*\([^)]*\)/g, "").replace(/\s*\(.*$/, "").trim();
         const first = (x) => norm(x.split(/\s+/)[0]);
         if (b && !/^All branches|not (named|stated|specified)/i.test(b) && norm(b) !== venue(d.name)) {
-          if (VAGUE_BRANCH.test(b)) c[2] += `, at ${b.charAt(0).toLowerCase()}${b.slice(1)}`;
+          if (/^not at /i.test(b)) c[2] += `, ${b.charAt(0).toLowerCase()}${b.slice(1)}`;
+          else if (VAGUE_BRANCH.test(b)) c[2] += `, at ${b.charAt(0).toLowerCase()}${b.slice(1)}`;
           else if (b.length > 40) c[2] += `, at ${b}`;
           else if (!norm(d.name).includes(norm(b)) && first(b) !== first(d.name)) c[0] += `, ${b}`;
         }

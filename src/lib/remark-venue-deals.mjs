@@ -60,7 +60,10 @@ function load() {
   try { mtime = fs.statSync(DEALS).mtimeMs; } catch { return null; }
   if (cache.mtime === mtime) return cache;
   const today = new Date().toISOString().slice(0, 10);
+  // One offer at a named group of places ("venues": { "The Tommyfield": {}, ... }) counts as a deal at
+  // each of them; the object holds anything that differs there, such as the price.
   const deals = JSON.parse(fs.readFileSync(DEALS, "utf8"))
+    .flatMap((d) => (d.venues ? Object.entries(d.venues).map(([name, own]) => ({ ...d, slug: null, branches: "all", ...own, name })) : [d]))
     // Paid-card deals (Tastecard and the like) live on the discount cards page only. Deals
     // written on a deal page by hand (origin "page") have no source quote to stand on.
     // First Table rows (scripts/db/first-table.mjs) are the one card deal shown here: each is one
@@ -126,11 +129,14 @@ function dedupe(deals) {
   return out;
 }
 
+// A limited-time offer shows before a standing one, and says when it ends.
+const limited = (d) => !!(d.startDate && d.endDate);
+
 function line(d, title = "") {
   const when = [d.days, d.times].filter(Boolean).join(", ");
   const cond = (d.conditions ?? "").split(/;\s*/)[0].replace(/\.\s*$/, "");
   let s = d.offer.replace(/\.$/, "");
-  const lower = () => `${s.charAt(0).toLowerCase()}${s.slice(1)}`;
+  const lower = () => (/^(mon|tues|wednes|thurs|fri|satur|sun)day|^(january|february|christmas|easter)\b/i.test(s) ? s : `${s.charAt(0).toLowerCase()}${s.slice(1)}`);
   const place = placeOf(title);
   // A "branch" that is only the venue's own name ("Harwood Arms" for The Harwood Arms) names no branch.
   const ownName = (b) => { const a = norm(b).replace(/^the/, ""), v = norm(d.name).replace(/^the/, ""); return !!a && a === v; };
@@ -146,6 +152,7 @@ function line(d, title = "") {
   const amount = d.price?.match(/£\d+(\.\d\d)?/)?.[0];
   if (d.price && d.price.length <= 28 && !(amount && s.includes(amount))) s += ` (${d.price})`;
   if (when) s += `, ${when}`;
+  if (limited(d)) s += `, until ${new Date(d.endDate).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`;
   if (cond) s += `; ${cond.charAt(0).toLowerCase()}${cond.slice(1)}`;
   return s + ".";
 }
@@ -189,8 +196,12 @@ export function pageVenues(tree) {
   return out;
 }
 
+// Guides to one day of the year: an offer that ends before it is no use there.
+const PAGE_DAY = { "valentines-day-london": "02-14" };
+
 export default function remarkVenueDeals() {
   return (tree, file) => {
+    const day = Object.entries(PAGE_DAY).find(([slug]) => String(file.path ?? file.history?.[0] ?? "").includes(slug))?.[1];
     if (SKIP.test((file.path ?? file.history?.[0] ?? "").replace(/\\/g, "/"))) return;
     const data = load();
     if (!data) return;
@@ -219,7 +230,7 @@ export default function remarkVenueDeals() {
         const here = norm(`${ft.branches ?? ""} ${ft.area ?? ""}`).includes(norm(where)) || (suburb.length >= 4 && norm(where).includes(norm(suburb)));
         if (!here) ft = null;
       }
-      deals = deals.filter((d) => d.card !== FIRST_TABLE);
+      deals = deals.filter((d) => d.card !== FIRST_TABLE && !(day && limited(d) && d.endDate.slice(5) < day)).sort((a, b) => limited(b) - limited(a));
       if (!deals.length && !ft) continue;
       // After the facts strip: the first following paragraph that is all emphasis.
       let at = i + 1;
