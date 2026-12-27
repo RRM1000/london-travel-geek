@@ -679,7 +679,7 @@ From 5 January 2027 it is the Celestial Afternoon Tea, inspired by a hand-painte
 
 ### One Aldwych, Covent Garden
 
-*££££ · 5 min from Temple*
+*£££ · 5 min from Temple*
 
 ```venue-card
 What to order: The Charlie and the Chocolate Factory tea

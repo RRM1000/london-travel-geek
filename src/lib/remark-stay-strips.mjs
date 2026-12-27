@@ -23,7 +23,9 @@ const FREE_CANCEL_MARKER = /^<div data-stay-strip="free-cancellation"><\/div>$/;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
 // Sales from data/hotel-offers.json that are still running on the build date.
-const OFFERS = JSON.parse(fs.readFileSync(new URL("../../data/hotel-offers.json", import.meta.url), "utf8")).offers;
+// Bundled into the article page, this file sits in dist/, where ../../data is not the data folder: use the working directory then.
+const HERE = new URL("../../data/hotel-offers.json", import.meta.url);
+const OFFERS = JSON.parse(fs.readFileSync(fs.existsSync(HERE) ? HERE : path.join(process.cwd(), "data", "hotel-offers.json"), "utf8")).offers;
 const today = () => new Date().toISOString().slice(0, 10);
 
 function offersHtml(slug) {
