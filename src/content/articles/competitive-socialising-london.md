@@ -5,8 +5,8 @@ description: "An escape room inside a disused Tube station, twenty-one glass cub
 heroImage: "../../assets/articles/competitive-socialising-london/babylon-park-rides.jpg"
 heroImageAlt: "Neon-lit alien-themed rides and arcade machines inside Babylon Park in Camden"
 publishedAt: 2026-08-31
-updatedAt: 2026-11-15
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-02-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -35,7 +35,7 @@ faq:
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 
-*Venues, prices and age limits as of 1 September 2026.*
+*Venues, prices and age limits as of December 2026.*
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Age policies are the venues' own and count for more here than usual - several are family-friendly by day and over-18 after 5, 6 or 7pm. Check before booking with children.
@@ -51,7 +51,7 @@ faq:
 | **Camden** | Mission: Breakout, Eclipso |
 | **Shoreditch & Islington** | Flight Club |
 | **Battersea & south** | Bounce, Gravity MAX Wandsworth, Boom Battle Bar |
-| **Bethnal Green** | The Murdér Express |
+| **London Bridge** | The Murdér Express (from 4 February 2027) |
 | **Finsbury Park** | Rowans |
 
 ---
@@ -84,29 +84,27 @@ Three games run in the station: Codebreakers, The Lost Passenger and UNDER-GROUN
 
 **Under-15s need an adult with them.** Friday nights from 7pm are Fright Night sessions with extra scares. Our [escape rooms in London guide](/articles/escape-rooms-london/) compares Mission: Breakout with clueQuest, Enigma Quests, AIM and the other operators, with prices, group sizes and age rules.
 
-### The Murdér Express, Bethnal Green
+### The Murdér Express, London Bridge
 
-*Arch 63, 63 Pedley Street, E1 5BW · immersive dinner · £98 in December 2026*
+*Crucifix Lane, SE1 · immersive dinner · opens 4 February 2027*
 
 ```venue-card
-What it is: Dinner and a murder in a 1937 dining car
-Price: £98 a head; £85 a head for a six
-How long: Two hours from doors
-What to eat: Three courses by Lunar
-Ages: 5+; under 15 at shows before 8pm only
-Where: Arch 63, 63 Pedley Street, E1 5BW
-Booking: ticket | Minimum two tickets
+What it is: Dinner and a murder in a train carriage
+What to eat: Five courses, served through the show
+Opens: 4 February 2027
+Where: Crucifix Lane, SE1 · London Bridge
+Booking: ticket
 ```
 
-The dining car is **built inside a railway arch**, and you solve the murder between courses. The current show is Part Deux: Jewel of the Empire. Lunar has two AA rosettes and is listed in the Michelin Guide.
+After eight years in a Bethnal Green railway arch, the show moves to a bigger train with 60 seats in the arches on Crucifix Lane. The first production there is a new prequel, *Journey Into the Shadows*: you meet the suspects, pick up clues and try to solve the murder between courses. The waiting room is Tilly's Music Hall, a cocktail bar with live acts.
 
 ![A braised beef main course with charred lettuce and a glossy sauce](../../assets/articles/competitive-socialising-london/the-murdr-express.jpg)
 
 *A main course on The Murdér Express.*
 
-The carriage is cleared within fifteen minutes of the train "arriving back". Actors work the carriage and you are expected to play along.
+Actors work the carriage and you are expected to play along.
 
-**Group size changes the price, and so does the date.** For 22 December 2026, before any offers, general admission was £98 a head and the Group Carriage, with seats together, £89 a head for four and £85 for six. Each ticket has a £4.90 fee on top, and drinks are extra. Children of 5 to 14 can only go to shows starting before 8pm.
+The last trains leave the old station, Arch 63 on Pedley Street in Bethnal Green, on 3 January 2027. {until=2027-01-03}
 
 ### Bunga 90, Covent Garden
 
@@ -186,12 +184,12 @@ That is £70 for a pair and £280 for eight adults, with **no booking fee**.
 
 ### Flight Club
 
-*Bloomsbury, Islington, Shoreditch and Victoria · darts · from £10 a head*
+*Bloomsbury, Islington, Shoreditch and Victoria · darts · from £9 a head*
 
 ```venue-card
 What it is: Social darts with automatic scoring
-Price: From £10 a head
-How long: 90 minutes, fixed
+Price: From £9 a head for an hour
+How long: 60 or 90 minutes
 Group size: Six or more after 4pm Wed to Fri, and all day Sat
 Ages: 18+ after 5pm and all day Saturday
 Where: Bloomsbury, Islington, Shoreditch and Victoria
@@ -204,9 +202,9 @@ There are seven multiplayer games, food and drink brought to the oche, and a cam
 
 *The bar at Flight Club Bloomsbury.*
 
-**The booking rules.** Sessions cannot be extended. There is a **minimum group size** to book after 4pm: four people on Monday and Tuesday, **six from Wednesday to Friday and all day Saturday**, and six every day through December. A couple cannot book a Friday night. The [hen do](/articles/hen-do-london/) and [stag do](/articles/stag-do-london/) guides price Flight Club against the other group activities for a party of twelve.
+**The booking rules.** Sessions cannot be extended. There is a **minimum group size** to book after 4pm: four people on Monday and Tuesday, **six from Wednesday to Friday and all day Saturday**. A couple cannot book a Friday night. The [hen do](/articles/hen-do-london/) and [stag do](/articles/stag-do-london/) guides price Flight Club against the other group activities for a party of twelve.
 
-Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events team. Family Sessions run Sunday to Friday until 4.30pm for ages 12 and up. Bloomsbury has restricted wheelchair access.
+Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events team. Family Sessions run Sunday to Wednesday until 4.30pm for ages 12 and up. Bloomsbury has restricted wheelchair access.
 
 ![A darts bay at Flight Club, with a board set in oak panelling, deep green leather booths and rings of bare bulbs hung from an exposed-pipe ceiling](../../assets/articles/competitive-socialising-london/flight-club-darts-interior.jpg)
 
@@ -219,7 +217,7 @@ Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events 
 ```venue-card
 What it is: Shuffleboard that scores itself
 Price: From £10 off-peak, £13 Wednesday to Saturday
-Group size: Two to 32 online
+Group size: Two to 36 online
 Good for: A group with mixed skill
 Ages: 18+; families Sunday to Friday until 4.30pm
 Where: King's Cross, London Bridge and Canary Wharf
@@ -234,7 +232,7 @@ There are four games and table service, and it is easy to pick up cold.
 
 **Pricing is banded by day rather than by hour**, and off-peak is Sunday to Tuesday. Weekend bottomless brunch is £38 a head for two hours of sourdough pizza and Prosecco or beer with an hour of shuffleboard and a DJ attached.
 
-**Groups of 33 to 400** go through the events team for semi-private space or full hire. That takes smaller groups than Flight Club's six-person Friday minimum. Family Sessions take ages 12 and up.
+**Groups of 37 to 400** go through the events team for semi-private space or full hire. That takes smaller groups than Flight Club's six-person Friday minimum. Family Sessions take ages 12 and up.
 
 ![Two shuffleboard lanes facing each other in a room with patterned wallpaper, vintage radios on the walls, leather bar stools and a screen at the end of each lane](../../assets/articles/competitive-socialising-london/social-shuffleboard-bar.jpg)
 
@@ -321,7 +319,7 @@ The games list also has shuffleboard and beer and prosecco pong.
 
 ```venue-card
 What it is: Ping pong with a bar round it
-Price: £6 a head; Ping Pong X from £8
+Price: £6 a head for 25 minutes; Ping Pong X £6, or £12 for 55
 Group size: Two or more
 Bottomless brunch: £30 for 90 minutes, Sat and Sun
 Where: Level 1, Turbine Hall B, 342 Circus Road South, SW11 8DD
@@ -363,7 +361,7 @@ The games include Down-the-Clown, skeeball and water guns, and an RFID card tall
 
 **A picture of your ID will not do**, and Challenge 25 applies.
 
-**Canary Wharf has nine games, with unlimited play, and the City 12.** The lower price at each is off-peak and the higher is prime time. One person can play alone against the room. Groups of 16-plus must book through the events team and **pre-purchase food and drink**. Cashless throughout.
+**Canary Wharf has nine games and the City 12.** At Canary Wharf £15 off-peak buys unlimited play and £19 at prime time buys two rounds of each game. At the City both prices, £22 off-peak and £25 at prime time, are for two rounds. One person can play alone against the room. Groups of 16-plus must book through the events team and **pre-purchase food and drink**. Cashless throughout.
 
 ### Gravity MAX, Wandsworth
 
@@ -385,11 +383,11 @@ Under one roof: indoor karting, ten-pin bowling, AR digital darts, urban street 
 
 *The entrance to Gravity.*
 
-**Buy the MAX3 pass** rather than paying for each one, because the individual rates add up fast: karting is £15.25 a head, bowling £10.99, AR darts £11.25, urban street golf £12.25, the Hyperfloor £11.50, and shuffleboard £23.25 for 30 minutes of exclusive use on a board. Sandbox VR starts at £25, and the Wednesday Play Pass is £16.95.
+**Buy the MAX3 pass** rather than paying for each one, because the individual rates add up fast: karting is £15.25 a head, bowling £10.99, AR darts £11.25, urban street golf £12.25, the Hyperfloor £11.50, and shuffleboard £23.25 for 30 minutes of exclusive use on a board. Sandbox VR starts at £25, and the Wednesday Play Pass is £28.50.
 
 ### Boom Battle Bar
 
-*Oxford Street, Liverpool Street, Ealing and Wandsworth · bundles from £27.50*
+*Oxford Street, Liverpool Street, Ealing, Wandsworth and The O2 · bundles from £27.50*
 
 ```venue-card
 What it is: Axes, darts, pool, golf and karaoke booths
@@ -397,11 +395,11 @@ Price: Bundles from £27.50 with food and drink
 Group size: Up to 12 online
 Ages: 18+ after 7pm; axes always 18+
 Open until: 1am Friday and Saturday at Oxford Street
-Where: Oxford Street, Liverpool Street, Ealing and Wandsworth
+Where: Oxford Street, Liverpool Street, Ealing, Wandsworth and The O2
 Booking: easy | Walk-ins welcome, booking recommended
 ```
 
-A chain with four London sites. The axes and darts are augmented-reality, the pool is American, and there is beer and prosecco pong and shuffleboard too.
+A chain with five London sites. The axes and darts are augmented-reality, the pool is American, and there is beer and prosecco pong and shuffleboard too.
 
 ![Long high tables and stools under pink neon, with darts lanes along the back wall](../../assets/articles/competitive-socialising-london/boom-battle-bar.jpg)
 
@@ -423,7 +421,7 @@ The Oxford Street room, opposite the Tottenham Court Road Elizabeth line entranc
 
 ```venue-card
 What it is: VR you walk through in a headset
-Price: From £19; The ISS Experience from £25
+Price: From £19; Everest from £20
 How long: 30 to 40 minutes
 Ages: 8 and up
 Step-free: No, two flights of stairs down
@@ -435,7 +433,7 @@ Booking: easy | Usually possible on the day
 
 *Titanic: Echoes from the Past at Eclipso.*
 
-Three experiences run in rotation. **Colosseum: The Legendary Arena** is 35 minutes from £19, following a ten-year-old Roman boy through first-century Rome. **Space Explorers: The ISS Experience** is 40 minutes from £25, built from 360-degree footage actually filmed aboard the International Space Station — you walk the modules, not watch them. **Titanic: Echoes from the Past** is 30 minutes from £19.
+Three experiences run in rotation. **Colosseum: The Legendary Arena** is 35 minutes from £19, following a ten-year-old Roman boy through first-century Rome. **Everest** is 40 minutes from £20. **Titanic: Echoes from the Past** is 30 minutes from £19.
 
 It is a basement and **is not wheelchair accessible**. It holds up to 180 people.
 
@@ -582,9 +580,9 @@ Booking: nobookings | Turn up and play
 
 Most venues charge per lane, per oche or per time band rather than a flat per-head figure.
 
-* **The spread is £6 to £57.69 a head for the game alone.** Bounce is £6, Rocket Room off-peak is £8, Flight Club and Electric Shuffle are £10, Fairgame Canary Wharf is £15, Swingers is £12 to £16, and THE CUBE is £48.65 to £57.69.
+* **The spread is £6 to £57.69 a head for the game alone.** Bounce is £6, Rocket Room off-peak is £8, Flight Club is from £9, Electric Shuffle is £10, Fairgame Canary Wharf is £15, Swingers is £12 to £16, and THE CUBE is £48.65 to £57.69.
 * **Book the earliest slot.** Almost every venue here is cheaper before 5pm on a weekday: Electric Shuffle drops from £13 to £10, Rocket Room from £12 to £8, Fairgame City from £25 to £22, Swingers from £16 to £12.
-* **Group rates beat individual rates.** The Murdér Express falls from £98 a head to £85 if you book as a six. Bloomsbury Lanes charges £45 for a lane of six off-peak, which is £7.50 each. Gravity's MAX3 pass is £28.50 for three activities that would cost £37.49 as karting, bowling and darts bought individually.
+* **Group rates beat individual rates.** Bloomsbury Lanes charges £45 for a lane of six off-peak, which is £7.50 each. Gravity's MAX3 pass is £28.50 for three activities that would cost £37.49 as karting, bowling and darts bought individually.
 * **Drinks are on top** at most venues here.
 * **The free options are real.** King's Cross and Merchant Square both run free table tennis with no booking, and Swingers, Bat & Ball and Boom Battle Bar all let you in for food and drinks with no entry fee if you skip the game.
 
@@ -595,10 +593,10 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 ## What to know
 
 * **Check the group minimum before the price.** Flight Club will not take fewer than six after 4pm from Wednesday to Friday, or at any time on Saturday. Bounce, Electric Shuffle and Fairgame will take two, and Fairgame will take one.
-* **Check the group maximum too.** Online booking caps at 12 at Boom Battle Bar, 24 at Swingers, 32 at Electric Shuffle and 36 at Flight Club. Above those numbers you are dealing with an events team, a quote and usually a pre-order.
+* **Check the group maximum too.** Online booking caps at 12 at Boom Battle Bar, 24 at Swingers, and 36 at Electric Shuffle and Flight Club. Above those numbers you are dealing with an events team, a quote and usually a pre-order.
 * **The age cut-off is a different hour at every venue.** Flight Club is 18+ from 5pm, Swingers from 6pm, Bat & Ball and Boom Battle Bar from 7pm. Fairgame is 18+ all day. Rowans is **over-21s only** after 7pm on Friday and Saturday. Eclipso takes children from 8 and Mission: Breakout from 9.
 * **Walk-ins work at a handful of places and nowhere else.** Bat & Ball, Boom Battle Bar and Bunga 90 welcome them; Bloomsbury Lanes has a walk-in rate but will not hold a lane. Everywhere else, assume you need a booking Thursday to Saturday.
-* **Sessions are shorter than an evening.** Ninety minutes at Flight Club, 75 at Fairgame Canary Wharf, 60 at Mission: Breakout, 30 to 40 minutes for nine holes at Swingers. Plan dinner separately.
+* **Sessions are shorter than an evening.** Sixty or 90 minutes at Flight Club, 75 at Fairgame Canary Wharf, 60 at Mission: Breakout, 30 to 40 minutes for nine holes at Swingers. Plan dinner separately.
 * **Axe throwing is 18+ everywhere, even where the venue is not.** Rocket Room and Boom Battle Bar both apply it at all hours, and both require closed-toe shoes.
 
 ---

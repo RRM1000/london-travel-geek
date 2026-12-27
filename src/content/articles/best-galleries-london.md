@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Turbine_Hall_-_geograp
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-08-24
-updatedAt: 2026-11-09
+updatedAt: 2026-12-27
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -507,14 +507,14 @@ The building is the **old Commonwealth Institute of 1962**, kept for its hyperbo
 
 It sits on the Holland Park side of Kensington High Street. Our [Design Museum guide](/articles/design-museum-guide/) covers which exhibition to book, with LEGO opening on 31 May 2027.
 
-### Colosseum: The Legendary Arena and Space Explorers, Camden
+### Colosseum: The Legendary Arena, Camden
 
-*From £20.50 · 40 minutes · Eclipso London, Camden · 8+*
+*From £19 · 35 minutes · Eclipso London, Camden · 8+*
 
 ```venue-card
-What it is: Two free-roaming VR walk-throughs
-Price: From £20.50
-How long: 40 minutes; arrive 10 to 15 minutes early
+What it is: A free-roaming VR walk through ancient Rome
+Price: From £19
+How long: 35 minutes; arrive 10 to 15 minutes early
 Ages: 8 and over, with an adult
 Where: Eclipso London, Camden
 Booking: ticket
@@ -524,11 +524,11 @@ Booking: ticket
 
 *Free-roaming VR, at Colosseum.*
 
-Headset reconstructions you **walk through rather than watch** — the Colosseum as it stood, and a free-roaming VR piece built from footage shot aboard the actual International Space Station by the Emmy-winning *Space Explorers* series.
+A headset reconstruction you **walk through rather than watch**: the Colosseum as it stood, following a ten-year-old Roman boy through the first-century city.
 
-You move through a physical space that the VR maps onto, so walking forward in the room walks you forward on the station.
+You move through a physical space that the VR maps onto, so walking forward in the room walks you forward in Rome. The early arrival is for check-in and fitting.
 
-The length and price are for the ISS experience, and the early arrival is for check-in and fitting.
+The same venue also runs *Titanic: Echoes from the Past* (30 minutes, from £19) and *Everest* (40 minutes, from £20).
 
 > ⚠️ **It is not wheelchair accessible.**
 

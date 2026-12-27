@@ -3,7 +3,7 @@ title: "The Best Immersive Experiences in London: What's Actually Still Open"
 seoTitle: "Best Immersive Experiences London 2027: Still Open"
 description: "Immersive shows close constantly. What is open, what opens next and what has shut, with prices and dates from the operators."
 publishedAt: 2026-07-02
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -48,7 +48,7 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **Moonshine Saloon** | Aldgate | £38 | Yes |
 | **Hexmoor** | Shoreditch | £48 | Yes |
 | **Avora** | Shoreditch | £44.50 | Yes |
-| **The Murdér Express** | Bethnal Green | £98 in December 2026 | Encouraged |
+| **The Murdér Express** | London Bridge | **Opens 4 February 2027** | Encouraged |
 | **Mamma Mia! The Party** | North Greenwich | £120 off-peak | Dancing, not acting |
 | **Peaky Blinders: Underworld** | London Bridge | **£19.95 online** | Free-roam, some |
 | **The Crystal Maze** | Piccadilly Circus | £47 | **Yes — constantly** |
@@ -458,22 +458,23 @@ The four courses are served in a taverna on the island of Skopelos while the sto
 
 The cheap way in is Tier C, £154 peak or £120 off-peak, with restricted views behind pillars. Prices are dynamic and are not held while you decide. Tables are pre-allocated and you may be seated with strangers. BSL-signed and captioned performances run. Haze, flames and flashing lights are used throughout.
 
-### The Murdér Express, Bethnal Green
+### The Murdér Express, London Bridge
 
-*£98 in December 2026 · 5+ at shows before 8pm · 2 hours · Pedley Street Station, Arch 63*
+*Opens 4 February 2027 · five courses · Crucifix Lane, SE1*
 
 ```venue-card
-What it is: Dinner and a murder in a 1937 dining car
-Price: £98 in December 2026; £85 a head for a six
-How long: 2 hours
-Ages: 5+; under 15 at shows before 8pm only
+What it is: Dinner and a murder in a train carriage
+What to eat: Five courses, served through the show
+Opens: 4 February 2027
 Joining in: Encouraged
-What to wear: 1930s dress welcome, not required
-Where: Pedley Street Station, Arch 63
+What to wear: Period dress welcome, not required
+Where: Crucifix Lane, SE1 · London Bridge
 Booking: ticket
 ```
 
-The dining car never leaves the station. Dinner is three courses, and the current show is *Jewel of the Empire*. The producers want you in character. The price moves with the date: for 22 December 2026, before any offers, it was £98 a head, or £85 a head as a group of six, plus a £4.90 fee, with drinks extra. Children's tickets, with their own menu, are sold only for selected matinees. There are three steps up into the train, with a ramp for most wheelchairs; tell them in advance.
+The dining car never leaves the station. After eight years in a Bethnal Green railway arch, the show moves to a bigger train with 60 seats in the arches on Crucifix Lane. It opens with a new prequel, *Journey Into the Shadows*: you meet the suspects, pick up clues and try to solve the murder over dinner. Tilly's Music Hall, a cocktail bar with live acts, is the waiting room. The producers want you in character.
+
+The last trains leave the old station, Arch 63 on Pedley Street, on 3 January 2027. {until=2027-01-03}
 
 ![A braised beef main course with charred lettuce and a glossy sauce](../../assets/articles/immersive-experiences-london/the-murdr-express.jpg)
 

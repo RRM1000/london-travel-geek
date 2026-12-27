@@ -3,7 +3,7 @@ title: "Stag Do in London (2027): Activities, Prices, Where to Stay and How to P
 seoTitle: "Stag Do London 2027: Real Prices, Rules & Where to Stay"
 description: "Cirque le Soir turns away all-male groups, Swift refuses stag parties outright and Bodean's has closed. Prices, group limits and door policies for activities, bars and where to stay."
 publishedAt: 2026-07-05
-updatedAt: 2026-11-15
+updatedAt: 2026-12-27
 reviewBy: 2027-03-01
 sites:
   - london
@@ -25,7 +25,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/2.0
 faq:
   - q: "How much does a stag do in London cost per person?"
-    a: "£94 a head covers a day and an evening with no bed, £214 adds one night in a private hostel room, and £439 buys a two-night weekend with a private speedboat charter and a proper dinner. The games are cheap — £6 at Bounce, £8 for off-peak axe throwing, £10 for darts. Beds and bars are what cost money."
+    a: "£94 a head covers a day and an evening with no bed, £214 adds one night in a private hostel room, and £401 buys a two-night weekend with a private speedboat charter and the Crystal Maze. The games are cheap — £6 at Bounce, £8 for off-peak axe throwing, £9 for darts. Beds and bars are what cost money."
   - q: "Which London venues turn away stag groups?"
     a: "Cirque le Soir's door policy states that groups must be mixed and that all-male groups may be turned away. Swift refuses stag parties in writing at Soho, Borough and Shoreditch, runs a 21-and-over door and will not seat a booking of more than six in Soho. Nightjar takes groups of up to 20 but only from Sunday to Thursday."
   - q: "Can you still go karting in London for a stag do?"
@@ -61,18 +61,17 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 | Axe throwing, Rocket Room, Leicester Sq | £8 off-peak, £12 peak | 60 mins | Hire to 120 | 2 weeks |
 | Mini golf, Puttshack Bank | £9.50 off-peak, £14 peak | 30 mins | Max 12 online | 3 weeks |
 | Bowling, Tenpin Acton | £9.95 a game | 60 mins for 6 | 6 a lane | 1 week |
-| Darts, Flight Club | £10 | 90 mins | **Min 6** after 4pm Wed–Sat | 4 weeks |
+| Darts, Flight Club | From £9 | 60 or 90 mins | **Min 6** after 4pm Wed–Sat | 4 weeks |
 | Fairground games, Fairgame Canary Wharf | £15 off-peak, £19 prime | 75 mins | 1 to 15 online | 3 weeks |
 | F1 simulators, F1 Arcade St Paul's | £25 (Sprint Social) | 3 hours | 3 to 5 priced as a group | 3 weeks |
 | Escape room, Mission: Breakout, Camden | From £28 | 60 mins | 3–6 a room, 18 max | 4 weeks |
 | Treasure hunt, Race Across The World | £35 | 3 hours | Teams of 2–8 | 3 weeks |
-| Bottomless brunch, Electric Shuffle | £38 | 2 hours | 2 to 32 | 3 weeks |
+| Bottomless brunch, Electric Shuffle | £38 | 2 hours | 2 to 36 | 3 weeks |
 | Prohibition bar, Moonshine Saloon | From £38 + £3.04 fee | 105 mins | No max, 30+ via events | 3 weeks |
 | Karaoke package, BAM Victoria | £45 (£62.50 with food) | 2 hours | 4 to 40 | 4 weeks |
 | Crystal Maze LIVE, Piccadilly Circus | From £47 | 75 mins | Teams of 8 | 4 weeks |
 | THE CUBE, Canary Wharf | £48.65–£57.69 | 90–120 mins | Played in fours | 4 weeks |
 | Speedboat charter, Thames Rockets | £57.92 for 12 | 60 mins | 8 to 12 | 4 weeks |
-| Immersive dinner, Murdér Express | £85 (carriage of 6) | 2 hours | Min 2 | 6 weeks |
 
 ---
 
@@ -92,9 +91,9 @@ The karting venue that publishes a price and takes a group in central London is 
 
 ### Darts, shuffleboard and the rest of the format
 
-**Flight Club needs a minimum of six people to book after 4pm from Wednesday to Saturday** — four on Monday and Tuesday, six every day through December. Play starts at £10 a head, sessions are **fixed at 90 minutes and cannot be extended**, and groups over 12 get two oches. It is 18-plus after 5pm Sunday to Friday and all day Saturday.
+**Flight Club needs a minimum of six people to book after 4pm from Wednesday to Saturday** — four on Monday and Tuesday. Play starts at £9 a head for an hour, sessions are **60 or 90 minutes and cannot be extended**, and groups over 12 get two oches. It is 18-plus after 5pm Sunday to Friday and all day Saturday.
 
-**Electric Shuffle takes two people or thirty-two**, which is why it works on a Friday when Flight Club does not: **£10 a head Sunday to Tuesday, £13 Wednesday to Saturday**, plus a £38 weekend bottomless brunch. **Bounce at Battersea is £6 a head**, with group packages including food and drink from £20 a head for a minimum of six.
+**Electric Shuffle takes two people or thirty-six**, which is why it works on a Friday when Flight Club does not: **£10 a head Sunday to Tuesday, £13 Wednesday to Saturday**, plus a £38 weekend bottomless brunch. **Bounce at Battersea is £6 a head**, with group packages including food and drink from £20 a head for a minimum of six.
 
 **Fairgame:** nine games in 75 minutes at Canary Wharf for **£15 off-peak or £19 prime**; twelve games in 90 minutes at the City site for **£22 and £25**. There is **no minimum group size at all** — but it is **18-plus at every hour it opens** and insists on **physical photo ID, not a picture of one**, and groups of sixteen or more must book through the events team *and* pre-purchase food and drink. The [competitive socialising guide](/articles/competitive-socialising-london/) compares the whole category, including the venues that have closed.
 
@@ -148,7 +147,7 @@ The karting venue that publishes a price and takes a group in central London is 
 
 **Moonshine Saloon at Aldgate is from £38 plus a £3.04 fee** for a Prohibition saloon where the barkeeps mix in front of you and actors work the room. It has **no minimum or maximum table size**, and the trick is that **you bring your own spirit** — a sealed 35cl bottle between two or 70cl between four — while the venue supplies every mixer and garnish for three to four rounds. Strictly 18-plus, and there is more of this in the [immersive experiences guide](/articles/immersive-experiences-london/).
 
-**The Murdér Express in Bethnal Green** has a group discount: for 22 December 2026, before any offers, general admission was £98, but **the Group Carriage was £89 a head for four and £85 for six, with seats together**. Each ticket has a £4.90 fee on top, and drinks are extra.
+**The Murdér Express reopens on Crucifix Lane, London Bridge, on 4 February 2027**, with a five-course dinner served while you solve a murder in a 60-seat train carriage. Our [dinner and a show guide](/articles/dinner-and-a-show-london/) has more on it.
 
 **Bunga 90 in Covent Garden** — a 1990s world entered through a Blockbuster-style video shop, with arcade cabinets and private karaoke rooms — **welcomes walk-ins daily except Saturdays before 4pm**, though **groups of 21 or more have to ring rather than book online.** The rest of London's karaoke rooms are compared in our [karaoke guide](/articles/best-karaoke-london/).
 
@@ -194,7 +193,7 @@ Twelve people, the prices above, and an £8.90 Zones 1–2 travel cap on each da
 
 **The £214 Saturday with a bed.** F1 Arcade Sprint Social (£25), Fairgame Canary Wharf off-peak (£15), food-hall dinner (£25), BAM's Liquid Courage karaoke (£45, groom free), £8.90 of travel, £30 of drinks, £65 for a private hostel room. **Total £213.90.**
 
-**The £439 two-night weekend.** A private Thames Rockets charter (£57.92), THE CUBE on a Friday (£48.65), the Murdér Express group carriage (£85), £50 of drinks, £17.80 of travel and £180 a head for two nights in an apartment. **Total £439.37** — and the bed is the biggest single line, not the activities.
+**The £401 two-night weekend.** A private Thames Rockets charter (£57.92), THE CUBE on a Friday (£48.65), Crystal Maze LIVE (£47), £50 of drinks, £17.80 of travel and £180 a head for two nights in an apartment. **Total £401.37** — and the bed is the biggest single line, not the activities.
 
 **On splitting it.** Nothing here takes a group payment as standard, so the organiser fronts the money unless they collect first. Collect at the point of booking and treat every deposit as spent: Clink's 20% is non-refundable, Rocket Room refunds nothing inside seven days, and **Boom Battle Bar charges £10 a head if you cancel inside 24 hours or arrive more than fifteen minutes late**.
 
@@ -217,7 +216,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 * **Everyone taps their own card.** Twelve people cannot share one, and using a phone on one journey and a card on the next splits the capping. **Zones 1–2 cap at £8.90 a day**, buses and trams are **£1.85** with a **£5.55** cap, and the **Hopper fare** buys unlimited buses within 60 minutes for a single fare. Never buy a paper day Travelcard: the surcharge is £16.60 to £23.60. See the [transport costs guide](/articles/london-public-transport-costs-and-fares/) and the [Oyster card guide](/articles/oyster-card-guide-london/).
 * **Plan the last leg before the first drink.** Six lines run all night on Friday and Saturday at off-peak fares — Central, Jubilee, Northern, Piccadilly, Victoria and Windrush — and everything else stops around 00:30, so choose where you sleep by which of them you need.
 * **The cab home costs more than the cab out.** Black cab Tariff 3 runs 10pm to 5am at £5.29 a mile beyond six miles, against £4.13 on a weekday daytime — about 28% more for the same road. Minimum fare £4.40.
-* **Check the ceiling as well as the floor.** Online booking stops at 12 at Puttshack and Boom Battle Bar, 20 at Nightjar, 24 at Swingers, 32 at Electric Shuffle, 36 at Flight Club and 40 at BAM.
+* **Check the ceiling as well as the floor.** Online booking stops at 12 at Puttshack and Boom Battle Bar, 20 at Nightjar, 24 at Swingers, 36 at Electric Shuffle and Flight Club, and 40 at BAM.
 * **Age limits change by the hour, venue by venue.** Fairgame is 18-plus all day, Flight Club from 5pm, Swingers from 6pm, Bat & Ball and Boom Battle Bar from 7pm. Rowans is over-21s only after 7pm at weekends and Swift is 21-plus always.
 * **Dump the bags first.** Stasher is from £1.49 a bag a day with cover to £10,000 — 17 points at Euston, 28 around King's Cross St Pancras, 27 at Paddington and 26 at Liverpool Street, more than 70 of them open around the clock.
 * **A stadium tour is not a group deal.** Wembley's own booking page offers group rates only for **parties of 25 or more**, so a stag of twelve pays the walk-up price like everyone else.

@@ -3,7 +3,7 @@ title: "Hen Do in London (2027): Activities, Prices, Where to Stay and How to Pl
 seoTitle: "Hen Do London 2027: Real Prices, Rules & Where to Stay"
 description: "Three London cocktail bars refuse hen parties outright, Flight Club will not take fewer than six on a Saturday, and a speedboat for twelve costs less per head than a public sailing. Priced from the operators' own sites."
 publishedAt: 2026-06-03
-updatedAt: 2026-11-15
+updatedAt: 2026-12-27
 reviewBy: 2027-03-01
 sites:
   - london
@@ -25,11 +25,11 @@ faq:
   - q: "Which London bars refuse hen parties?"
     a: "Swift says so in writing at all three of its bars — Soho, Borough and Shoreditch: \"we are unable to accommodate any stag or hen parties\". Swift Soho also caps bookings at six people and every Swift is 21 and over. Nightjar in Shoreditch takes groups of up to 20 but only Sunday to Thursday, so there is no weekend group booking there at all."
   - q: "What is the cheapest hen do activity in London?"
-    a: "Bounce at Battersea Power Station is £6 a head for ping pong, and Ballie Ballerson's ball pit is £8 a head from Sunday to Thursday. Puttshack is £9.50 off-peak and Flight Club and Electric Shuffle both start at £10. Angel Comedy is free every night of the week."
+    a: "Bounce at Battersea Power Station is £6 a head for ping pong, and Ballie Ballerson's ball pit is £8 a head from Sunday to Thursday. Puttshack is £9.50 off-peak and Flight Club starts at £9 and Electric Shuffle at £10. Angel Comedy is free every night of the week."
   - q: "Where should a group of 12 stay in London?"
     a: "An aparthotel or a private hostel room, not a hotel with twelve separate rooms. Safestay Elephant & Castle does private-use rooms from eight to fifteen beds, Clink takes group bookings from ten people, and the Locke and Cheval apartment groups have eleven and nine London properties respectively. Whole-home short lets are scarce because Greater London caps them at 90 nights a year."
   - q: "Do I need to book a hen do in London far in advance?"
-    a: "Swingers releases tickets two months ahead and its evening slots sell out. Mamma Mia! The Party is selling to April 2027. Most of the rest are bookable two to four weeks out for a Saturday — Murdér Express wants six weeks, and restaurant tables for twelve want three to four."
+    a: "Swingers releases tickets two months ahead and its evening slots sell out. Mamma Mia! The Party is selling to April 2027. Most of the rest are bookable two to four weeks out for a Saturday — restaurant tables for twelve want three to four."
   - q: "What works for a hen group with non-drinkers?"
     a: "Most of the good options here are activities with a bar attached rather than drinking with an activity attached, so nobody has to explain themselves. Bounce, Puttshack, Electric Shuffle, the Crystal Maze, Race Across The World and an afternoon tea all work exactly the same sober. Bottomless brunches are the one format where a non-drinker pays for something they cannot use."
 ---
@@ -56,16 +56,15 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 | Life drawing, Butlers in the Buff | From £13 | 90 mins | Up to 20 | 3 weeks |
 | Mini golf, Puttshack Bank | £9.50 off-peak, £14 peak | 30 mins | Max 12 online | 3 weeks |
 | Crazy golf, Swingers West End | £12 to 5pm, £16 after | 40 mins | Max 24 online | 8 weeks |
-| Darts, Flight Club | £10 | 90 mins | **Min 6** after 4pm Wed–Sat | 4 weeks |
+| Darts, Flight Club | From £9 | 60 or 90 mins | **Min 6** after 4pm Wed–Sat | 4 weeks |
 | Bottomless brunch, Bounce, Battersea | £30 | 90 mins | Min 6 for a package | 3 weeks |
-| Bottomless brunch, Electric Shuffle | £38 | 2 hours | 2 to 32 | 3 weeks |
+| Bottomless brunch, Electric Shuffle | £38 | 2 hours | 2 to 36 | 3 weeks |
 | Bottomless brunch, Ballie Ballerson | £45 Thu/Sun, £65 Sat | 90 mins | £300 min spend at 16 | 3 weeks |
 | Fairground games, Fairgame City | £22 off-peak, £25 prime | 90 mins | 1 to 15 online | 3 weeks |
 | Crystal Maze LIVE, Piccadilly Circus | From £47 | 75 mins | Teams of 8 | 4 weeks |
 | Escape room, Mission: Breakout, Camden | From £28 | 60 mins | 3–6 a room, 18 max | 4 weeks |
 | Karaoke package, BAM Victoria | £45 (£62.50 with food) | 2 hours | 4 to 40 | 4 weeks |
 | Speedboat charter, [Thames Rockets](/articles/thames-speedboat-rib-rides/) | £57.92 for 12 | 60 mins | 8 to 12 | 4 weeks |
-| Immersive dinner, Murdér Express | £85 (carriage of 6) | 2 hours | Min 2 | 6 weeks |
 
 ---
 
@@ -202,7 +201,7 @@ What you give up is the choice of venue and the off-peak pricing that does most 
 * **A black cab home after 10pm costs 28% more a mile** than at 6pm: Tariff 3 is £5.29 a mile beyond six miles against Tariff 1's £4.13. Minimum fare £4.40.
 * **Nobody bans fancy dress by name, but the sportswear bans do the same job.** Ministry of Sound refuses tracksuits, sportswear, caps, football shirts and face coverings. Tape refuses designer tracksuits, leggings, sliders and everyday trainers. Bat & Ball refuses tracksuit bottoms, gym wear, hats and work boots after 7pm. Rocket Room refuses tracksuits, gym wear and sandals at any hour.
 * **Bring physical ID, not a photograph of it.** Fairgame and Tape both say so explicitly. Fairgame is **18-plus at every hour it opens**. Rowans is **over-21s only after 7pm on Friday and Saturday**. Swift is 21-plus everywhere.
-* **Check the group ceiling as well as the floor.** Online booking stops at 12 at Puttshack and Boom Battle Bar, 20 at Nightjar, 24 at Swingers, 32 at Electric Shuffle and 40 at BAM. Bunga 90 will not let a group of 21 or more book online at all — you have to ring.
+* **Check the group ceiling as well as the floor.** Online booking stops at 12 at Puttshack and Boom Battle Bar, 20 at Nightjar, 24 at Swingers, 36 at Electric Shuffle and 40 at BAM. Bunga 90 will not let a group of 21 or more book online at all — you have to ring.
 * **Leave the bags somewhere.** Stasher is from £1.49 a bag a day, with 17 points at Euston, 28 around King's Cross St Pancras, 27 at Paddington and 26 at Liverpool Street, and 70-plus open 24 hours.
 * **Bodean's BBQ has closed.** It is still on most hen-do listicles as the group dinner answer; it is not one.
 
