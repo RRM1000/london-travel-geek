@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-24",
  "shows": [
   {
    "slug": "32-peak-street",
@@ -268,21 +268,6 @@
    "pressNight": null,
    "opening": "2026-12-14",
    "closing": "2027-01-09",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "attention",
-   "name": "Attention",
-   "venue": "Bush Theatre",
-   "venueSlug": "bush-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-19",
-   "closing": "2026-12-23",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -767,6 +752,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "cinderella-london-palladium",
+   "name": "Cinderella",
+   "venue": "London Palladium",
+   "venueSlug": "london-palladium",
+   "location": "West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-05",
+   "closing": "2027-01-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "cirque-alice",
    "name": "Cirque Alice",
    "venue": "Royal Festival Hall",
@@ -1183,21 +1183,6 @@
    "pressNight": null,
    "opening": "2027-01-27",
    "closing": "2027-02-06",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "elysium-white-bear",
-   "name": "Elysium",
-   "venue": "White Bear Theatre",
-   "venueSlug": "white-bear-theatre",
-   "location": "Fringe",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-12-14",
-   "pressNight": null,
-   "opening": "2026-12-14",
-   "closing": "2026-12-23",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3392,21 +3377,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "spencer-jones-dogs",
-   "name": "Spencer Jones: Dogs",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-12-07",
-   "pressNight": null,
-   "opening": "2026-12-07",
-   "closing": "2026-12-23",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "spitfire-girls",
    "name": "Spitfire Girls",
    "venue": "Park Theatre",
@@ -3433,21 +3403,6 @@
    "pressNight": null,
    "opening": "2027-09-15",
    "closing": "2027-10-16",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "stranger-things-the-first-shadow",
-   "name": "Stranger Things: The First Shadow",
-   "venue": "Phoenix Theatre",
-   "venueSlug": "phoenix-theatre",
-   "location": "West End",
-   "genre": "Play",
-   "popularity": "High",
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2023-11-17",
-   "closing": "2026-12-23",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3523,21 +3478,6 @@
    "pressNight": null,
    "opening": "2027-04-01",
    "closing": "2027-05-01",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "taylor-mac-holiday-sauce",
-   "name": "Taylor Mac: Holiday Sauce",
-   "venue": "Soho Theatre Walthamstow",
-   "venueSlug": "soho-theatre-walthamstow",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-12-17",
-   "closing": "2026-12-23",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3959,6 +3899,21 @@
    "opening": "2027-03-10",
    "closing": null,
    "bookingFrom": "2026-10-23",
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-nutcracker-royal-ballet",
+   "name": "The Nutcracker (The Royal Ballet)",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-03",
+   "closing": "2027-01-13",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -4483,21 +4438,6 @@
    "pressNight": null,
    "opening": "2027-01-11",
    "closing": "2027-01-23",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "vir-das-the-test-run",
-   "name": "Vir Das: The Test Run",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-12-07",
-   "pressNight": null,
-   "opening": "2026-12-07",
-   "closing": "2026-12-23",
    "bookingFrom": null,
    "priorityFrom": null
   },
