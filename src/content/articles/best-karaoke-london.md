@@ -7,7 +7,7 @@ heroImageAlt: "The glass front of BAM Karaoke Box on Victoria Street, with green
 heroImageCredit: "Ewan-M"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victoria,_SW1.jpg"
 publishedAt: 2026-10-08
-updatedAt: 2026-12-23
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
 reviewBy: 2027-02-01
 sites: [london]
@@ -283,7 +283,7 @@ A party pub that calls its karaoke rooms Karaoke Heaven, on a Lucky Voice system
 
 **Peak prices start at 6pm (5pm on Saturday)**, with Sunday and Monday cheapest and Saturday dearest. Bookings are for two to 25 people.
 
-December rates are £8 to £15, and rooms are [half price in January](https://starofbethnalgreen.co.uk/january-offers/), from 2 January, any day except Saturday, booked in advance. {until=2027-01-31}
+Rooms are [half price in January](https://starofbethnalgreen.co.uk/january-offers/), from 2 January, any day except Saturday, booked in advance. {until=2027-01-31}
 
 ### Bloomsbury Lanes, Bloomsbury — rooms by the hour, half price three days a week
 
@@ -398,7 +398,7 @@ The same group's City pub, where the Disco and Star Rooms take eight, the Gold a
 
 Food isn't allowed in the rooms. **Closed Sunday and Monday.**
 
-December rates are £9 to £16 a head an hour. From 2 to 31 January rooms are [half price](https://starbyliverpoolstreet.co.uk/january-offers/), any day except Saturday, booked in advance. {until=2027-01-31}
+From 2 to 31 January rooms are [half price](https://starbyliverpoolstreet.co.uk/january-offers/), any day except Saturday, booked in advance. {until=2027-01-31}
 
 ### Karaoke Box, Soho and Mayfair
 
@@ -422,7 +422,7 @@ By its own account these were the UK's first private karaoke booths. The Soho br
 
 Soho has eight private rooms and Mayfair ten, and the price depends on the room and session. **Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.**
 
-Both close from 24 to 26 December 2026 and on 1 January 2027. {until=2027-01-01}
+Both are closed on 1 January 2027. {until=2027-01-01}
 
 ---
 

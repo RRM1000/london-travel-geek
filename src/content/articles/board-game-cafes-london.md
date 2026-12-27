@@ -3,8 +3,8 @@ title: "Board Game Cafés in London: Table Fees, Game Libraries and Booking"
 seoTitle: "Board Game Cafes in London: Fees, Games and Booking"
 description: "Ten London board game cafés and tabletop bars with each one's table fee, library size, booking rules and age limits, from Draughts in a Waterloo railway arch to a fantasy tavern in Shoreditch."
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
-reviewBy: 2027-01-02
+updatedAt: 2026-12-27
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -22,7 +22,7 @@ faq:
   - q: "Do you need to book a board game café in London?"
     a: "At weekends and in the evenings, yes. Otter Chaos says it always recommends booking because it cannot predict walk-in space, The Ludoquist recommends it for evenings and weekends, and Library Pot takes bookings online only. Loading Bar and Badger Badger take walk-ins where there is room, and Badger Badger shuts online booking one hour before the slot (two hours on Fridays and Saturdays)."
   - q: "Can children go to board game cafés in London?"
-    a: "Yes, with an adult, and the age rules differ. Draughts is free for under-12s and £4 or £5 for 13- to 17-year-olds, with under-18s out by 9pm. Library Pot sets a minimum age of 8. Badger Badger charges under-13s £4.25 and takes no under-18s after 10pm. Bad Moon Cafe and the Arcanist's Tavern need under-18s to come with an adult."
+    a: "Yes, with an adult, and the age rules differ. Draughts is free for ages 12 and under and £4 or £5 for 13- to 17-year-olds, with under-18s out by 9pm. Library Pot sets a minimum age of 8. Badger Badger charges under-13s £4.25 and takes no under-18s after 10pm. Bad Moon Cafe and the Arcanist's Tavern need under-18s to come with an adult."
   - q: "Which London board game café has the most games?"
     a: "The Ludoquist in Croydon says it has over 1,400 games and Draughts in Waterloo and Stratford says over 1,000. Otter Chaos has over 500, the Arcanist's Tavern over 300, Bad Moon Cafe over 150 and Ice & Dice over 120. Loading Bar has over 80."
   - q: "Is there a board game café in central London?"
@@ -35,9 +35,9 @@ faq:
 > - **Miniatures and Magic:** [Bad Moon Cafe](#bad-moon-cafe-borough-and-holloway-road) has bookable 6x4 foot wargaming tables at £10 a head, and [Rogues Quarter](#rogues-quarter-kentish-town) rents one for £18.
 > - **Role-playing:** the [Arcanist's Tavern](#the-arcanists-tavern-shoreditch) in Shoreditch has booths for D&D and a library of over 300 games.
 > - **A meal first:** [Library Pot](#library-pot-richmond) in Richmond is a restaurant with a £6.50 game charge and a £15 a head minimum spend.
-> - **With children:** Draughts is free for under-12s, Library Pot admits from age 8, and [Badger Badger](#badger-badger-deptford-and-west-norwood) charges under-13s £4.25.
+> - **With children:** Draughts is free for ages 12 and under, Library Pot admits from age 8, and [Badger Badger](#badger-badger-deptford-and-west-norwood) charges under-13s £4.25.
 
-*Fees, hours and age rules are each operator's own, as at 30 November 2026.*
+*Fees, hours and age rules are each operator's own, as at December 2026.*
 
 ## Where they are
 
@@ -71,7 +71,7 @@ Ages: Under-12s free; under-18s out by 9pm
 Food: From the kitchen until 10pm
 Where: Leake Street, SE1 7NN · Waterloo
 Also at: Queen Elizabeth Olympic Park, E20 2AS · Stratford
-Booking: ahead | Groups of 15 or more by email
+Booking: ahead | Groups of 12 or more by email
 Button: Book a table | https://draughtslondon.com/book/
 ```
 
@@ -81,7 +81,9 @@ Button: Book a table | https://draughtslondon.com/book/
 
 *Draughts in Arch 16 of the Leake Street tunnel, Waterloo. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Draughts,_Waterloo,_SE1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-**Off-peak is midweek until 4pm.** Peak is midweek from 4pm, all day Saturday and Sunday and bank holidays. From 1 December 2026 to 1 January 2027 peak price applies at every hour. Admission covers as many games as you like. Those aged 13 to 17 pay £4 off-peak and £5 at peak, and under-18s must have an adult with them. Dogs are allowed.
+**Off-peak is midweek until 4pm.** Peak is midweek from 4pm, all day Saturday and Sunday and bank holidays. Admission covers as many games as you like. Those aged 13 to 17 pay £4 off-peak and £5 at peak, and under-18s must have an adult with them. Dogs are allowed.
+
+Peak price applies at every hour until 1 January 2027. {until=2027-01-01}
 
 You cannot bring your own food or drink. For a night among strangers, Draughts runs a [fortnightly Monday meetup](/articles/meet-people-london/#draughts-waterloo-board-game-meetup).
 
@@ -316,7 +318,7 @@ Food and drink are extra everywhere. The fee is charged per hour, per session or
 | **Ice & Dice** | £5 a table | Optional, for the games |
 | **Library Pot** | £6.50 a head, plus a £15 minimum spend | One session; the minimum covers food and drink |
 | **Bad Moon Cafe** | £7 a head | Up to 4 hours at a board or card game table |
-| **Draughts** | £7.95 off-peak, £9.95 peak | Up to 3 hours; under-12s free |
+| **Draughts** | £7.95 off-peak, £9.95 peak | Up to 3 hours; 12 and under free |
 | **The Ludoquist** | £8 a head | One games session; children pay half |
 | **Badger Badger** | £8.50 a head | Up to 3 hours; £4.25 for under-13s |
 | **The Arcanist's Tavern** | £14 for two, £7 each extra | A 3-hour table with library access |

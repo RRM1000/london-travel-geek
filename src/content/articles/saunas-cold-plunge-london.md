@@ -3,8 +3,8 @@ title: "Saunas and Cold Plunges in London: Community Saunas, Floating Saunas, Ba
 seoTitle: "Saunas & Cold Plunge in London: Prices and Booking"
 description: "Where to sauna and cold plunge in London: community saunas, a rooftop, saunas on the Thames and Canary Wharf docks, a Russian banya, a Finnish church and a lido. Prices, session lengths, swimwear and booking."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-07
-reviewBy: 2027-01-04
+updatedAt: 2026-12-27
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,7 +18,7 @@ heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 faq:
   - q: "How much does a sauna cost in London?"
-    a: "From £7 to £50 for a session in 2026. The cheaper end is Community Sauna Baths at Hackney Wick (£11 for an hour on a weekday, £5 concessions), the Finnish Church in Rotherhithe (£12 an hour) and Parliament Hill Lido (a £7 sauna ticket on top of a £5 winter swim). Floating and docked saunas start at £15 (Skuna) and £20 (TEMZ), and a 90-minute session at Banya No.1 is £40 off-peak or £50 at peak."
+    a: "From £7 to £50 for a session. The cheaper end is Community Sauna Baths at Hackney Wick (£11 for an hour on a weekday, £5 concessions), the Finnish Church in Rotherhithe (£12 an hour) and Parliament Hill Lido (a £7 sauna ticket on top of a £5 winter swim). Floating and docked saunas start at £15 (Skuna) and £20 (TEMZ), and a 90-minute session at Banya No.1 is £40 off-peak or £50 at peak."
   - q: "Do you wear swimwear in a London sauna?"
     a: "Almost everywhere, yes. Community Sauna Baths, Pulse Club, Arc, TEMZ, Banya No.1's mixed sessions and Parliament Hill Lido all ask for swimwear. Banya No.1 allows nudity in its women-only and men-only sessions, in the wet zone only. At Community Sauna Baths' Hackney Wick site toplessness is optional for everyone, with the waist down covered."
   - q: "Are London saunas mixed or single-sex?"
@@ -41,7 +41,7 @@ faq:
 > - **In the open air:** [Parliament Hill Lido](#parliament-hill-lido), with a winter sauna for £7 on top of the swim.
 > - **Booking:** almost everywhere asks for swimwear and books by the session, so reserve a slot.
 
-*Prices, hours and rules are each operator's own, as at 19 November 2026.*
+*Prices, hours and rules are each operator's own, as at December 2026.*
 
 ## At a glance
 
@@ -241,7 +241,7 @@ Button: Book a session | https://gobanya.co.uk/banya-sessions/
 
 *Banya No.1 on Micawber Street, Hoxton. Photo: Banya No.1.*
 
-**In December:** Private Banya Taiga, for groups of up to 10, runs evening ritual sessions through December from £99 a person. From 19 December to 1 January, peak prices apply to every public session.
+Peak prices apply to every public session until 1 January. {until=2027-01-01}
 
 **The prices are for the Sauna & Plunge session.** Swimwear is essential in mixed sessions, and you can buy it at reception (£14 shorts, £18 bikini). Nudity is allowed in single-sex sessions, in the wet zone only: women-only on Monday from 9:30 to 12:30, men-only on Tuesday from 19:00 and Friday from 15:30.
 
@@ -287,6 +287,8 @@ Booking: ahead | Casual bookings open five days before
 
 **Pick the day first**, because only Sunday is mixed. Last entry is two hours before closing. Book on the Everyone Active app or website. The [Paddington guide](/articles/paddington-area-guide/) covers Bayswater.
 
+On New Year's Eve it opens 10am to 2pm, for women only, and it is closed on 1 January. {until=2027-01-01}
+
 ## At a lido
 
 ### Parliament Hill Lido
@@ -306,7 +308,7 @@ Button: Visit the lido's page | https://www.cityoflondon.gov.uk/things-to-do/gre
 
 **The pool is 60 metres long and open all year.** Sauna sessions run at 7am, 8am, 9am, 10am, 11am and 12pm from autumn to early spring, with evening sessions at 6pm and 7pm on Mondays, Wednesdays, Thursdays and Fridays in the later weeks. You wear swimwear and sit on a towel; wetsuits are not allowed.
 
-**The sauna ticket cannot be bought without a swim ticket.** You have to buy it yourself, and only 30 are sold for each session. The lido's page has the current times. For the ponds and the rest of the heath, see our [Hampstead guide](/articles/hampstead-area-guide/) and the [best parks and gardens in London](/articles/best-parks-gardens-london/). For the other lidos and the Heath's ponds, see our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/).
+**The sauna ticket cannot be bought without a swim ticket.** You have to buy it yourself, and only 30 are sold for each session. The lido's page has the current times; in December 2026 it warned that the sauna was working intermittently, so look before you travel. For the ponds and the rest of the heath, see our [Hampstead guide](/articles/hampstead-area-guide/) and the [best parks and gardens in London](/articles/best-parks-gardens-london/). For the other lidos and the Heath's ponds, see our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/).
 
 ![The red-brick Art Deco front of Parliament Hill Lido, with the word Lido over the entrance and a bicycle at the rail](../../assets/articles/saunas-cold-plunge-london/parliament-hill-lido.jpg)
 

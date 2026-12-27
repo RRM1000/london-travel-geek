@@ -5,9 +5,9 @@ description: "London's afternoon teas compared — where the ritual began, which
 heroImage: "../../assets/articles/best-afternoon-tea-london/the-dorchester.jpg"
 heroImageAlt: "Afternoon tea at the Dorchester: a tiered stand of finger sandwiches and pastries on floral china, with champagne flutes on a pink and gold table setting"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-04
+updatedAt: 2026-12-27
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-04
+reviewBy: 2027-01-20
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -15,15 +15,15 @@ tags: [afternoon tea, restaurants, hotels, dining, London traditions]
 draft: false
 faq:
   - q: "Where can I do afternoon tea in London cheaply?"
-    a: "Under £30 on 1 December 2026: the Chocolate Cocktail Club in Farringdon is £27, the Memoir Club in Bloomsbury £27.50 and Candella Tea Room in Kensington £28.95. At the grand hotels, going on a weekday rather than a weekend cuts the price at Corinthia (£100 against £110) and The Connaught (from £65 against from £85)."
+    a: "Under £30 in December 2026: the Chocolate Cocktail Club in Farringdon is £27, the Memoir Club in Bloomsbury £27.50 and Candella Tea Room in Kensington £28.95. At the grand hotels, going on a weekday rather than a weekend cuts the price at Corinthia (£100 against £110) and The Connaught (from £65 against from £85)."
   - q: "Where is the best afternoon tea in London?"
     a: "The Langham's Palm Court says it is where the ritual began, in 1865. The Ritz is named by the most sources here (six) and has the strictest dress code. Claridge's is Art Deco with its own house blend. All three book weeks ahead."
   - q: "Is there a dress code for afternoon tea?"
     a: "At The Ritz, yes and it is enforced — jacket and tie for men, no jeans or trainers. The Savoy asks guests to dress elegantly, and The Langham, The Landmark and The Milestone say smart casual. Check when booking rather than at the door."
   - q: "Which afternoon tea is best with children?"
-    a: "One Aldwych runs a Charlie and the Chocolate Factory tea, and The Ampersand in South Kensington themes its around the museums on its doorstep, with a Jurassic tea of volcanic eruptions and dinosaur egg baskets. Children's teas are £65 at One Aldwych (2026 festive menu) and £39.50 at The Ampersand."
+    a: "One Aldwych runs a Charlie and the Chocolate Factory tea, and The Ampersand in South Kensington themes its around the museums on its doorstep, with a Jurassic tea of volcanic eruptions and dinosaur egg baskets. Children's teas are £55 at One Aldwych, for ages 12 and under, and £39.50 at The Ampersand."
   - q: "How much does afternoon tea cost in London?"
-    a: "£95 at The Ritz (£100 from 1 February 2027) and Claridge's, from £100 at Corinthia and £105 at The Goring on its festive menu. Smaller rooms start lower: The Connaught from £65 on weekdays, The Wolseley £48 and The Ampersand £64.50. Champagne adds £10 to £29 (prices read on 1 December 2026)."
+    a: "£95 at The Ritz (£100 from 1 February 2027) and Claridge's, and from £100 at Corinthia. Smaller rooms start lower: The Connaught from £65 on weekdays, The Wolseley £48 and The Ampersand £64.50. Champagne adds £10 to £29 (December 2026 prices)."
   - q: "How far ahead should I book?"
     a: "The Ritz takes months for weekend sittings. Claridge's, The Savoy and The Langham want weeks. The Jumeirah Carlton Tower serves daily from midday to 4pm."
 ---
@@ -36,7 +36,7 @@ Arranged by **what you are buying**: the historic claim, the room, the spectacle
 > - **The world's best, officially:** **Jacqueline at The Chancery Rosewood**, which took La Liste's World's Best Afternoon Tea Award in its 2026 Pastry Special Awards.
 > - **The art installation:** **Sketch** in Mayfair, tea in a sunshine-yellow gallery.
 > - **The cheaper option:** **The Wolseley** on Piccadilly, £48 for afternoon tea, and it keeps tables back for walk-ins.
-> - **With children:** **One Aldwych**, a Charlie and the Chocolate Factory tea, £65 for children on the 2026 festive menu. It books up in school holidays.
+> - **With children:** **One Aldwych**, a Charlie and the Chocolate Factory tea, £55 for children, back on 20 January 2027. It books up in school holidays.
 
 > 📊 **The evidence behind this guide.**
 > **16 sources carrying 142 citations** across **82 named tea rooms**. **31 tea rooms are named by two or more independent sources, and 22 carry a dated award.**
@@ -67,7 +67,7 @@ Arranged by **what you are buying**: the historic claim, the room, the spectacle
 | **Kensington** | The Milestone, The Ampersand |
 | **Bloomsbury** | Rosewood London |
 
-**Price guide:** **£££** under £90 · **££££** £90 and over. Many hotels serve a festive menu into early January. Prices are each operator's own, correct as of 1 December 2026.
+**Price guide:** **£££** under £90 · **££££** £90 and over. Prices are each operator's own, from December 2026.
 
 ---
 
@@ -150,7 +150,6 @@ Prices rise to £100, and £78 for children, from 1 February 2027; champagne is 
 ```venue-card
 What to order: Smoked salmon savouries, Claridge's Blend tea
 Price: £95, or £110 with champagne
-Festive menu: From £120, until 3 January 2027
 Where: 5 min from Bond Street
 ```
 
@@ -158,7 +157,9 @@ Served in the **Foyer and Reading Room**, an ornate gilded space laid with the h
 
 Savouries lean British and specific: **smoked Scottish salmon**, seasonal pastries that change through the year, and a tea list running from a rich Oolong to the house Claridge's Blend, made for the room by a tea buyer.
 
-With rosé it is £125. The festive menu replaces the standard one from 3 November 2026 to 3 January 2027 (not 25 December), from £120 on weekdays and £130 at weekends.
+With rosé it is £125.
+
+The festive menu replaces the standard one until 3 January 2027, from £120 on weekdays and £130 at weekends. {until=2027-01-03}
 
 ![The art deco entrance canopy of Claridge's in Mayfair](../../assets/articles/best-afternoon-tea-london/claridge-s.jpg)
 *The Foyer and Reading Room at Claridge's. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2611316232), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -281,7 +282,6 @@ What to order: Scones with rose petal jelly
 Price: £90 and over
 Tea served: Daily, 12pm to 7.30pm
 Tea pairing: Champagne, sake, beer or sparkling tea
-Festive tea: "A Christmas Wish", Christmas 2026
 Where: 2 min from Knightsbridge station
 ```
 
@@ -291,7 +291,7 @@ Finger sandwiches, then **scones with Devonshire clotted cream** and a spread of
 
 **Twenty-nine loose-leaf teas** on the list, and the pairing option is the distinguishing feature — you can take the tea with Champagne, sake, Alsatian wine, beer or a **sparkling tea** flight.
 
-The Christmas 2026 menu comes with a Peter Pan-inspired children's tea. Ask for a table on the park side when booking.
+Ask for a table on the park side when booking.
 
 ![A tiered stand of pastries on gold-rimmed china in the Rosebery Lounge, with a gold teapot and green velvet chairs behind](../../assets/articles/best-afternoon-tea-london/rosebery-lounge.jpg)
 
@@ -328,15 +328,16 @@ A traditional stand done straight: finger sandwiches, **warm scones with clotted
 ```venue-card
 What to order: The Art Afternoon Tea's pastries
 Price: £85, or £113 with champagne
-Festive menu: Until 3 January 2027
 Where: The Mirror Room, 4 min from Holborn
 ```
 
 Taken in the **Mirror Room** of a Belle Époque building off High Holborn — mirrored walls, plush banquettes, and the grand-hotel format outside the Mayfair cluster.
 
-The festive menu has a Parmesan sablé with Stilton mousse, a prawn profiterole with **King’s imperial caviar**, beetroot gravlax and roast turkey. Then plain and raisin scones with Cornish clotted cream, lemon curd and blackcurrant jam, and mince pies.
+Until 3 January 2027 the festive menu has a Parmesan sablé with Stilton mousse, a prawn profiterole with **King’s imperial caviar**, beetroot gravlax and roast turkey. Then plain and raisin scones with Cornish clotted cream, lemon curd and blackcurrant jam, and mince pies. {until=2027-01-03}
 
-The champagne is Billecart-Salmon, and the festive menu started on 9 November 2026. It runs as an Art Afternoon Tea, with art-inspired pastries that change through the year.
+The champagne is Billecart-Salmon. It runs as an Art Afternoon Tea, with art-inspired pastries that change through the year.
+
+The Mirror Room is closed from 11 to 13 January 2027. {until=2027-01-13}
 
 ![Three brightly coloured art-inspired cakes in a glass display case on a black stand, with champagne being poured against a yellow leather banquette](../../assets/articles/best-afternoon-tea-london/rosewood-london.jpg)
 
@@ -377,7 +378,7 @@ The current stand is a tribute to nature, inspired by the flora of British garde
 
 ```venue-card
 What to order: High Palms High Tea
-Price: £110 with a glass of champagne
+Price: £90 and over
 Tea served: Monday to Friday 2.30pm to 5pm, weekends from 1pm
 Sittings: 1 hour 45 minutes
 Where: The Landmark London, 222 Marylebone Road
@@ -385,13 +386,13 @@ Where: The Landmark London, 222 Marylebone Road
 
 Afternoon tea on the floor of an **eight-storey glass atrium among full-grown palm trees**, with live piano.
 
-**High Palms High Tea** is finger sandwiches, freshly baked scones with Cornish clotted cream and preserves, and pastries from the hotel’s pastry team. The £110 price is for the festive menu with Perrier-Jouët Grand Brut; it is **£120 with the Blason Rosé** (December 2026).
+**High Palms High Tea** is finger sandwiches, freshly baked scones with Cornish clotted cream and preserves, and pastries from the hotel’s pastry team. The December 2026 festive menu was £110 with a glass of Perrier-Jouët Grand Brut, or £120 with the Blason Rosé.
 
 ![The eight-storey glass-roofed atrium of the Landmark London, with full-grown palm trees rising above the tables](../../assets/articles/best-afternoon-tea-london/winter-garden-landmark.jpg)
 
 *The Winter Garden at The Landmark.*
 
-> ⚠️ **Go for the room.** Reviews of the food itself are mixed for £110 a head. Ask for a table on the atrium floor rather than the gallery above.
+> ⚠️ **Go for the room.** Reviews of the food itself are mixed for the price. Ask for a table on the atrium floor rather than the gallery above.
 
 ### The Berkeley, Knightsbridge
 
@@ -399,7 +400,7 @@ Afternoon tea on the floor of an **eight-storey glass atrium among full-grown pa
 
 ```venue-card
 What to order: Desserts sculpted as fruit and flowers
-Price: £115 festive tea, £130 at the Chef's Counter
+Price: £115, £130 at the Chef's Counter (November 2026)
 Chef's Counter: Friday to Sunday, 12pm, 2pm and 4pm
 Where: The Berkeley Café, Knightsbridge
 ```
@@ -416,7 +417,7 @@ The Berkeley's fashion-themed Prêt-à-Portea ran for two decades and has been r
 
 The format is British and the sweets are emphatically not: finger sandwiches and warm scones arrive first, then **desserts sculpted to look like fruit and flowers**, cut open at the table to show what is inside. Pastries and cookies alongside.
 
-Taken in the light-filled **Berkeley Café**, or at the **Chef's Counter** if you would rather watch it being finished than be brought it. The £115 festive Goûtea includes a glass of Billecart-Salmon champagne (November 2026 menu).
+Taken in the light-filled **Berkeley Café**, or at the **Chef's Counter** if you would rather watch it being finished than be brought it. The November 2026 price included a glass of Billecart-Salmon champagne.
 
 ### Sketch, Mayfair
 
@@ -445,7 +446,7 @@ The **egg-shaped lavatory pods** upstairs remain.
 *££££ · the Grill Room · Cited by 5 sources · Award of Excellence 2026*
 
 ```venue-card
-What to order: Maxence Blondelle's festive tea
+What to order: Maxence Blondelle's pastries
 Price: £90 and over
 Tea served: Daily, noon to 5.30pm
 Dress code: Smart casual
@@ -461,7 +462,7 @@ Tea is served in the **Grill Room**, the Louis XVI room the hotel has kept behin
 
 Two video reviewers featured it in 2026: Insider Food made it the first of three stops in a day spent looking for the best in the city, and Harrison Webb used it as the expensive half of a test against a £15 tea in Richmond.
 
-For Christmas 2026 it is a festive tea by head pastry chef Maxence Blondelle, in the Grill Room or the Domino Room.
+The pastries are by head pastry chef Maxence Blondelle.
 
 ---
 
@@ -616,7 +617,9 @@ Tucked down a cul-de-sac off St James's, in a hotel built around **17th-century 
 
 A straight, well-executed traditional stand: finger sandwiches, warm scones, patisserie, no theme and no gimmick.
 
-Tea is served in the lounge. The festive menu is £88, or £105 with champagne. It won an Award of Excellence at the 2026 Afternoon Tea Awards.
+Tea is served in the lounge. It won an Award of Excellence at the 2026 Afternoon Tea Awards.
+
+The festive menu is £88, or £105 with champagne. {until=2027-01-03}
 
 ### The Goring, Belgravia
 
@@ -624,7 +627,7 @@ Tea is served in the lounge. The festive menu is £88, or £105 with champagne. 
 
 ```venue-card
 What to order: Freshly baked scones
-Price: £105 festive menu, £115 with champagne
+Price: £90 and over
 Room: The Veranda, with garden views
 Where: 2 min from Victoria
 Button: Book a table | https://eu.sevenrooms.com/reservations/afternoonteaatthegoringtheveranda
@@ -634,7 +637,9 @@ Run by the Goring family since 1910; the Middletons stayed here the night before
 
 Delicate pastries, **freshly baked scones**, and finger sandwiches cut with the precision the format is supposed to have, alongside a tea list sourced widely rather than blended in-house.
 
-The champagne is Bollinger Special Cuvée (December 2026 menu).
+The champagne is Bollinger.
+
+The festive menu is £105, or £115 with a glass of Bollinger Special Cuvée. {until=2027-01-03}
 
 ![A tiered stand of finger sandwiches, scones and pastries on striped china in a bright white dining room, with a silver teapot alongside](../../assets/articles/best-afternoon-tea-london/the-goring.jpg)
 
@@ -646,7 +651,7 @@ The champagne is Bollinger Special Cuvée (December 2026 menu).
 
 ```venue-card
 What to order: Finger sandwiches, freshly baked scones
-Price: £90 festive tea, £85 from 5 January 2027
+Price: £85, or £98 with champagne, from 5 January 2027
 Tea served: Daily, sittings at 1pm, 3pm and 5pm
 Children under 12: £45, a menu of their own
 Where: Opposite Kensington Palace
@@ -664,7 +669,7 @@ A Victorian townhouse hotel **facing Kensington Palace and Kensington Gardens** 
 
 Traditional finger sandwiches, freshly baked scones and pastries, with a children's version of its own rather than a smaller adult one. It won an **Award of Excellence at the 2026 Afternoon Tea Awards**.
 
-The festive tea runs until 4 January 2027 and is £105 with champagne. The Celestial Afternoon Tea replaces it from 5 January 2027 and is £98 with champagne. It suits a day at Kensington Palace or the museums.
+From 5 January 2027 it is the Celestial Afternoon Tea, inspired by a hand-painted ceiling of the night sky in the hotel's Family Suite. It suits a day at Kensington Palace or the museums.
 
 ---
 
@@ -678,7 +683,8 @@ The festive tea runs until 4 January 2027 and is £105 with champagne. The Celes
 
 ```venue-card
 What to order: The Charlie and the Chocolate Factory tea
-Price: £95 with a drink, children £65
+Price: £75, £90 with champagne or a cocktail, children £55
+Tea served: Wed–Fri noon to 3pm, weekends to 4.30pm, from 20 January 2027
 Good for: Children old enough to know the book
 Where: The lobby restaurant, 5 min from Temple
 Booking: ahead | Books up in school holidays
@@ -696,7 +702,9 @@ One Aldwych runs a licensed **Charlie and the Chocolate Factory** tea in its lob
 
 **Cheesecake inside a golden egg**, cake pops, puffs of candy floss, and a Charlie Cocktail served from a teapot with dry ice pouring over the side. Savouries come first and are conventional; everything after is not.
 
-Prices are for the 2026 festive menu: adults get a glass of Deux Fois champagne or a cocktail, children a mocktail and a hot chocolate.
+The standard tea returns on 20 January 2027. The children's menu is for ages 12 and under.
+
+The festive version runs until 2 January 2027 at £95 with a glass of champagne or a cocktail, or £65 for children. {until=2027-01-02}
 
 ### The Ampersand, South Kensington
 
@@ -728,7 +736,7 @@ The grand hotels run from about £85 to well over £100 a head. These cost less.
 
 #### The museums and galleries
 
-* **The [Wallace Collection](/articles/wallace-collection-guide/)**, Marylebone — tea in the glass-roofed courtyard of a Manchester Square townhouse full of Old Masters, and the museum itself is free. A festive afternoon tea is served from 12pm to 5pm (last sitting 4pm).
+* **The [Wallace Collection](/articles/wallace-collection-guide/)**, Marylebone — tea in the glass-roofed courtyard of a Manchester Square townhouse full of Old Masters, and the museum itself is free.
 * **The [British Museum](/articles/british-museum-guide/)** — in the Great Court under the Foster roof. <a href="https://www.getyourguide.com/activity/-t114220?partner_id=WWP7I0R&amp;cmp=best-afternoon-tea-london-museums" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book it on GetYourGuide</a>.
 * **The National Gallery** — a guided tour of the gallery with afternoon tea. <a href="https://www.getyourguide.com/activity/-t436924?partner_id=WWP7I0R&amp;cmp=best-afternoon-tea-london-museums" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book it on GetYourGuide</a>.
 
@@ -751,7 +759,7 @@ The grand hotels run from about £85 to well over £100 a head. These cost less.
 * **Skip the champagne.** It adds £10 to £29 and the tea is the same either way.
 * **Ask for more sandwiches and scones.** The Ritz replenishes its pastries on request.
 
-> Prices were read on 1 December 2026 and move every season; confirm when you book.
+> Prices are from December 2026 and change with the season; confirm when you book.
 
 ---
 
