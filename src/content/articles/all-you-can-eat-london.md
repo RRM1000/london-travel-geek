@@ -3,7 +3,7 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2027: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-12-27
+updatedAt: 2026-12-28
 reviewBy: 2027-03-15
 sites:
   - london

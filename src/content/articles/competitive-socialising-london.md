@@ -5,7 +5,7 @@ description: "An escape room inside a disused Tube station, twenty-one glass cub
 heroImage: "../../assets/articles/competitive-socialising-london/babylon-park-rides.jpg"
 heroImageAlt: "Neon-lit alien-themed rides and arcade machines inside Babylon Park in Camden"
 publishedAt: 2026-08-31
-updatedAt: 2026-12-27
+updatedAt: 2026-12-28
 reviewBy: 2027-02-04
 sites: [london]
 canonicalSite: london

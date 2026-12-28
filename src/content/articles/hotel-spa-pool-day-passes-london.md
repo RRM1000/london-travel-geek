@@ -3,7 +3,7 @@ title: "Hotel Spa and Pool Day Passes in London: Prices, Times and Age Limits"
 seoTitle: "Hotel Spa Day Passes London: From £80, No Stay Needed"
 description: "London hotel spas that sell day access to non-guests: £80 for four hours at St Pancras, £150 at The Landmark, £175 at Corinthia, and spa days from £125."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-24
+updatedAt: 2026-12-28
 reviewBy: 2027-02-19
 sites: [london]
 canonicalSite: london

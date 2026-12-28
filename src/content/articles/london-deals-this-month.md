@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftes
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
-updatedAt: 2026-12-27
+updatedAt: 2026-12-28
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -99,6 +99,8 @@ Students should check the [student restaurant discounts](/articles/student-disco
 ## Gyms and cinemas in January 2027
 
 - **[Gymbox](https://gymbox.com/membership-offer/)**: **30% off a 12-month membership with no joining fee**, at all ten London clubs. You pay the rest of the month you join in, then the reduced monthly rate.
+- **[Virgin Active](https://www.virginactive.co.uk/the-legal-stuff/monthly-offer-terms)**: **the first two months free** on a 12-month membership at selected clubs, if you join by 31 January. The full joining fee still applies. {until=2027-01-31}
+- **[Nuffield Health](https://www.nuffieldhealth.com/gym-membership-promotion-terms-and-conditions)**: **January, February and March at half price** on a 12-month contract at selected clubs, if you join by 20 January. A joining fee applies. {until=2027-01-20}
 - **[The Gym Group](https://www.thegymgroup.com/gym-memberships/day-passes/)**: **day passes from £8.99**, three days from £15.99 and five days from £19.99, for anyone not ready to sign up in January.
 - **[ODEON](https://www.odeon.co.uk/memberships/saver-mondays/)**: **Saver Mondays from £4.50** for free ODEON Extras members.
 - **[Genesis Cinema](https://genesiscinema.co.uk/pricing)**, Mile End: **£4.99 tickets Monday to Wednesday**, for everyone.
