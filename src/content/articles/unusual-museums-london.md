@@ -581,6 +581,7 @@ Dr Barnardo opened a free school for the poorest East End children in these cana
 
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)** — the big free ones compared, plus the Soane, the Grant and the Petrie
 - 🗝️ **[Hidden London](/articles/hidden-london-secret-places/)** — tunnels, chapels and courtyards
+- 🔦 **[Unusual Walking Tours in London](/articles/unusual-walking-tours-london/)** — Freemasons' Hall, plague pits and a history of public toilets
 - 🏰 **[Historic Houses in London](/articles/historic-houses-london/)**
 - ✍️ **[Charles Dickens Museum](/articles/charles-dickens-museum-guide/)** — his Doughty Street house, ten minutes from Novelty Automation
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**

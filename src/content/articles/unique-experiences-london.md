@@ -442,6 +442,7 @@ Two rooftops show the Christmas films in winter 2026 to 2027. The £14 is Roofto
 If none of these suits, there are more guides to browse:
 
 - **Staged and immersive:** [immersive experiences in London](/articles/immersive-experiences-london/) for theatre you walk through, and [competitive socialising](/articles/competitive-socialising-london/) for darts, crazy golf, karaoke and the bigger games, and [board game cafés](/articles/board-game-cafes-london/) for a table and a library by the hour.
+- **Walks on odd subjects:** [unusual walking tours](/articles/unusual-walking-tours-london/), from plague pits and MI5 files to a history of public toilets.
 - **Off the usual route:** [hidden London and secret places](/articles/hidden-london-secret-places/) and [London food tours](/articles/london-food-tours/).
 - **Views without a harness:** [the best views in London](/articles/best-views-london/), [the Shard](/articles/the-shard-guide/) and [Thames river cruises](/articles/thames-river-cruises-london/).
 - **Beyond the studio:** [Harry Potter in London](/articles/harry-potter-london/) covers the filming locations and shops.

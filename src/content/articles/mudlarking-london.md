@@ -104,6 +104,7 @@ Weekend and holiday walks sell out: the walks on 19, 29 and 30 December 2026 wer
 ## Continue planning your London trip
 
 - 🚶 **[Walks along the Thames in London](/articles/london-walks-along-the-thames/)**: the riverside routes that pass the foreshore stairs
+- 🔦 **[Unusual walking tours in London](/articles/unusual-walking-tours-london/)**: foraging, cemeteries, spies and lost rivers
 - 🎭 **[The South Bank walk](/articles/south-bank-walk/)**: Westminster to Tower Bridge, past Bankside beach
 - ✨ **[Unique experiences in London](/articles/unique-experiences-london/)**: more things you can only do here
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: guided walks take children from age 8

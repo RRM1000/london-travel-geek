@@ -139,6 +139,7 @@ The Barbican runs **captioned**, **BSL-interpreted**, **audio-described** and **
 - 🗓️ **[What's On in London](/whats-on/)**: every gig, show and concert we list, searchable by date and price
 - 🎟️ **[Tickets Going On Sale Soon](/whats-on/on-sale/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
+- 🔦 **[Unusual Walking Tours in London](/articles/unusual-walking-tours-london/)**: the architecture walk round the Barbican and Golden Lane estates, and a plague and executions walk from the Tube
 - 🏛️ **[London Museum Guide](/articles/london-museum-guide/)**: free, ten minutes' walk west at Smithfield, with DJs and late opening on Fridays and Saturdays
 - 🎤 **[Best Live Music Venues in London](/articles/best-live-music-venues-london/)**
 - 🎬 **[Best Cinemas in London](/articles/best-cinemas-london/)**

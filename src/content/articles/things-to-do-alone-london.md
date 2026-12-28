@@ -267,7 +267,7 @@ Most escape rooms are priced for a team of two or three at least, but two games 
 
 ## Walk it
 
-A walk is the one thing that is easier alone: your pace, your stops. Our numbered routes come with a map and what's open each day. The [South Bank walk](/articles/south-bank-walk/) runs past BFI Southbank and Tate Modern; the [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/) starts at the British Library's door; and the [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) passes Parliament Hill Lido. [London walks along the Thames](/articles/london-walks-along-the-thames/) and [canal walks](/articles/best-canal-walks-london/) have more. To walk with a guide and a group, see [tours for solo travellers](/articles/solo-traveller-tours-london/).
+A walk is the one thing that is easier alone: your pace, your stops. Our numbered routes come with a map and what's open each day. The [South Bank walk](/articles/south-bank-walk/) runs past BFI Southbank and Tate Modern; the [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/) starts at the British Library's door; and the [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) passes Parliament Hill Lido. [London walks along the Thames](/articles/london-walks-along-the-thames/) and [canal walks](/articles/best-canal-walks-london/) have more. To walk with a guide and a group, see [tours for solo travellers](/articles/solo-traveller-tours-london/), or pick a subject from our [unusual walking tours](/articles/unusual-walking-tours-london/).
 
 ---
 

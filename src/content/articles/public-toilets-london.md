@@ -155,6 +155,8 @@ A RADAR key gets you into the accessible-only toilet at **Canary Wharf's Jubilee
 
 Fitzrovia's **Attendant** coffee shop trades from a Victorian gentleman's convenience, where the original urinals now provide seating with small tables. The ornate cast-iron railings over the stairwell down from street level are the originals.
 
+For the history, the **London Loo Tour** walks from Waterloo to Covent Garden on Thursdays and Saturdays at 11am, for £20. It is in our guide to [unusual walking tours](/articles/unusual-walking-tours-london/#london-loo-tour-waterloo).
+
 ---
 
 ## Apps and tools for finding one anywhere

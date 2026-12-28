@@ -162,6 +162,7 @@ There is no toilet on board, no cash is taken, and alcohol is not allowed. Only 
 The Ripper streets are open to walk at any hour, and the City and the Tower are covered in our own guides:
 
 * **More walking tours:** [the best walking tours in London](/articles/best-walking-tours-london/), including Harry Potter, street art and food walks.
+* **Plague, witches and body snatchers:** [unusual walking tours in London](/articles/unusual-walking-tours-london/), including a doctor's walk through Soho and a tour led by an actor through the Krays' East End.
 * **The same streets without a guide:** [our Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
 * **Tower of London:** [the Tower of London guide](/articles/tower-of-london-guide/) covers tickets and the Crown Jewels; the ghosts walk from All Hallows by the Tower starts beside it.
 * **On a bus:** [London tour buses compared](/articles/london-tour-buses-compared/) covers the daytime sightseeing buses.

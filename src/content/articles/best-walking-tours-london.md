@@ -318,6 +318,7 @@ Choose from three trails, **Westminster, Brixton or the City of London**, each o
 
 ## Before you book
 
+* **After something stranger?** [Unusual walking tours in London](/articles/unusual-walking-tours-london/) covers plague pits, Soviet spies, public toilets, cemeteries and disused Tube stations.
 * **Most can be cancelled free up to 24 hours ahead**, and many let you reserve now and pay later. Check the terms on each listing before relying on it.
 * **They run in the rain.** Most operators go ahead in all weather, so bring a coat.
 * **Arrive ten minutes early.** Several guides hold up an umbrella or wear a cap so you can spot them, and a late start is hard to catch up on a walk.

@@ -197,6 +197,7 @@ Button: Book a slot | https://bookwhen.com/best-cat-cafe-london
 
 ## Where to go next
 
+- London Walks runs a two-hour walk on the history of London's cats, called Cat Tails. It is in our guide to [unusual walking tours](/articles/unusual-walking-tours-london/#cat-tails-westminster).
 - A cat cafe slot fits well into a [date night in London](/articles/date-ideas-london/) or a [day out with children](/articles/london-with-children/).
 - On your own? See [things to do alone in London](/articles/things-to-do-alone-london/).
 - Pair it with [afternoon tea in London](/articles/best-afternoon-tea-london/), or the games and bars in our [competitive socialising guide](/articles/competitive-socialising-london/). For a table of games instead, see [board game cafés in London](/articles/board-game-cafes-london/).
