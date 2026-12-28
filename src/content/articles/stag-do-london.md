@@ -236,6 +236,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 - 🎤 **[The Best Karaoke in London](/articles/best-karaoke-london/)** — private rooms, KTV and free pub nights
 - 🎲 **[Casinos in London: Which Are Still Open](/articles/casinos-london/)**
 - ✨ **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
+- 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — wrestling in Camden, cellar skittles and dinner in the dark
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🍻 **[London Pub Crawls](/articles/london-pub-crawls/)** — guided bar crawls and historic pub walks, and which ones take stag groups

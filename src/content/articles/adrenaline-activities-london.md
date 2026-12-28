@@ -496,6 +496,7 @@ Button: Read the guide | /articles/thorpe-park-day-trip/
 - 💘 **[Date ideas in London](/articles/date-ideas-london/)**: first dates and evenings out
 - 🚶 **[Things to do alone in London](/articles/things-to-do-alone-london/)**: plans that work for one
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: days out by age and area
+- 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)**: wrestling, a run that ends in a pub and samba drumming
 - 🌧️ **[London in the rain](/articles/london-in-the-rain/)**: indoor plans for a wet day
 
 <div data-stay-strip></div>

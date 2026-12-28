@@ -199,6 +199,7 @@ The [best independent cinemas in London](/articles/best-cinemas-london/) covers 
 
 ## Continue planning your London trip
 
+- 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)**: dinners, dancing and shows you won't find on the usual lists
 - 🎬 **[The Best Cinemas in London](/articles/best-cinemas-london/)** — the independent screens, compared
 - 🎟️ **[Cinema Deals in London](/articles/cinema-deals-london/)** — cheap-ticket nights
 - 🌟 **[Film Premieres in London](/articles/film-premieres-london/)** — red-carpet nights

@@ -165,6 +165,7 @@ The Ripper streets are open to walk at any hour, and the City and the Tower are 
 * **Plague, witches and body snatchers:** [unusual walking tours in London](/articles/unusual-walking-tours-london/), including a doctor's walk through Soho and a tour led by an actor through the Krays' East End.
 * **The same streets without a guide:** [our Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
 * **Tower of London:** [the Tower of London guide](/articles/tower-of-london-guide/) covers tickets and the Crown Jewels; the ghosts walk from All Hallows by the Tower starts beside it.
+* **Ghost talks and candlelit houses:** [unusual nights out in London](/articles/unusual-nights-out-london/) has the London Fortean Society's monthly talks and the Crossbones Vigil.
 * **On a bus:** [London tour buses compared](/articles/london-tour-buses-compared/) covers the daytime sightseeing buses.
 * **Halloween:** [Halloween in London](/articles/halloween-london/) lists which Ripper walks run on the night.
 * **Something more theatrical:** [immersive experiences in London](/articles/immersive-experiences-london/).

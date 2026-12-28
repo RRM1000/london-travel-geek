@@ -313,6 +313,7 @@ Button: See events | https://www.internations.org/london-expats
 - **Free walking tours** put you with a group for two hours; [the walking tours guide](/articles/best-walking-tours-london/) says which companies run tip-based walks, and [tours for solo travellers](/articles/solo-traveller-tours-london/) covers the small-group ones.
 - **Community Sauna Baths** in Hackney Wick is a communal sauna where most people come alone or with one friend; prices and booking are in our [saunas guide](/articles/saunas-cold-plunge-london/).
 - **Competitive socialising bars** are better with a group you have already met; see [competitive socialising in London](/articles/competitive-socialising-london/).
+- **A beginners' dance night** mixes you with the whole room: [unusual nights out in London](/articles/unusual-nights-out-london/) has ceilidhs, swing and jive, and a puzzle night in a pub.
 - **A craft class** gives you two hours at a table with the same few people; [craft workshops in London](/articles/craft-workshops-london/) has the prices.
 - **A comedy club** is an easy night alone: [London's comedy clubs](/articles/best-comedy-clubs-london/).
 

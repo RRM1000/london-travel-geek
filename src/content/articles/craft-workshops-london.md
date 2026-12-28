@@ -499,6 +499,7 @@ If you are only in London for a few days, check when the piece is ready before y
 - 💕 **[Date ideas in London](/articles/date-ideas-london/)**: dinners, views and cheap evenings for two
 - ✨ **[Unique experiences in London](/articles/unique-experiences-london/)**: boats, climbs and other things you book by the hour
 - 🚶 **[Things to do alone in London](/articles/things-to-do-alone-london/)** and 👋 **[How to meet people in London](/articles/meet-people-london/)**: more places where turning up on your own is normal
+- 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)**: one-evening classes in samba, morris and jive
 - ☔ **[London in the rain](/articles/london-in-the-rain/)**: indoor plans by area
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rides by age
 - 🎁 **[London gifts and souvenirs](/articles/london-gifts-souvenirs/)**: what to buy if you would rather not make it

@@ -491,6 +491,7 @@ Guides from the Thames Explorer Trust help you spot clay pipes, pottery and nail
 
 - 🚶 **[Best walking tours in London](/articles/best-walking-tours-london/)**: the popular themes, compared
 - 🔪 **[Jack the Ripper and ghost tours](/articles/jack-the-ripper-ghost-tours-london/)**: which one to book
+- 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)**: supper on the Tube, ceilidhs, ghost talks and candlelit houses
 - 🗝️ **[Hidden London](/articles/hidden-london-secret-places/)**: quiet corners you can see on your own
 - 🏺 **[Unusual museums in London](/articles/unusual-museums-london/)**: fans, freemasons and Victorian pumps
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: self-drive boats, classes and other things to book

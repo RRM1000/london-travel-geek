@@ -130,6 +130,7 @@ A licensed London cabbie drives up to six people for two to three hours, picks u
 - 🚌 **[London tour buses compared](/articles/london-tour-buses-compared/)** — the daytime hop-on hop-off tickets.
 - 🎄 **[Christmas lights bus tours](/articles/christmas-lights-bus-tours-london/)** — until 30 December.
 - 🌇 **[The best views in London](/articles/best-views-london/)** — the viewpoints that open late.
+- 🎩 **[Unusual nights out in London](/articles/unusual-nights-out-london/)** — supper in a Tube carriage, candlelit houses and ghost talks.
 - 🌙 **[Late-night eating in London](/articles/late-night-eating-london/)** — food after the tour.
 
 <div data-stay-strip></div>

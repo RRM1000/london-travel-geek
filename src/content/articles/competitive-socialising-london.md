@@ -603,6 +603,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 
 ## Continue planning your London trip
 
+- 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — skittles in a pub cellar, puzzle nights and supper on a Tube train
 - ⚽ **[Sports Bars in London](/articles/best-sports-bars-london/)** — where to watch football, rugby and the NFL, and which bars take bookings
 - ⛳ **[Crazy golf in London](/articles/crazy-golf-london/)** — Puttshack, Swingers and the outdoor courses, ranked by how many guides name them
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**

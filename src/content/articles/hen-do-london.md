@@ -226,6 +226,7 @@ What you give up is the choice of venue and the off-peak pricing that does most 
 - 🏺 **[Pottery Classes in London](/articles/pottery-classes-london/)** — private tables and bring-your-own-drink painting sessions
 - 🍫 **[Chocolate-Making Classes in London](/articles/chocolate-making-classes-london/)** — truffle and Prosecco workshops that take groups
 - 🍻 **[London Pub Crawls](/articles/london-pub-crawls/)** — the hen do bar crawl and the historic pub walks
+- 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — a burlesque show with a class first, ceilidhs and a 1920s party
 - 🎭 **[The Best Cabaret in London](/articles/best-cabaret-london/)**
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — packages compared on price per minute

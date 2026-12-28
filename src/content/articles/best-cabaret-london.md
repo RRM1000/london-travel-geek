@@ -838,6 +838,7 @@ The show has returned to its home in the Hippodrome's own theatre, the Matcham R
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
 - 🎪 **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🎭 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**
+- 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — Simon Drake's House of Magic, improvised musicals and women's wrestling
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — dinner shows and other plans for a birthday group
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**

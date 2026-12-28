@@ -57,6 +57,8 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 | White water rafting | Waltham Cross | £495 a raft of up to nine | 12 |
 | Velodrome taster | Stratford | £46 | 12, and 1.45m tall |
 | Guided mudlarking | Thames foreshore | £30 | 8 |
+| Penny farthing lesson and ride | London | £95 | 18, and 5ft 4in tall |
+| Real tennis lesson | Hampton Court Palace | £66.50 | About 8 |
 | Mission: Breakout | Camden | £28 a player | 9 |
 
 ## On the water
@@ -306,6 +308,38 @@ You ride the 250-metre London 2012 velodrome after a coached introduction to tra
 
 ## Learn something
 
+### Ride a penny farthing
+
+*London · 3 hours · £95 · over-18s*
+
+```venue-card
+What you do: Learn to ride a Victorian high-wheeler, then take it through London
+Price: £95, with life membership of the club
+Takes: Three hours
+Good to know: Over-18s, 5ft 4in or taller and under 110kg
+Where: London; the club also runs rides in Brighton and Bath
+Booking: ahead | Booked through Airbnb Experiences
+Button: Visit the website | https://pennyfarthingclub.com/
+```
+
+The Penny Farthing Club has two dozen modern replicas in different sizes. You learn to mount, steer and get off before you go near a road, and the session ends with a ride through London. The club says you need to be in good physical shape. **Life membership is part of the price**, so you can join later rides and events.
+
+### A real tennis lesson at Hampton Court
+
+*Hampton Court Palace · 1 hour · £66.50*
+
+```venue-card
+What you do: Play the indoor game Henry VIII played, with a professional
+Price: £66.50, racquet included
+Takes: One hour on court
+Good to know: Mostly white kit and non-marking shoes
+Where: The Royal Tennis Court, Hampton Court Palace
+Booking: ahead | By arrangement with the club's professionals
+Button: Introductory sessions | https://www.royaltenniscourt.com/membership
+```
+
+Real tennis is the ancestor of the game at Wimbledon. The ball comes off the walls and a sloping roof, and the racquet is heavier and lopsided. This is the oldest surviving real tennis court in England. **You don't need to be a member**: one person or a small group can book an introductory hour.
+
 ### Cooking, pottery and cocktail classes
 
 GetYourGuide sells small-group classes across London, and these five have fixed prices and free cancellation (November 2026):
@@ -443,6 +477,7 @@ If none of these suits, there are more guides to browse:
 
 - **Staged and immersive:** [immersive experiences in London](/articles/immersive-experiences-london/) for theatre you walk through, and [competitive socialising](/articles/competitive-socialising-london/) for darts, crazy golf, karaoke and the bigger games, and [board game cafés](/articles/board-game-cafes-london/) for a table and a library by the hour.
 - **Walks on odd subjects:** [unusual walking tours](/articles/unusual-walking-tours-london/), from plague pits and MI5 files to a history of public toilets.
+- **Nights out:** [unusual nights out in London](/articles/unusual-nights-out-london/), from dinner in a 1967 Tube carriage to dining in the dark.
 - **Off the usual route:** [hidden London and secret places](/articles/hidden-london-secret-places/) and [London food tours](/articles/london-food-tours/).
 - **Views without a harness:** [the best views in London](/articles/best-views-london/), [the Shard](/articles/the-shard-guide/) and [Thames river cruises](/articles/thames-river-cruises-london/).
 - **Beyond the studio:** [Harry Potter in London](/articles/harry-potter-london/) covers the filming locations and shops.

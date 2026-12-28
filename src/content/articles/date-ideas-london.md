@@ -591,6 +591,7 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 - 🛼 **[Roller skating in London](/articles/roller-skating-london/)** — over-18s roller disco nights at Roller Nation from £12.50
 - ⛳ **[Crazy golf in London](/articles/crazy-golf-london/)** — Swingers West End and Puttshack for a night out, from £12 a round
 - 💷 **[London on a budget](/articles/london-on-a-budget/)** — what the rest of a trip costs
+- 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)** — Chopin by candlelight, dinner in the dark and a ceilidh
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — boats, a cable car, classes and other things to book together
 - 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — a speedboat, a roof climb or a trapeze class for two
 - 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)** — birthday dinners, spa days and classes for two

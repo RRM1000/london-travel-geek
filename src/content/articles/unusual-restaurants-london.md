@@ -589,6 +589,7 @@ A discretionary 15% service charge is added.
 
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)**: dinner in the dark or in a 1967 Tube carriage, and more ideas by age
+- 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)**: dinner in a 1967 Tube carriage, in the dark or inside a prison
 - 🏛️ **[Historic Pubs and Dining Rooms in London](/articles/historic-pubs-dining-rooms-london/)**
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
