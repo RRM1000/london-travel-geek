@@ -3,7 +3,7 @@ title: "Paris from London: The Eurostar, the Fares and the Hours You Actually Ge
 seoTitle: "Paris Day Trip from London: Eurostar Fares and 7 Hours"
 description: "St Pancras to Gare du Nord in 2h16. Eurostar Standard around £55 two weeks ahead, £220+ on the day. Arrive 75 minutes early; you get 7 to 8 hours in Paris."
 publishedAt: 2026-07-14
-updatedAt: 2026-10-26
+updatedAt: 2026-12-28
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -88,7 +88,7 @@ Eurostar fares work like UK Advance tickets: the price moves with demand and how
 | **1 week** | **£75** |
 | **2 weeks** | **£55** |
 
-A same-day seat costs three to six times a seat booked a few weeks out. Eurostar advertises one-way fares from £39 (on a mandatory return) for travel between 4 November 2026 and 14 February 2027. **Eurostar releases tickets 10 to 11 months ahead**, so for a specific date you have that whole window to watch for a drop.
+A same-day seat costs three to six times a seat booked a few weeks out. Eurostar advertises one-way fares from £39 (on a mandatory return) for travel between 13 January and 6 April 2027. **Eurostar releases tickets 10 to 11 months ahead**, so for a specific date you have that whole window to watch for a drop.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="paris-day-trip-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
