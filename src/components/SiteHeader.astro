@@ -192,6 +192,11 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
       <a class="button site-header__plan" href="/plan-my-trip/">Plan my trip</a>
 
+      <a class="site-header__saved" href="/my-list/" aria-label="My list" title="My list">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.6L6 21z" /></svg>
+        <span class="site-header__count" data-saved-count hidden></span>
+      </a>
+
       <button
         class="menu-toggle"
         type="button"
@@ -300,6 +305,7 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
         {/* Dropped from the desktop bar for room; it belongs here, where
             there is plenty. */}
         <a class="mobile-menu__all" href="/guides/">All guides</a>
+        <a class="mobile-menu__all" href="/my-list/">My list</a>
         <a class="button mobile-menu__cta" href="/plan-my-trip/">Plan my trip</a>
       </nav>
     </div>
@@ -780,6 +786,41 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     white-space: nowrap;
   }
 
+  .site-header__saved {
+    position: relative;
+    display: inline-flex;
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: var(--ink);
+  }
+
+  .site-header__saved:hover {
+    background: var(--surface-strong);
+  }
+
+  .site-header__count {
+    position: absolute;
+    top: 0.15rem;
+    right: 0;
+    min-width: 1.15rem;
+    padding: 0 0.28rem;
+    border-radius: 99px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-variation-settings: "wght" 750;
+    line-height: 1.15rem;
+    text-align: center;
+  }
+
+  .site-header__count[hidden] {
+    display: none;
+  }
+
   /* ---------------------------------------------------- mobile toggle --- */
   .menu-toggle {
     display: none;
@@ -1083,19 +1124,26 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     .menu-toggle {
       display: flex;
     }
+
+    .site-header__actions {
+      gap: 0;
+    }
+  }
+
+  /* The list mark and the menu button share a phone's bar with the logo. */
+  @media (max-width: 27rem) {
+    .site-header__inner {
+      gap: 0.25rem;
+    }
+
+    .site-header__saved {
+      width: 2.5rem;
+    }
   }
 
   @media (min-width: 76.01rem) {
     .mobile-menu {
       display: none;
-    }
-  }
-
-  /* On the narrowest phones the bar's 1.5rem gap is the difference between
-     fitting and scrolling the page sideways. */
-  @media (max-width: 23rem) {
-    .site-header__inner {
-      gap: 0.75rem;
     }
   }
 

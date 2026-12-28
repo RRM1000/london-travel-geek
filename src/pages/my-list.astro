@@ -1,0 +1,115 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/guide-map.css";
+
+// A reader's saved places, shows and guides. Static page: scripts/my-list.ts draws the list held in this
+// browser. #k=<key>.<batch> is the private link from the email, #v=<view> somebody's shared list.
+const NEWSLETTER = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/subscribe";
+const CONSENT = "Also send me This weekend in London, every week. I can unsubscribe from any email, and I confirm by email first.";
+---
+
+<BaseLayout title="My London list" description="The London places, shows and guides you have saved." noindex>
+  {/* The private key leaves the address bar before anything else on the page runs. */}
+  <script is:inline slot="first">
+    (function () {
+      var m = /^#k=([a-f0-9]{32}(?:\.[a-f0-9]{32})?)$/.exec(location.hash);
+      if (!m) return;
+      window.__savedKey = m[1];
+      history.replaceState(null, "", location.pathname);
+    })();
+  </script>
+  <article class="ml container">
+    <h1 id="ml-title">My London list</h1>
+    <p class="ml__status" id="ml-status" role="status">Loading your list...</p>
+    <p class="ml__actions" id="ml-shared" hidden>
+      <button type="button" class="button" id="ml-copy">Save these to my list</button>
+      <a href="/my-list/" id="ml-own">Go to my own list</a>
+    </p>
+    <p class="ml__actions" id="ml-actions" hidden>
+      <button type="button" class="button button--secondary" id="ml-share">Share this list</button>
+      <span id="ml-share-note" role="status"></span>
+    </p>
+    <div class="ml__map" id="ml-map" hidden></div>
+    <p class="ml__mapnote" id="ml-mapnote" hidden></p>
+    <div id="ml-body"></div>
+
+    <div class="ml__empty" id="ml-empty" hidden>
+      <p>Press <strong>Save</strong> on any restaurant, hotel, attraction, show or guide and it appears here, with a map.</p>
+      <ul>
+        <li><a href="/restaurants/">Restaurants by cuisine and area</a></li>
+        <li><a href="/whats-on/">What's on in London</a></li>
+        <li><a href="/tags/walks/">Self-guided walks</a></li>
+        <li><a href="/guides/">All guides</a></li>
+      </ul>
+    </div>
+
+    <section class="ml__box" id="email" hidden>
+      <h2>Get this list on your other devices</h2>
+      <p>It is only saved in this browser. We'll email you a private link that opens it on any phone or computer and keeps them all in step. No password.</p>
+      <form id="ml-form" novalidate data-newsletter={NEWSLETTER} data-consent={CONSENT}>
+        <div class="ml__row">
+          <label>
+            <span>Email address</span>
+            <input type="email" name="email" inputmode="email" autocomplete="email" required maxlength="254" />
+          </label>
+          <button type="submit" class="button">Email me my list</button>
+        </div>
+        <div class="ml__trap" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+        <label class="ml__tick">
+          <input type="checkbox" name="weekend" />
+          <span>{CONSENT}</span>
+        </label>
+        <p class="ml__msg" id="ml-msg" role="status" hidden></p>
+        <p class="ml__hint">We use your address for this link and nothing else unless you tick the box. <a href="/privacy/#saved-lists">What we keep and why</a>.</p>
+      </form>
+    </section>
+
+    <section class="ml__box ml__box--plain" id="ml-manage" hidden>
+      <p id="ml-linked" hidden>This list is kept in step on every device where you open your private link.</p>
+      <p class="ml__actions">
+        <button type="button" class="ml__quiet" id="ml-unlink" hidden>Remove it from this device</button>
+        <button type="button" class="ml__quiet" id="ml-delete">Delete my list</button>
+      </p>
+    </section>
+  </article>
+
+  <script>
+    import "../scripts/my-list";
+  </script>
+</BaseLayout>
+
+<style is:global>
+  .ml { max-width: 52rem; padding-block: var(--space-6); }
+  .ml [hidden] { display: none; }
+  .ml__status { margin-top: var(--space-2); color: var(--muted); }
+  .ml__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin-top: var(--space-3); }
+  .ml__map { height: min(26rem, 60vh); margin-top: var(--space-4); overflow: hidden; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface-strong); }
+  .ml .restaurant-pin, .ml .gm-pin { --pin: var(--accent); }
+  .ml__mapnote, .ml__hint { margin-top: 0.6rem; color: var(--muted); font-size: 0.9rem; }
+  .ml h2 { margin-top: var(--space-5); font-size: 1.6rem; }
+  .ml__list { margin-top: var(--space-2); border-top: 1px solid var(--line-strong); }
+  .ml__item { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+  .ml__item > div { min-width: 0; }
+  .ml__name { color: var(--ink); font-size: 1.08rem; font-variation-settings: "wght" 700; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+  .ml__item p { margin-top: 0.15rem; color: var(--muted); font-size: 0.94rem; }
+  .ml__quiet { min-height: 2.5rem; padding: 0.3rem 0; border: 0; background: none; color: var(--muted); font-size: 0.92rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+  .ml__quiet:hover { color: var(--accent-deep); }
+  .ml__empty { margin-top: var(--space-3); }
+  .ml__empty ul { display: grid; gap: 0.6rem; margin-top: var(--space-3); }
+  .ml__empty a, .ml__hint a, .ml__actions a { color: var(--accent-deep); }
+  .ml__box { margin-top: var(--space-5); padding: clamp(1.2rem, 3vw, 1.75rem); border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface); scroll-margin-top: 6rem; }
+  .ml__box h2 { margin-top: 0; font-size: 1.4rem; }
+  .ml__box > p { margin-top: 0.5rem; }
+  .ml__box--plain { padding: 0; border: 0; background: none; color: var(--muted); font-size: 0.94rem; }
+  .ml__row { display: flex; flex-wrap: wrap; align-items: end; gap: 0.75rem; margin-top: var(--space-3); }
+  .ml__row label { flex: 1 1 15rem; }
+  .ml__row span { display: block; margin-bottom: 0.3rem; font-size: 0.92rem; font-variation-settings: "wght" 650; }
+  .ml__row input { width: 100%; min-height: 2.9rem; padding: 0.5rem 0.8rem; border: 1px solid var(--muted); border-radius: 8px; background: #ffffff; color: var(--ink); font-size: 1rem; }
+  .ml__tick { display: flex; align-items: start; gap: 0.6rem; margin-top: 0.9rem; font-size: 0.92rem; }
+  .ml__tick input { flex: none; width: 1.15rem; height: 1.15rem; margin-top: 0.15rem; accent-color: var(--accent); }
+  .ml__msg { margin-top: 0.9rem; font-variation-settings: "wght" 650; }
+  .ml__msg--bad { color: var(--accent-deep); }
+  .ml__trap { position: absolute; left: -9999px; }
+</style>

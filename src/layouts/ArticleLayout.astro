@@ -404,7 +404,10 @@ const cut = shortVersionAt < 0 ? 0 : bodyHtml.indexOf("</blockquote>", shortVers
             {shownTags.map((tag) => <li><a href={tagHref(tag)}>{formatTag(tag)}</a></li>)}
           </ul>
         )}
-        <ShareButton title={title} placement="top" />
+        <div class="article__actions">
+          <button type="button" class="save-btn" data-save={seoTitle ?? title} data-save-id={articleId} data-save-kind="g">Save</button>
+          <ShareButton title={title} placement="top" />
+        </div>
       </div>
 
       <div class="article__grid">

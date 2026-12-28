@@ -18,7 +18,7 @@ const standbys = list.filter((r) => r.fallback === "yes");
 
 <ul class="rlist">
   {destinations.map((r) => (
-    <li class="rcard">
+    <li class="rcard" id={r.slug}>
       <div class="rhead">
         <h3>{r.name}</h3>
         {r.price && <span class="rprice">{r.price}</span>}
@@ -32,6 +32,7 @@ const standbys = list.filter((r) => r.fallback === "yes");
       {r.whyGo && <p class="rwhy">{r.whyGo}</p>}
       {r.opNote && <p class="rop">{r.opNote}</p>}
       <p class="rlinks">
+        <button type="button" class="save-btn" data-save={r.area ? `${r.name}, ${r.area}` : r.name} data-save-where={r.station && `near ${r.station}`} data-save-price={r.price || undefined}>Save</button>
         {r.guide && published.has(r.guide) && <a href={`/articles/${r.guide}/`}>Area guide</a>}
         {r.bookingUrl && <a href={r.bookingUrl} rel="nofollow noopener" target="_blank">Book</a>}
         {r.website && !r.bookingUrl && <a href={r.website} rel="nofollow noopener" target="_blank">Website</a>}
@@ -75,7 +76,7 @@ const standbys = list.filter((r) => r.fallback === "yes");
   .rmeta { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 0.3rem 0 0; font-size: 0.85rem; opacity: 0.75; }
   .rwhy { margin: 0.5rem 0 0; }
   .rop { margin: 0.4rem 0 0; font-size: 0.9rem; opacity: 0.8; }
-  .rlinks { display: flex; gap: 1rem; margin: 0.6rem 0 0; font-size: 0.9rem; }
+  .rlinks { display: flex; align-items: center; gap: 1rem; margin: 0.6rem 0 0; font-size: 0.9rem; }
   .standbys { margin-block-start: 2.5rem; padding-block-start: 1.5rem; border-block-start: 2px solid var(--color-border, #e2e2e2); }
   .standbys h3 { margin: 0 0 0.25rem; }
   .snote { margin: 0 0 1.25rem; font-size: 0.9rem; opacity: 0.8; max-width: 42rem; }

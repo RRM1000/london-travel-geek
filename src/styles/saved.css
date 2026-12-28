@@ -1,0 +1,80 @@
+/* Save buttons (scripts/saved.ts), the header's list link and the message after a save. */
+.save-btn {
+  --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M6 3h12v18l-6-4.6L6 21z'/%3E%3C/svg%3E");
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 6.2rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.94rem;
+  font-variation-settings: "wght" 650;
+  line-height: 1;
+  cursor: pointer;
+}
+.save-btn::before {
+  width: 1.05rem;
+  height: 1.05rem;
+  background: currentColor;
+  mask: var(--mark) center / contain no-repeat;
+  content: "";
+}
+.save-btn:hover { border-color: var(--ink); }
+.save-btn[aria-pressed="true"] {
+  --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23000' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M6 3h12v18l-6-4.6L6 21z'/%3E%3C/svg%3E");
+  border-color: var(--ink);
+  background: var(--surface-strong);
+}
+.save-btn[aria-pressed="true"]::before { background: var(--accent); }
+
+.article__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.article__actions .save-btn { min-height: 0; padding: 0.4rem 0.85rem; font-size: 0.92rem; font-variation-settings: normal; line-height: inherit; }
+/* What's On rows are tight, so the mark stands alone there; the button keeps its spoken label. */
+.wo__acts { display: flex; align-items: center; gap: 0.45rem; }
+.wo__acts .save-btn { gap: 0; width: 2.6rem; min-width: 0; min-height: 2.4rem; padding: 0; font-size: 0; }
+
+.save-toast {
+  position: fixed;
+  z-index: 89;
+  /* At the top: the foot of a phone screen belongs to the adverts. */
+  top: calc(var(--header-visible-height, 4.4rem) + 0.75rem);
+  right: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 1rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.8rem 1.1rem;
+  border-radius: 8px;
+  background: #0e1b2c;
+  box-shadow: 0 10px 30px rgb(14 27 44 / 0.3);
+  color: #ffffff;
+  font-size: 0.95rem;
+  visibility: hidden;
+  opacity: 0;
+  translate: 0 -0.5rem;
+  transition: opacity 160ms, translate 160ms, visibility 160ms;
+}
+.save-toast.is-shown { visibility: visible; opacity: 1; translate: 0 0; }
+.save-toast :is(a, button) {
+  padding: 0.3rem 0;
+  border: 0;
+  background: none;
+  color: #ffffff;
+  font: inherit;
+  font-variation-settings: "wght" 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+/* Nothing to press when scripts are off. */
+@media (scripting: none) { .save-btn { display: none; } }
+@media print { .save-btn, .save-toast { display: none; } }
+@media (prefers-reduced-motion: reduce) { .save-toast { transition: none; } }

@@ -6,6 +6,7 @@ import SiteHeader from "../components/SiteHeader.astro";
 import "@fontsource-variable/fraunces";
 import "@fontsource-variable/hanken-grotesk";
 import "../styles/global.css";
+import "../styles/saved.css";
 
 interface Props {
   title?: string;
@@ -132,6 +133,7 @@ const jsonLd = JSON.stringify(
 <html lang="en-GB" data-theme={activeSite.theme}>
   <head>
     <meta charset="UTF-8" />
+    <slot name="first" />
     {/*
       initial-scale=1 is not optional. With width=device-width alone, iOS
       Safari picks its own initial zoom rather than 1, and the page renders
@@ -455,6 +457,9 @@ const jsonLd = JSON.stringify(
       src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"
       data-gyg-partner-id="WWP7I0R"
     ></script>
+    <script>
+      import "../scripts/saved";
+    </script>
     <script>
       for (const link of document.querySelectorAll<HTMLAnchorElement>(
         'a[href^="http://"], a[href^="https://"]',

@@ -115,6 +115,7 @@ export function itemHtml(r: Row, ctx: Ctx) {
   const link = (cls: string, text: string, label = "") =>
     `<a class="${cls}" href="${esc(tm ?? r[10])}" target="_blank" rel="${tm ? "sponsored nofollow noopener" : "nofollow noopener"}"${tm ? ' data-affiliate="ticketmaster"' : ""}${label ? ` aria-label="${esc(label)}"` : ""}>${esc(text)}</a>`;
   const price = priceText(r);
+  const save = `<button type="button" class="save-btn" data-save="${esc(r[2])}" data-save-kind="s" data-save-venue="${esc(venue)}" ${run ? `data-save-until="${esc(run[1])}"` : `data-save-on="${esc(r[0])}"`}>Save</button>`;
   return `<li class="wo__item">
       <div class="wo__stub">${stub}</div>
       <div class="wo__body">
@@ -125,7 +126,7 @@ export function itemHtml(r: Row, ctx: Ctx) {
       </div>
       <div class="wo__buy">
         ${price ? `<span class="wo__price">${price}</span>` : ""}
-        ${r[10] ? link("wo__go", r[11], `${r[2]} on ${r[11]}`) : ""}
+        <span class="wo__acts">${save}${r[10] ? link("wo__go", r[11], `${r[2]} on ${r[11]}`) : ""}</span>
       </div>
     </li>`;
 }

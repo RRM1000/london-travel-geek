@@ -27,6 +27,9 @@
 // awards and source count along the top, and whatever else it holds as a "Where" cell unless the
 // card gives its own. A strip that ends in a GetYourGuide link becomes a card with no block at all.
 //
+// Every card carries a Save button for the place its heading names (src/scripts/saved.ts), unless a card
+// above it under the same heading already has it.
+//
 // A misspelt level or a line without its parts stops the build rather than printing half a card.
 import path from "node:path";
 import { visit } from "unist-util-visit";
@@ -94,6 +97,20 @@ function findStrip(siblings, index) {
   return null;
 }
 
+/** The Save button for the card at `index`, named by the heading above it: "Oma, Borough Market — ..." is
+ *  saved as "Oma, Borough Market". */
+function saveButton(siblings, index, used) {
+  let at = index;
+  while (at >= 0 && siblings[at].type !== "heading") at--;
+  const heading = siblings[at];
+  if (!heading || used.has(heading)) return "";
+  const name = text(heading).replaceAll(LINK, "").replace(/^\d+\.\s+/, "").split(" — ")[0].trim();
+  if (!name) return "";
+  used.add(heading);
+  return `<button type="button" class="save-btn" data-save="${esc(name)}">Save</button>`;
+}
+const actions = (save, button) => (save || button ? `<div class="venue-card__actions">${save}${button}</div>` : "");
+
 const cellHtml = ([label, v]) => `<div class="venue-card__cell"><dt>${esc(label)}</dt><dd>${esc(v)}</dd></div>`;
 
 /** Rows of three, or pairs when that leaves no row with a single cell in it. */
@@ -113,7 +130,7 @@ const status = (cls, title, note) =>
   `<div class="venue-card__booking"><strong class="venue-card__level${cls}">${esc(title)}</strong>` +
   `${note ? `<span class="venue-card__note">${esc(note)}</span>` : ""}</div>`;
 
-function venueCard(value, strip) {
+function venueCard(value, strip, save) {
   const cells = [];
   let button = "";
   let booking = "";
@@ -133,11 +150,11 @@ function venueCard(value, strip) {
   if (strip?.price && !has("Price")) cells.unshift(["Price", strip.price]);
   if (strip?.rest.length && !PLACE.some(has)) cells.push(["Where", strip.rest.join(" · ")]);
   if (strip?.links && !button) throw new Error("venue card: the facts line above has a link, so the card needs a Button");
-  return panel({ awards: strip?.awards, cited: strip?.cited, cells, foot: booking + button });
+  return panel({ awards: strip?.awards, cited: strip?.cited, cells, foot: booking + actions(save, button) });
 }
 
 /** A tour's facts line, "£47 · 5 hours · 4.8 from 896 reviews · <a …>Book on GetYourGuide</a>". */
-function tourCard(node) {
+function tourCard(node, save) {
   if (node.children.length !== 1 || node.children[0].type !== "emphasis") return null;
   const kids = node.children[0].children;
   const open = kids.filter((k) => k.type === "html" && /^<a [^>]*data-affiliate="gyg"/.test(k.value));
@@ -158,7 +175,7 @@ function tourCard(node) {
   if (more.length) cells.push(["Good to know", more.join(" · ").replace(/^./, (c) => c.toUpperCase())]);
   const [stars, reviews] = rating.split(" from ");
   const foot = (rating ? `<div class="venue-card__booking"><strong class="venue-card__rating">${stars} out of 5</strong><span class="venue-card__note">From ${reviews} on GetYourGuide</span></div>` : "<span></span>") +
-    `${open[0].value.replace("<a ", '<a class="venue-card__button" ')}Check dates<span class="book-box__ad">ad</span></a>`;
+    actions(save(), `${open[0].value.replace("<a ", '<a class="venue-card__button" ')}Check dates<span class="book-box__ad">ad</span></a>`);
   return panel({ cells, foot });
 }
 
@@ -196,11 +213,12 @@ export default function remarkVenueCards() {
   return (tree, file) => {
     const source = file?.path ?? file?.history?.[0] ?? "";
     const slug = path.basename(String(source), path.extname(String(source)));
+    const used = new Set();
     visit(tree, "code", (node, index, parent) => {
       if (node.lang !== "venue-card" && node.lang !== "book-box") return;
       const strip = node.lang === "venue-card" ? findStrip(parent.children, index) : null;
       try {
-        node.value = node.lang === "venue-card" ? venueCard(node.value, strip?.facts) : bookBox(node.value, slug);
+        node.value = node.lang === "venue-card" ? venueCard(node.value, strip?.facts, saveButton(parent.children, index, used)) : bookBox(node.value, slug);
       } catch (e) {
         throw new Error(`${slug}: ${e.message}`);
       }
@@ -214,8 +232,8 @@ export default function remarkVenueCards() {
         return strip.at + 1;
       }
     });
-    visit(tree, "paragraph", (node) => {
-      const html = tourCard(node);
+    visit(tree, "paragraph", (node, index, parent) => {
+      const html = tourCard(node, () => saveButton(parent.children, index, used));
       if (!html) return;
       node.type = "html";
       node.value = html;

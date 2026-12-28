@@ -80,6 +80,8 @@
   gap: 0.1rem;
 }
 
+.venue-card__actions { display: flex; flex: none; gap: 0.6rem; margin-left: auto; }
+
 .venue-card__level { font-variation-settings: "wght" 720; }
 
 .venue-card__level::before {
@@ -192,6 +194,8 @@
   .article__body .venue-card ul.venue-card__awards { display: grid; padding-inline: 1rem; }
   .venue-card__cell { flex-basis: 45%; padding-inline: 1rem; }
   .venue-card__foot { display: grid; padding-inline: 1rem; }
+  .venue-card__actions { margin-left: 0; }
+  .article__body .venue-card .venue-card__actions a.venue-card__button { flex: 1 1 auto; min-width: 0; white-space: normal; text-align: center; }
   .article__body .book-box li.book-box__option {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.15rem 1rem;

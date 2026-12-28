@@ -38,6 +38,8 @@ const AD_FREE_PATHS = new Set([
   "/articles/premier-league-tickets-london/",
   "/articles/wimbledon-tickets-guide/",
   "/whats-on/",
+  // The page a private link opens
+  "/my-list/",
   "/whats-on/big-events/",
   "/whats-on/on-sale/",
 ]);
