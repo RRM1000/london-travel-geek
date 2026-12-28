@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-28",
  "shows": [
   {
    "slug": "32-peak-street",
@@ -152,6 +152,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "aida-royal-opera",
+   "name": "Aida",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-05-19",
+   "closing": "2027-06-12",
+   "bookingFrom": "2027-02-10",
+   "priorityFrom": null
+  },
+  {
    "slug": "aladdin",
    "name": "Aladdin",
    "venue": "Lyric Hammersmith",
@@ -272,6 +287,36 @@
    "priorityFrom": null
   },
   {
+   "slug": "anne-boleyn-the-musical",
+   "name": "Anne Boleyn: The Musical",
+   "venue": "Old Royal Naval College",
+   "venueSlug": "old-royal-naval-college",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": "2027-05-08",
+   "pressNight": "2027-05-12",
+   "opening": "2027-05-08",
+   "closing": "2027-06-05",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "assassins",
+   "name": "Assassins",
+   "venue": "Old Vic",
+   "venueSlug": "old-vic",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": "2027-06-15",
+   "pressNight": null,
+   "opening": "2027-06-15",
+   "closing": "2027-08-21",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "august-osage-county",
    "name": "August: Osage County",
    "venue": "Noel Coward Theatre",
@@ -374,6 +419,21 @@
    "opening": "2027-06-17",
    "closing": "2027-06-19",
    "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "ballet-black-unbound-linbury",
+   "name": "Ballet Black: Unbound (Royal Opera House)",
+   "venue": "Linbury Theatre",
+   "venueSlug": "linbury-theatre",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-22",
+   "closing": "2027-03-27",
+   "bookingFrom": "2026-10-21",
    "priorityFrom": null
   },
   {
@@ -587,6 +647,36 @@
    "priorityFrom": null
   },
   {
+   "slug": "breakin-convention-2027",
+   "name": "Breakin' Convention 2027",
+   "venue": "Sadler's Wells Theatre",
+   "venueSlug": "sadlers-wells-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-30",
+   "closing": "2027-05-02",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "breaking-the-waves",
+   "name": "Breaking the Waves",
+   "venue": "London Coliseum",
+   "venueSlug": "london-coliseum",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-13",
+   "closing": "2027-02-25",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "bricks-pleasance",
    "name": "BRICKS",
    "venue": "Pleasance Theatre",
@@ -662,6 +752,36 @@
    "priorityFrom": null
   },
   {
+   "slug": "carmen-english-national-ballet",
+   "name": "Carmen (English National Ballet)",
+   "venue": "Sadler's Wells Theatre",
+   "venueSlug": "sadlers-wells-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-07",
+   "closing": "2027-04-17",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "ceilidh-the-musical",
+   "name": "Ceilidh The Musical",
+   "venue": "Shoreditch Town Hall",
+   "venueSlug": "shoreditch-town-hall",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-10-22",
+   "closing": "2027-02-28",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "charlie-and-the-chocolate-factory-the-musical",
    "name": "Charlie and the Chocolate Factory The Musical",
    "venue": "London Coliseum",
@@ -675,6 +795,21 @@
    "closing": "2027-09-18",
    "bookingFrom": "2026-09-29",
    "priorityFrom": "2026-09-29"
+  },
+  {
+   "slug": "chicago-new-wimbledon-theatre",
+   "name": "Chicago",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-05",
+   "closing": "2027-02-13",
+   "bookingFrom": null,
+   "priorityFrom": null
   },
   {
    "slug": "chloe-petts-call-me-by-my-surname",
@@ -887,6 +1022,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "cosi-fan-tutte",
+   "name": "Così fan tutte",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-10",
+   "closing": "2027-02-28",
+   "bookingFrom": "2026-10-21",
+   "priorityFrom": null
+  },
+  {
    "slug": "counting-and-cracking",
    "name": "Counting and Cracking",
    "venue": "Soho Theatre Walthamstow",
@@ -929,21 +1079,6 @@
    "opening": "2027-05-05",
    "closing": "2027-06-12",
    "bookingFrom": "2026-12-05",
-   "priorityFrom": null
-  },
-  {
-   "slug": "dear-santa-bac",
-   "name": "Dear Santa",
-   "venue": "Battersea Arts Centre",
-   "venueSlug": "battersea-arts-centre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-11-28",
-   "pressNight": null,
-   "opening": "2026-11-28",
-   "closing": "2026-12-24",
-   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -1172,6 +1307,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "elektra",
+   "name": "Elektra",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-07-12",
+   "closing": "2027-07-24",
+   "bookingFrom": "2027-02-10",
+   "priorityFrom": null
+  },
+  {
    "slug": "elf-lyons-is-the-woman-on-the-edge",
    "name": "Elf Lyons is The Woman on the Edge",
    "venue": "Soho Theatre Walthamstow",
@@ -1228,6 +1378,21 @@
    "pressNight": null,
    "opening": "2027-01-28",
    "closing": "2027-03-06",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "expecting",
+   "name": "Expecting",
+   "venue": "Riverside Studios",
+   "venueSlug": "riverside-studios",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-01-30",
+   "pressNight": "2027-02-09",
+   "opening": "2027-01-30",
+   "closing": "2027-03-27",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1457,6 +1622,36 @@
    "priorityFrom": null
   },
   {
+   "slug": "good-sometimes-queen",
+   "name": "Good Sometimes Queen",
+   "venue": "Linbury Theatre",
+   "venueSlug": "linbury-theatre",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-23",
+   "closing": "2027-01-29",
+   "bookingFrom": "2026-06-24",
+   "priorityFrom": null
+  },
+  {
+   "slug": "gotterdammerung",
+   "name": "Götterdämmerung",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-21",
+   "closing": "2027-02-07",
+   "bookingFrom": "2026-10-21",
+   "priorityFrom": null
+  },
+  {
    "slug": "greatest-showman",
    "name": "The Greatest Showman",
    "venue": "Theatre Royal Drury Lane",
@@ -1483,6 +1678,21 @@
    "pressNight": null,
    "opening": "2024-02-10",
    "closing": null,
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "hairspray-new-wimbledon-theatre",
+   "name": "Hairspray",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-08-31",
+   "closing": "2027-09-04",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1577,6 +1787,21 @@
    "priorityFrom": "2025-11-10"
   },
   {
+   "slug": "hercules-royal-opera",
+   "name": "Hercules",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-06-18",
+   "closing": "2027-07-09",
+   "bookingFrom": "2027-02-10",
+   "priorityFrom": null
+  },
+  {
    "slug": "high-school-musical",
    "name": "High School Musical",
    "venue": "Troubadour Wembley Park Theatre",
@@ -1622,6 +1847,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "i-am-one-of-many",
+   "name": "I AM – One of Many",
+   "venue": "Brixton House",
+   "venueSlug": "brixton-house",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-02-10",
+   "pressNight": "2027-02-13",
+   "opening": "2027-02-10",
+   "closing": "2027-02-26",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "i-mother",
    "name": "I, Mother",
    "venue": "Soho Theatre",
@@ -1634,6 +1874,21 @@
    "opening": "2027-02-26",
    "closing": "2027-04-03",
    "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "il-trittico",
+   "name": "Il trittico",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-05",
+   "closing": "2027-03-18",
+   "bookingFrom": "2026-10-21",
    "priorityFrom": null
   },
   {
@@ -1755,6 +2010,21 @@
    "closing": "2027-05-15",
    "bookingFrom": "2026-11-19",
    "priorityFrom": "2026-11-12"
+  },
+  {
+   "slug": "its-a-sin-rambert",
+   "name": "It's a Sin (Rambert)",
+   "venue": "Sadler's Wells Theatre",
+   "venueSlug": "sadlers-wells-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-10-05",
+   "closing": "2027-10-16",
+   "bookingFrom": null,
+   "priorityFrom": null
   },
   {
    "slug": "its-a-wonderful-life-jermyn-street",
@@ -1922,6 +2192,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "joy-a-new-musical",
+   "name": "Joy: A New Musical",
+   "venue": "Southwark Playhouse Elephant",
+   "venueSlug": "southwark-playhouse-elephant",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": "2027-02-20",
+   "pressNight": "2027-03-04",
+   "opening": "2027-02-20",
+   "closing": "2027-04-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "julie",
    "name": "Julie",
    "venue": "Old Vic",
@@ -1979,6 +2264,21 @@
    "opening": "2027-03-04",
    "closing": "2027-03-27",
    "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "kata-kabanova",
+   "name": "Káťa Kabanová",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-22",
+   "closing": "2027-04-10",
+   "bookingFrom": "2026-10-21",
    "priorityFrom": null
   },
   {
@@ -2042,6 +2342,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "kohlhaas",
+   "name": "Kohlhaas",
+   "venue": "Old Vic",
+   "venueSlug": "old-vic",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-08-27",
+   "pressNight": null,
+   "opening": "2027-08-27",
+   "closing": "2027-09-04",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "la-distance",
    "name": "La Distance",
    "venue": "Young Vic Theatre",
@@ -2054,6 +2369,51 @@
    "opening": "2027-01-22",
    "closing": "2027-02-13",
    "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "la-gioconda",
+   "name": "La Gioconda",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-29",
+   "closing": "2027-05-18",
+   "bookingFrom": "2027-02-10",
+   "priorityFrom": null
+  },
+  {
+   "slug": "la-traviata-english-national-opera",
+   "name": "La traviata",
+   "venue": "London Coliseum",
+   "venueSlug": "london-coliseum",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-03",
+   "closing": "2027-03-13",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "landmarks-unmissable-ashton",
+   "name": "Landmarks: Unmissable Ashton (The Royal Ballet)",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-25",
+   "closing": "2027-03-19",
+   "bookingFrom": "2026-10-21",
    "priorityFrom": null
   },
   {
@@ -2117,6 +2477,21 @@
    "priorityFrom": "2026-09-15"
   },
   {
+   "slug": "les-boreades",
+   "name": "Les Boréades",
+   "venue": "Linbury Theatre",
+   "venueSlug": "linbury-theatre",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-04",
+   "closing": "2027-03-14",
+   "bookingFrom": "2026-10-21",
+   "priorityFrom": null
+  },
+  {
    "slug": "les-miserables",
    "name": "Les Misérables",
    "venue": "Sondheim Theatre",
@@ -2177,6 +2552,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "london-city-ballet-2027",
+   "name": "London City Ballet",
+   "venue": "Linbury Theatre",
+   "venueSlug": "linbury-theatre",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-28",
+   "closing": "2027-05-02",
+   "bookingFrom": "2026-10-21",
+   "priorityFrom": null
+  },
+  {
    "slug": "love",
    "name": "Love",
    "venue": "Almeida Theatre",
@@ -2204,6 +2594,36 @@
    "opening": "2027-04-16",
    "closing": "2027-05-22",
    "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "madama-butterfly-royal-opera",
+   "name": "Madama Butterfly",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-07-04",
+   "closing": "2027-07-24",
+   "bookingFrom": "2027-02-10",
+   "priorityFrom": null
+  },
+  {
+   "slug": "maddaddam",
+   "name": "MaddAddam (The Royal Ballet)",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-22",
+   "closing": "2027-03-13",
+   "bookingFrom": "2026-10-21",
    "priorityFrom": null
   },
   {
@@ -2264,6 +2684,21 @@
    "opening": "2019-08-29",
    "closing": null,
    "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "manon-royal-ballet",
+   "name": "Manon (The Royal Ballet)",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-06-08",
+   "closing": "2027-07-02",
+   "bookingFrom": "2027-02-10",
    "priorityFrom": null
   },
   {
@@ -2567,6 +3002,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "mythos-ragnarok",
+   "name": "Mythos: Ragnarök",
+   "venue": "Peacock Theatre",
+   "venueSlug": "peacock-theatre",
+   "location": "West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-10",
+   "closing": "2027-03-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "nanny-mcphee-the-musical",
    "name": "Nanny McPhee",
    "venue": "Aldwych Theatre",
@@ -2852,6 +3302,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "parasocial-activity",
+   "name": "Parasocial Activity",
+   "venue": "Southwark Playhouse Borough",
+   "venueSlug": "southwark-playhouse-borough",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-01-13",
+   "pressNight": "2027-01-15",
+   "opening": "2027-01-13",
+   "closing": "2027-01-30",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "peppa-pigs-big-family-show",
    "name": "Peppa Pig's Big Family Show",
    "venue": "Theatre Royal Haymarket",
@@ -2862,6 +3327,21 @@
    "firstPreview": null,
    "pressNight": null,
    "opening": "2026-12-04",
+   "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "peter-pan-new-wimbledon-theatre",
+   "name": "Peter Pan",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": "2026-12-05",
+   "pressNight": null,
+   "opening": "2026-12-05",
    "closing": "2027-01-03",
    "bookingFrom": null,
    "priorityFrom": null
@@ -2923,6 +3403,21 @@
    "pressNight": null,
    "opening": "2026-12-06",
    "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "pretty-woman-new-wimbledon-theatre",
+   "name": "Pretty Woman: The Musical",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-10",
+   "closing": "2027-03-20",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2998,21 +3493,6 @@
    "pressNight": null,
    "opening": "2027-03-04",
    "closing": "2027-04-10",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "raymond-briggs-father-christmas",
-   "name": "Raymond Briggs’ Father Christmas",
-   "venue": "Lyric Hammersmith",
-   "venueSlug": "lyric-hammersmith",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-18",
-   "closing": "2026-12-27",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3182,6 +3662,21 @@
    "priorityFrom": "2026-10-07"
   },
   {
+   "slug": "sacrilegious",
+   "name": "Sacrilegious",
+   "venue": "Riverside Studios",
+   "venueSlug": "riverside-studios",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-03",
+   "closing": "2027-05-29",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "samira",
    "name": "Samira",
    "venue": "National Theatre (Dorfman)",
@@ -3253,6 +3748,36 @@
    "pressNight": null,
    "opening": "2027-05-29",
    "closing": "2027-06-26",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "sharon-eyal-delay-the-sadness",
+   "name": "Sharon Eyal: Delay the Sadness",
+   "venue": "Sadler's Wells Theatre",
+   "venueSlug": "sadlers-wells-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-04",
+   "closing": "2027-02-06",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "shen-yun",
+   "name": "Shen Yun",
+   "venue": "Eventim Apollo",
+   "venueSlug": "eventim-apollo",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-09",
+   "closing": "2027-01-17",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3347,6 +3872,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "sister-act-new-wimbledon-theatre",
+   "name": "Sister Act",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-09-11",
+   "closing": "2027-09-18",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "six-the-musical",
    "name": "Six The Musical",
    "venue": "Vaudeville Theatre",
@@ -3373,6 +3913,21 @@
    "pressNight": "2026-11-04",
    "opening": "2026-10-30",
    "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "spirited-away",
+   "name": "Spirited Away",
+   "venue": "London Coliseum",
+   "venueSlug": "london-coliseum",
+   "location": "West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": null,
+   "closing": null,
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3452,6 +4007,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "swan-lake-ballet-de-santiago",
+   "name": "Swan Lake (Ballet de Santiago)",
+   "venue": "London Coliseum",
+   "venueSlug": "london-coliseum",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-09-21",
+   "closing": "2027-09-25",
+   "bookingFrom": "2026-08-21",
+   "priorityFrom": null
+  },
+  {
    "slug": "swan-lake-richmond-theatre",
    "name": "Swan Lake",
    "venue": "Richmond Theatre",
@@ -3467,6 +4037,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "swan-lake-royal-ballet",
+   "name": "Swan Lake (The Royal Ballet)",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-27",
+   "closing": "2027-05-31",
+   "bookingFrom": "2026-10-21",
+   "priorityFrom": null
+  },
+  {
    "slug": "talking-in-tongues-stratford-east",
    "name": "Talking in Tongues",
    "venue": "Theatre Royal Stratford East",
@@ -3478,6 +4063,21 @@
    "pressNight": null,
    "opening": "2027-04-01",
    "closing": "2027-05-01",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "tao-dance-theater-13-and-14",
+   "name": "TAO Dance Theater: 13 & 14",
+   "venue": "Sadler's Wells East",
+   "venueSlug": "sadlers-wells-east",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-26",
+   "closing": "2027-01-27",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3677,6 +4277,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-full-monty-new-wimbledon-theatre",
+   "name": "The Full Monty",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-05-31",
+   "closing": "2027-06-05",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "the-guilty-harold-pinter",
    "name": "The Guilty",
    "venue": "Harold Pinter Theatre",
@@ -3684,7 +4299,7 @@
    "location": "West End",
    "genre": "Play",
    "popularity": null,
-   "firstPreview": "2027-01-18",
+   "firstPreview": "2027-01-16",
    "pressNight": "2027-01-27",
    "opening": "2027-01-16",
    "closing": null,
@@ -3872,6 +4487,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-magic-flute",
+   "name": "The Magic Flute",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-13",
+   "closing": "2027-02-17",
+   "bookingFrom": "2026-06-24",
+   "priorityFrom": null
+  },
+  {
    "slug": "the-mousetrap",
    "name": "The Mousetrap",
    "venue": "St Martin's Theatre",
@@ -4037,6 +4667,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-ring-cycle",
+   "name": "The Ring Cycle",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-10-04",
+   "closing": "2027-11-01",
+   "bookingFrom": "2027-03-17",
+   "priorityFrom": null
+  },
+  {
    "slug": "the-seagull",
    "name": "The Seagull",
    "venue": "Sam Wanamaker Playhouse",
@@ -4109,6 +4754,21 @@
    "opening": "2026-11-21",
    "closing": "2027-01-03",
    "bookingFrom": "2026-09-01",
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-tiger-lillies-in-a-macbeth-song",
+   "name": "The Tiger Lillies in A Macbeth Song",
+   "venue": "Wilton's Music Hall",
+   "venueSlug": "wiltons-music-hall",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-23",
+   "closing": "2027-03-06",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -4337,6 +4997,36 @@
    "priorityFrom": null
   },
   {
+   "slug": "tosca-royal-opera",
+   "name": "Tosca",
+   "venue": "Royal Opera House",
+   "venueSlug": "royal-opera-house",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-12",
+   "closing": "2027-05-05",
+   "bookingFrom": "2026-10-21",
+   "priorityFrom": null
+  },
+  {
+   "slug": "trial-by-jury-and-the-zoo",
+   "name": "Trial by Jury & The Zoo",
+   "venue": "London Coliseum",
+   "venueSlug": "london-coliseum",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-04",
+   "closing": "2027-03-12",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "tristan-and-yseult",
    "name": "Tristan & Yseult",
    "venue": "Alexandra Palace Theatre",
@@ -4438,6 +5128,36 @@
    "pressNight": null,
    "opening": "2027-01-11",
    "closing": "2027-01-23",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "ur-linbury",
+   "name": "UR_",
+   "venue": "Linbury Theatre",
+   "venueSlug": "linbury-theatre",
+   "location": "West End",
+   "genre": "Opera",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-05-27",
+   "closing": "2027-06-02",
+   "bookingFrom": "2027-02-10",
+   "priorityFrom": null
+  },
+  {
+   "slug": "wake-peacock",
+   "name": "Wake",
+   "venue": "Peacock Theatre",
+   "venueSlug": "peacock-theatre",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-04",
+   "closing": "2027-03-07",
    "bookingFrom": null,
    "priorityFrom": null
   },
