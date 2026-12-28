@@ -595,3 +595,4 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — boats, a cable car, classes and other things to book together
 - 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — a speedboat, a roof climb or a trapeze class for two
 - 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)** — birthday dinners, spa days and classes for two
+- ❄️ **[London in the snow](/articles/london-in-the-snow/)** — a white park, then a pub with a fire

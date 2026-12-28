@@ -950,3 +950,4 @@ The other two sites are **133A Rye Lane, Peckham SE15 4BQ** and **Manette Street
 - 🍹 **[The Best Rooftop Bars in London](/articles/best-rooftop-bars-london/)** — the views with a drink in hand, and which are open in winter
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
 - ⛵ **[Greenwich Area Guide](/articles/greenwich-area-guide/)**
+- ❄️ **[London in the Snow](/articles/london-in-the-snow/)** — the skyline from a white hilltop, or from a warm window

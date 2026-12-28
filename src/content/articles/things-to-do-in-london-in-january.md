@@ -244,7 +244,7 @@ National Rail's [Christmas and New Year page](https://www.nationalrail.co.uk/tra
 
 ## Practical: January in London
 
-**Weather.** The Met Office's Heathrow average for the month (1991 to 2020) is a daily high of **8.4C**, the lowest of any month, and a low of **2.7C**, with **58.8mm of rain**, **6.8 air-frost days** and **59 hours of sunshine**. Our [London in the rain guide](/articles/london-in-the-rain/) has the indoor fallbacks.
+**Weather.** The Met Office's Heathrow average for the month (1991 to 2020) is a daily high of **8.4C**, the lowest of any month, and a low of **2.7C**, with **58.8mm of rain**, **6.8 air-frost days** and **59 hours of sunshine**. Our [London in the rain guide](/articles/london-in-the-rain/) has the indoor fallbacks. If it snows, [London in the snow](/articles/london-in-the-snow/) has the parks to see it in and the places to warm up.
 
 **Daylight.** Sunset is **4.01pm on 1 January**, **4.20pm on the 15th** and **4.47pm on the 31st**, with sunrise moving from 8.05am to 7.40am. The day lengthens from 7 hours 56 minutes to 9 hours 7 minutes over the month.
 

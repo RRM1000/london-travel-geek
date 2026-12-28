@@ -345,7 +345,7 @@ Status: A UNESCO World Heritage Site
 Where: Kew, west London
 ```
 
-The botanic garden has two great glasshouses, the Victorian Palm House and the Temperate House, and the **treetop walkway is eighteen metres up**.
+The botanic garden has two great glasshouses, the Victorian Palm House and the Temperate House, and the **treetop walkway is eighteen metres up**. The Palm House closes in February 2027 for a long renovation, with an empty summer opening in between.
 
 ![The curved glass and iron Palm House at Kew Gardens, framed by lawns and formal flowerbeds](../../assets/articles/best-parks-gardens-london/kew-palm-house.jpg)
 
@@ -446,4 +446,5 @@ Where: Barnes · twenty minutes from Hammersmith
 - 🚲 **[Best Bike Tours in London](/articles/best-bike-tours-london/)** — guided rides through the royal parks
 - 🧖 **[Saunas and Cold Plunges in London](/articles/saunas-cold-plunge-london/)** — including the winter sauna at Parliament Hill Lido.
 - 🌳 **[Hampstead Area Guide](/articles/hampstead-area-guide/)**
+- ❄️ **[London in the Snow](/articles/london-in-the-snow/)** — which parks look best white, and where to sledge
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**

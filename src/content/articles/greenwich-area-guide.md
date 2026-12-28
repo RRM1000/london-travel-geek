@@ -170,6 +170,8 @@ Also free: the **deer in The Wilderness** and the **rose garden** behind Ranger'
 
 *The view from Greenwich Park.*
 
+After a snowfall the slope below the Observatory is one of the city's sledging hills: see [London in the snow](/articles/london-in-the-snow/).
+
 ### The riverside and the Foot Tunnel
 **The Greenwich Foot Tunnel is free, open at all hours, and the entrance is a glazed rotunda at the pier beside the Cutty Sark.** It is white tile under the river and comes up at Island Gardens for the view back at Greenwich that Canaletto painted. The refurbishment left **four new lifts that the council says run 24 hours a day**, and it publishes a [live status page for both ends](https://www.royalgreenwich.gov.uk/parking-transport-and-streets/travel-foot-bike-or-public-transport/check-status-foot-tunnels), so check it before you rely on them. Walk your bike through rather than riding, and note that e-bikes are barred altogether.
 

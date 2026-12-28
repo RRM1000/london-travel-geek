@@ -136,3 +136,4 @@ Our [useful apps for London](/articles/useful-apps-london/) lists the apps worth
 - 🏥 **[Healthcare for visitors](/articles/healthcare-for-visitors-london/)**: NHS 111, pharmacies and A&E.
 - 📱 **[Useful apps for London](/articles/useful-apps-london/)**: transport, taxis, food and theatre tickets.
 - ☔ **[London in the rain](/articles/london-in-the-rain/)**: what to do when the forecast turns.
+- ❄️ **[London in the snow](/articles/london-in-the-snow/)**: where to go when it settles, and how to stay warm.

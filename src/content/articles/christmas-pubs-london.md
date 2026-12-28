@@ -493,3 +493,4 @@ The party menu is two or three courses. Christmas Day comes with a Buck's Fizz, 
 - ⛸️ **[Ice skating](/articles/ice-skating-london/)**: every outdoor Christmas rink, with dates and prices
 - 🎆 **[New Year's Eve](/articles/new-years-eve-london/)**: fireworks tickets, the parade and getting home
 - 🗓️ **[December in London](/articles/things-to-do-in-london-in-december/)**: carols, pantos and the Christmas Day shutdown
+- ❄️ **[London in the snow](/articles/london-in-the-snow/)**: the walks that end at these fires

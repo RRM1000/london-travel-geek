@@ -28,6 +28,8 @@ faq:
     a: "Adult admission is £25 online or £28 at the gate in peak season, 2 September to 31 October, dropping to £17 online or £20 at the gate off-peak from 1 November to 31 January. Children aged 4 to 15 are £2 online or £4 at the gate, and under-4s are free. Disabled visitors and over-65s get a concession rate: £23 online at peak, £15 off-peak."
   - q: "Is there a cheaper way to visit Kew Gardens?"
     a: "Yes. Universal Credit and Pension Credit claimants pay £1 for themselves, plus one adult guest and up to four children at the same price, and young adults aged 16 to 29 or students pay £10 online in peak season and £7 off-peak."
+  - q: "When does the Palm House at Kew close?"
+    a: "In February 2027, when the last plants are moved out. It reopens empty for part of summer 2027, then closes in the autumn for a renovation of several years. The Temperate House and the Princess of Wales Conservatory are not part of the work."
   - q: "How long do you need at Kew Gardens?"
     a: "Budget at least four hours. Kew covers around 320 acres, and the glasshouses, the Treetop Walkway and the grounds take more than three hours without rushing."
   - q: "Which entrance gate is best for Kew Gardens?"
@@ -43,6 +45,7 @@ Kew Gardens is a 320-acre UNESCO World Heritage Site on the Thames in southwest 
 > - **Which gate:** **Victoria Gate** for the Tube (District line) or the Mildmay line (London Overground) into **Kew Gardens station**, 500m away. **Elizabeth Gate** for South Western Railway into **Kew Bridge station**, 800m away. From **2 November 2026 to 29 January 2027**, **Lion Gate is open weekends only**.
 > - **2026 tickets:** Adult is **£25 online / £28 at the gate** in peak season (**2 September–31 October**), dropping to **£17 / £20** off-peak. Children (4–15) are **£2 online / £4 at the gate**; concessions for disabled visitors and over-65s are **£23 online peak / £15 off-peak**. Book direct or through <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>.
 > - **£10 Tuesdays:** Every **Tuesday from 8 September to 29 December 2026**, adult entry drops to **£10 online**. {until=2026-12-29}
+> - **Palm House closing:** The **Palm House shuts in February 2027**, opens empty for part of the summer, then closes for a renovation of several years.
 > - **Winter warning:** From **12 November 2026**, last entry is **2.30pm** and the gates shut at **3.15pm**.
 
 ```book-box
@@ -127,7 +130,9 @@ This clockwise route starts at Victoria Gate and takes in the glasshouses, the H
 ### Stop 1: The Palm House and pond (0–45 minutes)
 Enter via Victoria Gate and head straight to the Palm House. Completed in 1848 to designs by Decimus Burton and the engineer Richard Turner, it is built from curved wrought-iron ribs with no internal columns.
 
-Inside, temperatures are held at 21–27°C with high humidity. It houses tropical rainforest specimens, including what Kew describes as the world's oldest potted plant: an Eastern Cape giant cycad (*Encephalartos altensteinii*) brought to Britain from South Africa by botanist Francis Masson in 1775.
+Inside, temperatures are held at 21–27°C with high humidity. It houses tropical rainforest specimens, and its best-known plant is what Kew describes as the world's oldest potted plant: an Eastern Cape giant cycad (*Encephalartos altensteinii*) brought to Britain from South Africa by botanist Francis Masson in 1775. The cycad lives in the Temperate House while the Palm House is restored.
+
+> ⚠️ **The Palm House closes in February 2027.** The last plants move out then. It [reopens empty for part of the summer](https://www.kew.org/kew-gardens/palm-house-renovation), so visitors can walk through the bare ironwork, and shuts for a renovation of several years in the autumn. The Temperate House and the Princess of Wales Conservatory are not part of the work.
 
 > **Wipe your lens before you go in.** Camera lenses, phones and glasses fog up on entry in colder months. Give them two minutes, then climb the cast-iron spiral staircase to the walkway over the canopy.
 
@@ -205,7 +210,7 @@ Short of time? Choose one:
 
 | Glasshouse | Architectural style | Atmosphere and climate | Key highlight | Best for |
 | :--- | :--- | :--- | :--- | :--- |
-| **Palm House** | 1848 Victorian curved wrought iron | Dense, humid tropical heat (21–27°C, 80%+ humidity) | 1775 Eastern Cape cycad, elevated canopy gallery | Architecture fans and rainforest species |
+| **Palm House** | 1848 Victorian curved wrought iron | Dense, humid tropical heat (21–27°C, 80%+ humidity) | Elevated canopy gallery; closes in February 2027 | Architecture fans and rainforest species |
 | **Temperate House** | 1860–1899 grand Victorian iron and stone | Airy, temperate, moderate warmth | Wood's Cycad (*Encephalartos woodii*), extinct in the wild | Spacious walking, photography, rare species |
 | **Princess of Wales** | 1987 modern low-profile conservatory | 10 zoned microclimates (arid desert to wet tropical) | Giant Amazonian waterlilies, carnivorous plants, orchids | Plant diversity and interactive climate shifts |
 
@@ -219,7 +224,7 @@ Accessibility differs between them: the Temperate House and Alpine House take wh
 | :--- | :--- | :--- | :--- |
 | **To 3 January 2027** | 10am | **2.30pm** | 3.15pm |
 
-The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027.
+The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027, and then holds the orchid festival from 6 February to 14 March. The festival comes with a Gardens ticket, but needs a time slot booked.
 
 Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13 November 2026 to 3 January 2027, 4.20pm to 10pm, with tickets from £25.50 sold separately from daytime admission; our [Christmas at Kew guide](/articles/christmas-at-kew/) has the last-entry times by gate and the transport. {until=2027-01-03}
 
@@ -265,6 +270,7 @@ Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13
 - 🎄 **[Christmas at Kew](/articles/christmas-at-kew/)** — tickets, last entry by gate and getting there, to 3 January.
 - 🗓️ **[Things to Do in London in December](/articles/things-to-do-in-london-in-december/)** — Christmas at Kew with the other light trails and rinks.
 - 🗓️ **[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)** — Christmas at Kew's last night, Sunday 3 January.
+- ❄️ **[London in the Snow](/articles/london-in-the-snow/)** — Kew's glasshouses with the other warm places in a cold spell.
 
 ---
 

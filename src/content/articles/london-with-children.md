@@ -545,4 +545,5 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 - 🚇 **[How to Use the London Underground](/articles/how-to-use-the-london-underground/)**
 - ♿ **[Step-Free London](/articles/step-free-london/)** — lifts, ramps and which attractions have them
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)**
+- ❄️ **[London in the Snow](/articles/london-in-the-snow/)** — the sledging hills and the warm places near them
 - 🚂 **[King's Cross Area Guide](/articles/kings-cross-area-guide/)**

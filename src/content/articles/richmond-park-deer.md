@@ -124,3 +124,4 @@ Both parks publish their annual opening times on their pages: [Richmond Park ope
 - **Bushy Park:** walk to [Hampton Court Palace](/articles/hampton-court-palace-guide/), the Tudor home of Henry VIII, who hunted the deer in the park next door.
 - **Kew:** [Kew Gardens](/articles/kew-gardens-guide/) is the next District line stop from Richmond.
 - **Other parks:** the [best parks and gardens in London](/articles/best-parks-gardens-london/) puts both against the rest.
+- **When it snows:** [London in the snow](/articles/london-in-the-snow/) has the other parks worth the trip and where to get warm.

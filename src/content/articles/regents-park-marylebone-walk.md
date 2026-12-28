@@ -242,4 +242,5 @@ On a Sunday the route also works in reverse from Bond Street. That puts the mark
 - **[The Mayfair area guide](/articles/mayfair-area-guide/)** — straight across Oxford Street from the finish.
 - **[Madame Tussauds London](/articles/madame-tussauds-london-guide/)** — on Marylebone Road, two minutes from the Baker Street start.
 - **[The best parks and gardens in London](/articles/best-parks-gardens-london/)** — Regent's Park against the rest.
+- **[London in the snow](/articles/london-in-the-snow/)** — the bandstand and Primrose Hill in white, and where to warm up.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

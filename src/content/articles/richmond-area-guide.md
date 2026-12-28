@@ -170,6 +170,7 @@ Behind the hill, and at 2,500 acres the largest of London's Royal Parks, so arri
 - **[Best bike tours in London](/articles/best-bike-tours-london/)** — including the e-bike ride from Battersea to Richmond Park.
 - **[Ted Lasso filming locations](/articles/ted-lasso-filming-locations-richmond/)** — the Prince's Head, Paved Court and the guided Ted Lasso walks.
 - **[Outdoor swimming in London](/articles/outdoor-swimming-london/)** — Pools on the Park and Hampton Pool, both outdoor and open through the winter.
+- **[London in the snow](/articles/london-in-the-snow/)** — Richmond Park and the riverside with the other places that look best white.
 - **[Board game cafés in London](/articles/board-game-cafes-london/)** — Library Pot in Richmond and Ice & Dice in Teddington.
 - **[The best views in London](/articles/best-views-london/)** — including the one from Richmond Hill.
 - **[Christmas pubs in London](/articles/christmas-pubs-london/)** — the White Cross and the Lass O' Richmond Hill by the fire, and the London Apprentice in Isleworth, with their Christmas Day prices.

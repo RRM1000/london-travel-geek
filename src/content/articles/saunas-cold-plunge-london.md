@@ -325,4 +325,4 @@ Button: Visit the lido's page | https://www.cityoflondon.gov.uk/things-to-do/gre
 
 If you want a pool and a day in a robe, rather than a sauna by the hour, our guide to [hotel spa and pool day passes in London](/articles/hotel-spa-pool-day-passes-london/) lists the passes, from £80, that include a sauna and a steam room.
 
-For other things to book in London, from boats to classes, see our [unique experiences in London](/articles/unique-experiences-london/) guide.
+For other things to book in London, from boats to classes, see our [unique experiences in London](/articles/unique-experiences-london/) guide. For a freezing day out that ends in one, see [London in the snow](/articles/london-in-the-snow/).

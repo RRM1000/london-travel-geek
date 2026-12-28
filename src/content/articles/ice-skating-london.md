@@ -233,4 +233,5 @@ The outdoor rinks all close in early January. From then until November, skate in
 - 🍺 **[Christmas pubs](/articles/christmas-pubs-london/)**: the decorated ones, the fireside ones and when to go
 - 🎭 **[Christmas shows and pantomimes](/articles/christmas-shows-london/)**: every panto, Nutcracker and festive show
 - 🛼 **[Roller skating in London](/articles/roller-skating-london/)**: Roller Nation's roller disco, park skates and lessons, all year
+- ❄️ **[London in the snow](/articles/london-in-the-snow/)**: the parks and sledging hills, and pubs with a fire
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: other things to book, from a cable car to a tunnel slide

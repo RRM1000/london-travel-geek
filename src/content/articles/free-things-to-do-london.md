@@ -395,4 +395,4 @@ For what is on each month, see [December](/articles/things-to-do-in-london-in-de
 
 **Check what closes in the holiday week.** The National Gallery, British Museum, Science Museum, V&A and Natural History Museum all close 24 to 26 December.
 
-**Pay for the few things that charge.** [London on a budget](/articles/london-on-a-budget/) says what a day costs, and [cheap eats](/articles/cheap-eats-london/) covers lunch. For indoor days when it rains, see [London in the rain](/articles/london-in-the-rain/).
+**Pay for the few things that charge.** [London on a budget](/articles/london-on-a-budget/) says what a day costs, and [cheap eats](/articles/cheap-eats-london/) covers lunch. For a snow day, see [London in the snow](/articles/london-in-the-snow/), and for indoor days when it rains, [London in the rain](/articles/london-in-the-rain/).

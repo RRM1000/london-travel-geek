@@ -527,4 +527,5 @@ Cittie of Yorke's back bar is the one to look for on the way: The 500 Hidden Sec
 - 🍺 **[The Best Wetherspoons in London](/articles/best-wetherspoons-pubs-london/)**
 - 🍺 **[The Best Beer Gardens in London](/articles/best-beer-gardens-london/)** — The Albion's wisteria, The Flask's terrace and The Spaniards Inn by the Heath
 - 🚶 **[City of London Walk](/articles/city-of-london-walk/)**
+- ❄️ **[London in the Snow](/articles/london-in-the-snow/)** — pubs with a real fire, and the walks that end at them
 - 📸 **[The Most Instagrammable Restaurants in London](/articles/most-instagrammable-restaurants-london/)**

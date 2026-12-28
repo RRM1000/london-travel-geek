@@ -143,7 +143,7 @@ The dispute is with London Underground's drivers, over a four-day week and new w
 
 ## Practical: February in London
 
-**Weather.** The Met Office's Heathrow average for February (1991 to 2020) is a daily high of **9.0C** and a low of **2.6C**, with **45mm of rain**, **6.2 air-frost days** and **76 hours of sunshine**, against 59 in January. Our [London in the rain guide](/articles/london-in-the-rain/) has the indoor fallbacks.
+**Weather.** The Met Office's Heathrow average for February (1991 to 2020) is a daily high of **9.0C** and a low of **2.6C**, with **45mm of rain**, **6.2 air-frost days** and **76 hours of sunshine**, against 59 in January. Our [London in the rain guide](/articles/london-in-the-rain/) has the indoor fallbacks. If it snows, [London in the snow](/articles/london-in-the-snow/) has the parks to see it in and the places to warm up.
 
 **Daylight.** Sunset is **4.49pm on 1 February**, **5.13pm on the 14th** and **5.38pm on the 28th**, with sunrise moving from 7.39am to 6.48am. The day lengthens from 9 hours 10 minutes to 10 hours 50 minutes.
 

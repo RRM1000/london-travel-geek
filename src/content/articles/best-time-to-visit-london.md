@@ -138,6 +138,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 - 🏃 **[The London Marathon Guide](/articles/london-marathon-guide/)** and **[How to Get Wimbledon Tickets](/articles/wimbledon-tickets-guide/)** — entry routes for the two biggest sporting dates
 - 🎬 **[The BFI London Film Festival](/articles/london-film-festival/)** — booking dates and a practical plan
 - 🎪 **[London Music Festivals 2027](/articles/london-music-festivals-2027/)** — the summer park festivals, the 2027 dates already set and the ones a train ride away
+- ❄️ **[London in the Snow](/articles/london-in-the-snow/)** — how often it happens, and where to go when it does
 - 🗓️ **[Things to Do in London in September](/articles/things-to-do-in-london-in-september/)**, **[in October](/articles/things-to-do-in-london-in-october/)**, **[in November](/articles/things-to-do-in-london-in-november/)**, **[in December](/articles/things-to-do-in-london-in-december/)**, **[in January](/articles/things-to-do-in-london-in-january/)**, **[in February](/articles/things-to-do-in-london-in-february/)**, **[in March](/articles/things-to-do-in-london-in-march/)** and **[in April](/articles/things-to-do-in-london-in-april/)** — the month-by-month detail this guide points to
 
 Once the dates are set, the [London travel guide](/articles/london-travel-guide/) takes the rest of the trip in planning order, from the ETA to the airport train.
