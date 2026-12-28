@@ -436,6 +436,8 @@ Each date has a set picture, and an artist takes you through it step by step, so
 
 **January offer.** Tickets are half price, £24.50, for classes from 2 to 17 January 2027. {until=2027-01-17}
 
+**With the lights off.** Rembrandt van Wine teaches with [neon paint in the dark](/articles/unusual-nights-out-london/#neon-painting-in-the-dark-angel) in Angel, £42 with drinks included.
+
 ### PopUp Painting, Holborn
 
 ```venue-card

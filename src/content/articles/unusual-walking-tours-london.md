@@ -20,11 +20,11 @@ faq:
   - q: "What are the most unusual walking tours in London?"
     a: "The London Loo Tour covers the history of public toilets and starts at Waterloo. The Coffeehouse Tour serves coffee made to a 17th-century style in the City. Death, Debauchery & Doctors in Soho is led by a former doctor, and the Hampstead Spies walks are built on MI5 files. Prices run from £20 to £36 (December 2026)."
   - q: "Is there a free unusual walking tour in London?"
-    a: "The Friends of Nunhead Cemetery run free tours on Sunday afternoons at 2pm, with no booking. They suggest a donation of £3."
+    a: "The Friends of Nunhead Cemetery run free tours on Sunday afternoons at 2pm, with no booking. Donations are welcome."
   - q: "Can you walk through a disused Tube station?"
     a: "Yes. London Transport Museum's Hidden London programme takes groups into Aldwych and the closed parts of Charing Cross and Moorgate. Aldwych and Charing Cross cost £45, or £42 for concessions, and Moorgate costs £52.50 or £47.50. Tickets are released through the year and sell out."
   - q: "Are there any witch or occult walking tours in London?"
-    a: "Hex and the City, by Herstorical Tours, follows women accused of witchcraft from Farringdon to St Paul's. It costs £25, starts at 7pm and is for ages 16 and over. The next dates are 15 January and 19 February 2027."
+    a: "Hex and the City, by Herstorical Tours, follows women accused of witchcraft from Farringdon to St Paul's. It costs £25, starts at 7pm and is for ages 16 and over. The next dates are 15 January and 19 February 2027. The costumed Witches and History walk on Bankside is £16, takes about 75 minutes and welcomes children from 5."
   - q: "How much do themed walking tours in London cost?"
     a: "Most two-hour walks cost about £20. Architecture walks with Open City are £29.50, the Coffeehouse Tour is £36, and a three-hour foraging walk is £50. Kensal Green Cemetery charges £12 (December 2026 prices)."
   - q: "Do these walks run in the rain?"
@@ -36,12 +36,13 @@ faq:
 > 💡 **The Short Version.**
 > - **For something odd that still works for everyone:** the [London Loo Tour](#london-loo-tour-waterloo), £20, on Thursdays and Saturdays at 11am.
 > - **For gore:** [Death, Debauchery & Doctors in Soho](#death-debauchery-and-doctors-soho), £20, every Sunday at 2pm, or [Disastrous London](#disastrous-london-barbican), £20, every Saturday at 2.30pm.
+> - **With children:** the costumed [witches walk on Bankside](#witches-and-history-bankside), £16, from age 5.
 > - **For spies:** [Spies & Spycatchers' London](#spies-and-spycatchers-london-piccadilly), £20, on a weekend afternoon twice a month.
 > - **For free:** a [Sunday tour of Nunhead Cemetery](#nunhead-cemetery), no booking needed.
 > - **For a wet day:** [Freemasons' Hall](#freemasons-hall-covent-garden), from £14, entirely indoors.
 > - **Book early:** [disused Tube stations](#disused-tube-stations-with-hidden-london) and the [lost river walks](#lost-rivers-with-paul-talling) sell out months ahead.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="unusual-walking-tours-london" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="1004666,497161,1331929"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="unusual-walking-tours-london" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="429600,1321987,1331929"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 > ⚠️ **Many of these run once or twice a month.** Pick the walk first and plan the day round it. The weekly ones are the Loo Tour, the Soho doctors walk, Disastrous London, the Freemasons' Hall tour and Unseen Tours.
 
@@ -54,10 +55,12 @@ For the big sights, pubs, music, film and food, see our guide to the [best walki
 | Walk | Price | Length | When | Theme |
 | --- | --- | --- | --- | --- |
 | [Disastrous London](#disastrous-london-barbican) | £20 | 2 hours | Saturdays 2.30pm | Plague, fire and executions |
+| [Great Plague Tour](#the-great-plague-tour-aldgate) | From £20 | 2 hours | See ticket page | 1665, with a plague doctor |
 | [Death, Debauchery & Doctors](#death-debauchery-and-doctors-soho) | £20 | 2 hours | Sundays 2pm | Body snatchers and cholera |
 | [Medical Marvels of Fitzrovia](#medical-marvels-of-fitzrovia) | £20 | 2 hours | About monthly | Hospitals and discoveries |
 | [Kensal Green Cemetery](#kensal-green-cemetery) | £12 | 2 hours | Two or more Sundays a month | Victorian tombs and catacombs |
-| [Nunhead Cemetery](#nunhead-cemetery) | Free | 1½ to 2 hours | Some Sundays 2pm | Overgrown Victorian cemetery |
+| [Nunhead Cemetery](#nunhead-cemetery) | Free | An afternoon | Some Sundays 2pm | Overgrown Victorian cemetery |
+| [Witches and History](#witches-and-history-bankside) | From £16 | 75 minutes | See ticket page | A costumed guide on Bankside |
 | [Hex and the City](#hex-and-the-city-farringdon) | £25 | 2 hours | About monthly, 7pm | Women accused of witchcraft |
 | [Freemasons' Hall](#freemasons-hall-covent-garden) | From £14 | 55 minutes | Tuesday to Saturday | Inside the masons' headquarters |
 | [Monsters & Scientists](#monsters-and-scientists-piccadilly) | £20 | 2 hours | About monthly | Frankenstein, Jekyll and Dracula |
@@ -98,6 +101,19 @@ You start at a priory that was built beside a plague pit so its monks could pray
 ![Charterhouse Square, with a dark brick gateway and a red and white mansion block facing the garden](../../assets/articles/unusual-walking-tours-london/charterhouse-square.jpg)
 
 *Charterhouse Square. Photo: [Paul The Archivist](https://commons.wikimedia.org/wiki/File:Charterhouse_Square,_London_35724484015.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
+### The Great Plague Tour, Aldgate
+
+```venue-card
+What it is: The plague of 1665, told by a guide dressed as a plague doctor
+Price: From £20
+How long: 2 hours
+Meet: Aldgate; the exact spot is on your ticket
+Good for: Anyone who wants the plague and nothing else
+Booking: ahead | Through GetYourGuide
+```
+
+Aldgate was one of the parishes worst hit in 1665, and the walk starts there. The guide, from Dead London Walking Tours, brings props, pictures and smells to go with the costume. Book it as the <a href="https://www.getyourguide.com/activity/-t1321987?partner_id=WWP7I0R&amp;cmp=unusual-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Great Plague Tour with a plague doctor guide</a>.
 
 ### Death, Debauchery and Doctors, Soho
 
@@ -160,16 +176,15 @@ Each guide chooses their own route, so no two tours are the same. On some days i
 
 ```venue-card
 What it is: A free tour of an overgrown 52-acre cemetery
-Price: Free, with £3 suggested
-How long: 1½ to 2 hours
-When: 2pm on 17 and 31 January, 14 and 21 February 2027
+Price: Free; donations welcome
+When: Some Sundays at 2pm
 Meet: Linden Grove entrance, SE15 3LP
 Good for: A cheap Sunday, and anyone who has done Highgate
 Booking: free | No booking, turn up
 Button: Tour dates | https://www.nunheadcemetery.org.uk/visit/guided-tours
 ```
 
-Trees have grown up through the graves here, and volunteers lead you between them. The 31 January tour is the general one. The others have themes: symbols on 17 January, the woodland on 14 February and music hall performers on 21 February. Wear boots after rain.
+Trees have grown up through the graves here, and volunteers lead you between them. Some dates are general tours and others have a theme, so look at the programme before you choose a Sunday. Wear boots after rain.
 
 ![Broken headstones and a column among tree roots and ivy at Nunhead Cemetery](../../assets/articles/unusual-walking-tours-london/nunhead-cemetery-graves.jpg)
 
@@ -178,6 +193,20 @@ Trees have grown up through the graves here, and volunteers lead you between the
 For Jack the Ripper and haunted pubs, see our guide to [Jack the Ripper and ghost tours](/articles/jack-the-ripper-ghost-tours-london/).
 
 ## Witches, freemasons and monsters
+
+### Witches and History, Bankside
+
+```venue-card
+What it is: Stories of women accused of witchcraft, from a guide in costume
+Price: From £16, less for children and seniors
+How long: 70 to 75 minutes, 0.9 miles and step-free
+Meet: Southwark Viewpoint, Minerva Square, SE1 9DF
+Ages: 5+
+Booking: easy | Free cancellation up to 24 hours before
+Button: See the walk | https://witches-tour.com/london-witch-walking-tour/
+```
+
+The guide stays in character from London Bridge to St Paul's, past Southwark Cathedral, the Clink prison and the Globe, and over the Millennium Bridge. It is the shortest walk here and the easiest with children or a pushchair. GetYourGuide sells it as the <a href="https://www.getyourguide.com/activity/-t429600?partner_id=WWP7I0R&amp;cmp=unusual-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">witches and history walking tour</a>.
 
 ### Hex and the City, Farringdon
 
@@ -210,6 +239,8 @@ Button: Tour details | https://museumfreemasonry.org.uk/index.php/tour-freemason
 ```
 
 This is a building tour, so you stay dry. The hall is a huge Art Deco block from the outside and a working lodge building on the inside. Because it is in use, the route changes from day to day, and **the Grand Temple isn't guaranteed**. The museum has its own entry in our guide to [unusual museums](/articles/unusual-museums-london/).
+
+**For the masons on foot,** Cheek About Town walks the City from the Queen Anne statue outside St Paul's, by way of Newgate, Dr Johnson's cat and the sites of the taverns where rival lodges met. Book it as <a href="https://www.getyourguide.com/activity/-t1320741?partner_id=WWP7I0R&amp;cmp=unusual-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Crusaders, Cats and the Craft</a>.
 
 ![The stepped stone tower of Freemasons' Hall at the end of Great Queen Street](../../assets/articles/unusual-walking-tours-london/freemasons-hall.jpg)
 
@@ -245,7 +276,7 @@ Booking: easy | Reserve online
 Button: See the walk on London Walks | https://www.walks.com/our-walks/spies-spycatchers-london/
 ```
 
-This is about Burgess, Maclean, Philby and Blunt more than James Bond, though it does stop where Ian Fleming was arrested as a suspected German agent. You finish in Mayfair, near Green Park station. For Bond, there is a [James Bond and spies walk](/articles/best-walking-tours-london/) in our main guide.
+This is about Burgess, Maclean, Philby and Blunt more than James Bond, though it does stop where Ian Fleming was arrested as a suspected German agent. You finish in Mayfair, near Green Park station. If the dates don't suit, there is a two-hour <a href="https://www.getyourguide.com/activity/-t1297068?partner_id=WWP7I0R&amp;cmp=unusual-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided spy walk</a> through Westminster, past the MI5 building. For Bond, there is a [James Bond and spies walk](/articles/best-walking-tours-london/) in our main guide.
 
 ### Hampstead Spies, Belsize Park
 
@@ -293,6 +324,8 @@ Button: See the walk on Open City | https://open-city.org.uk/events/barb-golden-
 ```
 
 The same architects, Chamberlin, Powell and Bon, designed both estates: Golden Lane in the 1950s, then the concrete towers of the Barbican. You end at the [Barbican Centre](/articles/barbican-centre-guide/). Open City is the charity behind the Open House Festival. Its [other walks](https://open-city.org.uk/events) take in Clerkenwell, Canary Wharf, Wren's churches and City pubs.
+
+**For more concrete,** a 2½-hour <a href="https://www.getyourguide.com/activity/-t413664?partner_id=WWP7I0R&amp;cmp=unusual-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">brutalist architecture and history walk</a> starts outside Russell Square Tube and includes the National Theatre.
 
 ![The coloured panels and balconies of the Golden Lane Estate around a courtyard](../../assets/articles/unusual-walking-tours-london/golden-lane-estate.jpg)
 
@@ -473,9 +506,9 @@ Guides from the Thames Explorer Trust help you spot clay pipes, pottery and nail
 
 ## Which unusual walk to choose
 
-- **With children:** the [Loo Tour](#london-loo-tour-waterloo) for the jokes, the [foreshore](#on-the-thames-foreshore) from age 8, or [Cat Tails](#cat-tails-westminster). Under-8s go free with London Walks.
+- **With children:** the [witches walk](#witches-and-history-bankside) from age 5, the [Loo Tour](#london-loo-tour-waterloo) for the jokes, the [foreshore](#on-the-thames-foreshore) from age 8, or [Cat Tails](#cat-tails-westminster). Under-8s go free with London Walks.
 - **In the rain:** [Freemasons' Hall](#freemasons-hall-covent-garden) or [The Lure of the Underground](#the-lure-of-the-underground-baker-street).
-- **Free or cheapest:** [Nunhead Cemetery](#nunhead-cemetery) is free, [Kensal Green](#kensal-green-cemetery) is £12 and [Freemasons' Hall](#freemasons-hall-covent-garden) starts at £14.
+- **Free or cheapest:** [Nunhead Cemetery](#nunhead-cemetery) is free, [Kensal Green](#kensal-green-cemetery) is £12, [Freemasons' Hall](#freemasons-hall-covent-garden) starts at £14 and the [witches walk](#witches-and-history-bankside) at £16.
 - **On a weekday:** the [Loo Tour](#london-loo-tour-waterloo) on Thursday, the [Underground walk](#the-lure-of-the-underground-baker-street) on Tuesday, or London Bridge with [Unseen Tours](#unseen-tours-london-bridge).
 - **In the evening:** [Hex and the City](#hex-and-the-city-farringdon) at 7pm. For more after dark, see our guide to [London night tours](/articles/london-night-tours/).
 - **If you've done the usual walks:** [Hampstead Spies](#hampstead-spies-belsize-park), [Unseen Tours](#unseen-tours-london-bridge) or the [Golden Lane walk](#golden-lane-and-the-barbican).

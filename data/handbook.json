@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "inProgress": [],
   "nextUp": [
     {
@@ -118,6 +118,14 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-28",
+      "what": "New guide: unusual walking tours in London, 24 walks with prices, dates and meeting points. 14 guides link to it. Dates run out from 16 January, so it is due a check then. Not pushed."
+    },
+    {
+      "date": "2026-12-28",
+      "what": "New guide: unusual nights out in London, 26 evenings plus five one-liners. 20 guides link to it. Due a check on 28 January. Not pushed."
+    },
     {
       "date": "2026-12-27",
       "what": "Desktop guides with adverts now have a Read next card in the right-hand column (four guides, with a tour or ticket page where one fits), and In this guide has moved into the text as a closed box under the Short Version. Related guides at the foot use the same matching. Not pushed."

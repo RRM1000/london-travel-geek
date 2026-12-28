@@ -36,12 +36,13 @@ faq:
 > 💡 **The Short Version.**
 > - **For dinner:** the [1967 Tube carriage](#dinner-in-a-1967-tube-carriage-walthamstow) in Walthamstow, £73, or [dinner in the dark](#dinner-in-the-dark-farringdon) in Farringdon, from £58.
 > - **For dancing with no experience:** the [London Ceilidh Club](#the-london-ceilidh-club-camden), £27, or [jive at The Bootlegger](#wednesday-jive-at-the-bootlegger-covent-garden) on Wednesdays, £10.
+> - **With friends:** [painting in the dark](#neon-painting-in-the-dark-angel) in Angel, £42 with drinks included.
 > - **On your own:** [City Hash](#city-hash-house-harriers), [Sacred Harp singing](#sacred-harp-singing) or [Puzzled Pint](#puzzled-pint).
 > - **For a date:** [Chopin and champagne by candlelight](#chopin-and-champagne-by-candlelight-waterloo), £45, or a [Silent Night visit](#a-silent-night-at-dennis-severs-house-spitalfields), £25.
 > - **For free:** the [Crossbones Vigil](#the-crossbones-vigil-southwark) on the 23rd of each month.
 > - **Book early:** the Tube carriage, the [prison restaurant](#the-clink-hmp-brixton) and the ceilidhs fill up.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="unusual-nights-out-london" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="210975,56795,96390"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="unusual-nights-out-london" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="849341,746953,210975"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 > ⚠️ **Two of these need days of notice.** The Clink at HMP Brixton wants your booking at least seven working days ahead, for security checks. The Tube carriage gives no refunds and needs seven days' notice to move a date.
 
@@ -55,14 +56,15 @@ faq:
 | [Dinner in the dark](#dinner-in-the-dark-farringdon) | From £58 | Most evenings | Farringdon | A surprise menu you cannot see |
 | [The Clink](#the-clink-hmp-brixton) | £44.50 | Thursdays | Brixton | Dinner cooked by prisoners |
 | [House of Magic](#simon-drakes-house-of-magic-kennington) | From £39.50 | 20 March 2027 | Kennington | Magic, buffet and a haunted cellar |
-| [Showstopper!](#showstopper-the-improvised-musical-covent-garden) | See ticket page | Some Mondays | Covent Garden | A musical made up on the spot |
+| [Showstopper!](#showstopper-the-improvised-musical-covent-garden) | From about £23 | Some Mondays | Covent Garden | A musical made up on the spot |
 | [Wrestling](#a-night-at-the-wrestling-camden-and-walthamstow) | From £24.31 | Some Sundays | Camden, Walthamstow | Ringside with a loud crowd |
 | [Burlesque Speakeasy](#house-of-burlesque-speakeasy-central-london) | See ticket page | Saturdays | Central London | An early show, with a class first |
 | [Ceilidh](#the-london-ceilidh-club-camden) | £27 | Most weekends | Camden, Paddington, Westminster | Folk dancing with a caller |
 | [Swing Den](#swing-den-liverpool-street) | £12 | Fridays to 5 March | Liverpool Street | A lesson, then swing dancing |
 | [Bootlegger jive](#wednesday-jive-at-the-bootlegger-covent-garden) | £10 class | Wednesdays | Covent Garden | Jive class, then a DJ |
+| [Barn dance](#brandons-barn-dance-angel-southwark-and-waterloo) | From about £19 | Weekends, 2pm | Angel, Southwark, Waterloo | Line dancing to live country |
 | [Daytime Disco](#daytime-disco-in-the-crypt-trafalgar-square) | £16 | Some Saturdays, 2pm | Trafalgar Square | A disco in a church crypt |
-| [Candlelight Club](#the-candlelight-club) | Table £80 on top of entry | About monthly | Secret | A 1920s party in costume |
+| [Candlelight Club](#the-candlelight-club) | About £30 | About monthly | Secret | A 1920s party in costume |
 | [London Fortean Society](#london-fortean-society-aldgate) | About £5 | Last Tuesday | Aldgate | Talks on ghosts and UFOs in a pub |
 | [The Last Tuesday Society](#the-last-tuesday-society-hackney) | From £15 | Several nights a month | Hackney | Talks and absinthe in a museum |
 | [Dennis Severs' House](#a-silent-night-at-dennis-severs-house-spitalfields) | £25 | Selected evenings | Spitalfields | A candlelit house, in silence |
@@ -70,17 +72,18 @@ faq:
 | [Cockney singalong](#cockney-singalong-at-mr-foggs-tavern-covent-garden) | Walk in | Wednesdays | Covent Garden | Music hall songs at the piano |
 | [Chopin and champagne](#chopin-and-champagne-by-candlelight-waterloo) | £45 | One Friday a month | Waterloo | A piano recital in a small house |
 | [Sacred Harp](#sacred-harp-singing) | £4 to £6 | Most weeks | Covent Garden, Southwark, Hampstead | Loud four-part folk hymns |
+| [Neon painting](#neon-painting-in-the-dark-angel) | £42 | Most Fridays to Sundays | Angel | Glowing paint, drinks included |
 | [Samba school](#london-school-of-samba-waterloo) | See booking page | Sundays | Waterloo | Carnival dancing and drumming |
 | [Morris dancing](#morris-dancing-for-beginners-camden) | £10.50 | Tuesdays | Camden | Sticks, hankies and live music |
 | [City Hash](#city-hash-house-harriers) | First run free | Tuesdays, 7pm | Zones 1 and 2 | A trail run that ends in a pub |
 | [Puzzled Pint](#puzzled-pint) | Free | Second Tuesday | Changes monthly | Team puzzles in a pub |
-| [Cellar skittles](#london-skittles-hampstead) | Quote for hire | Tuesdays, 8pm | Hampstead | An old pub game |
+| [Cellar skittles](#london-skittles-hampstead) | Quote for hire | Tuesdays, 7.30pm | Hampstead | An old pub game |
 
 ## Which night to pick
 
 - **On your own:** [the Tube carriage](#dinner-in-a-1967-tube-carriage-walthamstow), where everyone eats together, or [City Hash](#city-hash-house-harriers). There are more in [things to do alone](/articles/things-to-do-alone-london/) and [how to meet people](/articles/meet-people-london/).
 - **For a date:** [Chopin and champagne](#chopin-and-champagne-by-candlelight-waterloo), or [dinner in the dark](#dinner-in-the-dark-farringdon) if you know each other well enough to share a table with strangers. Our [date ideas](/articles/date-ideas-london/) has quieter plans.
-- **For a group:** a [ceilidh](#the-london-ceilidh-club-camden), [wrestling](#a-night-at-the-wrestling-camden-and-walthamstow) or a private evening of [cellar skittles](#london-skittles-hampstead).
+- **For a group:** [neon painting](#neon-painting-in-the-dark-angel), a [ceilidh](#the-london-ceilidh-club-camden), [wrestling](#a-night-at-the-wrestling-camden-and-walthamstow) or a private evening of [cellar skittles](#london-skittles-hampstead).
 - **Under £20:** [Swing Den](#swing-den-liverpool-street) at £12, the [crypt disco](#daytime-disco-in-the-crypt-trafalgar-square) at £16 and [morris dancing](#morris-dancing-for-beginners-camden) at £10.50.
 - **Without alcohol:** [The Clink](#the-clink-hmp-brixton), which serves none, [Sacred Harp](#sacred-harp-singing), [samba](#london-school-of-samba-waterloo) and [morris](#morris-dancing-for-beginners-camden).
 - **On a weeknight:** Tuesday has the most, with the [Hash](#city-hash-house-harriers), [morris](#morris-dancing-for-beginners-camden), [skittles](#london-skittles-hampstead) and, once a month, [Puzzled Pint](#puzzled-pint) and the [Fortean Society](#london-fortean-society-aldgate). On Wednesday it's [jive](#wednesday-jive-at-the-bootlegger-covent-garden) or a [singalong](#cockney-singalong-at-mr-foggs-tavern-covent-garden).
@@ -163,7 +166,7 @@ A headless butler meets you at the gate at 6.30pm. The cellar tours start at 7pm
 
 ```venue-card
 What it is: A cast makes up a full musical from the audience's suggestions
-Price: On the theatre's ticket page
+Price: From about £23
 When: Mondays at 7.30pm: 1 and 22 February, 5 and 26 April, 24 May, 28 June, 26 July 2027
 Where: Cambridge Theatre, Earlham Street, WC2
 Booking: ahead | One night at a time, so good seats go first
@@ -261,6 +264,20 @@ Button: Visit the website | https://www.hulaboogie.co.uk/the-bootlegger-boogie--
 
 Hula Boogie runs this 1950s dance night in a bar just off the Strand. You can take the class and stay, or turn up at 8pm and only watch.
 
+### Brandon's Barn Dance, Angel, Southwark and Waterloo
+
+```venue-card
+What it is: Line dancing and two-stepping lessons, with live country music
+Price: From about £19; brunch with bottomless drinks costs more
+When: Saturdays and Sundays, 2pm to 4pm, and the last Friday night of the month from 7pm
+Good to know: Beginners and children are welcome
+Where: The venue changes, so check your ticket
+Booking: ahead | Groups of ten or more get a discount
+Button: Visit the website | https://linedancinginlondon.com/
+```
+
+Brandon, who learned to dance in Bakersfield, California, teaches the steps before the band plays. You can sit out with a beer and watch. Boots and a hat are optional. GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t746953?partner_id=WWP7I0R&amp;cmp=unusual-nights-out-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">country music party with line dancing</a>, and the Friday is the one to pick for a proper night out.
+
 ### Daytime Disco in the Crypt, Trafalgar Square
 
 ```venue-card
@@ -283,7 +300,7 @@ You dance under the brick vaults of the crypt and are back outside before 5pm. I
 
 ```venue-card
 What it is: A 1920s party lit by candles, with live jazz and cabaret
-Price: Entry ticket, plus £80 to reserve a table for up to five with a bottle of champagne
+Price: About £30 entry (the 2026 price), plus £80 to reserve a table for up to five with a bottle of champagne
 When: Saturdays from 7pm: 13 February, 20 March, 24 April, 29 May 2027
 Good to know: Over-18s; 1920s dress
 Where: Secret until you book
@@ -418,6 +435,22 @@ They welcome people of any religion or none, and any standard of voice.
 
 For pottery, printing and jewellery, see [craft workshops](/articles/craft-workshops-london/). For darts, golf and the bigger games bars, see [competitive socialising](/articles/competitive-socialising-london/).
 
+### Neon painting in the dark, Angel
+
+```venue-card
+What it is: A two-hour painting class with glowing paint, disco balls and a playlist
+Price: £42, with drinks and materials included
+When: Most Fridays and Saturdays at 8pm, Saturdays at 5pm and Sundays at 2pm
+Good to know: Over-18s; bring photo ID
+Where: Rembrandt van Wine, 4th floor, 6 Aztec Row, 1 Berners Road, N1 0PW
+Booking: ahead | Weekend sessions sell out
+Button: Visit the website | https://www.rembrandtvanwine.co.uk/sip-and-paint-angel/
+```
+
+Each session has a set picture, such as a jellyfish or an elephant, and an instructor who takes the room through it. Wine and soft drinks are topped up as you paint, and you take the canvas home. You don't need to be able to draw.
+
+<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="849341" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
 ### London School of Samba, Waterloo
 
 ```venue-card
@@ -453,7 +486,7 @@ Beginners learn at their own pace and practise alongside people who already danc
 ### City Hash House Harriers
 
 ```venue-card
-What it is: A 5 to 8km run following a marked trail with false turns, then the pub
+What it is: A run of about 8km following a marked trail with false turns, then the pub
 Price: First run free, then £2
 When: Every Tuesday, 7pm
 Good to know: All abilities are welcome
@@ -483,7 +516,7 @@ The Friday before, a puzzle goes up on the website, and its answer is the name o
 ```venue-card
 What it is: Nine pins and a 10lb wooden "cheese", thrown down a cellar alley
 Price: Private hire on quote
-When: Club nights on Tuesdays from 8pm; hire on other days
+When: Club nights on Tuesdays from about 7.30pm; hire on other days
 Good to know: Hired groups are limited to 14
 Where: The Freemasons Arms, 32 Downshire Hill, NW3 1NT
 Booking: ahead | Check with the club before you travel
