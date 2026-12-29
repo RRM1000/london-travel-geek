@@ -16,7 +16,7 @@
 import fs from "node:fs";
 import { visit } from "unist-util-visit";
 import { awinUrl, cjAdvertiserUrl, skiddleUrl } from "../../scripts/lib/affiliate.mjs";
-import { ticketmasterUrl } from "./ticketmaster.mjs";
+import { ticketmasterLink } from "./ticketmaster.mjs";
 
 const DATA = "src/data/partnerLinks.json";
 const SCHEME = /^partner:([a-z0-9-]+)$/;
@@ -102,17 +102,18 @@ export default function remarkPartnerLinks() {
         node.children.push({ type: "html", value: '<span class="hotel-link__ad">ad</span>' });
         return;
       }
-      // ticketmaster.co.uk links go through Ticketmaster UK's Impact redirect,
-      // with the article slug as subId2.
-      const tm = isWeb ? ticketmasterUrl(node.url, slugOf(where)) : undefined;
+      // ticketmaster.co.uk links keep their plain address in the page. The tracked
+      // one, with data-page as subId2, goes in when a reader clicks (ticketmaster.mjs).
+      const tm = isWeb ? ticketmasterLink(node.url, slugOf(where)) : undefined;
       if (tm) {
-        node.url = tm;
+        node.url = tm.url;
         node.data = node.data || {};
         node.data.hProperties = {
           ...(node.data.hProperties || {}),
           target: "_blank",
           rel: "sponsored nofollow noopener",
           "data-affiliate": "ticketmaster",
+          "data-page": tm.page,
           class: "hotel-link",
         };
         node.children.push({ type: "html", value: '<span class="hotel-link__ad">ad</span>' });

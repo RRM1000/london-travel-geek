@@ -4,7 +4,7 @@
 // same wherever it appears.
 //
 // Row layout matches scripts/listings/export-site.mjs.
-import { ticketmasterUrl } from "./ticketmaster.mjs";
+import { ticketmasterLink } from "./ticketmaster.mjs";
 
 export type Row = [
   date: string, time: string, title: string, cat: number, venue: number,
@@ -109,11 +109,11 @@ export function itemHtml(r: Row, ctx: Ctx) {
     r[14] && `Presales: ${esc(r[14])}`,
     r[13] && `${esc(r[13][0].toUpperCase() + r[13].slice(1))} performance`,
   ].filter(Boolean).join(" · ");
-  // Ticketmaster links go through the affiliate (src/lib/ticketmaster.mjs), tagged
-  // with the page the list is on; everything else links straight to the seller.
-  const tm = r[10] ? ticketmasterUrl(r[10], ctx.page ?? "whats-on") : undefined;
+  // Ticketmaster links earn through the affiliate, but the page carries only the plain
+  // address and the name of the page the list is on (see src/lib/ticketmaster.mjs).
+  const tm = r[10] ? ticketmasterLink(r[10], ctx.page ?? "whats-on") : undefined;
   const link = (cls: string, text: string, label = "") =>
-    `<a class="${cls}" href="${esc(tm ?? r[10])}" target="_blank" rel="${tm ? "sponsored nofollow noopener" : "nofollow noopener"}"${tm ? ' data-affiliate="ticketmaster"' : ""}${label ? ` aria-label="${esc(label)}"` : ""}>${esc(text)}</a>`;
+    `<a class="${cls}" href="${esc(tm?.url ?? r[10])}" target="_blank" rel="${tm ? "sponsored nofollow noopener" : "nofollow noopener"}"${tm ? ` data-affiliate="ticketmaster" data-page="${esc(tm.page)}"` : ""}${label ? ` aria-label="${esc(label)}"` : ""}>${esc(text)}</a>`;
   const price = priceText(r);
   const save = `<button type="button" class="save-btn" data-save="${esc(r[2])}" data-save-kind="s" data-save-venue="${esc(venue)}" ${run ? `data-save-until="${esc(run[1])}"` : `data-save-on="${esc(r[0])}"`}>Save</button>`;
   return `<li class="wo__item">

@@ -457,6 +457,18 @@ const jsonLd = JSON.stringify(
       src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"
       data-gyg-partner-id="WWP7I0R"
     ></script>
+    {/*
+      Ticketmaster links carry the plain address in the HTML; this file swaps in the
+      affiliate one when a reader clicks. Only pages with such a link load it. It must
+      stay a separate file: inlined, the address would be back in the page.
+    */}
+    <script is:inline>
+      if (document.querySelector('a[data-affiliate="ticketmaster"], #wo-results')) {
+        var partnerLinks = document.createElement("script");
+        partnerLinks.src = "/partner-links.js";
+        document.head.appendChild(partnerLinks);
+      }
+    </script>
     <script>
       import "../scripts/saved";
     </script>

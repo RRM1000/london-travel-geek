@@ -34,7 +34,7 @@
 import path from "node:path";
 import { visit } from "unist-util-visit";
 import { awinUrl, cjAdvertiserUrl, skiddleUrl } from "../../scripts/lib/affiliate.mjs";
-import { ticketmasterUrl } from "./ticketmaster.mjs";
+import { ticketmasterLink } from "./ticketmaster.mjs";
 
 const PARTNER = "WWP7I0R";
 const LEVELS = {
@@ -136,8 +136,8 @@ const status = (cls, title, note) =>
 function partnerButton(url, slug) {
   const wrapped = awinUrl(url, slug) ?? cjAdvertiserUrl(url, slug);
   if (wrapped) return { url: wrapped.url, network: wrapped.url.includes("awin1.com") ? "awin" : "cj" };
-  const tm = ticketmasterUrl(url, slug);
-  if (tm) return { url: tm, network: "ticketmaster" };
+  const tm = ticketmasterLink(url, slug);
+  if (tm) return { url: tm.url, network: "ticketmaster", page: tm.page };
   const tagged = skiddleUrl(url, slug);
   return tagged ? { url: tagged, network: "skiddle" } : undefined;
 }
@@ -153,7 +153,7 @@ function venueCard(value, strip, save, slug) {
       if (!/^(https?:\/\/|\/)/.test(url)) throw new Error(`venue card: button is not a URL: ${url}`);
       const partner = url.startsWith("/") ? undefined : partnerButton(url, slug);
       const attrs = partner
-        ? ` target="_blank" rel="sponsored nofollow noopener" data-affiliate="${partner.network}"`
+        ? ` target="_blank" rel="sponsored nofollow noopener" data-affiliate="${partner.network}"${partner.page ? ` data-page="${esc(partner.page)}"` : ""}`
         : url.startsWith("/") ? "" : ' target="_blank" rel="noopener"';
       button = `<a class="venue-card__button" href="${esc(partner?.url ?? url)}"${attrs}>${esc(words)}${partner ? '<span class="book-box__ad">ad</span>' : ""}</a>`;
     } else if (label === "Booking") {
