@@ -55,7 +55,8 @@
     }
   ],
   "waitingOnRob": [
-    "Go-ahead to push the 24 December London update (branch ltg-redesign, full build passed): 17 new guides, live travel panels, live Thames level, My Trip upgrades, one map style, red favicon, plaque map, booking button fixes.",
+    "Winter Lights guide: say when it can go live (festival 19 to 30 January).",
+    "Supabase: the free plan's 5 GB monthly data allowance is used up (7.9 GB by 29 December). Restrictions start on 25 January 2027 unless use drops or the plan is upgraded. Theatre Geek's server fetching its whole deals list about 2,000 times a day is the main suspect.",
     "Museum details whose sites we can't read: London Museum hours, bag rules and tickets after 31 December; Postal Museum prices and opening days; Wallace Collection hours and 2027 exhibition prices.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
     "Breakfast and brunch refresh: go-ahead for the fixes and additions from the 30 Nov review, and whether Hawksmoor still serves breakfast. Booking windows unknown for Nina, Lagana and Tiella (OpenTable); Carbone and Dorian need confirming.",
@@ -115,10 +116,13 @@
     "Events tab in the Google Sheet: mirror the events.json fixes from ltg-dates-1025 (MCM May 2027, Winter Wonderland price, NYE price, Leicester Sq and Southbank start dates, Kew, Parade, Ideal Christmas Show), or the next export-events.mjs run overwrites them. Also unconfirmed: Primrose Hill 10pm close to 8 Nov, the Banksy piranhas at the London Museum, Kew 3.15pm close from 12 Nov, Uber Boat fares from 1 Nov.",
     "Immersive page: has Sherlock: The Game Is Now closed? Is Arcade Arena open? Christmas Day page: Hard Rock Cafe at Piccadilly Circus or Old Park Lane?",
     "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ).",
-    "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot).",
-    "Saved lists: the Supabase tables and function went live on 28 Dec and are fully tested, real email included. It only needs the push."
+    "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-29",
+      "what": "London pushed live (commit 297345ec), with the trip planner's email function (newsletter version 13). The Canary Wharf Winter Lights guide is held back as a draft, visible only in the local preview. To put it live, revert commit cb0d3d74 and push."
+    },
     {
       "date": "2026-12-29",
       "what": "Canary Wharf Winter Lights guide: every 2027 artwork, a 13-stop walking route on our own 3D map, a Google Maps link, the quietest nights and access. The 3D map can now show a numbered trail on any page, from a file in data/3d-maps/trails. Battersea Power Station's Light Festival added to five pages, and finished Christmas shows taken out. Not pushed."
