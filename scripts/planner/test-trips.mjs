@@ -1,7 +1,7 @@
 // Runs the fixture trips through the itinerary engine against live (read-only) database data.
 // Run from the main checkout, which holds work/.env and pg:
 //   cd C:\Users\rober\Projects\london-travel-geek
-//   node C:\Users\rober\Projects\ltg-review\scripts\planner\test-trips.mjs [--only=<name part>] [--sync-hotels]
+//   node C:\Users\rober\Projects\ltg-review\scripts\planner\test-trips.mjs [--only=<name part>] [--out=<folder>]
 // Writes <name>.json (the plan), <name>.html (the email) and <name>.txt into data/planner/test-output/.
 import fs from "node:fs";
 import path from "node:path";
@@ -9,8 +9,8 @@ import { pathToFileURL } from "node:url";
 
 const REPO = "C:/Users/rober/Projects/ltg-review";
 const IT = `${REPO}/supabase/functions/_shared/itinerary`;
-const OUT = `${REPO}/data/planner/test-output`;
 const args = process.argv.slice(2);
+const OUT = args.find((a) => a.startsWith("--out="))?.slice(6) ?? `${REPO}/data/planner/test-output`;
 const only = (args.find((a) => a.startsWith("--only=")) ?? "").slice(7);
 
 // Hotels and shows now live in planner_assets: run scripts/planner/sync-assets.mjs after changing src/data.
@@ -58,7 +58,7 @@ for (const t of fx.trips) {
   let dayTrips = 0;
   const seen = new Set();
   for (const d of plan.days) {
-    const daytime = d.slots.filter((s) => (s.slot === "morning" || s.slot === "afternoon") && s.kind !== "food");
+    const daytime = d.slots.filter((s) => (s.slot === "morning" || s.slot === "afternoon") && s.kind !== "food" && s.kind !== "boat");
     if (daytime.length > perDay) problems.push(`day ${d.n}: ${daytime.length} daytime items, pace allows ${perDay}`);
     if (!d.slots.length) problems.push(`day ${d.n}: empty`);
     for (const s of d.slots) {
@@ -76,11 +76,23 @@ for (const t of fx.trips) {
         if ((a.closed_days ?? []).includes(wd)) problems.push(`day ${d.n}: ${s.slug} is closed ${wd}s`);
         const h = a.hours?.[wd.slice(0, 3).toLowerCase()];
         if (h === "closed") problems.push(`day ${d.n}: ${s.slug} hours say closed on ${wd}`);
-        if (!h && !s.checkTimes && !(a.indoor === "no" && ["walk", "park", "landmark", "shopping"].includes(a.kind))) problems.push(`day ${d.n}: ${s.slug} has no hours but checkTimes is false`);
+        if (!h && !s.checkTimes && !(a.indoor === "no" && ["walk", "park", "garden", "landmark", "shopping"].includes(a.kind))) problems.push(`day ${d.n}: ${s.slug} has no hours but checkTimes is false`);
         if (a.slug === "london-eye" && d.date.slice(5, 7) === "01") problems.push("London Eye scheduled in January");
         if (a.slug === "buckingham-palace-state-rooms" && (d.date < "2027-07-08" || d.date > "2027-09-26")) problems.push("State Rooms scheduled out of season");
       }
     }
+  }
+  // How they get around, and their saved list.
+  const all = plan.days.flatMap((d) => d.slots);
+  const wants = t.answers.travel ?? [];
+  if (wants.includes("boat") && !all.some((s) => s.kind === "boat")) problems.push("asked for boats, got none");
+  if (!wants.includes("boat") && all.some((s) => s.kind === "boat")) problems.push("a boat nobody asked for");
+  if (wants.includes("walk") && !all.some((s) => s.kind === "walk")) problems.push("asked to walk, got no walking route");
+  if (plan.days.some((d) => d.date?.endsWith("12-25") && d.slots.some((s) => s.kind === "boat"))) problems.push("a boat on Christmas Day");
+  if (t.answers.saved) {
+    const sum = plan.saved?.placed + plan.saved?.left.length;
+    if (sum !== t.answers.saved.length) problems.push(`${t.answers.saved.length} saved, ${sum} accounted for`);
+    for (const x of plan.saved?.left ?? []) if (!x.text) problems.push(`no reason given for leaving out ${x.title}`);
   }
   if (n < 3 && dayTrips > 0 && !t.answers.dayTrips && !t.answers.interests.includes("day-trips")) problems.push("day trip on a trip shorter than three days");
   const allowed = t.answers.dayTrips ? Math.min(t.answers.dayTrips, n - 1) : 1;

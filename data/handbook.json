@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "inProgress": [],
   "nextUp": [
     {
@@ -119,6 +119,14 @@
     "Saved lists: the Supabase tables and function went live on 28 Dec and are fully tested, real email included. It only needs the push."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-29",
+      "what": "Trip planner: readers can add things from their saved list, and say how they like to get around (on foot, Underground, bus, boat). Walkers get more of our walks and closer stops, Tube users up to two parts of town a day, boats bring river buses, Greenwich, the canal and evening cruises. The preview at localhost:4400 builds plans on this computer and emails nobody. Not pushed; the newsletter function has to be deployed with it."
+    },
+    {
+      "date": "2026-12-29",
+      "what": "Ticketmaster affiliate links: the tracking address is no longer in any page's HTML; public/partner-links.js adds it only on a real click, and the build fails if it creeps back. Not pushed."
+    },
     {
       "date": "2026-12-28",
       "what": "Save buttons on every venue card, restaurant list, event listing and guide, with a My List page: a map, an emailed private link that keeps devices in step, a view-only link to share, and delete. No accounts. Privacy page updated. Committed, not pushed."

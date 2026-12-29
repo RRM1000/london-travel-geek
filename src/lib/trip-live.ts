@@ -4,7 +4,7 @@
 // and MET Norway's forecast. Each answer is kept on the device, so a plan opened again underground still
 // shows them. Anything that does not answer is left out.
 
-export type Slot = { slot: string; kind?: string; slug?: string; title: string; area?: string; url?: string; text?: string };
+export type Slot = { slot: string; kind?: string; slug?: string; title: string; area?: string; url?: string; text?: string; at?: number[] };
 export type Day = { n: number; weekday?: string; date?: string; slots?: Slot[] };
 type Point = [number, number];
 export type Leg = { minutes: number; how: string; steps?: string; map: string };
@@ -28,7 +28,8 @@ export const loadPlaces = () =>
 
 const venueKey = (s: string) => "v:" + s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’]/g, "'").replace(/\s*\(.*$/, "").replace(/^the /, "").replace(/,/g, "").replace(/ theatre$/, "").trim();
 function points(slot: Slot, all: Record<string, number[]>): { from: Point; to: Point } | null {
-  const p = all[slot.slug ?? ""] ?? all[venueKey(slot.area ?? "")];
+  // A boat, or a saved item the site has no page of facts for, carries its own positions.
+  const p = slot.at ?? all[slot.slug ?? ""] ?? all[venueKey(slot.area ?? "")];
   // `to` is where you arrive and `from` is where you leave: different only for a walk.
   return p ? { to: [p[0], p[1]], from: p.length > 2 ? [p[2], p[3]] : [p[0], p[1]] } : null;
 }
@@ -53,27 +54,37 @@ function askDate(date?: string) {
 
 const station = (s: string) => s.replace(/\s+(Underground|DLR|Rail)?\s*Station$/i, "").replace(/\s*\(.*?\)/g, "").trim();
 
-export async function leg(a: Slot, b: Slot, date?: string): Promise<Leg | null> {
+// What TfL is asked for when the reader told the planner how they like to get around.
+const RAIL = ["tube", "dlr", "elizabeth-line", "overground", "national-rail"];
+const MODES: Record<string, string[]> = { tube: RAIL, bus: ["bus"], boat: ["river-bus", ...RAIL] };
+
+export async function leg(a: Slot, b: Slot, date?: string, travel: string[] = []): Promise<Leg | null> {
   const all = await loadPlaces();
   const from = points(a, all)?.from, to = points(b, all)?.to;
   if (!from || !to) return null;
   const far = km(from, to);
   if (km(CENTRE, from) > 32 || km(CENTRE, to) > 32) return null;
   if (far < 0.12) return { minutes: 1, how: "next door", map: "" };
-  const map = `https://www.google.com/maps/dir/?api=1&origin=${from}&destination=${to}&travelmode=${far < 1.1 ? "walking" : "transit"}`;
-  if (far < 1.1) return { minutes: Math.max(2, Math.round((far * 1.3) / 0.078)), how: "on foot", map };
+  const onFoot = travel.includes("walk") ? 2 : 1.1; // km, in a straight line
+  const map = `https://www.google.com/maps/dir/?api=1&origin=${from}&destination=${to}&travelmode=${far < onFoot ? "walking" : "transit"}`;
+  if (far < onFoot) return { minutes: Math.max(2, Math.round((far * 1.3) / 0.078)), how: "on foot", map };
 
-  const key = `ltg-leg:${from}>${to}:${b.slot}:${date ? new Date(date).getUTCDay() : ""}`;
+  const key = `ltg-leg:${from}>${to}:${b.slot}:${date ? new Date(date).getUTCDay() : ""}${travel.length ? `:${travel.join("+")}` : ""}`;
   const had = kept<Leg>(key, 21 * 24 * HOUR);
   if (had) return had;
   const day = askDate(date);
   if (!day) return null;
-  const res = await fetch(`https://api.tfl.gov.uk/Journey/JourneyResults/${from}/to/${to}?date=${day}&time=${TIME[b.slot] ?? "1200"}`);
+  const ask = `https://api.tfl.gov.uk/Journey/JourneyResults/${from}/to/${to}?date=${day}&time=${TIME[b.slot] ?? "1200"}`;
+  const modes = [...new Set(travel.flatMap((t) => MODES[t] ?? []))];
+  let res = await fetch(modes.length ? `${ask}&mode=${[...modes, "walking"].join(",")}` : ask);
+  if (!res.ok && modes.length) res = await fetch(ask); // no such journey that way, so any way
   if (!res.ok) return null;
   const { journeys } = await res.json();
   if (!journeys?.length) return null;
   // A visitor finds a train easier than a bus and one ride easier than two, so either is worth a few minutes.
-  const cost = (j: any) => j.duration + 4 * j.legs.filter((l: any) => l.mode.id === "bus").length + 2 * j.legs.filter((l: any) => l.mode.id !== "walking").length;
+  // Somebody who ticked the Tube, bus or boat doesn't want half an hour on foot between two stops either.
+  const allWalk = (j: any) => j.legs.every((l: any) => l.mode.id === "walking") && j.duration > 20 && modes.length > 0 && !travel.includes("walk");
+  const cost = (j: any) => j.duration + (allWalk(j) ? 12 : 0) + (travel.includes("bus") ? 0 : 4) * j.legs.filter((l: any) => l.mode.id === "bus").length + 2 * j.legs.filter((l: any) => l.mode.id !== "walking").length;
   const best = [...journeys].sort((x: any, y: any) => cost(x) - cost(y))[0];
   const rides = best.legs.filter((l: any) => l.mode.id !== "walking");
   const NAME: Record<string, string> = { "elizabeth-line": "Elizabeth line", dlr: "DLR", overground: "Overground", "national-rail": "train", "river-bus": "river bus", "cable-car": "cable car", tram: "tram" };

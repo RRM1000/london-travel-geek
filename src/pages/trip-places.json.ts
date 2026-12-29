@@ -23,7 +23,7 @@ export const GET: APIRoute = () => {
     ...(attractions as Row[]),
   ]) {
     if (row.lat == null || row.lng == null) continue;
-    const stops = row.kind === "walk" && row.guide ? routeMaps[row.guide]?.filter((s) => s.onRoute !== false) : undefined;
+    const stops = row.kind === "walk" && row.guide ? routeMaps[row.guide]?.filter((s) => s.onRoute) : undefined;
     const last = stops?.at(-1);
     out[row.slug] = stops?.length && last
       ? [r(stops[0].latitude), r(stops[0].longitude), r(last.latitude), r(last.longitude)]

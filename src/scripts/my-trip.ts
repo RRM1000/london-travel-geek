@@ -32,6 +32,7 @@ var fmtDate = function (iso) {
     .format(new Date(iso + "T12:00:00Z"));
 };
 var LEGS = [];
+var TRAVEL = [];
 var LABEL = { morning: "Morning", lunch: "Lunch", afternoon: "Afternoon", dinner: "Dinner", evening: "Evening" };
 
 function message(text, withLink) {
@@ -53,7 +54,7 @@ function drawLegs() {
       if (!e.isIntersecting) return;
       io.unobserve(e.target);
       LEGS.filter(function (l) { return l.el.parentNode === e.target; }).forEach(function (l) {
-        leg(l.day.slots[l.i - 1], l.day.slots[l.i], l.day.date).then(function (j) {
+        leg(l.day.slots[l.i - 1], l.day.slots[l.i], l.day.date, TRAVEL).then(function (j) {
           if (!j) return;
           l.el.textContent = "";
           var p = el("p");
@@ -92,7 +93,10 @@ function drawSky(plan) {
       p.appendChild(document.createTextNode(", up to " + w.high + "°C, " + w.low + "°C at the coldest."));
       box.appendChild(p);
       var swap = day && day.rainSwap;
-      var at = swap && day.slots ? day.slots.findIndex(function (s) { return s.slot === swap.slot; }) : -1;
+      var at = swap && day.slots ? day.slots.findIndex(function (s) {
+        var out = day.swapped ? swap.slug : swap.instead; // after a swap, the indoor stop is the one to find
+        return out ? s.slug === out : s.slot === swap.slot;
+      }) : -1;
       if (swap && swap.title && (w.wet || day.swapped) && at >= 0) {
         var line = el("p", "trip__swap");
         var btn = el("button", "button button--secondary", day.swapped ? "Put " + day.swapped.title + " back" : "Swap " + day.slots[at].title + " for " + swap.title);
@@ -157,6 +161,7 @@ function render(plan) {
   document.getElementById("trip-title").textContent = plan.title || "Your London trip plan";
   bodyEl.textContent = "";
   LEGS = [];
+  TRAVEL = plan.travel || [];
   if (plan.intro) bodyEl.appendChild(el("p", "trip__intro", plan.intro));
   bodyEl.appendChild(shareBlock(plan));
 
@@ -197,7 +202,8 @@ function render(plan) {
       }
       var li = el("li", "trip__slot");
       var label = LABEL[s.slot] || s.slot;
-      if (s.slot === "afternoon" && afternoons++ > 0) label = "Late afternoon";
+      if (s.kind === "boat" && s.slot !== "evening") label = "By boat";
+      else if (s.slot === "afternoon" && afternoons++ > 0) label = "Late afternoon";
       li.appendChild(el("span", "trip__slotlabel", label));
       var main = el("div", "trip__slotmain");
       var t = el("p", "trip__slottitle");
@@ -205,12 +211,13 @@ function render(plan) {
       main.appendChild(t);
       if (s.text) main.appendChild(el("p", "trip__slottext", s.text));
       var tags = el("p", "trip__tags");
+      if (s.saved) tags.appendChild(el("span", "trip__tag", "From your list"));
       if (s.bookAhead) tags.appendChild(el("span", "trip__tag trip__tag--book", "Book ahead"));
       if (s.checkTimes) tags.appendChild(el("span", "trip__tag", "Check opening times"));
       if (tags.childNodes.length) main.appendChild(tags);
       if (s.tour && safe(s.tour.url)) {
         var tp = el("p", "trip__tour");
-        tp.appendChild(document.createTextNode("Or go with a guide: "));
+        tp.appendChild(document.createTextNode(s.kind === "boat" ? "Tickets on GetYourGuide: " : "Or go with a guide: "));
         tp.appendChild(link(s.tour.title, s.tour.url, true));
         main.appendChild(tp);
       }
@@ -234,6 +241,20 @@ function render(plan) {
     }
     bodyEl.appendChild(sec);
   });
+
+  if (plan.saved && plan.saved.left && plan.saved.left.length) {
+    var ls = el("section", "trip__hotels");
+    ls.appendChild(el("h2", "", "Also on your list"));
+    var lu = el("ul");
+    plan.saved.left.forEach(function (x) {
+      var li = el("li");
+      li.appendChild(link(x.title, x.url, false));
+      if (x.text) li.appendChild(document.createTextNode(". " + x.text));
+      lu.appendChild(li);
+    });
+    ls.appendChild(lu);
+    bodyEl.appendChild(ls);
+  }
 
   if (plan.walks && plan.walks.length) {
     var ws = el("section", "trip__hotels trip__walks");

@@ -1,0 +1,441 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "interests": [
+      "history-royalty"
+    ],
+    "arrive": "2027-12-23",
+    "depart": "2027-12-27",
+    "travel": [
+      "boat"
+    ]
+  },
+  "plan": {
+    "title": "Five days in London, 23 to 27 December 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for history and royalty. You're on the water on days 1, 2, 4 and 5. Book the places in the list below before you travel.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-12-23",
+        "weekday": "Thursday",
+        "areas": [
+          "Camden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "boat",
+            "slug": "canal-boat-little-venice-camden",
+            "title": "Canal boat from Little Venice to Camden",
+            "area": "Little Venice",
+            "text": "The London Waterbus takes about 45 minutes along the Regent's Canal, past London Zoo to Camden Lock. £17 one way for adults and £14 for children, sold online only. There are about five steep steps down to the boat. Nearest station: Warwick Avenue.",
+            "url": "https://www.londontravelgeek.co.uk/articles/regents-canal-boat-trips/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "at": [
+              51.5222,
+              -0.1822,
+              51.5415,
+              -0.1465
+            ]
+          },
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "primrose-hill",
+            "title": "Primrose Hill",
+            "area": "Camden",
+            "text": "A viewpoint in Camden. Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "lemonia",
+            "title": "Lemonia",
+            "area": "Primrose Hill",
+            "text": "Greek food in Primrose Hill. Price band ££. Nearest station: Chalk Farm.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Oliver's Fish & Chips",
+              "url": "http://www.oliversfishandchips.com/",
+              "area": "Hampstead",
+              "text": "British food in Hampstead. Price band ££. Nearest station: Chalk Farm."
+            }
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "babylon-park",
+          "title": "Babylon Park",
+          "area": "Camden",
+          "text": "instead of Primrose Hill. Allow about two hours; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+          "bookAhead": false,
+          "checkTimes": true,
+          "instead": "primrose-hill"
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-12-24",
+        "weekday": "Friday",
+        "areas": [
+          "Greenwich"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "boat",
+            "slug": "boat-to-greenwich",
+            "title": "Boat to Greenwich",
+            "area": "Westminster Pier",
+            "text": "Down the river from Westminster Pier, past St Paul's and the Tower and under Tower Bridge, in about an hour with live commentary. From £14.62 one way online, or £12.40 by contactless on the faster Uber Boat, which has no commentary. Come back by DLR from Cutty Sark station.",
+            "url": "https://www.londontravelgeek.co.uk/articles/thames-river-cruises-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "at": [
+              51.5016,
+              -0.1237,
+              51.4836,
+              -0.0097
+            ],
+            "tour": {
+              "title": "Westminster to Greenwich cruise",
+              "url": "https://www.getyourguide.com/activity/-t71379?partner_id=WWP7I0R&cmp=trip-planner"
+            }
+          },
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "queens-house-greenwich",
+            "title": "Queen's House",
+            "area": "Greenwich",
+            "text": "A gallery in Greenwich. Free entry; allow about an hour; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "trafalgar-tavern",
+            "title": "The Trafalgar Tavern",
+            "area": "Greenwich",
+            "text": "Pub in Greenwich. Price band ££. Nearest station: Maze Hill.",
+            "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Goddards at Greenwich",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pies-london/",
+              "area": "Greenwich",
+              "text": "British food in Greenwich. Price band £. Nearest station: Cutty Sark for Maritime Greenwich."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "old-royal-naval-college",
+            "title": "The Painted Hall, Old Royal Naval College",
+            "area": "Greenwich",
+            "text": "A palace in Greenwich. Allow about an hour; book ahead; adults £19; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-12-25",
+        "weekday": "Saturday",
+        "areas": [
+          "the City",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "st-dunstan-in-the-east",
+            "title": "St Dunstan in the East",
+            "area": "the City",
+            "text": "A garden in the City. Free entry; allow about half an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-parks-gardens-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "cross-bones-graveyard",
+            "title": "Cross Bones Graveyard",
+            "area": "South Bank",
+            "text": "Free entry; allow about half an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": "2027-12-26",
+        "weekday": "Sunday",
+        "areas": [
+          "the City",
+          "Covent Garden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "all-hallows-by-the-tower",
+            "title": "All Hallows by the Tower",
+            "area": "the City",
+            "text": "A church in the City. Allow about half an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "boat",
+            "slug": "river-bus-tower-embankment",
+            "title": "River bus from Tower to Embankment",
+            "area": "Tower Pier",
+            "text": "Uber Boat runs every 10 to 20 minutes. Touch in and out with contactless or Oyster: £10.80 one way.",
+            "url": "https://www.londontravelgeek.co.uk/articles/how-to-use-london-river-boats/",
+            "bookAhead": false,
+            "checkTimes": false,
+            "at": [
+              51.5078,
+              -0.0791,
+              51.5074,
+              -0.1214
+            ]
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Hoppers",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
+              "area": "Soho",
+              "text": "Sri Lankan food in Soho. Price band ££. Nearest station: Tottenham Court Road."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/somerset-house-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "clink-prison-museum",
+          "title": "The Clink Prison Museum",
+          "area": "South Bank",
+          "text": "instead of Somerset House. Allow about an hour; adults £10; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+          "bookAhead": false,
+          "checkTimes": true,
+          "instead": "somerset-house"
+        }
+      },
+      {
+        "n": 5,
+        "date": "2027-12-27",
+        "weekday": "Monday",
+        "areas": [
+          "South Bank",
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "shakespeares-globe",
+            "title": "Shakespeare's Globe Exhibition and Tour",
+            "area": "South Bank",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shakespeares-globe-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "boat",
+            "slug": "river-bus-bankside-westminster",
+            "title": "River bus from Bankside to Westminster",
+            "area": "Bankside Pier",
+            "text": "Uber Boat runs every 10 to 20 minutes. Touch in and out with contactless or Oyster: £10.80 one way.",
+            "url": "https://www.londontravelgeek.co.uk/articles/how-to-use-london-river-boats/",
+            "bookAhead": false,
+            "checkTimes": false,
+            "at": [
+              51.5084,
+              -0.0964,
+              51.5016,
+              -0.1237
+            ]
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-family-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Blacklock",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "area": "Soho",
+              "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "household-cavalry-museum",
+            "title": "Household Cavalry Museum",
+            "area": "Westminster",
+            "text": "Allow about an hour; adults £11; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/one-day-london-itineraries-by-interest/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "boat",
+            "slug": "thames-evening-cruise",
+            "title": "Evening cruise with canapés",
+            "area": "Tower Pier",
+            "text": "Two hours on the river from Tower Pier at 6.30pm, with canapés and live singers. About £45; there are no fixed seats, so board early for one by a window.",
+            "url": "https://www.londontravelgeek.co.uk/articles/thames-dinner-cruises/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "at": [
+              51.5078,
+              -0.0791,
+              51.5078,
+              -0.0791
+            ],
+            "tour": {
+              "title": "Evening cruise with bubbly and canapés",
+              "url": "https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&cmp=trip-planner"
+            }
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "st-pauls-church-covent-garden",
+          "title": "St Paul's Church, Covent Garden (the Actors' Church)",
+          "area": "Covent Garden",
+          "text": "instead of Shakespeare's Globe Exhibition and Tour. Allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+          "bookAhead": false,
+          "checkTimes": true,
+          "instead": "shakespeares-globe"
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Shakespeare's Globe Exhibition and Tour",
+        "why": "Entry is by timed ticket. You are there on Monday 27 December.",
+        "url": "https://www.londontravelgeek.co.uk/articles/shakespeares-globe-guide/"
+      },
+      {
+        "title": "Canal boat from Little Venice to Camden",
+        "why": "Booking ahead is recommended. You are there on Thursday 23 December.",
+        "url": "https://www.londontravelgeek.co.uk/articles/regents-canal-boat-trips/"
+      },
+      {
+        "title": "Queen's House",
+        "why": "Booking ahead is recommended. You are there on Friday 24 December.",
+        "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/"
+      },
+      {
+        "title": "The Painted Hall, Old Royal Naval College",
+        "why": "Booking ahead is recommended. You are there on Friday 24 December.",
+        "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
+      },
+      {
+        "title": "Evening cruise with canapés",
+        "why": "Booking ahead is recommended. You are there on Monday 27 December.",
+        "url": "https://www.londontravelgeek.co.uk/articles/thames-dinner-cruises/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Sunday 26 December.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "More boat trips",
+        "text": "Speedboats from £59.95, lunch cruises from £43 and the seasonal boat to Kew and Hampton Court, compared.",
+        "url": "https://www.londontravelgeek.co.uk/articles/thames-river-cruises-london/"
+      },
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "walks": [
+      {
+        "title": "Bankside and Borough walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+        "text": "Starts near your Day 3 (Saturday) plan in the City and South Bank. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 4 (Sunday) plan in the City and Covent Garden. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 5 (Monday) plan in South Bank and Westminster. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "travel": [
+      "boat"
+    ],
+    "generatedAt": "2026-12-29T11:59:55.380Z",
+    "version": 1
+  }
+}

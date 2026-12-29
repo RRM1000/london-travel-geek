@@ -71,6 +71,7 @@ function draw() {
   }
   show("ml-shared", !!shared);
   show("ml-copy", !!shared && n > 0);
+  show("ml-plan", !shared && n > 0);
   show("ml-actions", !shared && linked && n > 0);
   show("ml-empty", !shared && !n);
   show("email", !shared && !linked && n > 0);

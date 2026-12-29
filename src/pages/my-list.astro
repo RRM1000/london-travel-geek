@@ -25,6 +25,9 @@ const CONSENT = "Also send me This weekend in London, every week. I can unsubscr
       <button type="button" class="button" id="ml-copy">Save these to my list</button>
       <a href="/my-list/" id="ml-own">Go to my own list</a>
     </p>
+    <p class="ml__actions" id="ml-plan" hidden>
+      <a class="button" href="/plan-my-trip/#planner-saved">Plan a trip with these</a>
+    </p>
     <p class="ml__actions" id="ml-actions" hidden>
       <button type="button" class="button button--secondary" id="ml-share">Share this list</button>
       <span id="ml-share-note" role="status"></span>
@@ -98,7 +101,7 @@ const CONSENT = "Also send me This weekend in London, every week. I can unsubscr
   .ml__quiet:hover { color: var(--accent-deep); }
   .ml__empty { margin-top: var(--space-3); }
   .ml__empty ul { display: grid; gap: 0.6rem; margin-top: var(--space-3); }
-  .ml__empty a, .ml__hint a, .ml__actions a { color: var(--accent-deep); }
+  .ml__empty a, .ml__hint a, .ml__actions a:not(.button) { color: var(--accent-deep); }
   .ml__box { margin-top: var(--space-5); padding: clamp(1.2rem, 3vw, 1.75rem); border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface); scroll-margin-top: 6rem; }
   .ml__box h2 { margin-top: 0; font-size: 1.4rem; }
   .ml__box > p { margin-top: 0.5rem; }

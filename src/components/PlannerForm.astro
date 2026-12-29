@@ -5,7 +5,8 @@
 // to the edge function, which builds the plan and emails it.
 import { getCollection } from "astro:content";
 
-const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/plan";
+// In the preview, plans are built on this computer and nothing is emailed: scripts/lib/planner-dev.mjs.
+const ENDPOINT = import.meta.env.DEV ? "/__planner/plan" : "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/plan";
 
 // Area choices come from our area guides, so a new guide adds an option.
 const areas = (await getCollection("articles"))
@@ -67,6 +68,14 @@ const subGroups: Array<{ interest: string; label: string; options: string[][] }>
   { interest: "sport", label: "Sport", options: [["football", "Football"], ["rugby", "Rugby"], ["tennis", "Tennis"], ["cricket", "Cricket"]] },
 ];
 
+// How they like to get around: TripAnswers.travel. Any number, or none for no preference.
+const travel = [
+  ["walk", "On foot", "Stops close together, and more of our walking routes."],
+  ["tube", "Underground", "Up to two parts of town a day, with the stops in each close together."],
+  ["bus", "Bus", "Journeys by bus where there is one, and the sightseeing buses."],
+  ["boat", "Boat", "River and canal trips. With history or museums ticked, a boat to Greenwich."],
+];
+
 const lists = [
   ["countdown", "Pre-trip countdown", "Three emails before your dates: what to book, events that week, and travel disruption the day before."],
   ["weekend", "This weekend in London", "Every week: what's on, what's free and the restaurant deals."],
@@ -102,6 +111,19 @@ const CONSENT =
       </label>
     </div>
     <p class="planner__hint">Plans cover one to seven days. With dates, we skip anything that is shut on the day.</p>
+  </fieldset>
+
+  <fieldset class="planner__group" id="planner-saved">
+    <legend>Your saved list</legend>
+    <p class="planner__hint" data-none>Press <strong>Save</strong> on any place, show or walk on this site and you can add it to your plan here.</p>
+    <div class="planner__saved" data-some hidden>
+      <p class="planner__hint">Anything ticked goes into the plan first, on a day it is open and near the rest. We tell you what didn't fit. <a href="/my-list/">See your list</a>.</p>
+      <div class="planner__chips" data-list></div>
+      <p class="planner__savedmore">
+        <button type="button" class="planner__link" data-more hidden>Show all</button>
+        <button type="button" class="planner__link" data-all hidden>Untick all</button>
+      </p>
+    </div>
   </fieldset>
 
   <fieldset class="planner__group">
@@ -140,6 +162,18 @@ const CONSENT =
         </div>
       </div>
     ))}
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>How do you like to get around? <span class="planner__note">Tick any that suit, or none if you don't mind</span></legend>
+    <div class="planner__choices planner__choices--two">
+      {travel.map(([value, label, hint]) => (
+        <label class="planner__choice planner__choice--list">
+          <input type="checkbox" name="travel" value={value} />
+          <span><strong>{label}</strong><small>{hint}</small></span>
+        </label>
+      ))}
+    </div>
   </fieldset>
 
   <fieldset class="planner__group">
@@ -375,6 +409,10 @@ const CONSENT =
       if (answers.interests.indexOf("day-trips") !== -1) answers.dayTrips = Number(radio("dayTrips")) || 1;
       var loves = Array.prototype.map.call(form.querySelectorAll('input[name="loves"]:checked'), function (i) { return i.value; });
       if (loves.length) answers.loves = loves;
+      var travel = Array.prototype.map.call(form.querySelectorAll('input[name="travel"]:checked'), function (i) { return i.value; });
+      if (travel.length) answers.travel = travel;
+      var saved = Array.prototype.map.call(form.querySelectorAll('input[name="saved"]:checked'), function (i) { return JSON.parse(i.dataset.item); });
+      if (saved.length) answers.saved = saved;
 
       if (radio("when") === "dates") {
         var a = $("arrive").value, d = $("depart").value;
@@ -454,7 +492,79 @@ const CONSENT =
   })();
 </script>
 
+<script>
+  import "../scripts/planner-saved";
+</script>
+
 <style>
+  .planner__choices--two {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  }
+
+  .planner__saved {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .planner__saved[hidden],
+  .planner__saved :global([hidden]) {
+    display: none;
+  }
+
+  .planner__saved :global(.planner__chip) {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    padding: 0.6rem 0.75rem;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 0.75rem;
+    cursor: pointer;
+    line-height: 1.3;
+  }
+
+  .planner__saved :global(.planner__chip[hidden]) {
+    display: none;
+  }
+
+  .planner__saved :global(.planner__chip input) {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.1rem;
+    accent-color: var(--accent);
+  }
+
+  .planner__saved :global(.planner__chip:has(input:checked)) {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+  }
+
+  .planner__saved :global(.planner__chip small) {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .planner__savedmore {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 0;
+  }
+
+  .planner__link {
+    min-height: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
   .planner {
     display: grid;
     gap: var(--space-4);

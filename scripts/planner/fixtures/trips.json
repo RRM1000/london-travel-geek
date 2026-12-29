@@ -891,6 +891,259 @@
           "kind": "unknown"
         }
       }
+    },
+    {
+      "name": "44-on-foot-four-days",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [],
+        "arrive": "2027-01-12",
+        "depart": "2027-01-15",
+        "travel": [
+          "walk"
+        ]
+      }
+    },
+    {
+      "name": "45-underground-art-and-shopping",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [
+          "art",
+          "shopping"
+        ],
+        "arrive": "2027-01-12",
+        "depart": "2027-01-15",
+        "travel": [
+          "tube"
+        ]
+      }
+    },
+    {
+      "name": "46-boats-with-history",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [
+          "history-royalty",
+          "museums"
+        ],
+        "arrive": "2027-01-12",
+        "depart": "2027-01-14",
+        "travel": [
+          "boat"
+        ]
+      }
+    },
+    {
+      "name": "47-boats-and-walks-treat",
+      "answers": {
+        "budget": "treat",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [
+          "history-royalty",
+          "food-markets"
+        ],
+        "arrive": "2027-05-10",
+        "depart": "2027-05-14",
+        "travel": [
+          "boat",
+          "walk"
+        ]
+      }
+    },
+    {
+      "name": "48-boats-one-day-first-visit",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [],
+        "days": 1,
+        "travel": [
+          "boat"
+        ]
+      }
+    },
+    {
+      "name": "49-bus-no-dates",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [],
+        "days": 2,
+        "travel": [
+          "bus"
+        ]
+      }
+    },
+    {
+      "name": "50-saved-list-by-tube",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [
+          "museums"
+        ],
+        "arrive": "2027-01-12",
+        "depart": "2027-01-15",
+        "travel": [
+          "tube"
+        ],
+        "saved": [
+          {
+            "id": "p:sir-john-soanes-museum",
+            "name": "Sir John Soane's Museum",
+            "url": "/articles/free-museums-london/"
+          },
+          {
+            "id": "p:tower-of-london",
+            "name": "Tower of London",
+            "url": "/articles/tower-of-london-guide/"
+          },
+          {
+            "id": "p:padella",
+            "name": "Padella",
+            "url": "/articles/best-pasta-london/"
+          },
+          {
+            "id": "p:brat",
+            "name": "Brat",
+            "url": "/articles/best-restaurants-london/"
+          },
+          {
+            "id": "p:kew-gardens",
+            "name": "Kew Gardens",
+            "url": "/articles/kew-gardens-guide/"
+          },
+          {
+            "id": "s:the-lion-king-lyceum",
+            "name": "The Lion King",
+            "url": "/whats-on/?q=The%20Lion%20King",
+            "where": "Lyceum"
+          },
+          {
+            "id": "s:a-gig-the-o2",
+            "name": "A Gig",
+            "url": "/whats-on/?q=A%20Gig",
+            "where": "The O2",
+            "on": "2027-01-14"
+          },
+          {
+            "id": "s:a-later-gig",
+            "name": "A Later Gig",
+            "url": "/whats-on/?q=A%20Later%20Gig",
+            "on": "2027-02-14"
+          },
+          {
+            "id": "g:notting-hill-area-guide",
+            "name": "Notting Hill area guide",
+            "url": "/articles/notting-hill-area-guide/"
+          },
+          {
+            "id": "g:south-bank-walk",
+            "name": "South Bank walk",
+            "url": "/articles/south-bank-walk/"
+          },
+          {
+            "id": "p:oxford",
+            "name": "Oxford",
+            "url": "/articles/oxford-day-trip/"
+          },
+          {
+            "id": "p:a-shop",
+            "name": "A Shop",
+            "url": "/articles/best-shops/",
+            "at": [
+              51.511,
+              -0.12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "51-saved-list-no-dates",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [],
+        "days": 2,
+        "saved": [
+          {
+            "id": "p:british-museum",
+            "name": "The British Museum",
+            "url": "/articles/british-museum-guide/"
+          },
+          {
+            "id": "s:wicked",
+            "name": "Wicked",
+            "url": "/whats-on/?q=Wicked",
+            "where": "Apollo Victoria"
+          }
+        ]
+      }
+    },
+    {
+      "name": "52-boats-at-christmas",
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "interests": [
+          "history-royalty"
+        ],
+        "arrive": "2027-12-23",
+        "depart": "2027-12-27",
+        "travel": [
+          "boat"
+        ]
+      }
     }
   ],
   "fakeShopping": [

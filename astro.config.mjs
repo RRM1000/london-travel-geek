@@ -13,6 +13,7 @@ import remarkWwMap from "./src/lib/remark-ww-map.mjs";
 import remarkBmMap from "./src/lib/remark-bm-map.mjs";
 import remarkVenueMap from "./src/lib/remark-venue-map.mjs";
 import savedListDev from "./scripts/lib/saved-list-dev.mjs";
+import plannerDev from "./scripts/lib/planner-dev.mjs";
 import remarkCallouts from "./src/lib/remark-callouts.mjs";
 import remarkVenueCards from "./src/lib/remark-venue-cards.mjs";
 import remarkDealTables, { remarkAreaDeals, remarkTopicDeals, remarkOtherDeals } from "./src/lib/remark-deal-tables.mjs";
@@ -35,7 +36,7 @@ export default defineConfig({
   output: "static",
   // Builds sitemap.xml from every indexable page the build produced. See the
   // file for why this replaced a hand-maintained endpoint.
-  integrations: [slashLinks(), sitemap(), savedListDev()],
+  integrations: [slashLinks(), sitemap(), savedListDev(), plannerDev()],
   markdown: {
     remarkPlugins: [remarkDealTables, remarkAreaRestaurants, remarkAreaDeals, remarkTopicDeals, remarkOtherDeals, remarkHotelLinks, remarkPartnerLinks, remarkStayStrips, remarkLiveTravel, remarkBigEvents, remarkSubmitEvent, remarkVenueListings, remarkVenueDeals, remarkUntil, remarkWwMap, remarkBmMap, remarkVenueMap, remarkVenueCards, remarkCallouts],
     rehypePlugins: [rehypeTableAlign, rehypeTableResponsive],

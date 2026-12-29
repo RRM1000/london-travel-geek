@@ -1,6 +1,8 @@
 // The itinerary engine. Templates and rules over our own data: no AI, no network.
 // buildPlan(answers, data, today?) is deterministic: the same inputs give the same plan.
-import type { Interest, Plan, PlanDay, PlannerData, Slot, TripAnswers } from "./types.ts";
+import type { Interest, Plan, PlanDay, PlannerData, SavedPick, Slot, TripAnswers } from "./types.ts";
+import { CAMDEN_LOCK, GREENWICH, PIERS, TRAVEL, WALK_END, WATER_WALKS, canalBoat, eveningCruise, greenwichBoat, riverBus, travelTips } from "./travel.ts";
+import { byName, guideOf, kindOf } from "./wishlist.ts";
 
 const SITE = "https://www.londontravelgeek.co.uk";
 const GYG_PARTNER = "WWP7I0R";
@@ -239,6 +241,8 @@ interface Cand {
   timed: boolean; booking: string; bookAhead: boolean; indoor: string;
   raw: any; shop?: string[]; isEvent: boolean; ev?: any; dayTrip: boolean; url: string; score: number; note?: string;
   fixedDate?: string; eveningOnly?: boolean;
+  end: Pt;              // where you come out: different from lat/lng only for a walk
+  saved?: SavedPick;    // the item on the reader's saved list that this is
 }
 
 const guideUrl = (slug: string) => `${SITE}/articles/${slug}/`;
@@ -267,6 +271,7 @@ function attractionCand(a: any): Cand | null {
     timed, booking, bookAhead: timed || booking === "required" || booking === "recommended",
     indoor: a.indoor ?? "mixed", raw: a, shop: Array.isArray(a.shop_tags) ? a.shop_tags.map(String) : [], isEvent: false, dayTrip: fromCentre > DAY_TRIP_KM,
     url: a.guide ? guideUrl(a.guide) : (a.operator_url ?? SITE + "/"), score: 0, note: lastEntryOf(a.notes) ?? undefined,
+    end: WALK_END[a.slug] ?? { lat: a.lat, lng: a.lng },
   };
 }
 
@@ -379,6 +384,10 @@ function subBoost(c: Cand, ans: TripAnswers): number {
   return b;
 }
 
+// Starts at 9.30pm, so never a daytime stop. Its tickets go on sale the month before and sell out quickly, so it
+// is only offered to somebody who saved it or whose trip is far enough off to buy them.
+const AFTER_DARK = new Set(["ceremony-of-the-keys"]);
+const KEYS_NOTE = "the locking of the gates, 9.30pm to 10.05pm; tickets are online only, from £10, and go on sale on the first working day of the month before";
 const BIG_PARKS = new Set(["kew-gardens", "richmond-park", "hampstead-heath", "hyde-park", "regents-park", "green-park", "st-jamess-park", "kensington-gardens", "greenwich-park", "battersea-park"]);
 const EASY_WALKS = new Set(["hampstead-heath-primrose-hill-walk", "regents-park-marylebone-walk", "kings-cross-camden-canal-walk", "regents-canal-towpath"]);
 
@@ -428,10 +437,32 @@ function scoreCand(c: Cand, ans: TripAnswers): number {
     if (EASY_WALKS.has(c.slug)) s += 2;
     if (c.minutes > 180) s -= 2;
   }
+  if (ans.travel?.includes("walk") && c.kind === "walk") s += 2.5;
+  if (ans.travel?.includes("boat")) {
+    if (WATER_WALKS.has(c.slug)) s += 2;
+    else if (pierBy(c, 0.5)) s += 0.8;
+  }
+  // They saved it: it goes in before anything we would pick.
+  if (c.saved) s += 20;
   // A dated event is only available now, but only when it matches what they asked for.
   if (c.isEvent) s += hits > 0 ? 1.5 : -3;
   return s;
 }
+
+// ---------------------------------------------------------------- getting around
+
+/** The river bus pier a short walk from here, if there is one. */
+function pierBy(p: Pt, within = 0.8): typeof PIERS[number] | null {
+  const near = PIERS.map((x) => ({ x, d: km(x, p) })).sort((a, b) => a.d - b.d)[0];
+  return near.d <= within ? near.x : null;
+}
+/** The river bus ride from one stop to the next, when both are by a pier and it is too far to walk. */
+function hop(a: Cand, b: Cand): Slot | null {
+  const from = pierBy(a.end), to = pierBy(b);
+  return from && to && from !== to && km(from, to) > 1.4 ? riverBus(from, to) : null;
+}
+/** How far apart two stops are, from whichever end of a walk is nearer. */
+const apart = (a: Cand, b: Cand) => Math.min(km(a, b), km(a.end, b), km(b.end, a));
 
 // ---------------------------------------------------------------- day construction
 
@@ -485,7 +516,7 @@ function arrange(picks: Pick[], iso: string | null): Pick[] | null {
     // Timed or booked sights first; then walk the day as a chain so nobody doubles back.
     let cost = 0;
     for (let k = 0; k < p.length; k++) cost += (picks[p[k]].c.bookAhead ? 0 : 1) * (p.length - k) * 0.4;
-    for (let k = 1; k < p.length; k++) cost += km(picks[p[k - 1]].c, picks[p[k]].c) * 0.5;
+    for (let k = 1; k < p.length; k++) cost += km(picks[p[k - 1]].c.end, picks[p[k]].c) * 0.5;
     if (cost < bestCost) { bestCost = cost; best = p; }
   }
   return best ? best.map((i) => picks[i]) : null;
@@ -523,7 +554,7 @@ const EVENT_WORD: Record<string, string> = {
   "secret-cinema": "Film event", "dining-experience": "Dining event",
 };
 
-function slotText(c: Cand, o: { check: boolean; undatedClosed: string; exNote?: string; childFit?: string; hours?: string; undated?: boolean }): string {
+function slotText(c: Cand, o: { check: boolean; undatedClosed: string; exNote?: string; childFit?: string; hours?: string; undated?: boolean; station?: boolean }): string {
   const lead: string[] = [];
   const kindWord = KIND_WORD[c.raw?.kind];
   const nameLc = c.title.toLowerCase();
@@ -552,6 +583,7 @@ function slotText(c: Cand, o: { check: boolean; undatedClosed: string; exNote?: 
   else if (c.isEvent && c.bookAhead) facts.push("tickets needed");
   if (!c.free && !c.isEvent && c.price != null && c.price > 0) facts.push(`adults ${money(c.price)}`);
   if (o.childFit) facts.push(o.childFit);
+  if (o.station && c.raw?.station) facts.push(`nearest station ${c.raw.station}`);
   if (o.undatedClosed) facts.push(o.undatedClosed);
   if (o.check && !o.undated) facts.push(c.isEvent ? (c.ev.type === "exhibition" || c.ev.type === "installation" || c.ev.type === "seasonal" ? "check opening times before you go" : "check the start time") : "check opening times before you go");
   let f = facts.join("; ");
@@ -828,11 +860,54 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const daytimeSlots = relaxed ? 2 : 3;
   const minutesCap = relaxed ? 400 : 520;
 
+  const travel = TRAVEL.filter((x) => (ans.travel ?? []).includes(x));
+  const onFoot = travel.includes("walk"), byTube = travel.includes("tube"), byBoat = travel.includes("boat");
+  const tight = onFoot && !byTube && !travel.includes("bus");   // every stop within a walk of the next
+  const spread = byTube && !onFoot;                             // up to two parts of town a day
+
   // --- candidates
   const base: Cand[] = [];
   for (const a of data.attractions ?? []) { const c = attractionCand(a); if (c) base.push(c); }
   const attractionsByName = base.map((c) => ({ c, key: normName(c.title) }));
   const sightNorm = attractionsByName.map((x) => x.key);
+
+  // --- their saved list: work out what each item is
+  const asked = ans.saved ?? [];
+  const wishCands = new Map<string, Cand[]>();      // item id -> the sights, walks and events it means
+  const wishEvents = new Map<any, SavedPick>();
+  const wishShows: { item: SavedPick; show: any }[] = [];
+  const wishFood: { item: SavedPick; f: any }[] = [];
+  const wishAreas = new Map<string, SavedPick>();
+  // A place with no page of its own to link to links to the page it was saved from.
+  const ownLink = (f: any) => f.article_url || f.website ? f : { ...f, website: SITE + (wishFood.find((x) => x.f === f)?.item.url ?? "/") };
+  let wishHotel: { item: SavedPick; h: any } | null = null;
+  const wish = (item: SavedPick, c: Cand) => { c.saved ??= item; wishCands.set(item.id, [...(wishCands.get(item.id) ?? []), c]); };
+  for (const item of asked) {
+    const g = guideOf(item), kind = kindOf(item);
+    if (kind === "g") {
+      if (/-area-guide$/.test(g)) { wishAreas.set(areaSlug(g), item); continue; }
+      const own = base.filter((c) => c.raw.guide && String(c.raw.guide).split("#")[0] === g);
+      const words = tokensOf(g);
+      const named = own.filter((c) => c.kind === "walk" || (own.length <= 3 && [...tokensOf(c.slug)].some((x) => words.has(x))));
+      for (const c of named.slice(0, 2)) wish(item, c);
+      continue;
+    }
+    if (kind === "s") {
+      const show = byName(item.name, data.shows ?? [], (x: any) => x.name);
+      const e = show ? null : byName(item.name, data.events ?? [], (x: any) => x.name);
+      if (show) wishShows.push({ item, show });
+      else if (e) wishEvents.set(e, item);
+      continue;
+    }
+    const hotelFirst = /hotel|where-to-stay|hostel/.test(g);
+    const h = byName(item.name, data.hotels ?? [], (x: any) => x.name);
+    const c = hotelFirst && h ? null : byName(item.name, base, (x) => x.title);
+    const f = c || (hotelFirst && h) ? null : byName(item.name, data.food ?? [], (x: any) => x.name);
+    if (c) wish(item, c);
+    else if (f) wishFood.push({ item, f });
+    else if (h) wishHotel ??= { item, h };
+    else { const e = byName(item.name, data.events ?? [], (x: any) => x.name); if (e) wishEvents.set(e, item); }
+  }
 
   // Events: fixed-date ones become evening slots; exhibitions at a sight annotate that sight; the rest join the pool.
   const eventPool: Cand[] = [];
@@ -844,15 +919,17 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     if (!end) continue;
     if (tripFirst && tripLast && ((start && start > tripLast) || end < tripFirst)) continue;
     if (!dates && start && start > addDays(today, 120)) continue;
-    if (e.type === "film" && !subsOf(ans, "film").includes("screenings")) continue;
+    const wanted = wishEvents.get(e);
+    if (e.type === "film" && !wanted && !subsOf(ans, "film").includes("screenings")) continue;
     const ints = eventInterests(e);
-    if (!ints.length) continue;
+    if (!ints.length && !wanted) continue;
     const key = normName(e.venue_name ?? "");
     const at = key.length >= 6 ? attractionsByName.find((x) => x.key.includes(key) || key.includes(x.key) || key.split(" ").slice(0, 2).join(" ") === x.key.split(" ").slice(0, 2).join(" ") && key.length > 8) : null;
     const single = start && end && start === end;
     if ((e.type === "exhibition" || e.type === "installation") && at) {
       const arr = exhibitionAt.get(at.c.slug) ?? [];
       arr.push(e); exhibitionAt.set(at.c.slug, arr);
+      if (wanted) wish(wanted, at.c);
       continue;
     }
     const guide = eventGuide(e);
@@ -865,9 +942,10 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       slug: `event-${e.id}`, title: String(e.name), kind: "event", areaSlug: gslug || areaSlug(e.place_area ?? ""),
       area: ((x: string) => (/[A-Z]/.test(x) ? x : prettyArea(x)))(e.place_area || (/area-guide$/.test(String(guide)) ? gslug : "") || String(e.venue_name ?? "").split(",")[0]), lat: pt.lat, lng: pt.lng, minutes: eventMinutes(e), free: false, price: null,
       interests: new Set(ints), headline: false, firstTimer: false, children: null, timed: false, booking: bookAhead ? "recommended" : "none",
-      bookAhead, indoor: "mixed", raw: { kind: "event" }, isEvent: true, ev: e, dayTrip: false,
+      bookAhead, indoor: "mixed", raw: { kind: "event" }, isEvent: true, ev: e, dayTrip: false, end: { lat: pt.lat, lng: pt.lng },
       url: guide ? (e.attributes?.guide ? guideUrl(String(guide)) : guideUrl(String(guide))) : (e.url || `${SITE}/whats-on/`), score: 0,
     };
+    if (wanted) wish(wanted, c);
     if (EVENING_TYPES.has(e.type) && !((e.type === "sport" || e.type === "sporting-event") && !single)) { c.eveningOnly = true; if (single) c.fixedDate = start; fixedEvents.push(c); } else eventPool.push(c);
   }
 
@@ -875,7 +953,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const interestSet = new Set<string>(ans.interests);
   const exNoteFor = (c: Cand, iso: string | null): string | undefined => {
     const exs = (exhibitionAt.get(c.slug) ?? []).filter((e) => {
-      if (!(interestSet.has("art") || interestSet.has("museums") || interestSet.has("history-royalty"))) return false;
+      if (!wishEvents.has(e) && !(interestSet.has("art") || interestSet.has("museums") || interestSet.has("history-royalty"))) return false;
       if (!iso) return !e.starts_on || e.starts_on <= addDays(today, 30);
       return (!e.starts_on || e.starts_on <= iso) && (!e.ends_on || e.ends_on >= iso);
     });
@@ -899,6 +977,8 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       ?? centroid((data.hotels ?? []).filter((h: any) => areaSlug(h.area ?? "") === slug && hasPt(h)));
   }
 
+  if (!home && ans.stay.kind === "unknown" && wishHotel) home = hotelCoords(wishHotel.h, data.hotels ?? [], base);
+
   // --- day trip: at most one, only on a trip of three days or more
   const used = new Set<string>();
   const dayIso = (i: number) => (dates ? dates[i] : null);
@@ -908,13 +988,15 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const dayTripPlan = new Map<number, Cand>();
   let dayTripNote: string | null = null;
   // A given count is planned exactly (capped so a London day remains). Otherwise the old rules, at most one.
-  const dayTripAllowed = requested > 0 ? n >= 2 : dayTripsWanted ? n >= 2 : n >= 3 && (n >= 4 || !ans.firstVisit || interestSet.has("harry-potter") || subsOf(ans, "film").includes("studio-tours"));
+  const wishTrips = pool.filter((c) => c.saved && c.dayTrip).length;
+  const wishDates = new Set(asked.map((x) => x.on).filter(Boolean));
+  const dayTripAllowed = requested > 0 || wishTrips > 0 ? n >= 2 : dayTripsWanted ? n >= 2 : n >= 3 && (n >= 4 || !ans.firstVisit || interestSet.has("harry-potter") || subsOf(ans, "film").includes("studio-tours"));
   const kindGroup = (c: Cand) => Object.keys(SUB_SLUGS).filter((k) => k.startsWith("day-trips:") && SUB_SLUGS[k].includes(c.slug) && k !== "day-trips:film").map((k) => k.slice(10))[0] ?? "other";
   if (dayTripAllowed) {
     // Ranked by sub-options and interests (both in the score), spread across kinds when there is more than one.
     const dts = pool.filter((c) => c.dayTrip && (requested > 0 || dayTripsWanted || c.score >= 4.5)).sort((x, y) => y.score - x.score || x.slug.localeCompare(y.slug));
     const matchDates = new Set(fixedEvents.filter((c) => MATCH_TYPES.has(c.ev.type) && c.fixedDate && c.score > 1).map((c) => c.fixedDate));
-    const wantCount = requested > 0 ? Math.min(requested, n - 1) : 1;
+    const wantCount = Math.min(n - 1, 3, Math.max(requested > 0 ? requested : 1, Math.min(wishTrips, 2)));
     const chosenGroups: string[] = [];
     for (let k = 0; k < wantCount; k++) {
       const prefer = wantCount === 1 ? (n >= 4 ? Math.floor(n / 2) : 1) : Math.min(n - 2, Math.max(1, Math.round(((k + 1) * n) / (wantCount + 1)) - 1));
@@ -926,7 +1008,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       search: for (const { c } of ranked) {
         for (const i of order) {
           if (dayTripPlan.has(i) || dayTripPlan.has(i - 1) || dayTripPlan.has(i + 1)) continue;   // never on consecutive days
-          if (dates && matchDates.has(dates[i])) continue;
+          if (dates && (matchDates.has(dates[i]) || wishDates.has(dates[i]))) continue;
           if (availC(c, dayIso(i)).ok) { dayTripPlan.set(i, c); chosenGroups.push(kindGroup(c)); break search; }
         }
       }
@@ -939,6 +1021,66 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   }
 
   const londonPool = pool.filter((c) => !c.dayTrip);
+
+  // --- evenings from their saved list: a show on the night they saved, or else on a night it runs
+  const eveningOf = new Map<number, Slot>();
+  const missed = new Map<string, string>();          // item id -> why it is not in the plan
+  const isXmas = (i: number) => dayIso(i)?.slice(5) === "12-25";
+  const showSlot = (show: any, iso: string | null): Slot => ({ ...showEvening([{ ...show, from: "2000-01-01", to: null }], iso, [], new Set(), today), saved: true });
+  for (const { item, show } of [...wishShows].sort((a, b) => (a.item.on ?? "9").localeCompare(b.item.on ?? "9"))) {
+    const runs = (i: number) => { const d = dayIso(i); return !d ? !show.to || show.to >= today : ((!show.from || show.from <= d) && (!show.to || show.to >= d)); };
+    const can = tripDays.filter((i) => !dayTripPlan.has(i) && !eveningOf.has(i) && !isXmas(i) && runs(i) && (!item.on || dayIso(i) === item.on || !dates));
+    const i = can.find((x) => !dayIso(x) || weekdayOf(dayIso(x)!) !== 0) ?? can[0];
+    if (i === undefined) { missed.set(item.id, item.on && dates && !dates.includes(item.on) ? `You saved it for ${dayMonth(item.on)}, which is outside this trip.` : tripDays.some(runs) ? "There wasn't an evening left for it." : dates ? "It isn't running while you're here." : "Its run has finished."); continue; }
+    eveningOf.set(i, showSlot(show, dayIso(i)));
+  }
+  // Anything else saved for one date in the trip: we know its name and place, so it takes that evening.
+  for (const item of asked) {
+    if (kindOf(item) !== "s" || !item.on || !dates?.includes(item.on) || wishCands.has(item.id) || wishShows.some((x) => x.item === item)) continue;
+    const i = dates.indexOf(item.on);
+    if (dayTripPlan.has(i) || eveningOf.has(i)) { missed.set(item.id, "Something else on your list is on that evening."); continue; }
+    eveningOf.set(i, {
+      slot: "evening", kind: "event", slug: `saved-${item.id.slice(2)}`, title: item.name, area: item.where ?? "",
+      text: `${item.where ? `At ${item.where}. ` : ""}Check the start time on your ticket.`, url: SITE + item.url, bookAhead: true, checkTimes: true, saved: true,
+      ...(item.at ? { at: [...item.at, ...item.at] } : {}),
+    });
+  }
+
+  // --- boats: Greenwich first, then the canal on a longer stay, and an evening on the river
+  const outingOf = new Map<number, "greenwich" | "canal">();
+  const atGreenwich = (c: Cand) => km(GREENWICH, c) <= 1.3 || km(GREENWICH, c.end) <= 1.3;
+  let hops = 0;
+  if (byBoat) {
+    for (const c of base) if ((c.slug === "thames-clippers" || c.slug === "london-waterbus") && !c.saved) used.add(c.slug);
+    const busy = new Set(fixedEvents.filter((c) => c.fixedDate && MATCH_TYPES.has(c.ev.type) && c.score > 1).map((c) => c.fixedDate));
+    const free = tripDays.filter((i) => !dayTripPlan.has(i) && !isXmas(i) && !(dates && busy.has(dates[i])));
+    const past = ["history-royalty", "museums", "art", "science"].some((x) => interestSet.has(x));
+    const canalFirst = !past && ["parks-walks", "food-markets", "shopping", "family"].some((x) => interestSet.has(x));
+    // Saved sights elsewhere come first, so a full list leaves room for one boat day at most.
+    const wishes = londonPool.filter((c) => c.saved && !atGreenwich(c) && km(CAMDEN_LOCK, c) > 1.45).length;
+    let want = free.length >= 4 ? 2 : Math.min(1, free.length);
+    if (free.length === 1 && !past && ans.firstVisit) want = 0;    // one day, first visit: the river bus between the big sights instead
+    while (want > 0 && wishes > (free.length - want) * daytimeSlots) want--;
+    const takes = (kind: "greenwich" | "canal", order: number[]) => {
+      for (const i of order) {
+        const iso = dayIso(i), md = iso?.slice(5) ?? "";
+        if (outingOf.has(i) || (kind === "canal" && (md >= "12-24" || (md && md <= "01-03")))) continue;
+        const there = londonPool.filter((c) => (kind === "greenwich" ? km(GREENWICH, c) <= 1.3 : km(CAMDEN_LOCK, c) <= 1.45) && availC(c, iso).ok);
+        if (there.length) { outingOf.set(i, kind); return; }
+      }
+    };
+    const early = [...free].sort((a, b) => Math.abs(a - 1) - Math.abs(b - 1));
+    const late = [...free].sort((a, b) => Math.abs(a - (n >= 5 ? n - 2 : n - 1)) - Math.abs(b - (n >= 5 ? n - 2 : n - 1)));
+    const kinds = (canalFirst ? ["canal", "greenwich"] : ["greenwich", "canal"]) as ("greenwich" | "canal")[];
+    if (want > 0) takes(kinds[0], early);
+    if (want > 1) takes(kinds[1], late);
+    if (ans.budget !== "shoestring" && ans.children === "none" && n >= 2) {
+      const ok = tripDays.filter((i) => !dayTripPlan.has(i) && !eveningOf.has(i) && !["12-24", "12-25", "12-26", "12-31", "01-01"].includes(dayIso(i)?.slice(5) ?? ""));
+      const i = ok.sort((a, b) => Number(outingOf.has(a)) - Number(outingOf.has(b)) || Math.abs(a - (n - 2)) - Math.abs(b - (n - 2)))[0];
+      if (i !== undefined) eveningOf.set(i, eveningCruise(ans.budget === "treat"));
+    }
+  }
+  const greenwichDay = [...outingOf.values()].includes("greenwich");
   const openDaysCount = (c: Cand) => (dates ? dates.filter((d) => availC(c, d).ok).length : n);
   const days: PlanDay[] = [];
   const usedForHotels: Cand[] = [];
@@ -957,7 +1099,8 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const showNightCap = (ans.loves ?? []).includes("theatre") ? Math.min(3, n) : n >= 5 ? 2 : 1;
   const showsUsed = new Set<string>();
   let walksPicked = 0;
-  const dayInfo: { n: number; iso: string | null; picks: { c: Cand; slot: string }[]; skip: boolean }[] = [];
+  const dayInfo: { n: number; iso: string | null; picks: { c: Cand; slot: string }[]; skip: boolean; outing?: string }[] = [];
+  const mealDays: { day: PlanDay; at: Pt; iso: string | null }[] = [];
   const noInterests = ans.interests.length === 0;
   const groupCount: Record<string, number> = {};
 
@@ -981,7 +1124,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       slots.push({
         slot: "morning", kind: "attraction", slug: c.slug, title: c.title, area: c.area,
         text: `${note ? note + ". " : ""}${facts.join("; ").replace(/^./, (x) => x.toUpperCase())}. This is the whole day.`,
-        url: c.url, bookAhead: c.bookAhead, checkTimes: av.check, tour: tour ?? undefined,
+        url: c.url, bookAhead: c.bookAhead, checkTimes: av.check, tour: tour ?? undefined, ...(c.saved ? { saved: true } : {}),
       });
       areas.push(c.area);
       usedForHotels.push(c);
@@ -993,11 +1136,13 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     // ---- a fixed-date event (a match, a one-night concert) is the main event of its day
     const todays = iso ? fixedEvents.filter((c) => c.score > 1 && !used.has(c.slug) && availC(c, iso).ok).sort((a, b) => (MATCH_TYPES.has(b.ev.type) && b.fixedDate === iso ? 1 : 0) - (MATCH_TYPES.has(a.ev.type) && a.fixedDate === iso ? 1 : 0) || b.score - a.score || a.slug.localeCompare(b.slug)) : [];
     const matchCand = todays.length && todays[0].fixedDate === iso && MATCH_TYPES.has(todays[0].ev.type) ? todays[0] : null;
-    const dayLimit = matchCand ? 1 : daytimeSlots;
+    const outing = matchCand ? undefined : outingOf.get(i);
+    const dayLimit = matchCand ? 1 : outing === "greenwich" ? daytimeSlots : outing === "canal" ? daytimeSlots - 1 : daytimeSlots;
 
     // ---- an anchored set of daytime picks
     const sameGround = (c: Cand) => !!matchCand && (c.raw.kind === "tour" || c.raw.kind === "sport" || /stadium|ground/i.test(c.title)) && km(matchCand, c) < 1.5;
-    const open = londonPool.filter((c) => !used.has(c.slug) && !sameGround(c)).map((c) => ({ c, av: availC(c, iso) })).filter((x) => x.av.ok);
+    const inReach = (c: Cand) => outing === "greenwich" ? km(GREENWICH, c) <= 1.3 : outing === "canal" ? km(CAMDEN_LOCK, c) <= 1.45 : !greenwichDay || !!c.saved || !atGreenwich(c);
+    const open = londonPool.filter((c) => !used.has(c.slug) && !AFTER_DARK.has(c.slug) && !sameGround(c) && inReach(c)).map((c) => ({ c, av: availC(c, iso) })).filter((x) => x.av.ok);
     const picks: Pick[] = [];
     const fits = (x: Pick) => {
       const t = [...picks, x];
@@ -1006,13 +1151,29 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     };
     const near = (x: Pick) => {
       const cen = centroid(picks.map((p) => p.c));
-      return cen ? km(cen, x.c) : (home ? km(home, x.c) * 0.3 : 0);
+      return cen ? Math.min(km(cen, x.c), km(cen, x.c.end)) : (home ? km(home, x.c) * 0.3 : 0);
     };
-    const scarcity = (c: Cand) => (dates && n > 1 && openDaysCount(c) <= Math.ceil(n / 2) ? 1.2 : 0);
-    const walkWanted = interestSet.has("parks-walks");
-    const walkOk = (c: Cand) => c.kind !== "walk" || walkWanted;
+    const scarcity = (c: Cand) => (dates && n > 1 && openDaysCount(c) <= Math.ceil(n / 2) ? (c.saved ? 5 : 1.2) : 0);
+    const walkWanted = interestSet.has("parks-walks") || onFoot;
+    const walkOk = (c: Cand) => c.kind !== "walk" || walkWanted || !!c.saved;
+    let loose = false;
+    const byRiver = (list: Pick[], x: Pick) => byBoat && !outing && hops < 2 && list.length === 1 && !!(hop(list[0].c, x.c) ?? hop(x.c, list[0].c));
+    // More saved places than days left: two of them may share a day even across town.
+    const savedAcross = (list: Pick[], x: Pick) => {
+      if (!x.c.saved || !list.some((p) => p.c.saved)) return false;
+      const waiting = londonPool.filter((c) => c.saved && !used.has(c.slug) && !list.some((p) => p.c === c)).length;
+      return waiting > tripDays.filter((j) => j > i && !dayTripPlan.has(j) && !outingOf.has(j)).length;
+    };
     const clustered = (list: Pick[], x: Pick) => {
-      if (list.some((p) => km(p.c, x.c) > (list.length === 1 ? 4 : 3.5))) return false;
+      if (savedAcross(list, x)) return list.every((p) => apart(p.c, x.c) <= 9);
+      // One ride across town a day; after that, only places close to one we already have.
+      const crossed = list.length > 1 && list.some((p) => list.some((q) => apart(p.c, q.c) > 3.5));
+      if (!list.length || spread || crossed || byRiver(list, x)) {
+        if (list.length <= 1) return list.every((p) => apart(p.c, x.c) <= 9);
+        return list.some((p) => apart(p.c, x.c) <= 1.6) && list.every((p) => apart(p.c, x.c) <= 9) && new Set([...list, x].map((p) => p.c.areaSlug)).size <= 3;
+      }
+      const reach = tight && !loose ? 2 : list.length === 1 ? 4 : 3.5;
+      if (list.some((p) => apart(p.c, x.c) > reach)) return false;
       return new Set([...list.map((p) => p.c.areaSlug), x.c.areaSlug]).size <= 2;
     };
     const fill = () => {
@@ -1031,7 +1192,8 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
           const shopBoost = interestSet.has("shopping") && (x.c.raw?.kind === "shopping" || (x.c.shop?.length ?? 0) > 0)
             ? (picks.some((p) => p.c.raw?.kind === "shopping") ? (x.c.raw?.kind === "shopping" ? -1.5 : 0) : 3.5) : 0;
           const mix = noInterests ? (picks.some((p) => groupOf(p.c) === groupOf(x.c)) ? 1.5 : 0) + 0.5 * (groupCount[groupOf(x.c)] ?? 0) : 0;
-          const v = x.c.score + shopBoost - mix - (sameKind ? 1.8 : 0) - (matchCand ? km(matchCand, x.c) * 0.4 : 0) + (picks.length === 0 ? scarcity(x.c) + (x.c.bookAhead ? 0.6 : 0) : 0) - d * (picks.length ? 1.1 : 1) + (x.av.check ? -0.4 : 0.2);
+          const river = byRiver(picks, x);
+          const v = x.c.score + (river ? 2.5 : 0) + (wishAreas.has(x.c.areaSlug) && !usedForHotels.some((c) => c.areaSlug === x.c.areaSlug) ? 9 : 0) + shopBoost - mix - (sameKind ? 1.8 : 0) - (matchCand ? km(matchCand, x.c) * 0.4 : 0) + (picks.length === 0 ? scarcity(x.c) + (x.c.bookAhead ? 0.6 : 0) : 0) - (river ? Math.min(d, 1.5) : d) * (picks.length ? (spread ? 0.35 : tight ? 1.8 : 1.1) : 1) + (x.av.check ? -0.4 : 0.2);
           if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && x.c.slug < best.c.slug)) { bestV = v; best = x; }
         }
         if (!best) break;
@@ -1039,8 +1201,10 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       }
     };
     fill();
-    // A reader who asked for parks and walks gets one of our walks every ordinary day.
-    if (walkWanted && !matchCand && !picks.some((p) => p.c.kind === "walk")) {
+    if (tight && picks.length < dayLimit) { loose = true; fill(); }
+    // A reader who asked for parks and walks, or likes to walk, gets one of our walks every ordinary day.
+    if (walkWanted && !matchCand && !outing && !picks.some((p) => p.c.kind === "walk")) {
+      loose = true;
       const walks = open.filter((x) => x.c.kind === "walk" && !overlaps(picks[0]?.c ?? x.c, x.c));
       const pen = (x: Pick) => x.c.score - (picks.length ? km(centroid(picks.map((p) => p.c))!, x.c) * 0.8 : 0) - (home ? km(home, x.c) * 0.3 : 0);
       const ranked = walks.sort((p, q) => pen(q) - pen(p) || p.c.slug.localeCompare(q.c.slug));
@@ -1054,7 +1218,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
         } else {
           const order = [...picks].sort((p, q) => p.c.score - q.c.score);
           for (const out of order) {
-            if (out.c.bookAhead && out.c.timed) continue;
+            if (out.c.saved || (out.c.bookAhead && out.c.timed)) continue;
             const rest = picks.filter((p) => p !== out);
             const list = [...rest, w];
             if (trial(list) && list.reduce((t, p) => t + p.c.minutes, 0) <= minutesCap) { picks.splice(0, picks.length, ...list); done = true; break; }
@@ -1063,7 +1227,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
         }
       }
       // 2. nothing near: build the day around the best walk instead
-      if (!done && ranked.length) {
+      if (!done && ranked.length && !picks.some((p) => p.c.saved)) {
         const w = ranked.sort((p, q) => q.c.score - (home ? km(home, q.c) * 0.3 : 0) - (p.c.score - (home ? km(home, p.c) * 0.3 : 0)))[0];
         picks.splice(0, picks.length, w);
         fill();
@@ -1071,9 +1235,10 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     }
     const ordered = arrange(picks, iso) ?? picks;
     for (const p of ordered) groupCount[groupOf(p.c)] = (groupCount[groupOf(p.c)] ?? 0) + 1;
-    dayInfo.push({ n: i + 1, iso, picks: ordered.map((p, k) => ({ c: p.c, slot: k === 0 ? "morning" : "afternoon" })), skip: !!matchCand });
+    dayInfo.push({ n: i + 1, iso, picks: ordered.map((p, k) => ({ c: p.c, slot: k === 0 ? "morning" : "afternoon" })), skip: !!matchCand, outing });
     walksPicked += ordered.filter((p) => p.c.kind === "walk").length;
     const slotNames: ("morning" | "afternoon")[] = ordered.map((_, k) => (k === 0 ? "morning" : "afternoon"));
+    if (outing) slots.push(outing === "greenwich" ? greenwichBoat(ans.budget === "shoestring") : canalBoat());
     ordered.forEach((p, k) => {
       used.add(p.c.slug);
       const c = p.c;
@@ -1082,12 +1247,12 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       const seas = !iso && /open \d|closed throughout/.test(String(c.raw.seasonal ?? "").toLowerCase()) ? String(c.raw.seasonal).replace(/^./, (x) => x.toLowerCase()) : "";
       const band = bandOf(ans);
       const childFit = band && c.children?.[band] === "good" ? `suits ${CHILD_LABEL[band]}` : "";
-      const text = slotText(c, { check: p.av.check, undatedClosed: undatedClosed || seas, exNote: c.isEvent ? undefined : exNoteFor(c, iso), childFit, hours: c.isEvent ? undefined : hoursFact(c.raw, iso), undated: !iso });
+      const text = slotText(c, { check: p.av.check, undatedClosed: undatedClosed || seas, exNote: c.isEvent ? undefined : exNoteFor(c, iso), childFit, hours: c.isEvent ? undefined : hoursFact(c.raw, iso), undated: !iso, station: byTube });
       let tour: { title: string; url: string } | undefined;
       if (k === 0 && !c.isEvent && !(ans.budget === "shoestring") && !c.free) tour = tourFor(c.slug, data.tours ?? []) ?? undefined;
       slots.push({
         slot: slotNames[k], kind: c.kind, slug: c.slug, title: c.title, area: c.area, text, url: c.url,
-        bookAhead: c.bookAhead, checkTimes: p.av.check || c.isEvent, tour,
+        bookAhead: c.bookAhead, checkTimes: p.av.check || c.isEvent, tour, ...(c.saved ? { saved: true } : {}),
       });
       areas.push(c.area);
       usedForHotels.push(c);
@@ -1106,6 +1271,12 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
         text: slotText(c, { check: true, undatedClosed: "", undated: false }).replace("check the start time", c.ev.type === "sport" || c.ev.type === "sporting-event" ? "check the kick-off time" : "check the start time"),
         url: c.url, bookAhead: true, checkTimes: true,
       };
+    }
+    const planned = eveningOf.get(i);
+    if (planned && (planned.saved || !todays.length)) {
+      evening = planned;
+    } else if (matchCand) {
+      // the match is the evening
     } else if (todays.length) {
       const c = todays[0];
       used.add(c.slug);
@@ -1113,12 +1284,12 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       evening = {
         slot: "evening", kind: "event", slug: c.slug, title: c.title, area: c.area,
         text: slotText(c, { check: true, undatedClosed: "", undated: false }).replace("check the start time", c.ev.type === "sport" || c.ev.type === "sporting-event" ? "check the kick-off time" : "check the start time"),
-        url: c.url, bookAhead: true, checkTimes: true,
+        url: c.url, bookAhead: true, checkTimes: true, ...(c.saved ? { saved: true } : {}),
       };
     } else if (interestSet.has("theatre") && showNights < showNightCap && (!iso || (weekdayOf(iso) !== 0 && iso.slice(5) !== "12-25"))) {
       showNights++;
       evening = showEvening(data.shows ?? [], iso, subsOf(ans, "theatre"), showsUsed, today);
-    } else if (!relaxed) {
+    } else if (!relaxed || pool.some((c) => c.saved && AFTER_DARK.has(c.slug) && !used.has(c.slug))) {
       const cen = centroid(ordered.map((p) => p.c)) ?? home ?? CENTRE;
       const lateOk = pool
         .filter((c) => !used.has(c.slug) && !c.dayTrip && !c.isEvent && c.score > 2)
@@ -1126,6 +1297,8 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
         .filter(({ c, av }) => {
           if (!av.ok || c.minutes < 45) return false;
           if (c.kind === "walk" || c.raw.kind === "church") return false;
+          if (AFTER_DARK.has(c.slug)) return !!c.saved || (!!iso && Date.parse(iso) - Date.parse(today) > 45 * 86400000);
+          if (relaxed) return false;
           if (c.interests.has("nightlife")) return true;
           const close = closeMinutes(c.raw, iso);
           return close != null && close >= 20 * 60;
@@ -1137,26 +1310,33 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
         eveningCand = c;
         evening = {
           slot: "evening", kind: c.kind, slug: c.slug, title: c.title, area: c.area,
-          text: slotText(c, { check: av.check, undatedClosed: "", hours: hoursFact(c.raw, iso), undated: !iso }), url: c.url, bookAhead: c.bookAhead, checkTimes: av.check,
+          text: slotText(AFTER_DARK.has(c.slug) ? { ...c, note: KEYS_NOTE } : c, { check: av.check && !AFTER_DARK.has(c.slug), undatedClosed: "", hours: hoursFact(c.raw, iso), undated: !iso, station: byTube }),
+          url: c.url, bookAhead: c.bookAhead || AFTER_DARK.has(c.slug), checkTimes: av.check, ...(c.saved ? { saved: true } : {}),
         };
       }
     }
 
     // ---- one meal: dinner when there is an evening plan, lunch otherwise
     const dayPts = [...ordered.map((p) => p.c), ...(eveningCand ? [eveningCand] : [])];
-    const meal: "lunch" | "dinner" = evening ? "dinner" : "lunch";
+    const meal: "lunch" | "dinner" = evening && evening.kind !== "boat" ? "dinner" : "lunch";
     // Lunch goes between the last morning sight and the first afternoon one, within a short walk of both;
     // dinner goes next to the evening plan. Only if nothing fits is the net widened, to the nearer side.
     const mornC = ordered.filter((_, k) => slotNames[k] === "morning").map((p) => p.c);
     const aftC = ordered.filter((_, k) => slotNames[k] !== "morning").map((p) => p.c);
-    const lunchAnchors: Pt[] = [...(mornC.length ? [mornC[mornC.length - 1]] : []), ...(aftC.length ? [aftC[0]] : [])];
+    const across = mornC.length && aftC.length && apart(mornC[mornC.length - 1], aftC[0]) > 2 && (spread || !!(byBoat && hop(mornC[mornC.length - 1], aftC[0])));
+    // When the day crosses town between the two, lunch waits for the far side.
+    const lunchAnchors: Pt[] = across ? [aftC[0]] : [...(mornC.length ? [mornC[mornC.length - 1].end] : []), ...(aftC.length ? [aftC[0]] : [])];
     const mealAnchors: Pt[] = meal === "dinner" && eveningCand ? [eveningCand]
       : lunchAnchors.length ? lunchAnchors : [(matchCand ?? home ?? CENTRE) as Pt];
     const dayTitlesHere = [...ordered.map((p) => p.c.title), ...(eveningCand ? [eveningCand.title] : [])];
     const pickMeal = (m: "lunch" | "dinner", extra: string[] = []) =>
       pickFood(data.food ?? [], mealAnchors, ans, foodUsed, m, [...dayTitlesHere, ...extra], sightNorm, 1.5)
       ?? pickFood(data.food ?? [], mealAnchors.length > 1 ? [mealAnchors[mealAnchors.length - 1]] : mealAnchors, ans, foodUsed, m, [...dayTitlesHere, ...extra], sightNorm, 2);
-    const f = iso?.slice(5) === "12-25" ? null : pickMeal(meal);
+    const savedMeal = wishFood
+      .filter(({ f: x }) => x.category !== "bar" && hasPt(x) && !foodUsed.has(x.id))
+      .map(({ f: x }) => ({ x, d: Math.min(...mealAnchors.map((a) => km(a, x))) }))
+      .filter(({ d }) => d <= 1.6).sort((p, q) => p.d - q.d)[0]?.x;
+    const f = iso?.slice(5) === "12-25" ? null : savedMeal ? ownLink(savedMeal) : pickMeal(meal);
     // A second choice nearby, so a full or closed restaurant doesn't end the plan. Same scoring, so ticked
     // cuisines still lead, but never the main pick and never a place planned elsewhere in the trip.
     const withAlt = (slot: Slot, main: any, m: "lunch" | "dinner"): Slot => {
@@ -1180,14 +1360,49 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       if (f) { foodUsed.add(f.id); final.push(withAlt(mkFood(f, "dinner", ans, iso), f, "dinner")); }
       if (evening) final.push(evening);
     }
+    if (matchSlot && evening) final.push(matchSlot);
     if (meal === "lunch" && evening) final.push(evening);
-    if (matchSlot) final.push(matchSlot);
+    if (matchSlot && !evening) final.push(matchSlot);
+    // The river bus goes in before the stop it takes you to, or before lunch when lunch is on that side.
+    if (byBoat && !outing && iso?.slice(5) !== "12-25") for (let k = 1; k < ordered.length && hops < 2; k++) {
+      const ride = hop(ordered[k - 1].c, ordered[k].c);
+      if (!ride) continue;
+      const to = final.findIndex((s) => s.slug === ordered[k].c.slug);
+      const lunchThere = final[to - 1]?.kind === "food" && f && km(f, ordered[k].c) < km(f, ordered[k - 1].c.end);
+      final.splice(lunchThere ? to - 1 : to, 0, ride);
+      hops++;
+      break;
+    }
     if (!areas.length && eveningCand) areas.push(eveningCand.area);
     if (matchSlot && !areas.includes(matchSlot.area) && areas.length < 2) areas.push(matchSlot.area);
-    void dayPts;
 
-    days.push({ n: i + 1, date: iso, weekday: iso ? WD_FULL[weekdayOf(iso)] : null, areas: [...new Set(areas)].slice(0, 2), slots: final });
+    days.push({ n: i + 1, date: iso, weekday: iso ? WD_FULL[weekdayOf(iso)] : null, areas: [...new Set(areas)].slice(0, spread ? 3 : 2), slots: final });
+    const middle = centroid(dayPts);
+    if (middle && iso?.slice(5) !== "12-25") mealDays.push({ day: days[days.length - 1], at: middle, iso });
     if (eveningCand) usedForHotels.push(eveningCand);
+  }
+
+  // --- saved restaurants and bars that no day passed: give each the nearest day with a meal to spare
+  const isSavedFood = (s: Slot) => s.kind === "food" && !!s.saved;
+  for (const d of mealDays) for (const s of d.day.slots) if (s.kind === "food" && wishFood.some(({ f }) => foodUsed.has(f.id) && (f.slug ?? `place-${f.id}`) === s.slug)) s.saved = true;
+  for (const { item, f } of wishFood) {
+    if (foodUsed.has(f.id)) continue;
+    const bar = f.category === "bar";
+    // Lunch breaks up the day, so it has to be nearby; dinner can be a ride away.
+    const evenings = (d: PlanDay) => d.slots.some((x) => x.slot === "dinner") || !d.slots.some((x) => x.slot === "lunch");
+    const spots = mealDays.filter((d) => hasPt(f) && km(d.at, f) <= (bar || evenings(d.day) ? (spread ? 7 : 4.5) : 2)).sort((a, b) => km(a.at, f) - km(b.at, f));
+    for (const { day, iso } of spots) {
+      const s = day.slots;
+      const at = s.findIndex((x) => x.kind === "food" && !isSavedFood(x));
+      const eve = s.findIndex((x) => x.slot === "evening" || (x.kind === "event" && x.slot === "afternoon"));
+      const meal = bar ? "evening" : at >= 0 ? (s[at].slot as "lunch" | "dinner") : "dinner";
+      if (bar ? eve >= 0 : at < 0 && s.some((x) => x.slot === "dinner" || (x.slot === "evening" && x.kind === "boat"))) continue;
+      const slot = { ...(bar ? foodSlot(ownLink(f), "evening", ans, iso) : mkFood(ownLink(f), meal as "lunch" | "dinner", ans, iso)), saved: true };
+      if (!bar && at >= 0) s[at] = slot; else if (!bar && eve >= 0) s.splice(eve, 0, slot); else s.push(slot);
+      foodUsed.add(f.id);
+      break;
+    }
+    if (!foodUsed.has(f.id)) missed.set(item.id, spots.length ? "No meal was free on the days near it." : "It is too far from the days planned here.");
   }
 
   // --- rainy-day swaps: the best open indoor sight near the day, for its most outdoor item
@@ -1209,7 +1424,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       if (c.indoor !== "yes" || c.kind === "walk" || c.dayTrip || planned.has(c.slug)) continue;
       if (di.picks.some((p) => overlaps(p.c, c))) continue;
       const d = km(cen, c);
-      if (d > 5) continue;
+      if (d > (di.outing ? 1.7 : 5)) continue;
       const av = availC(c, di.iso);
       if (!av.ok || !canSlot(c, di.iso, Math.min(k, 1))) continue;
       const v = c.score - d * 0.8 + (av.check ? -0.4 : 0.2);
@@ -1221,7 +1436,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     const facts = slotText(c, { check: best.av.check, undatedClosed: "", hours: hoursFact(c.raw, di.iso), undated: !di.iso });
     day.rainSwap = {
       slot: (y.slot === "morning" ? "morning" : "afternoon"), kind: c.kind, slug: c.slug, title: c.title, area: c.area,
-      text: `instead of ${y.c.title}. ${facts}`, url: c.url, bookAhead: c.bookAhead, checkTimes: best.av.check,
+      text: `instead of ${y.c.title}. ${facts}`, url: c.url, bookAhead: c.bookAhead, checkTimes: best.av.check, instead: y.c.slug,
     };
   }
 
@@ -1283,6 +1498,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       url: "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets",
     });
   }
+  tips.push(...travelTips(travel, tripLast ?? null));
   if (dayTripNote) tips.push({ title: "Day trips", text: dayTripNote, url: `${SITE}/articles/day-trips-from-london/` });
   if (anyOutdoor) {
     tips.push({
@@ -1310,21 +1526,54 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     bookNow.push({ title: s.title, why: d.date ? `${why}. You are there on ${longDate(d.date)}.` : `${why}. It is on day ${d.n}.`, url: s.url });
   }
 
+  // --- their saved list: what went in, and a line on each thing that didn't
+  const inPlan = new Set(days.flatMap((d) => d.slots.map((s) => s.slug)));
+  const left: NonNullable<Plan["saved"]>["left"] = [];
+  let placed = 0;
+  for (const item of asked) {
+    const cs = wishCands.get(item.id) ?? [];
+    const food = wishFood.find((x) => x.item === item)?.f, show = wishShows.find((x) => x.item === item)?.show;
+    const area = [...wishAreas].find(([, x]) => x === item)?.[0];
+    if (cs.some((c) => inPlan.has(c.slug)) || inPlan.has(`saved-${item.id.slice(2)}`) || (food && foodUsed.has(food.id))
+      || (show && inPlan.has("show-" + show.slug)) || (area && usedForHotels.some((c) => c.areaSlug === area))) { placed++; continue; }
+    let text = missed.get(item.id) ?? "";
+    if (!text && wishHotel?.item === item) text = ans.stay.kind === "unknown" ? "Your days are planned from here." : "";
+    if (!text && cs.length && dates && !cs.some((c) => dates.some((d) => availC(c, d).ok))) text = "Closed on the days you're here.";
+    if (!text && item.on && dates && !dates.includes(item.on)) text = `You saved it for ${dayMonth(item.on)}, which is outside this trip.`;
+    if (!text && item.until && dates && item.until < dates[0]) text = `It ends on ${dayMonth(item.until)}, before you arrive.`;
+    if (!text && cs.length) text = cs[0].dayTrip ? "It needs a whole day, and there wasn't one spare." : "There wasn't room for it this time.";
+    const spot: Pt | null = item.at ? { lat: item.at[0], lng: item.at[1] } : null;
+    if (!text && spot) {
+      const near = mealDays.map((d) => ({ d, km: km(d.at, spot) })).sort((a, b) => a.km - b.km)[0];
+      if (near && near.km <= 1.6) text = `Close to day ${near.d.day.n}${near.d.day.areas[0] ? `, in ${near.d.day.areas[0]}` : ""}.`;
+    }
+    if (!text && item.until && dates) text = item.until >= dates[dates.length - 1] ? "It is on for the whole of your trip." : `It is on until ${dayMonth(item.until)}.`;
+    if (!text && area) text = "There wasn't a day left for this area.";
+    if (!text && kindOf(item) === "g") text = "One to read before you go.";
+    left.push({ title: item.name, text, url: SITE + item.url });
+  }
+
   // --- title, intro, hotels
   const title = tripTitle(n, dates);
   const wanted = ans.interests.map((i) => INTEREST_LABEL[i]).filter(Boolean);
   const intro: string[] = [];
-  intro.push(`${relaxed ? "Two sights a day" : "Three sights and an evening a day"}, each day built around one or two neighbouring areas${wanted.length ? `, picked for ${listWords(wanted)}` : ans.firstVisit ? ", with a mix of London's main sights" : ", with a mix of sights from across London"}.`);
+  const shape = tight ? "each day close enough to walk" : spread ? "each day in one or two parts of town a Tube ride apart, with the stops in each close together" : "each day built around one or two neighbouring areas";
+  intro.push(`${relaxed ? "Two sights a day" : "Three sights and an evening a day"}, ${shape}${wanted.length ? `, picked for ${listWords(wanted)}` : ans.firstVisit ? ", with a mix of London's main sights" : ", with a mix of sights from across London"}.`);
   const extra: string[] = [];
   if (ans.children !== "none") extra.push(`Sights are chosen for ${CHILD_LABEL[ans.children]}.`);
   if (ans.budget === "shoestring") extra.push("Free and cheap places come first.");
   else if (ans.budget === "treat") extra.push("Meals lean towards the dearer end.");
+  if (asked.length) extra.push(placed === asked.length ? `Everything you ticked from your list is in.` : placed ? `${placed} of the ${asked.length} things from your list ${placed === 1 ? "is" : "are"} in; the rest are at the end.` : "Nothing from your list fitted; it is at the end.");
+  if (onFoot && walksPicked) extra.push(`It includes ${NUM_WORDS[walksPicked] ?? walksPicked} of our walking routes.`);
+  const boatDays = days.filter((d) => d.slots.some((s) => s.kind === "boat")).map((d) => String(d.n));
+  if (boatDays.length) extra.push(`You're on the water on ${boatDays.length > 1 ? "days" : "day"} ${listWords(boatDays)}.`);
   if (!dates) extra.push("You gave no dates, so check each place's opening days and hours before you go.");
   if (bookNow.length) extra.push(`Book ${bookNow.length === 1 ? "the place" : "the places"} in the list below before you travel.`);
   const hotels = pickHotels(ans, data.hotels ?? [], base, usedForHotels);
 
   return {
     title, intro: [...intro, ...extra].join(" "),
-    days, bookNow, hotels, ...(tips.length ? { tips } : {}), ...(walks.length ? { walks } : {}), generatedAt: new Date().toISOString(), version: 1,
+    days, bookNow, hotels, ...(tips.length ? { tips } : {}), ...(walks.length ? { walks } : {}),
+    ...(asked.length ? { saved: { asked: asked.length, placed, left } } : {}), ...(travel.length ? { travel } : {}), generatedAt: new Date().toISOString(), version: 1,
   };
 }

@@ -1,0 +1,209 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    },
+    "interests": [],
+    "days": 2,
+    "saved": [
+      {
+        "id": "p:british-museum",
+        "name": "The British Museum",
+        "url": "/articles/british-museum-guide/"
+      },
+      {
+        "id": "s:wicked",
+        "name": "Wicked",
+        "url": "/whats-on/?q=Wicked",
+        "where": "Apollo Victoria"
+      }
+    ]
+  },
+  "plan": {
+    "title": "Two days in London",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, with a mix of London's main sights. Everything you ticked from your list is in. You gave no dates, so check each place's opening days and hours before you go. Book the places in the list below before you travel.",
+    "days": [
+      {
+        "n": 1,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Bloomsbury",
+          "Covent Garden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "british-museum",
+            "title": "British Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about three hours; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "saved": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "covent-garden-piazza",
+            "title": "Covent Garden Piazza and Apple Market",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about 90 minutes.",
+            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "hoppers-soho",
+            "title": "Hoppers",
+            "area": "Soho",
+            "text": "Sri Lankan food in Soho. Price band ££. Nearest station: Tottenham Court Road. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "The Devonshire",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Soho",
+              "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "show-wicked",
+            "title": "Wicked",
+            "area": "Apollo Victoria Theatre",
+            "text": "A musical at the Apollo Victoria Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/wicked",
+            "bookAhead": true,
+            "checkTimes": true,
+            "saved": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "national-gallery",
+          "title": "National Gallery",
+          "area": "Westminster",
+          "text": "instead of Covent Garden Piazza and Apple Market. Free entry; allow about two hours.",
+          "url": "https://www.londontravelgeek.co.uk/articles/national-gallery-guide/",
+          "bookAhead": false,
+          "checkTimes": true,
+          "instead": "covent-garden-piazza"
+        }
+      },
+      {
+        "n": 2,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "buckingham-palace-state-rooms",
+            "title": "Buckingham Palace State Rooms",
+            "area": "Westminster",
+            "text": "Allow about two and a half hours; book a timed slot; adults £35; open 8 July to 26 September 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Buckingham Palace & Changing of the Guard Experience",
+              "url": "https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "blacklock",
+            "title": "Blacklock",
+            "area": "Soho",
+            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Kricket",
+              "url": "https://www.londontravelgeek.co.uk/articles/happy-hour-london/",
+              "area": "Soho",
+              "text": "Indian food in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
+            "area": "Westminster",
+            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Buckingham Palace State Rooms",
+        "why": "Entry is by timed ticket. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/"
+      },
+      {
+        "title": "Wicked",
+        "why": "Tickets are needed. It is on day 1.",
+        "url": "https://www.londontheatregeek.co.uk/shows/wicked"
+      },
+      {
+        "title": "British Museum",
+        "why": "Booking ahead is recommended. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
+      },
+      {
+        "title": "Churchill War Rooms",
+        "why": "Booking ahead is recommended. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "walks": [
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 1 plan in Bloomsbury and Covent Garden. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Banksy walk through central London",
+        "url": "https://www.londontravelgeek.co.uk/articles/banksy-walk-london/",
+        "text": "Starts near your Day 2 plan in Westminster. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "saved": {
+      "asked": 2,
+      "placed": 2,
+      "left": []
+    },
+    "generatedAt": "2026-12-29T11:59:55.355Z",
+    "version": 1
+  }
+}

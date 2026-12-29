@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 // A reader's own itinerary. Static page: the script reads ?id=, fetches the plan from the
 // newsletter edge function (GET /trip) and draws it. Private by link, so never indexed.
-const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/trip";
+const ENDPOINT = import.meta.env.DEV ? "/__planner/trip" : "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/trip";
 ---
 
 <BaseLayout title="Your London trip plan" description="Your day-by-day London itinerary." noindex>

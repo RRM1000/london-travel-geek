@@ -1,0 +1,362 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    },
+    "interests": [
+      "art",
+      "shopping"
+    ],
+    "arrive": "2027-01-12",
+    "depart": "2027-01-15",
+    "travel": [
+      "tube"
+    ]
+  },
+  "plan": {
+    "title": "Four days in London, 12 to 15 January 2027",
+    "intro": "Three sights and an evening a day, each day in one or two parts of town a Tube ride apart, with the stops in each close together, picked for art and shopping. Book the place in the list below before you travel.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-12",
+        "weekday": "Tuesday",
+        "areas": [
+          "Camden",
+          "Mayfair",
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "camden-market",
+            "title": "Camden Market",
+            "area": "Camden",
+            "text": "Free entry; allow about two hours; open 10:00 to 19:00; nearest station Camden Town.",
+            "url": "https://www.londontravelgeek.co.uk/articles/camden-market-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "liberty",
+            "title": "Liberty",
+            "area": "Mayfair",
+            "text": "Department stores and specialist shops in Mayfair. Allow about 90 minutes; open 10:00 to 20:00; nearest station Oxford Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/liberty-london-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "national-gallery",
+            "title": "National Gallery",
+            "area": "Westminster",
+            "text": "Free entry; allow about two hours; open 10:00 to 18:00; nearest station Charing Cross. Exhibition on: Renoir and Love, until 31 January 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/national-gallery-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "wright-brothers-battersea",
+            "title": "Wright Brothers",
+            "area": "Battersea",
+            "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Gracey's Pizza",
+              "url": "https://graceyspizza.com/",
+              "area": "Battersea",
+              "text": "Italian food in Battersea. Price band ££. Nearest station: Battersea Power. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "battersea-power-station",
+            "title": "Battersea Power Station",
+            "area": "Battersea",
+            "text": "Free entry; allow about two hours; open 10:00 to 20:00; nearest station Battersea Power Station.",
+            "url": "https://www.londontravelgeek.co.uk/articles/battersea-power-station-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "churchill-war-rooms",
+          "title": "Churchill War Rooms",
+          "area": "Westminster",
+          "text": "instead of Camden Market. A museum in Westminster. Allow about two hours; open 09:30 to 18:00; last entry 17:00; book ahead; adults £34.",
+          "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+          "bookAhead": true,
+          "checkTimes": false,
+          "instead": "camden-market"
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-01-13",
+        "weekday": "Wednesday",
+        "areas": [
+          "South Bank",
+          "Covent Garden",
+          "Mayfair"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 18:00; nearest station Blackfriars. Exhibition on: Ana Mendieta, until 17 January 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "ye-olde-cheshire-cheese",
+            "title": "Ye Olde Cheshire Cheese",
+            "area": "City of London",
+            "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink.",
+            "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Forza Wine",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "South Bank",
+              "text": "Italian food in South Bank. Price band £££. Nearest station: Temple."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "covent-garden-piazza",
+            "title": "Covent Garden Piazza and Apple Market",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about 90 minutes; nearest station Covent Garden; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "fortnum-and-mason",
+            "title": "Fortnum & Mason",
+            "area": "Mayfair",
+            "text": "Department stores and specialist shops in Mayfair. Allow about 90 minutes; nearest station Green Park; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/fortnum-and-mason-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "westminster-abbey",
+          "title": "Westminster Abbey",
+          "area": "Westminster",
+          "text": "instead of Covent Garden Piazza and Apple Market. A church in Westminster. Allow about two hours; open 09:30 to 16:30; book ahead; adults £32.",
+          "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/",
+          "bookAhead": true,
+          "checkTimes": false,
+          "instead": "covent-garden-piazza"
+        }
+      },
+      {
+        "n": 3,
+        "date": "2027-01-14",
+        "weekday": "Thursday",
+        "areas": [
+          "South Kensington",
+          "Knightsbridge",
+          "Kensington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "v-and-a",
+            "title": "V&A South Kensington",
+            "area": "South Kensington",
+            "text": "A museum in South Kensington. Free entry; allow about two and a half hours; open 10:00 to 17:45; nearest station South Kensington.",
+            "url": "https://www.londontravelgeek.co.uk/articles/v-and-a-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "myrtos",
+            "title": "Myrtos",
+            "area": "South Kensington",
+            "text": "Greek food in South Kensington. Price band £££. Nearest station: South Kensington.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Kutir",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+              "area": "Chelsea",
+              "text": "Indian food in Chelsea. Price band £££. Nearest station: Sloane Square."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "harrods",
+            "title": "Harrods",
+            "area": "Knightsbridge",
+            "text": "Department stores and luxury shopping in Knightsbridge. Allow about two and a half hours; nearest station Knightsbridge; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/harrods-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-37",
+            "title": "Amar Kanwar",
+            "area": "Kensington",
+            "text": "Exhibition at Serpentine North. On until 31 January 2027; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kensington-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": "2027-01-15",
+        "weekday": "Friday",
+        "areas": [
+          "Bloomsbury",
+          "Mayfair"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "british-museum",
+            "title": "British Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about three hours; open 10:00 to 20:30; book ahead; nearest station Russell Square. Exhibition on: Korea, until 31 January 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "hoppers-soho",
+            "title": "Hoppers",
+            "area": "Soho",
+            "text": "Sri Lankan food in Soho. Price band ££. Nearest station: Tottenham Court Road.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "The Devonshire",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Soho",
+              "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "oxford-street",
+            "title": "Oxford Street",
+            "area": "Mayfair",
+            "text": "High-street shops and department stores in Mayfair. Allow about two hours; nearest station Oxford Circus; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "royal-academy-of-arts",
+            "title": "Royal Academy of Arts",
+            "area": "Mayfair",
+            "text": "A gallery in Mayfair. Allow about two hours; open 10:00 to 21:00; nearest station Green Park. Exhibition on: Painting the French Riviera, until 31 January 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/royal-academy-of-arts-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "national-portrait-gallery",
+          "title": "National Portrait Gallery",
+          "area": "Westminster",
+          "text": "instead of Oxford Street. Allow about 90 minutes; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/national-portrait-gallery-guide/",
+          "bookAhead": false,
+          "checkTimes": true,
+          "instead": "oxford-street"
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "British Museum",
+        "why": "Booking ahead is recommended. You are there on Friday 15 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "Paying on the Tube",
+        "text": "Touch in and out with the same contactless card or phone every time, so the daily cap works. A Zone 1 single is £3.10 at peak times and Zones 1 and 2 stop charging at £8.90 a day.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-public-transport-costs-and-fares/"
+      },
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "walks": [
+      {
+        "title": "Fitzrovia to Mayfair walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-mayfair-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in Camden, Mayfair and Westminster. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Covent Garden walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in South Bank, Covent Garden and Mayfair. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 4 (Friday) plan in Bloomsbury and Mayfair. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "travel": [
+      "tube"
+    ],
+    "generatedAt": "2026-12-29T11:59:55.183Z",
+    "version": 1
+  }
+}

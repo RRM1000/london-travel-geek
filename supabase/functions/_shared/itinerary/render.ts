@@ -21,7 +21,10 @@ const rel = (url: string) => (isAffiliate(url) ? ' rel="sponsored nofollow noope
 /** The second afternoon item on a packed day reads as late afternoon. */
 function labelsFor(d: Plan["days"][number]): string[] {
   let aft = 0;
-  return d.slots.map((s) => (s.slot === "afternoon" && aft++ > 0 ? "Late afternoon" : LABEL[s.slot]));
+  return d.slots.map((s) => {
+    if (s.kind === "boat" && s.slot !== "evening") return "By boat";
+    return s.slot === "afternoon" && aft++ > 0 ? "Late afternoon" : LABEL[s.slot];
+  });
 }
 
 function dayHeading(d: Plan["days"][number]): string {
@@ -52,13 +55,18 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
     t.push(dayHeading(d).toUpperCase());
     const lab = labelsFor(d);
     for (const [k, s] of d.slots.entries()) {
-      t.push(`${lab[k]}: ${s.title} (${s.area})`);
+      t.push(`${lab[k]}: ${s.title}${s.area ? ` (${s.area})` : ""}${s.saved ? " - from your list" : ""}`);
       t.push(`  ${s.text}`);
       t.push(`  ${s.url}`);
-      if (s.tour) t.push(`  Tour option on GetYourGuide: ${s.tour.title} ${s.tour.url}`);
+      if (s.tour) t.push(`  ${s.kind === "boat" ? "Tickets" : "Tour option"} on GetYourGuide: ${s.tour.title} ${s.tour.url}`);
       if (s.alt) t.push(`  Backup: ${s.alt.title}. ${s.alt.text} ${s.alt.url}`);
     }
     if (d.rainSwap) t.push(`If it rains: ${d.rainSwap.title} ${d.rainSwap.text} ${d.rainSwap.url}`);
+    t.push("");
+  }
+  if (plan.saved?.left.length) {
+    t.push("ALSO ON YOUR LIST");
+    for (const x of plan.saved.left) t.push(`- ${x.title}.${x.text ? ` ${x.text}` : ""} ${x.url}`);
     t.push("");
   }
   if (plan.walks?.length) {
@@ -107,9 +115,9 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
       const round = k === last && !d.rainSwap ? "border-radius:0 0 9px 9px;" : "";
       h.push(`<tr><td style="padding:16px 18px;${border}${round}">`
         + `<p style="${SANS}font-size:14px;color:${C.muted};margin:0 0 2px;">${lab[k]}</p>`
-        + `<p class="m-lg" style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc(sl.area)}</span></p>`
+        + `<p class="m-lg" style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc([sl.area, sl.saved ? "from your list" : ""].filter(Boolean).join(" · "))}</span></p>`
         + `<p style="margin:0;">${esc(sl.text)}</p>`
-        + (sl.tour ? `<p style="${SANS}margin:8px 0 0;font-size:14px;">Tour option: ${a(sl.tour.url, sl.tour.title)} (GetYourGuide)</p>` : "")
+        + (sl.tour ? `<p style="${SANS}margin:8px 0 0;font-size:14px;">${sl.kind === "boat" ? "Tickets" : "Tour option"}: ${a(sl.tour.url, sl.tour.title)} (GetYourGuide)</p>` : "")
         + (sl.alt ? `<p style="${SANS}margin:8px 0 0;font-size:14px;color:${C.inkSoft};"><strong>Backup:</strong> ${a(sl.alt.url, sl.alt.title)}. ${esc(sl.alt.text)}</p>` : "")
         + `</td></tr>`);
     }
@@ -117,6 +125,12 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
       h.push(`<tr><td style="padding:12px 16px;background:${C.bg};border-top:1px solid ${C.line};border-radius:0 0 9px 9px;${SANS}font-size:14px;color:${C.inkSoft};"><strong>If it rains:</strong> ${a(d.rainSwap.url, d.rainSwap.title)}. ${esc(d.rainSwap.text)}</td></tr>`);
     }
     h.push(`</table>`);
+  }
+  if (plan.saved?.left.length) {
+    h.push(heading("Also on your list"));
+    h.push(`<ul style="margin:0 0 16px;padding-left:20px;">`);
+    for (const x of plan.saved.left) h.push(`<li style="margin:0 0 10px;">${a(x.url, x.title)}${x.text ? `. ${esc(x.text)}` : ""}</li>`);
+    h.push(`</ul>`);
   }
   if (plan.walks?.length) {
     h.push(heading("Fancy a walk instead?"));
