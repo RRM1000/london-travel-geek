@@ -3,7 +3,7 @@ title: "The Best Hot Pot in London, and How to Order One if You Never Have"
 seoTitle: "Best Hot Pot in London: Where to Eat, What It Costs"
 description: "The best hot pot (hotpot) in London: Haidilao is named by seven of 17 sources, Shu Xiang Ge and Tian Fu lead the independents. Budget £25 to £40 a head."
 publishedAt: 2026-09-06
-updatedAt: 2026-12-09
+updatedAt: 2026-12-29
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-03-01
@@ -26,14 +26,14 @@ faq:
   - q: "What is malatang, and how is it different from hot pot?"
     a: "Malatang is hot pot's single-serving descendant. Instead of a shared pot, you take a basket to a chilled counter, fill it with whatever you want, and it is weighed, priced and cooked into one bowl for you. There is no sharing and no negotiating over the spice level. Aim for 400 to 500 grams of ingredients per person."
   - q: "Is there halal hot pot in London?"
-    a: "Yes. Niu Hot Pot in Spitalfields has a halal section on its ordering sheet, Real Beijing in Chinatown offers halal options, and Simmer Huang at Canary Wharf has halal simmer pots alongside pork ones. Ordinary hot pot menus lean heavily on pork and pork blood, so check before you order."
+    a: "Yes. Yandu Beef Hot Pot in Spitalfields has a halal menu of beef, lamb, chicken and seafood, but its beef bone and beef tallow broths are not halal. Real Beijing in Chinatown offers halal options, and Simmer Huang at Canary Wharf has halal simmer pots alongside pork ones. Ordinary hot pot menus lean heavily on pork and pork blood, so check before you order."
 ---
 
 > 💡 **The Short Version.**
 > - **Best hot pot in London for a first time:** **Haidilao**, named by more independent sources than any other (seven of seventeen). It takes bookings and the staff walk you through the order. Branches at Leicester Square and The O2.
 > - **The most-named independents:** **Shu Xiang Ge** in Chinatown and **Tian Fu** in Shepherd's Bush, five sources each.
 > - **Hot pot in Chinatown:** Shu Xiang Ge for Sichuan chilli and its nine-grid pot, Haidilao for the full show, Real Beijing for a charcoal copper pot of lamb.
-> - **Near the City and Shoreditch:** Hotto Potto in Aldgate, or Niu Hot Pot in Spitalfields for Chaoshan beef. **Holborn:** Happy Lamb. **West:** Tian Fu and Muyang in Shepherd's Bush.
+> - **Near the City and Shoreditch:** Hotto Potto in Aldgate, or Yandu Beef Hot Pot in Spitalfields for Chaoshan beef. **Holborn:** Happy Lamb. **West:** Tian Fu and Muyang in Shepherd's Bush.
 > - **Not spicy:** a Beijing copper pot, Happy Lamb's Mongolian herbal broth or a Chaoshan beef pot.
 > - **On your own, under £15:** a **malatang** counter, where you fill a basket, it is weighed and cooked into one bowl.
 > - **Budget:** £25 to £40 a head before drinks; the broth is charged separately from what you cook in it.
@@ -46,7 +46,7 @@ At a hot pot (also written hotpot; *huoguo* in Mandarin, and nothing to do with 
 > *Evidence rebuilt 3 September 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **How far ahead to book.**
-> **A few days, and always at weekends:** Haidilao, Shu Xiang Ge, Da Long Yi, Happy Lamb, Dragon Inn Club. **Also bookable:** Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Water House, Laoma, Simmer Huang, Muyang. **No online booking:** Niu Hot Pot, whose site asks you to speak to the restaurant team in person. **Walk in:** the malatang counters — Mr Wang, Yangguofu, Mealtime, Mao Master.
+> **A few days, and always at weekends:** Haidilao, Shu Xiang Ge, Da Long Yi, Happy Lamb, Dragon Inn Club. **Also bookable:** Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Water House, Laoma, Simmer Huang, Muyang. **By phone or WhatsApp:** Yandu Beef Hot Pot. **Walk in:** the malatang counters — Mr Wang, Yangguofu, Mealtime, Mao Master.
 
 ## How ordering actually works
 
@@ -92,7 +92,7 @@ Save the noodles for the end and drink some of the soup off a clear base before 
 | **Chinatown and Leicester Square** | Haidilao, Shu Xiang Ge, Leong's Legend, Yangguofu Malatang, Real Beijing, Nan Hotpot |
 | **Holborn, Bloomsbury and King's Cross** | Happy Lamb, Shujie Hotpot, Laoma, Mao Master |
 | **Fitzrovia** | Da Long Yi, Teo Hot Pot, Ning's Fresh Beef Hotpot, Mealtime Malatang |
-| **Aldgate, Spitalfields and Shoreditch** | Hotto Potto, Mr Wang Hot Pot, Niu Hot Pot |
+| **Aldgate, Spitalfields and Shoreditch** | Hotto Potto, Mr Wang Hot Pot, Yandu Beef Hot Pot |
 | **Poplar, Limehouse and the Isle of Dogs** | Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Simmer Huang |
 | **Further out** | Tian Fu and Muyang (Shepherd's Bush), Crystal China (Bermondsey), Water House (Rotherhithe), Dragon Inn Club (Pimlico), Little Sichuan (Swiss Cottage), Shu La La (Holloway) |
 
@@ -379,26 +379,29 @@ The other copper pot in this guide, and the cheaper one. The northern menu also 
 
 A neighbourhood canteen; both sources that name it are Chinese-language guides.
 
-### Niu Hot Pot, Spitalfields
+### Yandu Beef Hot Pot, Spitalfields
 
-![NIU HOT POT in London](../../assets/articles/best-hot-pot-london/niu-hot-pot.jpg)
+![The orange brick corner building at 43 Commercial Street with the restaurant's former Niu Hotpot sign](../../assets/articles/best-hot-pot-london/niu-hot-pot.jpg)
 
-*NIU HOT POT.*
+*43 Commercial Street, with the sign from when it was Niu Hot Pot.*
 
 *££ · Spitalfields · Cited by 1 source · no online booking*
 
 ```venue-card
-What to order: Chaoshan beef in beef bone clear soup
-Price: £20 to £40 a head
-Opening times: Mon–Sat noon to 10.30pm, Sun to 10pm
-Halal: A section on the ordering sheet
-Where: Spitalfields
-Booking: ahead | Ask the restaurant in person
+What to order: Diao long, £13.80, in the beef bone broth
+Price: About £25 to £35 a head, before duck or drinks
+Opening times: Daily noon to 11pm
+Halal: A separate halal menu; the beef bone and tallow broths are not halal
+Where: 43 Commercial Street, 3 min from Aldgate East
+Booking: ahead | Phone 07961 297215 or WhatsApp 07534 983616
+Button: Restaurant website | https://www.yandulondon.co.uk/
 ```
 
-Chaoshan beef, the third great hot pot tradition, where the broth deliberately stays out of the way. The menu is organised by cut rather than by dish (sirloin, short rib, rump, brisket, hand-cut omasum, ox aorta, hand-made beef balls), and each has its own cooking time measured in seconds. A mala pot would drown the beef, so people order the beef bone clear soup or the spring water base.
+This was Niu Hot Pot until October 2026 and is still at the same address. It serves Chaoshan beef, the third great hot pot tradition, where the broth deliberately stays out of the way. The beef is sold by cut (diao long from along the ribeye, collar, flank, shank, feather blade), at £10.80 to £13.80 a plate, and each comes with a wooden tag giving its cooking time, usually a few seconds. A mala pot would drown the beef, so order the beef bone broth, £13.80, or the spring water base, £8.80.
 
-There is a congee base served with two live crabs, charcoal skewers, and a private karaoke room. Teo Hot Pot in Fitzrovia does the same Chaoshan thing at a higher price.
+The menu now has Peking duck too, £36.60 for a half, plus charcoal skewers from £2.50. Downstairs are three private karaoke rooms for 10 to 22 people, free once the group spends £250 to £450. Teo Hot Pot in Fitzrovia serves the same Chaoshan style.
+
+Students get 25% off food with a student card until 28 February 2027, dine-in only and not on set menus. {until=2027-02-28}
 
 ### Shan Shui Jian, Limehouse
 
@@ -579,7 +582,7 @@ For the same regional cooking served conventionally, our [Chinese and East Asian
 * **Two sets of chopsticks**: one for raw, one for eating.
 * **Your clothes will smell of it.** The better-ventilated rooms are the chains.
 * **Not all hot pot is spicy.** Beijing copper pot, Mongolian lamb and Chaoshan beef are all clear-broth traditions.
-* **Halal is available** at Niu Hot Pot, Real Beijing and, on part of the menu, Simmer Huang, but assume nothing elsewhere: pork and pork blood are standard.
+* **Halal is available** at Yandu Beef Hot Pot, Real Beijing and Simmer Huang, each on part of the menu, but assume nothing elsewhere: pork and pork blood are standard.
 
 ---
 

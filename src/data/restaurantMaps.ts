@@ -546,13 +546,13 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       articleAnchor: "#yangguofu-malatang-chinatown",
     },
     {
-      name: "Niu Hot Pot",
+      name: "Yandu Beef Hot Pot",
       area: "Spitalfields",
       price: "££",
       latitude: 51.517736,
       longitude: -0.074088,
       type: "editorial",
-      articleAnchor: "#niu-hot-pot-spitalfields",
+      articleAnchor: "#yandu-beef-hot-pot-spitalfields",
     },
     {
       name: "Mailinda",

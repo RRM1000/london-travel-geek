@@ -968,7 +968,7 @@
   },
   {
    "slug": "niu-hot-pot",
-   "name": "Niu Hot Pot",
+   "name": "Yandu Beef Hot Pot",
    "cuisine": "Chinese",
    "style": "Chaoshan beef hot pot",
    "specialities": [
@@ -982,20 +982,20 @@
    "district": "East",
    "borough": "Tower Hamlets",
    "guide": "shoreditch-area-guide",
-   "address": "43 Commercial St",
+   "address": "43 Commercial Street",
    "postcode": "E1 6BD",
    "lat": 51.517736,
    "lng": -0.074088,
    "price": "££",
    "booking": "days",
-   "website": "https://niuhotpot.co.uk/",
+   "website": "https://www.yandulondon.co.uk/",
    "goodFor": [
     "groups",
     "celebration"
    ],
-   "dietary": "Halal section on the menu",
-   "whyGo": "Chaoshan beef, which means the broth stays out of the way and the menu is sorted by cut - sirloin, short rib, rump, omasum, ox aorta, hand-made beef balls. Charcoal skewers and a private karaoke room alongside.",
-   "opNote": "Eight soup bases including a congee base served with two live crabs. A halal section on the menu.",
+   "dietary": "Halal menu alongside non-halal dishes",
+   "whyGo": "Chaoshan beef, which means the broth stays out of the way and the menu is sorted by cut - diao long, collar, flank, shank, feather blade, hand-made beef balls. Peking duck, charcoal skewers and three private karaoke rooms alongside.",
+   "opNote": "The restaurant that was Niu Hot Pot, renamed in October 2026 at the same address. A separate halal menu; the beef bone and tallow broths are not halal. Book by phone or WhatsApp.",
    "lists": [
     "hot-pot"
    ],
