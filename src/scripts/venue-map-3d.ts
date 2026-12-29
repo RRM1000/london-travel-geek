@@ -1003,7 +1003,7 @@ export function mountVenueMap(root: HTMLElement) {
   const size = box.getSize(new THREE.Vector3());
   const span = data.home?.span ?? Math.max(size.x, size.z, 60);
   controls.minDistance = 12;
-  controls.maxDistance = span * 3;
+  controls.maxDistance = span * (data.trail ? 4.5 : 3);
   sun.position.set(centre0.x - span * 0.4, span * 0.9, centre0.z + span * 0.25);
   sun.target.position.copy(centre0);
   const sc = sun.shadow.camera;
