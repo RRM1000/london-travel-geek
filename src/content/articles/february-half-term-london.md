@@ -5,7 +5,7 @@ description: "London's February half term is 15 to 19 February 2027 for most sta
 heroImage: "../../assets/articles/best-museums-london/science-museum-ground-floor-gallery.jpg"
 heroImageAlt: "A black Victorian steam locomotive in the foreground with vintage cars and a biplane suspended overhead in the Science Museum's main hall, and a family looking at a display case"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-19
+updatedAt: 2026-12-29
 reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
@@ -42,6 +42,7 @@ Half term puts most of London's state-school children on holiday in the same wee
 | Sat 13 to Sun 21 Feb | The nine days most families have off |
 | Sat 13 Feb | Free Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm |
 | Sun 14 Feb | Valentine's Day; England v France at Twickenham, 3.10pm |
+| Tue 16 Feb | Secret Cinema's Pirates of the Caribbean opens on the Greenwich Peninsula |
 | Wed 17 Feb | RMT Tube strike called, noon to noon on Thursday 18 February |
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm; Chinatown's New Year celebrations end that day |
 | Sun 21 Feb | Light and Magic closes at Tate Modern |
@@ -69,6 +70,22 @@ Half term puts most of London's state-school children on holiday in the same wee
 ### The Bayeux Tapestry
 
 **Sold out.** Every ticket to 31 March has gone, so it is not a half-term option. Rooms 6b, 7 and 8 of the British Museum are also closed from 8 to 19 February. The rest of the museum is free; see our [British Museum guide](/articles/british-museum-guide/). Our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/) has the April to July release and the free online version of the cloth.
+
+### Pirates of the Caribbean, for older children
+
+**Secret Cinema's staging of *The Curse of the Black Pearl* opens on Tuesday 16 February**, with actors, stunts and a live band around you. It is recommended for ages 12 and over. Under-7s are not admitted, and nor is anyone under 16 on Thursday, Friday and Saturday evenings, so a family's choices are Tuesday or Wednesday evening, the Saturday matinee or Sunday.
+
+```venue-card
+What it is: The Curse of the Black Pearl, acted out around you
+Price: From £49, standing or seated
+How long: 2 hours 5 minutes; doors an hour before
+Ages: 7+; 16+ Thursday to Saturday evenings
+Where: 49 Olympian Way, 5 min from North Greenwich
+Booking: ticket
+Button: Book tickets | https://www.londonboxoffice.co.uk/pirates-of-the-caribbean-the-immersive-adventure-tickets
+```
+
+Book it before you promise it: on 29 December, London Box Office's next dates on sale began on 2 March. The rest of the season is in [Disney in London](/articles/disney-london/).
 
 ## What's on for children
 
@@ -132,4 +149,4 @@ Everything else on in the month, from the Six Nations to London Fashion Week and
 
 <div data-submit-event></div>
 
-*Updated 19 December 2026.*
+*Updated 29 December 2026.*

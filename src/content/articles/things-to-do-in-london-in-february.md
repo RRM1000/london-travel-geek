@@ -5,7 +5,7 @@ description: "Lunar New Year in Chinatown from 6 February, England v France at T
 heroImage: "../../assets/articles/soho-chinatown-walk/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Newport Place in Chinatown, with market-stall canopies below and red-brick buildings behind"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-27
+updatedAt: 2026-12-29
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -51,6 +51,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 | Sat 13 Feb | Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm | Free |
 | Sun 14 Feb | Valentine's Day; England v France at Twickenham, 3.10pm; The 90s closes at Tate Britain | Ticketed |
 | Mon 15 to Fri 19 Feb | Half term for most London state schools | — |
+| Tue 16 Feb | Secret Cinema's [Pirates of the Caribbean](#pirates-of-the-caribbean--from-16-february) opens on the Greenwich Peninsula, to 6 June | From £49 |
 | Wed 17 Feb | RMT Tube strike called, from noon | — |
 | Thu 18 to Mon 22 Feb | London Fashion Week | Shows invitation-only |
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm | Ticketed |
@@ -89,6 +90,26 @@ Gates open three and a half hours before an England international. Near the stat
 **Imagine**, the Southbank Centre's festival for children aged 0 to 11 and their adults, runs every February half term with performances, music, stories, comedy and workshops, and much of it is free. The [Southbank Centre](https://www.southbankcentre.co.uk/whats-on/festivals-series/imagine-childrens-festival) says it returns in February 2027.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="things-to-do-in-london-in-february-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
+## New immersive shows
+
+### Pirates of the Caribbean — from 16 February
+
+**Secret Cinema opens its Greenwich Peninsula venue on Tuesday 16 February with a staging of *The Curse of the Black Pearl*, running to 6 June.** Actors, stunts and a live band play the film out around you. Standing tickets let you roam; Roam and Return tickets cost from the same £49 and give you a seat to come back to. Evening shows are at 7.30pm Tuesday to Saturday, with a Saturday matinee at 2.30pm and Sunday shows at 12.30pm and 5.30pm.
+
+```venue-card
+What it is: The Curse of the Black Pearl, acted out around you
+Price: From £49, standing or seated
+How long: 2 hours 5 minutes; doors an hour before
+Ages: 7+; 16+ Thursday to Saturday evenings
+Where: 49 Olympian Way, 5 min from North Greenwich
+Booking: ticket
+Button: Book tickets | https://www.londonboxoffice.co.uk/pirates-of-the-caribbean-the-immersive-adventure-tickets
+```
+
+> ⚠️ **February dates are nearly gone.** On 29 December, London Box Office's next dates on sale began on 2 March. Take a March weekday if you only want to see the show.
+
+**Phantom Peak** opens four days earlier, on 12 February, at Westfield Stratford City: a small town of actors and stories you explore at your own pace, £39.90 to £65.10. Both are in our [immersive experiences guide](/articles/immersive-experiences-london/).
 
 ## Fashion Week and the awards
 
@@ -161,4 +182,4 @@ One evening pick a day, each at a different venue.
 
 <div data-submit-event></div>
 
-*Updated 19 December 2026.*
+*Updated 29 December 2026.*

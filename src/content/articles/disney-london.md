@@ -110,7 +110,7 @@ For everything else on in the West End, see [the London theatre guide](/articles
 
 **Check the age rule before you book a family.** Thursday, Friday and Saturday evenings are recommended for 18+ and admit no one under 16. The other performances are recommended for 12+ and admit no one under 7. Shows run at 7.30pm Tuesday to Saturday, 2.30pm Saturday, and 12.30pm and 5.30pm Sunday.
 
-[Book Pirates of the Caribbean](https://piratesofthecaribbeanimmersive.com/tickets/). More shows like it are in [the immersive experiences guide](/articles/immersive-experiences-london/).
+[Book Pirates of the Caribbean at London Box Office](https://www.londonboxoffice.co.uk/pirates-of-the-caribbean-the-immersive-adventure-tickets). More shows like it are in [the immersive experiences guide](/articles/immersive-experiences-london/).
 
 ## Mundo Pixar Experience, Wembley Park
 

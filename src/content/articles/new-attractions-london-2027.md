@@ -202,7 +202,7 @@ You wander three districts, talk to the residents and follow whichever story you
 
 ### Secret Cinema: Pirates of the Caribbean, North Greenwich
 
-*16 February to 6 June 2027 · from £49 · [tickets](https://piratesofthecaribbeanimmersive.com/tickets/)*
+*16 February to 6 June 2027 · from £49 · [tickets](https://www.londonboxoffice.co.uk/pirates-of-the-caribbean-the-immersive-adventure-tickets)*
 
 ```venue-card
 What it is: The Curse of the Black Pearl, acted out around you
@@ -211,7 +211,7 @@ How long: 2 hours 5 minutes; doors open an hour before
 Ages: 7 and over; 16 and over Thursday to Saturday evenings
 Where: 49 Olympian Way, 5 min from North Greenwich
 Booking: ticket
-Button: Book tickets | https://piratesofthecaribbeanimmersive.com/tickets/
+Button: Book tickets | https://www.londonboxoffice.co.uk/pirates-of-the-caribbean-the-immersive-adventure-tickets
 ```
 
 Actors and stunts stage the film around you on the Greenwich Peninsula. Standing and seated tickets start at the same price, so take a seat: you can still roam and come back to it. Arrive when the doors open to explore Pirate Cove, the bar and food area, before the show. Dress as a pirate, a smuggler or high society.

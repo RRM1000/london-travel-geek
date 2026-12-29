@@ -51,7 +51,7 @@ Several of these are bars that serve food, and several are not rooftops at all b
 
 | If you are near… | Rooftops | On the water |
 | --- | --- | --- |
-| **The City & Liverpool Street** | Angler, Coq d'Argent (moving in February 2027), SUSHISAMBA, Aviary, Wagtail, Mercer Roof Terrace, Madison | Hawksmoor Wood Wharf (Canary Wharf), Bōkan (Canary Wharf) |
+| **The City & Liverpool Street** | [Gordon Ramsay at 22 Bishopsgate](#gordon-ramsay-at-22-bishopsgate-liverpool-street) (three restaurants), Angler, Coq d'Argent (moving in February 2027), SUSHISAMBA, Aviary, Wagtail, Mercer Roof Terrace, Madison | Hawksmoor Wood Wharf (Canary Wharf), Bōkan (Canary Wharf) |
 | **Soho & Leicester Square** | The Devonshire, 8 at The Londoner, 1 Leicester Square Rooftop | — |
 | **Mayfair & Belgravia** | Brooklands by Claude Bosi, Shanghai Me, Alto by San Carlo (Oxford Street) | — |
 | **South Bank & Southwark** | Seabird, Forza Wine at the National Theatre, Aqua Shard | Skylon, OXO Tower, Sea Containers, Swan at the Globe |
@@ -161,7 +161,17 @@ Time Out's own entry says it is "stretching the definition of rooftop here": thi
 
 The cooking is Greek by way of the Ionian islands, the Levant and the Balkans: grilled fish over coals, and the labneh that Time Out calls the best £6 in London. The star arrived in 2025 and was held in 2026.
 
-### Restaurant Gordon Ramsay High, Liverpool Street
+### Gordon Ramsay at 22 Bishopsgate, Liverpool Street
+
+Gordon Ramsay has three restaurants at the top of the same City tower, and only one of them needs a £250 budget. Lucky Cat and Bread Street Kitchen add 15% service.
+
+| Restaurant | Cheapest way in |
+| --- | --- |
+| [Bread Street Kitchen](#bread-street-kitchen-22-bishopsgate), floor 59 | Weekday breakfast from 6.30am, dishes from £8.50, full English £19 |
+| [Lucky Cat](#lucky-cat-22-bishopsgate), floor 60 | Three-course express lunch, £50, Monday to Friday 11.30am to 3pm |
+| [Restaurant Gordon Ramsay High](#restaurant-gordon-ramsay-high-liverpool-street), floor 60 | £250 a head for the one menu, one Michelin star |
+
+#### Restaurant Gordon Ramsay High, Liverpool Street
 
 *£££ · City · 22 Bishopsgate, EC2N 4BQ · Cited by 3 sources · One Michelin star, 2026 — its first · [its site](https://www.gordonramsayrestaurants.com/high/bishopsgate/)*
 
@@ -176,7 +186,43 @@ Button: Visit the website | https://www.gordonramsayrestaurants.com/high/bishops
 
 **Not a rooftop: a sealed room near the top of a tower.** It is a chef's table run by the team behind the three-star Restaurant Gordon Ramsay in Chelsea, and it took its first Michelin star in the 2026 guide, the only new star in this set.
 
-It books like a theatre ticket, and getting in involves the building's security first: the creator who filmed the full feasting menu there counted four checks at the entrance. **Horizon 22, the free public viewing platform on Level 58 of the same building**, is two floors down, so you are paying for the food here, not the height. Lucky Cat and Bread Street Kitchen in the same tower, and Ramsay's other London restaurants, are in our [Gordon Ramsay restaurants guide](/articles/gordon-ramsay-restaurants-london/).
+It books like a theatre ticket, and getting in involves the building's security first: the creator who filmed the full feasting menu there counted four checks at the entrance. **Horizon 22, the free public viewing platform on Level 58 of the same building**, is two floors down, so you are paying for the food here, not the height.
+
+#### Lucky Cat, 22 Bishopsgate
+
+*£££ · City · Floor 60, 22 Bishopsgate, EC2N 4AJ · [book a table](https://www.gordonramsayrestaurants.com/lucky-cat-bishopsgate/book-a-table/)*
+
+```venue-card
+What to order: Iberico pork chop, or the £50 express lunch
+Price: Tasting menus £110 and £140
+The terrace: None; 360-degree views through glass
+Open late: To 3am Thu–Sat, 1am Mon–Wed
+Where: Floor 60, 22 Bishopsgate, EC2N 4AJ
+Booking: ahead
+Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat-bishopsgate/book-a-table/
+```
+
+![The 60th-floor dining room at Lucky Cat at 22 Bishopsgate with floor-to-ceiling twilight views across the London skyline](../../assets/articles/gordon-ramsay-restaurants-london/lucky-cat-22-bishopsgate.jpg)
+
+*The dining room at Lucky Cat, 22 Bishopsgate.*
+
+Sushi, dumplings, bao and grilled plates to share, on the same floor as High, with a bar that runs late. Vegetable maki is £13 and spicy tuna maki £23, so a few plates and a drink buys the view for far less than a tasting menu.
+
+#### Bread Street Kitchen, 22 Bishopsgate
+
+*£££ · City · Floor 59, 22 Bishopsgate, EC2N 4AJ · [book a table](https://www.gordonramsayrestaurants.com/bread-street-kitchen/bishopsgate/book-a-table/)*
+
+```venue-card
+What to order: 28oz Duroc pork chop, £70
+Price: Three-course Experience menus £85 and £115
+The terrace: None
+Breakfast: Weekdays from 6.30am
+Where: Floor 59, 22 Bishopsgate, EC2N 4AJ
+Booking: ahead
+Button: Book a table | https://www.gordonramsayrestaurants.com/bread-street-kitchen/bishopsgate/book-a-table/
+```
+
+The brasserie one floor down, and the cheapest of the three. Breakfast is the bargain: porridge or yoghurt and granola is £8.50, eggs Benedict £17.50. Ramsay's other London restaurants are in our [Gordon Ramsay restaurants guide](/articles/gordon-ramsay-restaurants-london/).
 
 ---
 
@@ -646,6 +692,7 @@ Linked names, one line each, all named by two or more independent sources.
 
 None of these holds a Michelin star; most are named by lists that sort restaurants by height.
 
+- **[Lucky Cat and Bread Street Kitchen](#gordon-ramsay-at-22-bishopsgate-liverpool-street)**, Liverpool Street — floors 60 and 59 of 22 Bishopsgate, the highest two here. Breakfast dishes at Bread Street Kitchen start at £8.50.
 - **[Aqua Shard](https://www.sevenrooms.com/explore/aquashard/reservations/create/search/)**, London Bridge — **Level 31 of The Shard**, floor-to-ceiling glass, no outdoor space. The Express Lunch is Monday to Friday from £39, and the Peter Pan afternoon tea is from £70 a head. *Cited by 1 source*
 - **[SUSHISAMBA](https://www.sushisamba.com/locations/london-heron-tower)**, Liverpool Street — floors 38 and 39 of the Heron Tower, with an indoor dining room and **two genuine outdoor terraces**, which most towers do not have. Japanese-Brazilian-Peruvian; large plates around £50. *Cited by 5 sources*
 - **[Darwin Brasserie](https://skygarden.london/restaurants/darwin-brasserie/)** and **Fenchurch**, Sky Garden — the two restaurants inside the Walkie-Talkie's public garden. **Sky Garden itself is free with a timed ticket** ([how to get one](/articles/sky-garden-guide/)), so eating here is a choice, not an entry fee. *Cited by 2 sources*

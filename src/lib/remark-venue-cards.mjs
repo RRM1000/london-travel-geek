@@ -33,6 +33,8 @@
 // A misspelt level or a line without its parts stops the build rather than printing half a card.
 import path from "node:path";
 import { visit } from "unist-util-visit";
+import { awinUrl, cjAdvertiserUrl, skiddleUrl } from "../../scripts/lib/affiliate.mjs";
+import { ticketmasterUrl } from "./ticketmaster.mjs";
 
 const PARTNER = "WWP7I0R";
 const LEVELS = {
@@ -130,7 +132,17 @@ const status = (cls, title, note) =>
   `<div class="venue-card__booking"><strong class="venue-card__level${cls}">${esc(title)}</strong>` +
   `${note ? `<span class="venue-card__note">${esc(note)}</span>` : ""}</div>`;
 
-function venueCard(value, strip, save) {
+// A button to a partner's site goes out through its tracking link, as a link in prose does (remark-partner-links.mjs).
+function partnerButton(url, slug) {
+  const wrapped = awinUrl(url, slug) ?? cjAdvertiserUrl(url, slug);
+  if (wrapped) return { url: wrapped.url, network: wrapped.url.includes("awin1.com") ? "awin" : "cj" };
+  const tm = ticketmasterUrl(url, slug);
+  if (tm) return { url: tm, network: "ticketmaster" };
+  const tagged = skiddleUrl(url, slug);
+  return tagged ? { url: tagged, network: "skiddle" } : undefined;
+}
+
+function venueCard(value, strip, save, slug) {
   const cells = [];
   let button = "";
   let booking = "";
@@ -139,7 +151,11 @@ function venueCard(value, strip, save) {
     if (label === "Button") {
       const [words, url] = parts(v, 2, "Button");
       if (!/^(https?:\/\/|\/)/.test(url)) throw new Error(`venue card: button is not a URL: ${url}`);
-      button = `<a class="venue-card__button" href="${esc(url)}"${url.startsWith("/") ? "" : ' target="_blank" rel="noopener"'}>${esc(words)}</a>`;
+      const partner = url.startsWith("/") ? undefined : partnerButton(url, slug);
+      const attrs = partner
+        ? ` target="_blank" rel="sponsored nofollow noopener" data-affiliate="${partner.network}"`
+        : url.startsWith("/") ? "" : ' target="_blank" rel="noopener"';
+      button = `<a class="venue-card__button" href="${esc(partner?.url ?? url)}"${attrs}>${esc(words)}${partner ? '<span class="book-box__ad">ad</span>' : ""}</a>`;
     } else if (label === "Booking") {
       const [level, note] = v.includes("|") ? parts(v, 2, "Booking") : [v, ""];
       if (!LEVELS[level]) throw new Error(`venue card: unknown booking level "${level}"`);
@@ -218,7 +234,7 @@ export default function remarkVenueCards() {
       if (node.lang !== "venue-card" && node.lang !== "book-box") return;
       const strip = node.lang === "venue-card" ? findStrip(parent.children, index) : null;
       try {
-        node.value = node.lang === "venue-card" ? venueCard(node.value, strip?.facts, saveButton(parent.children, index, used)) : bookBox(node.value, slug);
+        node.value = node.lang === "venue-card" ? venueCard(node.value, strip?.facts, saveButton(parent.children, index, used), slug) : bookBox(node.value, slug);
       } catch (e) {
         throw new Error(`${slug}: ${e.message}`);
       }

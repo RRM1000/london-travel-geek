@@ -162,7 +162,7 @@ Dates: 16 February to 6 June 2027
 What to wear: Pirate, smuggler or high society
 Where: 49 Olympian Way · 5 min from North Greenwich
 Booking: ticket
-Button: Book tickets | https://piratesofthecaribbeanimmersive.com/tickets/
+Button: Book tickets | https://www.londonboxoffice.co.uk/pirates-of-the-caribbean-the-immersive-adventure-tickets
 ```
 
 It is staged with actors, stunts, a live band and projection mapping, with food and drink to order throughout. It is the first show at Secret Cinema's riverside venue, and the run has been extended. Standing tickets let you roam; Roam and Return seats let you roam too and give you a seat to come back to. The rest of Disney's London season is in [Disney in London](/articles/disney-london/).
