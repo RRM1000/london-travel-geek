@@ -1,4 +1,4 @@
-// Turns a Ticketmaster link into Rob's tracked one at the moment a reader opens it.
+// Turns a Ticketmaster link into its tracked one at the moment a reader opens it.
 //
 // The page's HTML carries only the plain Ticketmaster address (see
 // src/lib/ticketmaster.mjs for why). A click, a tap, a middle-click and Enter on a
@@ -13,7 +13,7 @@
 // The listener is on window, in the capture phase, so it runs before Analytics reads
 // the address: the click events look the same as they did when the link was in the page.
 (function () {
-  // subId1 says which of Rob's sites sent the click (the Impact account is shared) and
+  // subId1 says which site sent the click and
   // subId2 says which page. The host is in pieces so that a bot searching this file for
   // addresses doesn't find one.
   var HOST = ["ticketmaster", "evyy", "net"].join(".");
