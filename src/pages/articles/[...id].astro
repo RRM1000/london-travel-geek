@@ -105,7 +105,10 @@ if (mapSlug && fs.existsSync(`data/3d-maps/${mapSlug}.json`)) {
   const picksFile = `data/3d-maps/${mapSlug}-picks.json`;
   const picks: { unit: string; anchor: string }[] = fs.existsSync(picksFile) ? JSON.parse(fs.readFileSync(picksFile, "utf8")) : [];
   const byName = new Map(picks.map((p) => [p.unit.toLowerCase(), p.anchor]));
-  for (const u of venueMap.units) { const a = byName.get(u.name.toLowerCase()); if (a) u.pick = a; }
+  // An article with its own trail over the map gets numbered stops, not the area guide's picks.
+  const trailFile = `data/3d-maps/trails/${entry.id}.json`;
+  if (fs.existsSync(trailFile)) Object.assign(venueMap, JSON.parse(fs.readFileSync(trailFile, "utf8")));
+  else for (const u of venueMap.units) { const a = byName.get(u.name.toLowerCase()); if (a) u.pick = a; }
 }
 ---
 

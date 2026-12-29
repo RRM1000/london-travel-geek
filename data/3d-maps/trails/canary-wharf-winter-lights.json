@@ -1,0 +1,151 @@
+{
+ "home": {
+  "centre": [-0.0187, 51.5046],
+  "span": 1270
+ },
+ "trail": [
+  {
+   "n": 1,
+   "name": "Riverside",
+   "note": "Buckets & Buckets & Buckets of Light; Spin me a Yarn",
+   "level": "L0",
+   "point": [
+    -0.0282,
+    51.5055
+   ],
+   "anchor": "#1-riverside"
+  },
+  {
+   "n": 2,
+   "name": "Westferry Circus",
+   "note": "Whispering Mountains",
+   "level": "L0",
+   "point": [
+    -0.02691,
+    51.50576
+   ],
+   "anchor": "#2-westferry-circus"
+  },
+  {
+   "n": 3,
+   "name": "Wren Landing",
+   "note": "Paradigm",
+   "level": "L0",
+   "point": [
+    -0.02257,
+    51.50567
+   ],
+   "anchor": "#3-wren-landing"
+  },
+  {
+   "n": 4,
+   "name": "Cabot Square",
+   "note": "Sentinels",
+   "level": "L0",
+   "point": [
+    -0.0228,
+    51.5052
+   ],
+   "anchor": "#4-cabot-square"
+  },
+  {
+   "n": 5,
+   "name": "Cabot Place",
+   "note": "Mateys, on the ground floor",
+   "level": "L0",
+   "point": [
+    -0.02035,
+    51.50505
+   ],
+   "anchor": "#5-cabot-place"
+  },
+  {
+   "n": 6,
+   "name": "Canada Place",
+   "note": "Mateys, on mall level -1",
+   "level": "B1",
+   "point": [
+    -0.0185,
+    51.50475
+   ],
+   "anchor": "#6-canada-place"
+  },
+  {
+   "n": 7,
+   "name": "Canada Square Park",
+   "note": "STRATA",
+   "level": "L0",
+   "point": [
+    -0.01772,
+    51.50473
+   ],
+   "anchor": "#7-canada-square-park"
+  },
+  {
+   "n": 8,
+   "name": "Water Street",
+   "note": "Obstacle x2",
+   "level": "L0",
+   "point": [
+    -0.0153,
+    51.50297
+   ],
+   "anchor": "#8-water-street"
+  },
+  {
+   "n": 9,
+   "name": "Union Square",
+   "note": "Ballet of the Cities; Singularity",
+   "level": "L0",
+   "point": [
+    -0.0121,
+    51.50283
+   ],
+   "anchor": "#9-union-square"
+  },
+  {
+   "n": 10,
+   "name": "North Lane",
+   "note": "Nura",
+   "level": "L0",
+   "point": [
+    -0.0122,
+    51.5022
+   ],
+   "anchor": "#10-north-lane"
+  },
+  {
+   "n": 11,
+   "name": "Montgomery Square",
+   "note": "SouRCe; Alcove LTD",
+   "level": "L0",
+   "point": [
+    -0.016,
+    51.50351
+   ],
+   "anchor": "#11-montgomery-square"
+  },
+  {
+   "n": 12,
+   "name": "Jubilee Place",
+   "note": "Mateys, on mall level -1",
+   "level": "B1",
+   "point": [
+    -0.0185,
+    51.5029
+   ],
+   "anchor": "#12-jubilee-place"
+  },
+  {
+   "n": 13,
+   "name": "Eden Dock",
+   "note": "Monad",
+   "level": "L0",
+   "point": [
+    -0.0222,
+    51.50375
+   ],
+   "anchor": "#13-eden-dock"
+  }
+ ]
+}

@@ -166,8 +166,6 @@ ExCeL runs almost entirely on trade and B2B events, but a handful of shows each 
 
 **The London International Horse Show** runs until Monday 21 December 2026. {until=2026-12-21}
 
-**Two Christmas shows fill the weeks before 25 December.** **Wundrful World of Christmas**, a timed meet-Santa walk-through for three to eight-year-olds, runs on selected days until 24 December in Immerse LDN on the Waterfront, about three minutes' walk from Custom House ([tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas)). **Scrooge: Cirque Extravaganza** plays the ICC Auditorium at the east end on 23, 24, 27 and 28 December, where Prince Regent is the nearer station, not Custom House ([tickets](https://scroogecirque.com/london)). Both are in our [Christmas shows guide](/articles/christmas-shows-london/). {until=2026-12-28}
-
 **Euphoria: Art is in the Air**, a Balloon Museum exhibition of interactive artworks, runs at Immerse LDN until 22 August 2027 ([tickets](https://london.balloonmuseum.world/en/shop/tickets)).
 
 **Public shows from January to March 2027.** All six use the West Entrance, so Custom House is the station.

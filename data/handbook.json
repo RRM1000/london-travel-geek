@@ -121,6 +121,10 @@
   "recentlyDone": [
     {
       "date": "2026-12-29",
+      "what": "Canary Wharf Winter Lights guide: every 2027 artwork, a 13-stop walking route on our own 3D map, a Google Maps link, the quietest nights and access. The 3D map can now show a numbered trail on any page, from a file in data/3d-maps/trails. Battersea Power Station's Light Festival added to five pages, and finished Christmas shows taken out. Not pushed."
+    },
+    {
+      "date": "2026-12-29",
       "what": "Trip planner: readers can add things from their saved list, and say how they like to get around (on foot, Underground, bus, boat). Walkers get more of our walks and closer stops, Tube users up to two parts of town a day, boats bring river buses, Greenwich, the canal and evening cruises. The preview at localhost:4400 builds plans on this computer and emails nobody. Not pushed; the newsletter function has to be deployed with it."
     },
     {

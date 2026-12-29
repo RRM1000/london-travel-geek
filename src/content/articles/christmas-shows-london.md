@@ -5,7 +5,7 @@ description: "Every Christmas show in London for 2026: the pantomimes from the P
 heroImage: "../../assets/articles/christmas-shows-london/old-vic-christmas-carol-lanterns.jpg"
 heroImageAlt: "Hundreds of lit lanterns hanging above the audience at the Old Vic, with musicians in top hats and long coats playing on a wooden stage between the seats"
 publishedAt: 2026-09-22
-updatedAt: 2026-12-19
+updatedAt: 2026-12-29
 reviewBy: 2027-01-11
 sites: [london]
 canonicalSite: london
@@ -25,7 +25,7 @@ faq:
     a: "1 hour 40 minutes, including a 20-minute interval. The 2026 production is new, directed and choreographed by Will Tuckett, running until 3 January 2027, from £30 plus a £4 transaction fee."
 ---
 
-> 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £30**, 1 hour 40 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** at the Royal Opera House (to **13 January**) is sold out, with returns only; English National Ballet's is at the Coliseum to **10 January**. The Old Vic's **A Christmas Carol**, for **eight and over**, runs to **9 January**. For three to eight-year-olds, **Wundrful World of Christmas** at ExCeL is a timed walk-through to Santa's grotto until **24 December**. Every Christmas show we list is at the bottom of the page.
+> 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £30**, 1 hour 40 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** at the Royal Opera House (to **13 January**) is sold out, with returns only; English National Ballet's is at the Coliseum to **10 January**. The Old Vic's **A Christmas Carol**, for **eight and over**, runs to **9 January**. Every Christmas show we list is at the bottom of the page.
 
 ## Pantomimes
 
@@ -65,7 +65,7 @@ faq:
 
 ## Christmas plays
 
-**Four productions of *A Christmas Carol* are on in London in winter 2026–27.** The Old Vic's play runs to 9 January, *Christmas Carol Goes Wrong* at Wyndham's is the comedy version, Quantum Theatre's family performances are at Chiswick House on 21 and 22 December, and *Scrooge: Cirque Extravaganza* at ExCeL is the circus version.
+**Two productions of *A Christmas Carol* are still on.** The Old Vic's play runs to 9 January, and *Christmas Carol Goes Wrong* at Wyndham's, the comedy version, runs to 23 January.
 
 ### A Christmas Carol, The Old Vic
 
@@ -78,10 +78,6 @@ faq:
 ### Christmas Carol Goes Wrong, Wyndham's Theatre
 
 **18 December 2026 – 23 January 2027.** Mischief, the company behind *The Play That Goes Wrong*, turn the Dickens story into a disaster, with the cast feuding over who plays Scrooge while the set comes apart. Also sold by [London Box Office](https://www.londonboxoffice.co.uk/christmas-carol-goes-wrong-tickets) and [Ticketmaster](https://www.ticketmaster.co.uk/christmas-carol-goes-wrong-london-18-12-2026/event/Zor9uZKbZL4ZefkGjZd).
-
-### A Christmas Carol, Quantum Theatre, Chiswick House
-
-**Monday 21 and Tuesday 22 December 2026, 2pm.** A family performance of the Dickens story in the house, as part of [Chiswick House's Christmas programme](https://www.chiswickhouseandgardens.org.uk/christmas).
 
 ### Sherlock Holmes and the 12 Days of Christmas, Alexandra Palace
 
@@ -105,12 +101,6 @@ faq:
 
 **19 November 2026 – 3 January 2027.** New for 2026: a big-top show of dragons and circus acts set to K-Pop music and dance, inside [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/). It runs **55 minutes**, has **no age restriction**, and the organiser asks you to arrive 20 minutes before the start. Tickets are for a set performance and cost less booked in advance than on the day. [Circus details and tickets](https://hydeparkwinterwonderland.com/attraction/gandeys-circus/)
 
-### Scrooge: Cirque Extravaganza, ExCeL London
-
-**23, 24, 27 and 28 December 2026.** *A Christmas Carol* told with aerialists, acrobats, a trampoline wall and fire breathers, in the ICC Auditorium at ExCeL, with the East Entrance and Prince Regent DLR station about two minutes away. The organiser calls it a family show and warns of water effects, audience participation, loud noises, strobe lights and pyrotechnics. One seat number is drawn at every performance, and its holder wins £1,000 cash on stage (school matinees excluded).
-
-Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3pm; Sunday 27 December at 1pm and 6pm; Monday 28 December at 1pm and 5pm.** Seats are sold in price bands. On the organiser's site, Christmas Eve's Band A is £124.99 and Band B £94.99, each £25 cheaper per ticket for a group of four or more. [Dates and tickets](https://scroogecirque.com/london).
-
 ### Cirque Alice, Royal Festival Hall
 
 **12 December 2026 – 3 January 2027.** The European premiere of an acrobatic *Alice in Wonderland* from the creators of *Circus 1903*: aerialists, contortionists and puppetry to reworked classical hits, in a two-hour show the producers describe as suitable for all ages. On-stage seating is sold alongside the stalls. [Dates and tickets](https://www.southbankcentre.co.uk/whats-on/cirque-alice/).
@@ -122,12 +112,6 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 ### Sophie's Surprise Christmas Party, Underbelly Boulevard Soho
 
 **13 November 2026 – 10 January 2027, from £30 including the booking fee.** Circus and comedy at a party where one audience member is picked each night to be Sophie, the guest of honour. **Age 16 and over**, **1 hour 30 minutes including an interval**, at 6 Walker's Court. The 9.30pm "Sophie's Lates" run 70 minutes without an interval. [Dates and tickets](https://underbellyboulevard.com/tickets/sophies-surprise-christmas-party/).
-
-## Christmas concerts and carols
-
-### Carols at the Barbican
-
-**Two evenings in the Barbican Hall, in Raymond Gubbay's Christmas season.** **Christmas with King's College Choir**, with the Philharmonia Orchestra and the City of London Choir, is on Monday 21 December at 7.30pm from £27.50. **Candlelit Carols** with the Mozart Festival Orchestra is on Tuesday 22 December at 7.30pm from £27. All prices include the fee. Tickets: [King's College Choir](https://www.barbican.org.uk/whats-on/2026/event/christmas-with-kings-college-choir), [Candlelit Carols](https://www.barbican.org.uk/whats-on/2026/event/candlelit-carols).
 
 ## Nutcrackers
 
@@ -157,12 +141,6 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 
 **21 November 2026 – 3 January 2027, from £30** plus a £4 transaction fee. A **new production** for 2026, Will Tuckett's staging of Raymond Briggs's story. **1 hour 40 minutes including a 20-minute interval.** Suitable for all ages; children **two and over** need a ticket. Family tickets are **£150 for three** and **£200 for four**. [Dates and tickets](https://www.sadlerswells.com/whats-on/the-snowman-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/the-snowman-tickets).
 
-### Wundrful World of Christmas, ExCeL London
-
-**Selected days until 24 December 2026.** A timed walk-through for **ages three to eight** and their adults, in Immerse LDN on ExCeL's waterfront, about three minutes' walk from Custom House (Elizabeth line and DLR). A lift to the North Pole, an Enchanted Forest, the Elves' Workshop, Mrs Claus's Kitchen and a meeting with Santa, with a photo taken at the end. The walk-through takes about **50 minutes**, followed by the Elves' Playground, an indoor festive village with light installations, gentle fairground rides and Christmas food stalls. Allow **at least 90 minutes in all**.
-
-Peak and off-peak sessions are priced differently, so check the booking page. **Every child needs a ticket**, babies included. Santa photo prints, rides and food are paid for separately, and the venue is **cashless**. Pushchairs are not allowed inside the walk-through, but there is a pram park. [Dates and tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas).
-
 ### Pinocchio, Shakespeare's Globe
 
 **28 November 2026 – 3 January 2027.** A musical by Charlie Josephine and Jim Fortune, directed by Sean Holmes, staged in the Globe Theatre itself, for **ages five and over**. It runs **2 hours 10 minutes including a 20-minute interval**. Seats are **£29 to £89** including a £3 per-order fee and a £2 per-ticket restoration levy, standing tickets are £10 or £5, and **under-16s pay half price for seats**; they must sit next to an adult. [Dates and tickets](https://www.shakespearesglobe.com/whats-on/pinocchio/).
@@ -174,10 +152,6 @@ Peak and off-peak sessions are priced differently, so check the booking page. **
 ### Room on the Broom, Lyric Theatre
 
 **27 November 2026 – 3 January 2027, from £10.** Tall Stories' adaptation of Julia Donaldson and Axel Scheffler's book: **60 minutes with no interval**, for **ages three and over**. Under-18-months and babes in arms are free if they stay on a lap. [Dates and tickets](https://thelyrictheatre.co.uk/tickets/room-on-the-broom-live-on-stage/).
-
-### The Snowman in Concert and Paddington Bear's First Concert, Cadogan Hall
-
-**Sunday 20 December 2026, 1.30pm and 4.30pm, from £24.50 including the fee.** The film of *The Snowman* is shown on a big screen while the Mozart Symphony Orchestra plays the score live, in a programme that also includes *Paddington Bear's First Concert*. [Dates and tickets](https://cadoganhall.com/whats-on/the-snowman-in-concert-and-paddington-bears-first-concert-2026/).
 
 ### Disney On Ice presents Discover the Magic, The O2
 
@@ -198,10 +172,6 @@ Peak and off-peak sessions are priced differently, so check the booking page. **
 ### Santa's First Christmas, Unicorn Theatre
 
 **14 November 2026 – 3 January 2027.** From Mac Barnett and Sydney Smith's picture book, told mainly through **dance and music**, for **ages four and up**, about **50 minutes**. [Dates and tickets](https://www.unicorntheatre.com/events/santas-first-christmas).
-
-### The Gingerbread Man, The Albany
-
-**5 – 24 December 2026, £15, or four tickets for £50.** A **50-minute** show for ages three to ten at the Albany in Deptford. Babies under 18 months don't need a ticket. [Dates and tickets](https://www.thealbany.org.uk/events/the-gingerbread-man).
 
 ### Stick Man, Bloomsbury Theatre
 

@@ -183,7 +183,7 @@ Two more places on the same stretch, in walking order:
 
 About 1.5km: past Westferry Circus and along the dock edge to **Crossrail Place**, whose free roof garden sits on top of the Elizabeth line station.
 
-**Canary Wharf Winter Lights runs 19–30 January 2027.** This is also stop 1 of our **[Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/)**, which carries on south through the docks and under the Thames by the Greenwich Foot Tunnel. Walk both and you have gone from the Tower to Greenwich hill, above the Prime Meridian (the Royal Observatory's courtyard is closed until summer 2027).
+**[Canary Wharf Winter Lights](/articles/canary-wharf-winter-lights/) runs 19–30 January 2027.** This is also stop 1 of our **[Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/)**, which carries on south through the docks and under the Thames by the Greenwich Foot Tunnel. Walk both and you have gone from the Tower to Greenwich hill, above the Prime Meridian (the Royal Observatory's courtyard is closed until summer 2027).
 
 ## The detours: Wapping Woods, Tobacco Dock and the Yurt Café
 

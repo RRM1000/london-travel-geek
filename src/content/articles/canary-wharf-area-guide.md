@@ -3,7 +3,7 @@ title: "Canary Wharf Area Guide: Docks, Swimming and the Roof Garden"
 seoTitle: "Canary Wharf Guide 2027: Eden Dock & What to Do"
 description: "A complete Canary Wharf guide: Eden Dock, a 50-metre floating pool, the Crossrail roof garden, the free Docklands museum and the Wood Wharf restaurants."
 publishedAt: 2026-08-21
-updatedAt: 2026-11-09
+updatedAt: 2026-12-29
 reviewBy: 2027-01-15
 sites:
   - london
@@ -101,7 +101,7 @@ Canary Wharf has its own share of the commemorative plaques marking where notabl
 9. **The public art** — Around seventy works scattered across the estate, all free to see and mostly unmarked. There is a printed trail if you want one.
 10. **Wood Wharf** — The newest quarter, east of the towers: a floating Hawksmoor, a waterside promenade and Mercato Metropolitano's food hall on George Street.
 11. **One Canada Square** — The pyramid-topped tower that was Britain's tallest building from 1991 to 2012. No public viewing floor.
-12. **Winter Lights** — A **free** light-art festival across the estate every January, no booking needed. The 2027 edition, the eleventh, runs Tuesday 19 to Saturday 30 January 2027.
+12. **Winter Lights** — A **free** light-art festival across the estate every January, no booking needed. The 2027 edition, the eleventh, runs Tuesday 19 to Saturday 30 January 2027, 5pm to 10pm. Our [Winter Lights guide](/articles/canary-wharf-winter-lights/) has a map, a walking route and every artwork.
 
 ![Inside the Crossrail Place Roof Garden, with dense planting beneath a triangulated timber and glass roof](../../assets/articles/canary-wharf-area-guide/crossrail-place-roof-garden.jpg)
 
@@ -228,7 +228,7 @@ To watch the match, Directors Box in the Crossrail Place building shows Sky Spor
 
 ![A large illuminated WINTER LIGHTS sign at Canary Wharf at dusk, with people walking past](../../assets/articles/canary-wharf-area-guide/winter-lights-canary-wharf.jpg)
 
-*Winter Lights, Canary Wharf.*
+*Winter Lights, Canary Wharf. Our [Winter Lights guide](/articles/canary-wharf-winter-lights/) has the 2027 map and route.*
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="canary-wharf-area-guide-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

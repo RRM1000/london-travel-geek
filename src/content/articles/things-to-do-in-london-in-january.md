@@ -5,7 +5,7 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-25
+updatedAt: 2026-12-29
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -35,7 +35,7 @@ faq:
 
 New Year's Day opens with the Parade, and Winter Wonderland and the Christmas trails close on the 3rd. The darts finish, the snooker moves into Alexandra Palace, and the art fair and the first West End openings of the year follow. Sunset is before 4.50pm all month.
 
-> 💡 **The Short Version:** **The London New Year's Day Parade is on Friday 1 January, 1pm to 4.30pm**, and it is free to watch standing. **Winter Wonderland, Christmas at Kew and the World Darts Championship all end on Sunday 3 January**, Somerset House's rink on **10 January**. **MimeLondon** (the successor to the London International Mime Festival) opens at the Barbican on **12 January**, the **Masters snooker** is at Alexandra Palace on **10 to 17 January**. **London Art Fair** is at the Business Design Centre on **19 to 24 January**, and **Winter Lights** lights up Canary Wharf free from **19 to 30 January**. **Official London Theatre's New Year Sale launches on 5 January.** The **Bayeux Tapestry** is sold out to 31 March, and the **National Gallery is closed on 1 January**.
+> 💡 **The Short Version:** **The London New Year's Day Parade is on Friday 1 January, 1pm to 4.30pm**, and it is free to watch standing. **Winter Wonderland, Christmas at Kew and the World Darts Championship all end on Sunday 3 January**, Somerset House's rink on **10 January**. **MimeLondon** (the successor to the London International Mime Festival) opens at the Barbican on **12 January**, the **Masters snooker** is at Alexandra Palace on **10 to 17 January**. **London Art Fair** is at the Business Design Centre on **19 to 24 January**, and two free light festivals open: **Winter Lights** at Canary Wharf from **19 to 30 January**, and **Battersea Power Station's Light Festival** from **21 January**. **Official London Theatre's New Year Sale launches on 5 January.** The **Bayeux Tapestry** is sold out to 31 March, and the **National Gallery is closed on 1 January**.
 
 | Date | What | Cost |
 | --- | --- | --- |
@@ -51,6 +51,7 @@ New Year's Day opens with the Parade, and Winter Wonderland and the Christmas tr
 | Sun 17 Jan | Masters snooker ends; Matthew Bourne's Cinderella ends | Ticketed |
 | Tue 19 Jan | Winter Lights opens at Canary Wharf, to 30 January; London Art Fair preview evening; Dirty Dancing opens at the Prince Edward Theatre | Winter Lights free |
 | Wed 20 to Sun 24 Jan | London Art Fair open to the public | From £27.75 |
+| Thu 21 Jan | The Light Festival opens at Battersea Power Station, to 21 February | Free |
 | Wed 27 Jan | Irish Film Festival London opens, to 31 January | Ticketed |
 | Thu 28 Jan | Destinations travel show at Olympia, to 31 January | Ticketed |
 | Sun 31 Jan | Renoir and Love, Painting the French Riviera and Korea close | Ticketed |
@@ -105,11 +106,19 @@ The London Short Film Festival runs from 22 to 31 January, with filmmaker Q&As a
 
 ### Winter Lights, Canary Wharf — 19 to 30 January
 
-**Canary Wharf's free light-art trail runs from Tuesday 19 to Saturday 30 January, 5pm to 10pm every evening, with no booking.** Temporary light installations and sculptures are spread among the docks, squares and towers, alongside the estate's permanent artworks. The 2027 theme is RE(IMAGINE), and the artist line-up is announced in January. Stewards hand out paper maps on the night. Weekends are the busiest; a weekday evening is quieter. The [Canary Wharf guide](/articles/canary-wharf-area-guide/) has where to eat before or after.
+**Canary Wharf's free light-art trail runs from Tuesday 19 to Saturday 30 January, 5pm to 10pm every evening, with no booking.** Temporary light installations and sculptures are spread among the docks, squares and towers, alongside the estate's permanent artworks. The 2027 theme is RE(IMAGINE), with works at Westferry Circus, Cabot Square, Canada Square Park, Wood Wharf and Eden Dock. **Our [Winter Lights guide](/articles/canary-wharf-winter-lights/) has a map, a 13-stop walking route and what each work is.** It is dark well before the 5pm start on every night of the run. Stewards hand out paper maps on the night, and the map also goes on [Canary Wharf's website](https://canarywharf.com/winter-lights/) in January. Monday to Wednesday evenings are the quietest; Fridays and Saturdays are the busiest.
+
+- **Getting there:** Canary Wharf station is on the Elizabeth line, the Jubilee line and the DLR, and Uber Boat by Thames Clippers stops at Canary Wharf Pier.
+- **Access:** the trail is fully accessible, and there is an accessible A3 map at the information point outside the Jubilee line station. Some of the works use flashing lights.
+- **Indoors when it is cold:** the shopping malls run under the estate, and the [Crossrail Place Roof Garden](/articles/canary-wharf-area-guide/#top-sights-and-activities) is under cover above the Elizabeth line station. The [Canary Wharf guide](/articles/canary-wharf-area-guide/) has where to eat before or after.
 
 ![The WINTER LIGHTS sign lit up in white at Canary Wharf at night, with a large illuminated globe and office towers behind it](../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-sign.jpg)
 
 *Winter Lights, Canary Wharf.*
+
+### The Light Festival, Battersea Power Station — 21 January to 21 February
+
+**Battersea Power Station's free Light Festival is back from Thursday 21 January to Sunday 21 February, after a year off in 2026.** There are six light works in and around the building. Two have been announced: **Arc ZERO: Eclipse** by James Tapscott, a ring of light over the water on the riverwalk, and **Aurora** by James Glancy Design, a forest of glowing blue and green strands hanging in Turbine Hall A. Performers in lights walk the riverside on the first two weekends, so go then with children and on a weekday evening for a clear view of the works. Battersea Power Station has its own station on the Northern line. Details are on the [Light Festival page](https://batterseapowerstation.co.uk/events/the-light-festival/), and the [Battersea Power Station guide](/articles/battersea-power-station-guide/) covers the Chimney Lift and where to eat.
 
 ### London Art Fair — 19 to 24 January
 

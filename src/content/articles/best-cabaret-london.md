@@ -703,8 +703,6 @@ It runs on bottle service and champagne shows, with the performers appearing bet
 
 ## Circus and spectacle
 
-**[Scrooge: Cirque Extravaganza](https://scroogecirque.com/london)**, a family circus telling of *A Christmas Carol* with aerialists, fire breathers and a trampoline wall, is at ExCeL's ICC Auditorium (Prince Regent, DLR) at 6pm on 23 December, 11am and 3pm on 24 December, 1pm and 6pm on 27 December and 1pm and 5pm on 28 December. Booking four or more seats together takes £25 off each. {until=2026-12-28}
-
 **[Cirque Alice](https://www.southbankcentre.co.uk/whats-on/cirque-alice/)**, an acrobatic *Alice in Wonderland* from the creators of *Circus 1903*, is at the Royal Festival Hall by Waterloo to 3 January 2027. It lasts about two hours, with some seats on the stage. {until=2027-01-03}
 
 ### The Vaults

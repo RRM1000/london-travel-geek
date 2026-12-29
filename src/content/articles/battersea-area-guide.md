@@ -3,7 +3,7 @@ title: "Battersea Area Guide: The Power Station, the Park and the Pagoda"
 seoTitle: "Battersea Guide: Power Station, Chimney Lift & the Park"
 description: "A complete Battersea guide: inside the restored Power Station, the Chimney Lift ride up the chimney, Battersea Park and the Peace Pagoda, and the new Tube link."
 publishedAt: 2026-08-18
-updatedAt: 2026-12-27
+updatedAt: 2026-12-29
 reviewBy: 2027-01-04
 sites:
   - london
@@ -189,6 +189,8 @@ South-west past the park is **old Battersea**, low-rise and unconnected to the r
 Kibou on Northcote Road is in our [sushi restaurants guide](/articles/best-sushi-restaurants-london/).
 
 At Christmas the Power Station adds a riverside skate trail and winter food huts in Malaysia Square; see our [London Christmas markets guide](/articles/christmas-markets-london/).
+
+The Power Station's free **Light Festival** runs from 21 January to 21 February 2027, with six light works inside and along the river; see our [Battersea Power Station guide](/articles/battersea-power-station-guide/#whats-on-winter-202627). {until=2027-02-21}
 
 Bread Street Kitchen and Street Pizza, both Gordon Ramsay restaurants at the Power Station, are in our [Gordon Ramsay restaurants guide](/articles/gordon-ramsay-restaurants-london/).
 

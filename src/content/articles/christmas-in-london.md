@@ -3,7 +3,7 @@ title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-27
+updatedAt: 2026-12-29
 reviewBy: 2027-01-04
 sites:
   - london
@@ -109,8 +109,6 @@ These are paid, walk-through experiences.
 
 **[Kensington Palace](/articles/kensington-palace-guide/)** has **Victoria's Countryside Christmas** from 25 November to 3 January, included in admission (adult £16.00); the palace is closed Mondays, Tuesdays and 24–26 December.
 
-**Chelsea Winter Village & Illuminations**, at the Royal Hospital Chelsea, is an outdoor light trail — 1.5km, 45–75 minutes — running **25 November – 28 December 2026**, with timed entry to the trail from 4:30pm and closed on Christmas Day. Adult tickets are **£18 to £29.95** and children's £12 to £19.95, depending on the date and time; the Winter Village around it is free to enter.
-
 **Outside London, the [Blenheim Palace light trail](/articles/blenheim-palace-day-trip/#christmas-at-blenheim-palace)** in Oxfordshire runs to **3 January 2027**, closed on Christmas Day: more than a million lights, an hour to an hour and a half to walk, and **£25 to £36** for an adult depending on the date. {until=2027-01-03}
 
 **What has gone:** Kenwood House's Neverland trail on Hampstead Heath has been **cancelled for 2026** after weak ticket sales.
@@ -194,10 +192,6 @@ It runs from **6 November 2026 to 2 January 2027** at 7-9 Beaumont Avenue, W14 9
 
 > ⚠️ **The final 2026 ticket release is on sale** through the [Lost Estate's booking page](https://christmasfeast.thelostestate.com/).
 
-### Scrooge: Cirque Extravaganza, ExCeL London
-
-**23, 24, 27 and 28 December 2026.** A Christmas Carol told by aerialists, acrobats, a trampoline wall and fire breathers in the ICC Auditorium at ExCeL, billed by the organiser as a family show. Every performance draws one seat number, and the holder wins £1,000 cash on stage. It warns of water effects, loud noises, strobe lights and pyrotechnics. Seats are sold in bands: Christmas Eve's Band A is £124.99 and Band B £94.99, each £25 cheaper per ticket for four or more. [Dates and tickets](https://scroogecirque.com/london).
-
 ### Cirque Alice, Royal Festival Hall
 
 **12 December 2026 – 3 January 2027.** An acrobatic *Alice in Wonderland* from the creators of *Circus 1903*, in its European premiere, with aerialists, contortionists and puppetry set to reworked classical hits. A two-hour show the producers describe as suitable for all ages, with on-stage seating sold as well. [Dates and tickets](https://www.southbankcentre.co.uk/whats-on/cirque-alice/).
@@ -217,12 +211,6 @@ It runs from **6 November 2026 to 2 January 2027** at 7-9 Beaumont Avenue, W14 9
 ## Christmas for children
 
 These shows are built for children, and they book earlier than anything else in this guide. Grottos and ice rinks are further up the page.
-
-### Wundrful World of Christmas, ExCeL London
-
-**Selected days until 24 December 2026.** A timed walk-through for **three to eight-year-olds** and their adults, in Immerse LDN on ExCeL's waterfront, three minutes' walk from Custom House (Elizabeth line and DLR). Children ride a lift to the North Pole, cross an Enchanted Forest, sort toys in the Elves' Workshop, meet Mrs Claus in her kitchen and then Santa, with a photo taken at the end, and every child gets a small gift. It takes about 50 minutes, and the Elves' Playground afterwards (light installations, gentle fairground rides, food stalls) adds at least another 30.
-
-**Adults £29.90 off-peak and £34.90 at peak; children £24.90 and £29.90.** A family pass for four or five (no more than two adults) is £24.90 a head off-peak and £29.90 at peak. Every child needs a ticket, babies included, though under-12-month tickets are free. Rides, food and Santa photo prints cost extra, the venue takes cards only, and pushchairs are left outside the walk-through. [Dates and tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas).
 
 ### Pinocchio, Shakespeare's Globe
 
@@ -282,9 +270,7 @@ Our [carol services guide](/articles/carol-services-evensong-london/) lists whic
 
 ### Carols in the concert halls
 
-**The Barbican Hall has two more evenings in Raymond Gubbay's Christmas season:** **Christmas with King's College Choir** on Monday 21 December at 7.30pm (from £27.50) and **Candlelit Carols** with the Mozart Festival Orchestra on Tuesday 22 December at 7.30pm (from £27). Book [King's College Choir](https://www.barbican.org.uk/whats-on/2026/event/christmas-with-kings-college-choir) or [Candlelit Carols](https://www.barbican.org.uk/whats-on/2026/event/candlelit-carols). {until=2026-12-22}
-
-Our [Christmas shows guide](/articles/christmas-shows-london/#christmas-concerts-and-carols) has the full list of Christmas concerts.
+The [listings in our Christmas shows guide](/articles/christmas-shows-london/#every-christmas-show-in-the-listings) have the concerts still to come.
 
 <div data-stay-strip></div>
 
@@ -318,7 +304,7 @@ Hotels run festive tea menus, usually from early November to the first week of J
 
 ## What's open on Christmas Day
 
-**Almost nothing opens on Christmas Day and no TfL service runs, so pick things you can walk to.** Every market in this guide, Winter Wonderland, Christmas at Kew, Chelsea Winter Village and all six outdoor ice rinks close for the day. This is what opened in 2026:
+**Almost nothing opens on Christmas Day and no TfL service runs, so pick things you can walk to.** Every market in this guide, Winter Wonderland, Christmas at Kew and all six outdoor ice rinks close for the day. This is what opened in 2026:
 
 - **Six Vue cinemas, 2pm to 10pm** ([Vue](https://www.myvue.com/news-competitions/christmas-at-vue-2026)): Vue West End in Leicester Square, Westfield London in Shepherd's Bush, Westfield Stratford City, Finchley North, Croydon Purley Way and Romford. Vue West End is the one in walking distance of most central hotels.
 - **Restaurants and hotel dining rooms**, on a fixed menu paid in advance, from about £45 to £670 a head. [Christmas dinner in London, and what it costs →](/articles/christmas-day-restaurants-london/)

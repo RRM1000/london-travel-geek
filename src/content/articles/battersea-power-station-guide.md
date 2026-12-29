@@ -3,7 +3,7 @@ title: "Battersea Power Station: The Chimney Lift, Turbine Halls, Arches Lane an
 seoTitle: "Battersea Power Station: Chimney Lift, Shops & Food"
 description: "Battersea Power Station is free to enter: the Chimney Lift up the north-west chimney from £16, Turbine Halls A and B, Control Room B, Arches Lane, the riverside, Glide and Christmas events, and how to get there."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-27
+updatedAt: 2026-12-29
 reviewBy: 2027-01-04
 sites:
   - london
@@ -182,6 +182,7 @@ The Power Station lists more than 50 places to eat and drink. These are the ones
 - **Winter Warmers, until 3 January 2027:** food and drink huts in Malaysia Square. {until=2027-01-03}
 - **Horrible Histories Live at the Museum, until 3 January 2027:** at NEON, 2 Circus Road East. {until=2027-01-03}
 - **New Year's Eve, 31 December:** Control Room B's Silent Disco Ball and Joia's Cirque de JOIA party. {until=2026-12-31}
+- **[The Light Festival](https://batterseapowerstation.co.uk/events/the-light-festival/), 21 January to 21 February 2027:** six free light works in and around the building, including a ring of light over the water on the riverwalk and Aurora, a forest of glowing strands in Turbine Hall A. Performers walk the riverside on the first two weekends. {until=2027-02-21}
 
 ![A Christmas tree with red, gold and silver baubles at the foot of the Power Station's brick towers and two chimneys](../../assets/articles/battersea-power-station/christmas-tree.jpg)
 

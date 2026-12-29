@@ -168,6 +168,6 @@ The regular timetable resumes on Saturday 2 January 2027; until then the [Christ
 
 ## Other ways to hear the music
 
-- **Christmas concert listings:** the [Christmas shows guide](/articles/christmas-shows-london/#christmas-concerts-and-carols) lists the paid concerts in the Barbican, Cadogan Hall and elsewhere.
+- **Christmas concert listings:** the [Christmas shows guide](/articles/christmas-shows-london/#every-christmas-show-in-the-listings) lists the paid concerts in the Barbican, Cadogan Hall and elsewhere.
 - **Winter evenings out:** [things to do in London in December](/articles/things-to-do-in-london-in-december/) puts the carols alongside the lights, the pantos and what shuts on Christmas Day.
 - **If you are here after Christmas:** St Martin-in-the-Fields has Epiphany Carols on Sunday 10 January 2027 at 5pm, and the [January guide](/articles/things-to-do-in-london-in-january/) covers what else is on.

@@ -56,6 +56,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 | Thu 18 to Mon 22 Feb | London Fashion Week | Shows invitation-only |
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm | Ticketed |
 | Sun 21 Feb | Light and Magic closes at Tate Modern | £20 |
+| Sun 21 Feb | Last night of the Light Festival at Battersea Power Station | Free |
 | Tue 23 Feb | RMT Tube strike called, from noon | — |
 | Thu 25 Feb | RMT Tube strike called, from noon; Monet: Painting Time opens at Tate Modern | £26 |
 | Fri 26 to Sun 28 Feb | Motorsport Expo at ExCeL | Ticketed |
@@ -147,6 +148,10 @@ Button: Book tickets | https://www.londonboxoffice.co.uk/pirates-of-the-caribbea
 ### Still running
 
 **Van Eyck: The Portraits** at the National Gallery runs to 11 April, **Peggy Guggenheim in London** at the Royal Academy to 14 March, and **Vanessa Bell & Duncan Grant: Inside Bloomsbury** at Tate Britain to 11 April. The British Museum's free **Multiplied wonders: Italian Renaissance woodcuts** runs to 21 March. The **Bayeux Tapestry** at the British Museum is sold out to 31 March; tickets for April to July are due for release in early 2027 on the [British Museum's page](https://www.britishmuseum.org/exhibitions/bayeux-tapestry), and our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/) has the prices. **Rooms 6b, 7 and 8 at the British Museum are closed from 8 to 19 February.** The free museums are in our [best museums guide](/articles/best-museums-london/), and the year's openings are in [London exhibitions 2027](/articles/london-exhibitions-2027/).
+
+## The Light Festival at Battersea Power Station — to 21 February
+
+**Six light works stand in and around Battersea Power Station until Sunday 21 February, all free.** They include a ring of light over the water on the riverwalk and Aurora, a forest of glowing strands in Turbine Hall A. The [Light Festival page](https://batterseapowerstation.co.uk/events/the-light-festival/) has the details, and our [Battersea Power Station guide](/articles/battersea-power-station-guide/) has the rest of the building.
 
 ## Ice skating
 

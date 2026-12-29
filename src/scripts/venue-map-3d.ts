@@ -22,6 +22,8 @@ interface Unit {
   until?: string;
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
+/** A numbered stop on a trail through the venue (data/3d-maps/trails/<article>.json), drawn on every level. */
+interface TrailStop { n: number; name: string; note?: string; level: string; point: LonLat; anchor?: string }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
 interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park" | "station"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string; /** Show in one view only: "3d" (true-height) or "levels" (a single level). */ view?: "3d" | "levels"; /** Metres above the street, for a label on something tall (a chimney top). */ height?: number }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
@@ -55,7 +57,7 @@ interface VenueContext {
 }
 interface VenueData {
   slug: string; name: string; levels: Level[]; outlines: Outline[];
-  units: Unit[]; facilities?: Facility[]; context?: VenueContext;
+  units: Unit[]; facilities?: Facility[]; trail?: TrailStop[]; context?: VenueContext;
   /** The level at street height; see streetLevel in SCHEMA.md. */
   streetLevel?: string;
   /** Name of the all-levels view; with level elevations it is a true-height 3D view. */
@@ -964,6 +966,23 @@ export function mountVenueMap(root: HTMLElement) {
     facRecs.push(rec);
   }
 
+  // ---- trail stops: numbered pins, in the scene rather than a level so they show on every floor ----
+  for (const s of data.trail ?? []) {
+    const c = proj(s.point);
+    const el = document.createElement("button");
+    el.type = "button";
+    el.className = "vm-stop";
+    el.textContent = String(s.n);
+    el.title = `${s.n}. ${s.name}`;
+    el.setAttribute("aria-label", `Stop ${s.n}: ${s.name}`);
+    const obj = new CSS2DObject(el);
+    obj.position.set(c.x, 6, c.y);
+    obj.renderOrder = 10;
+    scene.add(obj);
+    ctxReserved.push({ o: obj, half: 15 });
+    el.addEventListener("click", (e) => { e.stopPropagation(); selectStop(s, new THREE.Vector3(c.x, 0, c.y)); });
+  }
+
   // Pulsing ring under whatever is selected.
   const halo = new THREE.Mesh(
     new THREE.RingGeometry(0.82, 1, 64),
@@ -1005,7 +1024,7 @@ export function mountVenueMap(root: HTMLElement) {
   }
   const fitDistance = () => {
     const fit = span / (2 * Math.tan((camera.fov * Math.PI) / 360)) / Math.min(camera.aspect, 1);
-    return fit * (activeLevel === "all" ? 0.75 : 0.62) * (camera.aspect < 1 ? 1.3 : 1);
+    return fit * (activeLevel === "all" ? 0.75 : 0.62) * (camera.aspect < 1 ? (data.trail ? 2.1 : 1.3) : 1); // a trail needs its end stops in view on a phone
   };
   const levelY = () => (activeLevel === "all" && !realStack ? (stacked.length - 1) * LEVEL_GAP * 0.4 : 0);
   const homeAz = ((data.home?.azimuth ?? 0) * Math.PI) / 180;
@@ -1205,6 +1224,24 @@ export function mountVenueMap(root: HTMLElement) {
     placeHalo(levelGroups.get(fr.f.level)!.group, fr.centre, 5);
     setUrl(null);
     if (fly) { const dist = camera.aspect < 1 ? 90 : 60; flyTo(besideCard(fr.centre, dist), dist); }
+    applyState();
+  }
+
+  function selectStop(s: TrailStop, centre: THREE.Vector3) {
+    selected = null;
+    selectedFac = null;
+    if (!levelShown(s.level) || activeLevel === "all") setLevel(s.level, false);
+    showCard(`
+      <div class="vm-card__head">
+        <span class="vm-stop vm-stop--inline">${s.n}</span>
+        <div class="vm-card__title"><strong>${esc(s.name)}</strong><span>${esc(s.note ?? "")}</span></div>
+        ${closeBtn}
+      </div>
+      ${s.anchor ? `<p><a href="${esc(s.anchor)}">Read about this stop</a></p>` : ""}`);
+    placeHalo(levelGroups.get(s.level)!.group, centre, 9);
+    setUrl(null);
+    const dist = camera.aspect < 1 ? 260 : 190;
+    flyTo(besideCard(centre, dist), dist);
     applyState();
   }
 
