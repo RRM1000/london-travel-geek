@@ -171,7 +171,7 @@ document.addEventListener("click", (e) => {
     return;
   }
   put(item);
-  track("save_item", { kind: item.id[0], item: item.name.slice(0, 80) });
+  track("save_item", { kind: item.id[0], label: item.name.slice(0, 80) }); // "label" is a dimension GA4 already reports
   const n = saved().length;
   if ((n === 3 || n % 10 === 0) && !link()) toast(`${n} saved, on this device only.`, { text: "Get it on your other devices", href: "/my-list/#email" });
   else toast("Saved to your list.", { text: "View my list", href: "/my-list/" });

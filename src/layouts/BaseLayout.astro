@@ -437,10 +437,9 @@ const jsonLd = JSON.stringify(
           });
       }
       // Local previews must not load GetYourGuide widgets: each load counts in the
-      // partner statistics. Add ?gyg=1 to a local address to see them.
+      // partner statistics. The script itself is only in the live build, further down.
       if (
-        /^(localhost|127\.0\.0\.1)$/.test(location.hostname) &&
-        !/[?&]gyg=1/.test(location.search)
+        /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
       ) {
         document
           .querySelectorAll("[data-gyg-widget]")
@@ -450,13 +449,17 @@ const jsonLd = JSON.stringify(
           });
       }
     </script>
-    <script
-      is:inline
-      async
-      defer
-      src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"
-      data-gyg-partner-id="WWP7I0R"
-    ></script>
+    {/* GetYourGuide's script reports every page it loads on, widgets or not, so only the
+        live build carries it. Local and preview builds leave it out. */}
+    {indexingEnabled && (
+      <script
+        is:inline
+        async
+        defer
+        src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"
+        data-gyg-partner-id="WWP7I0R"
+      ></script>
+    )}
     {/*
       Ticketmaster links carry the plain address in the HTML; this file swaps in the
       affiliate one when a reader clicks. Only pages with such a link load it. It must
