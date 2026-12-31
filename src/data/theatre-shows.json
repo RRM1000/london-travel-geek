@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-31",
  "shows": [
   {
    "slug": "32-peak-street",
@@ -782,6 +782,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "chamber",
+   "name": "Chamber",
+   "venue": "Park Theatre",
+   "venueSlug": "park-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-10-28",
+   "pressNight": "2027-11-02",
+   "opening": "2027-10-28",
+   "closing": "2027-11-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "charlie-and-the-chocolate-factory-the-musical",
    "name": "Charlie and the Chocolate Factory The Musical",
    "venue": "London Coliseum",
@@ -808,6 +823,21 @@
    "pressNight": null,
    "opening": "2027-02-05",
    "closing": "2027-02-13",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "chickadee",
+   "name": "CHICKADEE",
+   "venue": "The Other Palace",
+   "venueSlug": "the-other-palace",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-02-23",
+   "pressNight": null,
+   "opening": "2027-02-23",
+   "closing": "2027-03-07",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -853,6 +883,21 @@
    "pressNight": null,
    "opening": "2026-12-18",
    "closing": "2027-01-23",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "cie-modo-grosso-tout-rien",
+   "name": "Cie Modo Grosso: Tout / Rien",
+   "venue": "Barbican Theatre",
+   "venueSlug": "barbican-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-12",
+   "closing": "2027-01-16",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1232,6 +1277,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "dog-man-the-musical-queen-elizabeth-hall",
+   "name": "Dog Man: The Musical",
+   "venue": "Queen Elizabeth Hall",
+   "venueSlug": "queen-elizabeth-hall",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-07-29",
+   "closing": "2027-08-15",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "dracula-2027",
    "name": "Dracula",
    "venue": "Adelphi Theatre",
@@ -1378,6 +1438,21 @@
    "pressNight": null,
    "opening": "2027-01-28",
    "closing": "2027-03-06",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "exit",
+   "name": "Exit",
+   "venue": "Queen Elizabeth Hall",
+   "venueSlug": "queen-elizabeth-hall",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-06-04",
+   "closing": "2027-06-06",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1877,6 +1952,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "iam-presents-marty-gleeson-dog-ear",
+   "name": "IAM presents Marty Gleeson: Dog Ear",
+   "venue": "Soho Theatre",
+   "venueSlug": "soho-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-18",
+   "closing": "2027-01-23",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "il-trittico",
    "name": "Il trittico",
    "venue": "Royal Opera House",
@@ -2102,6 +2192,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "jajas-african-hair-braiding-lyric-hammersmith",
+   "name": "Jaja’s African Hair Braiding",
+   "venue": "Lyric Hammersmith",
+   "venueSlug": "lyric-hammersmith",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-28",
+   "closing": "2027-02-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "jeeves-and-wooster-in-perfect-nonsense",
    "name": "Jeeves and Wooster in Perfect Nonsense",
    "venue": "Richmond Theatre",
@@ -2293,6 +2398,21 @@
    "pressNight": null,
    "opening": "2027-03-01",
    "closing": "2027-03-06",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "kin",
+   "name": "Ķīn",
+   "venue": "Sadler's Wells East",
+   "venueSlug": "sadlers-wells-east",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-20",
+   "closing": "2027-01-23",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2938,6 +3058,21 @@
    "pressNight": null,
    "opening": "2027-03-10",
    "closing": "2027-04-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "mrs-macbeth",
+   "name": "Mrs Macbeth",
+   "venue": "Riverside Studios",
+   "venueSlug": "riverside-studios",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-02",
+   "closing": "2027-01-14",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -4213,6 +4348,21 @@
    "pressNight": null,
    "opening": "2027-09-09",
    "closing": "2027-10-16",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-comedy-about-spies-new-wimbledon-theatre",
+   "name": "The Comedy About Spies",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-09-28",
+   "closing": "2027-10-02",
    "bookingFrom": null,
    "priorityFrom": null
   },
