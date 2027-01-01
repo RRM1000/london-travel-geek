@@ -5,7 +5,8 @@ description: "Coal Drops Yard, Canary Wharf, Eccleston Yards and Exchange Square
 heroImage: "../../assets/articles/eat-outside-london/coal-drops-yard-summer.jpg"
 heroImageAlt: "Crowds eating at red bistro tables under the curved roofs of Coal Drops Yard, with a summer stage at the far end and people on the brick arch balconies above"
 publishedAt: 2026-06-03
-updatedAt: 2026-12-22
+updatedAt: 2027-01-01
+reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -387,7 +388,7 @@ The newest part of Camden Market, reopened in stages from 2021 into restored rai
 What to eat: Street food traders and bars
 Price: £
 Opening times: Tue–Wed 2–10.30pm, Thu–Sat noon–11pm
-Closed: Sunday and Monday
+Closed: Sunday and Monday; shut until 20 January 2027
 In winter: Stretch tents, heaters and an indoor space
 Where: 1 min from London Bridge
 Button: Visit the website | https://www.vinegaryard.london/
@@ -492,7 +493,7 @@ London's food markets mostly don't have good outdoor seating, and the famous one
 | **Borough Market** | Tue–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm, **closed Monday** except in December | No. Borough Market Kitchen — the street-food end, behind Roast — is a large covered space with communal tables and stepped bench seating |
 | **Old Spitalfields** | Mon–Wed & Fri 10am–8pm, Thu 8am–6pm (antiques), Sat 10am–6pm, Sun 10am–5pm | No. A covered Victorian hall under an iron-and-glass roof |
 | **Seven Dials Market** | Mon–Tue 11am–10pm, Wed–Sat 11am–11pm, Sun 11am–9pm | Mostly no. Indoors in the old Thomas Neal banana warehouse; a limited number of tables on Earlham Street outside are first come, first served, uncovered, and close at 10pm |
-| **Canopy Market, King's Cross** | To 23 December: Tue–Wed noon–7pm, Thu–Fri noon–8pm, Sat–Sun 11am–6pm | No. Under the steel-and-glass West Handyside Canopy |
+| **Canopy Market, King's Cross** | Wed noon–7pm and Thu noon–8pm (street food only), Fri noon–8pm, Sat–Sun 11am–6pm | No. Under the steel-and-glass West Handyside Canopy |
 | **Camden, Hawley Wharf** | Daily | Halfway. Covered food courts, open canal-side space beside them |
 | **Boxpark Wembley** | Daily 9am–11pm | No. An indoor food hall on Olympic Way |
 | **Maltby Street** | Sat 10.30am–5pm, Sun 11am–4pm | **Yes.** An open alley between the arches |
@@ -514,7 +515,7 @@ Everything on this page is pleasant in July. This is the shorter list that survi
 - **Vinegar Yard** — most of the site under stretch tents from late autumn, with heaters.
 - **Flat Iron Square** — a heated garden that runs through the winter, plus a heated outdoor screen.
 - **Pop Brixton** — weather-proofed to stay open all year.
-- **Broadgate Circle** — deep, enclosed and heated by the restaurants around it; the ice rink at Exchange Square gives you a reason to be there in December.
+- **Broadgate Circle** — deep, enclosed and heated by the restaurants around it.
 - **Canary Wharf** — ROKA, Boisdale and Caravan all run heaters or hand out blankets, and The Sipping Room puts up igloos.
 - **Crossrail Place Roof Garden** — indoors, warm and free, which is why it is on the list.
 

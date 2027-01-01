@@ -5,7 +5,7 @@ description: "Where to eat from Michelin's 2026 Bib Gourmand list in London: wha
 heroImage: "../../assets/articles/best-sri-lankan-restaurants-london/hoppers-devilled-and-roti.jpg"
 heroImageAlt: "An overhead spread at Hoppers on a dark wooden table: red-spiced devilled meat with curry leaves, a bowl of crisps, two pots of sambol, and a folded roti with a pot of curry sauce"
 publishedAt: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2027-01-01
 reviewBy: 2027-01-07
 sites: [london]
 canonicalSite: london

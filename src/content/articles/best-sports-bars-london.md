@@ -5,9 +5,9 @@ description: "London's sports bars and pubs with screens, ranked by how many ind
 heroImage: "../../assets/articles/best-sports-bars-london/greenwood-victoria.jpg"
 heroImageAlt: "The Greenwood sports pub entrance and terrace under green awnings in Victoria"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-04
+updatedAt: 2027-01-01
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-31
+reviewBy: 2027-01-21
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -705,7 +705,7 @@ A Young's pub with a large beer garden of tiki-style huts, which DesignMyNight d
 ```venue-card
 Shows: The Six Nations and other tournaments
 Opening times: From 2pm Tue–Wed, 12pm Thu–Sat
-Closed: Sunday and Monday
+Closed: Sunday and Monday; shut until 20 January 2027
 Where: 72–82 St Thomas Street, SE1, beside London Bridge station
 Booking: easy
 Button: Book a table | https://www.vinegaryard.london/reservations

@@ -3,7 +3,7 @@ title: "Afternoon Tea Bus Tours in London Compared: Routes, Menus, Prices"
 seoTitle: "Afternoon Tea Bus Tours in London Compared"
 description: "Every afternoon tea bus tour sold on GetYourGuide, compared: Brigit's Bakery and its Paddington, Peppa Pig and Christmas buses, the Great British tour and the Prosecco bus, plus Bustronome. Routes, menus, dietary options, prices with and without fizz, and ratings."
 publishedAt: 2026-11-09
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -65,7 +65,7 @@ Note: Prices are for one adult. None of the buses lets you hop off.
 | Brigit's Paddington bus | £48 | not listed | Northumberland Avenue, Trafalgar Square | 4.6 from 212 |
 | Brigit's Peppa Pig bus | £48 | not listed | Temple, Victoria Embankment | 4.4 from 249 |
 | Brigit's PAW Patrol bus | £48 | not listed | Northumberland Avenue, Corinthia Hotel | 4.3 from 19 |
-| Brigit's Christmas Lights bus | £59 | Bubbly option | Victoria Coach Station | 4.3 from 457 |
+| Brigit's Christmas Lights bus | £59 | Bubbly option | Victoria Coach Station | 4.3 from 457 {until=2027-01-05} |
 | Bustronome glass-roofed bus | £75, or £95 with bottomless Prosecco | £95 bottomless | Coach Bay 40B, Victoria Embankment | not listed |
 
 Brigit's sells fizz by the glass or bottle on its own booking page, in advance only, and asks for photo ID with alcohol under its Challenge 25 policy. Its tables seat up to four, so a party of five books two tables. Where the table says "not listed", the operator's page does not say.
@@ -83,7 +83,7 @@ The bus leaves from **Gate 0 inside Victoria Coach Station**, 164 Buckingham Pal
 ![A red Brigit's Bakery Routemaster seen from the front on a tree-lined road, with Brigit's Afternoon Tea on its upper deck panel](../../assets/articles/afternoon-tea-bus-tours-london/brigits-routemaster.jpg)
 *A Brigit's Bakery Routemaster. Photo: [Brigit's Bakery](https://commons.wikimedia.org/wiki/File:Brigit%27s_Bakery_Afternoon_Tea_Sightseeing_tour_of_London_on_an_original_Routemaster_double_decker_London_red_bus_in_front_of_the_London_Eye._06.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**The menu** is five savouries, four cakes and a scone. On the festive menu the savouries are a mini spinach, feta and tomato quiche, a sablé with avocado, peas and parmesan, cucumber and cream cheese on basil bread, turkey and cranberry in a brioche bun and a salmon and cucumber pretzel. The cakes are a hazelnut choux, a peppermint chocolate tart, a coconut pannacotta dome and a chocolate cupcake, and the scone is plain, with clotted cream and jam. Tea is Birchall's, with a list of ten, plus coffee, hot chocolate and juice. Brigit's says menus are seasonal and vary.
+**The menu** is five savouries, four cakes and a scone. The savouries are a mini spinach, feta and tomato quiche, a sablé with avocado, peas and parmesan, cucumber and cream cheese on basil bread, turkey and cranberry in a brioche bun, and a salmon and cucumber pretzel. The cakes are a hazelnut choux, a peppermint chocolate tart, a coconut pannacotta dome and a chocolate cupcake, and the scone is plain, with clotted cream and jam. Tea is Birchall's, with a list of ten, plus coffee, hot chocolate and juice. Brigit's says menus are seasonal and vary.
 
 **Dietary options.** Vegetarian and halal teas cost the same as the traditional one. Vegan and gluten-free teas cost **£3 more** and need notice by email to bus@b-bakery.com at least **72 hours** ahead. Brigit's **cannot cater** for nut-free or peanut-free diets, coeliacs, or a gluten-free tea that is also vegan or dairy-free, and says the gluten-free menu may contain traces.
 
@@ -113,7 +113,6 @@ All three offer traditional, vegetarian, vegan, gluten-free and halal teas, with
 
 - **Christmas Lights Afternoon Tea** · *£59 · 4.3 from 457 reviews · <a href="https://www.getyourguide.com/activity/-t226702?partner_id=WWP7I0R&amp;cmp=afternoon-tea-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*. Runs to 5 January 2027, with departures at 14:30, 17:00 and 19:30 from Victoria Coach Station, from age 5. Brigit's own page asks from £45 adult and £37 child. The festive menu has a mini spinach quiche, a coconut and cardamom tart and a Christmas chocolate cupcake. {until=2027-01-05}
 - **Grinchmas** · *£64 · no reviews yet · <a href="https://www.getyourguide.com/activity/-t1151764?partner_id=WWP7I0R&amp;cmp=afternoon-tea-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*. Runs daily to 31 January 2027 at 13:00, 15:30 and 18:00 from Northumberland Avenue, outside the Corinthia Hotel, for ages 5 and over. Brigit's own page asks from £50 adult and £42 child. {until=2027-01-31}
-- **The Cat in the Hat** · *£64 · no reviews yet · <a href="https://www.getyourguide.com/activity/-t1521468?partner_id=WWP7I0R&amp;cmp=afternoon-tea-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*. Runs daily to 31 December 2026 at the same times and from the same stop as the Grinchmas bus, for ages 4 and over. Brigit's own page asks from £50 adult and £42 child. {until=2026-12-31}
 
 ## The other GetYourGuide buses
 

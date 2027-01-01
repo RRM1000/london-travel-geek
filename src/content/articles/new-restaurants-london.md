@@ -3,8 +3,8 @@ title: "New Restaurants in London: What Opened from October to December 2026, an
 seoTitle: "New Restaurants in London: December 2026 Openings"
 description: "London's new restaurants, bars and cafés: Tom Booton's Ralphie's, Lenny's New Haven pizza, Dishoom Borough, Wright Brothers Covent Garden, Din Tai Fung King's Cross, and the closures."
 publishedAt: 2026-11-24
-updatedAt: 2026-12-27
-reviewBy: 2027-01-08
+updatedAt: 2027-01-01
+reviewBy: 2027-01-09
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -14,22 +14,22 @@ heroImage: "../../assets/articles/new-restaurants-london/old-compton-street-soho
 heroImageAlt: "Diners at pavement tables under the flower-covered blue awnings of Old Compton Brasserie on Old Compton Street in Soho, early evening"
 faq:
   - q: "What are the new restaurants in London for December 2026?"
-    a: "Din Tai Fung opened its King's Cross dumpling restaurant on 1 December 2026, and Caravan opened at the Southbank Centre and Big Has opened Liman, a Turkish Cypriot grill on Green Lanes, on 3 December. Tiernan & Sons, an Irish pub in the old Black Axe Mangal, and Alley Cats' Battersea Rise pizzeria followed on 5 December, and Santo Cielo's Holborn sandwich shop on 8 December. Bancone's Oxford Street pasta restaurant opened on 8 December, Mr Dumpling in Chinatown on 14 December and The Hero's Return, a riverside pub at Battersea Power Station, on 16 December. Chez Wan, a Chinese and Vietnamese wine bar in Dalston, is new in December 2026 too."
+    a: "Din Tai Fung opened its King's Cross dumpling restaurant on 1 December 2026, and Caravan opened at the Southbank Centre and Big Has opened Liman, a Turkish Cypriot grill on Green Lanes, on 3 December. Tiernan & Sons, an Irish pub in the old Black Axe Mangal, and Alley Cats' Battersea Rise pizzeria followed on 5 December, and Santo Cielo's Holborn sandwich shop on 8 December. Bancone's Oxford Street pasta restaurant opened on 8 December and The Hero's Return, a riverside pub at Battersea Power Station, on 16 December. Chez Wan, a Chinese and Vietnamese wine bar in Dalston, is new in December 2026 too."
   - q: "Which new restaurants open in London in January 2027?"
-    a: "Kuchisabi at The Marquee Moon in Dalston opens on 8 January 2027, Homer Lobster in Soho on 11 January, Land's chocolate café in Hoxton on 14 January, Lucca in Chelsea on 15 January and Akoko, in its new home on Wells Street, on 21 January. Adelia in Clapham and Digby's Bar in Marylebone are due in January 2027 too."
+    a: "Mr Dumpling's Chinatown restaurant has its soft launch from 4 to 6 January 2027. Kuchisabi at The Marquee Moon in Dalston opens on 8 January 2027, Homer Lobster in Soho on 11 January, Land's chocolate café in Hoxton on 14 January, Lucca in Chelsea on 15 January and Akoko, in its new home on Wells Street, on 21 January. Adelia in Clapham and Digby's Bar in Marylebone are due in January 2027 too."
   - q: "Which new London restaurants opened in November 2026?"
     a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
     a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, Planque in Haggerston served its last dinner on 19 December and e5 Bakehouse in London Fields traded for the last time on 20 December. Three more go in January 2027: Dinner by Heston Blumenthal on 9 January, Mambow in Clapton on 30 January and Brooklands by Claude Bosi at The Peninsula."
 ---
 
-<!-- Monthly page: refreshed near the end of each month. This edition (27 December 2026) covers openings from mid-October to December 2026, plus January and early 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
+<!-- Monthly page: refreshed near the end of each month. This edition (1 January 2027) covers openings from mid-October to December 2026, plus January and early 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
 
-**December 2026.** London's new restaurants, bars and cafés from mid-October to December 2026, the openings due in January and early 2027, and the notable closures. Each entry says what to order and whether you can book.
+**January 2027.** London's new restaurants, bars and cafés from mid-October to December 2026, the openings due in January and early 2027, and the notable closures. Each entry says what to order and whether you can book.
 
 > 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** opened its soup dumpling restaurant at King's Cross on 1 December. **[Tiernan & Sons](#tiernan--sons-highbury)** has turned the old Black Axe Mangal into an Irish pub, and **[The Hero's Return](#the-heros-return-battersea-power-station)** is a new riverside pub at Battersea Power Station. In January, **[Homer Lobster](#homer-lobster-soho)** opens in Soho on the 11th and **[Lucca](#lucca-chelsea)** in Chelsea on the 15th. **[Dinner by Heston Blumenthal](#dinner-by-heston-blumenthal-knightsbridge)** serves its last meal on 9 January.
 
-*Opening dates as announced by the restaurants and the trade press up to 27 December 2026. The page is refreshed at the end of each month.*
+*Opening dates as announced by the restaurants and the trade press up to 1 January 2027. The page is refreshed at the end of each month.*
 
 ---
 
@@ -279,6 +279,8 @@ Button: Visit the website | https://www.dishoom.com/borough/
 
 London's eighth Dishoom fills two floors of the West Wing of the Hop Exchange, with a dining veranda at the back ([Hot Dinners](https://www.hot-dinners.com/2025102714595/Gastroblog/Latest-news/dishoom-borough-market-london-bridge-plans)). The menu is the Bombay café one: a bacon naan roll at breakfast, house black daal, chicken ruby and biryani at dinner. In the evening and at weekends the queue runs 30 minutes to an hour, with free chai while you wait.
 
+It is closed on 5 and 6 January 2027. {until=2027-01-06}
+
 ### Bubala, Covent Garden
 
 *Covent Garden · 14 Garrick Street, WC2E 9BJ · Leicester Square or Covent Garden · opened 19 October 2026 · [website](https://www.bubala.co.uk/)*
@@ -433,20 +435,6 @@ Button: Visit the website | https://www.bancone.co.uk/oxford-street
 
 The pasta group's seventh restaurant is on the ground floor of the old Debenhams on Oxford Street, now called The M Building, and is the first to open there. The menu is Bancone's usual fresh pasta, led by the silk handkerchiefs, wide sheets in walnut butter with a confit egg yolk, plus a dish only this branch has: ravioles du Dauphiné with taleggio, pumpkin and soft herbs, served as one uncut sheet ([Hot Dinners](https://www.hot-dinners.com/2026102615472/Gastroblog/Latest-news/bancone-oxford-street-pasta-restaurant-opening)). More are in [the best Italian restaurants in London](/articles/best-italian-restaurants-london/).
 
-### Mr Dumpling, Chinatown
-
-*Chinatown · 10 Gerrard Street, W1D 5PW · Leicester Square or Piccadilly Circus · opened 14 December 2026 · [Instagram](https://www.instagram.com/mr.dumpling_chinatown/)*
-
-```venue-card
-What to order: Pork and chive or pickled cabbage dumplings
-Opened: 14 December 2026
-Seating: Room for 100
-Where: 10 Gerrard Street, W1D 5PW · Leicester Square or Piccadilly Circus
-Button: See its Instagram | https://www.instagram.com/mr.dumpling_chinatown/
-```
-
-The Goldhawk Road dumpling house has taken over the old Shu Xiang Ge hot pot restaurant for its second branch. The dumplings are the north-eastern Chinese kind, filled with prawn, pork and chive or pork and pickled cabbage, alongside potstickers, noodle soups, xiao long bao and steamed buns ([Hot Dinners](https://www.hot-dinners.com/2026120815586/Gastroblog/Latest-news/mr-dumpling-opening-london-chinatown)). For the rest of the neighbourhood, see [the best food in Chinatown](/articles/best-food-chinatown-london/).
-
 ### Chez Wan, Dalston
 
 *Dalston · 2–4 Tottenham Road, N1 4BZ · Dalston Junction or Haggerston · new in December 2026 · [website](https://www.chezwan.co.uk/)*
@@ -477,11 +465,23 @@ Button: Visit the website | https://www.theherosreturn.pub/
 
 The group behind the pasta restaurant Bancone runs this riverside pub in the old No 29 bar, next to Wright Brothers. The executive chef is Jonathan Woolway, chef-patron of The Shed in Swansea after 17 years at St John, and the menu includes ox heart with hand-cut chips and peppercorn sauce, and cold roast Gower lamb with celeriac remoulade and pickled walnut ([Hot Dinners](https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station)).
 
-On New Year's Eve there is an early family feast with a countdown at 7pm (£75, or £20 for children aged 4 to 12) and an evening feast at £130. {until=2026-12-31}
-
 ---
 
 ## Opening in January and early 2027
+
+### Mr Dumpling, Chinatown
+
+*Chinatown · 10 Gerrard Street, W1D 5PW · Leicester Square or Piccadilly Circus · soft launch 4 to 6 January 2027 · [Instagram](https://www.instagram.com/mr.dumpling_chinatown/)*
+
+```venue-card
+What to order: Pork and chive or pickled cabbage dumplings
+Opens: Soft launch 4 to 6 January 2027
+Seating: Room for 100
+Where: 10 Gerrard Street, W1D 5PW · Leicester Square or Piccadilly Circus
+Button: See its Instagram | https://www.instagram.com/mr.dumpling_chinatown/
+```
+
+The Goldhawk Road dumpling house takes over the old Shu Xiang Ge hot pot restaurant for its second branch, and the soft launch runs from 4 to 6 January ([Hot Dinners](https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/mr-dumpling-chinatown-opening-offer)). The dumplings are the north-eastern Chinese kind, filled with prawn, pork and chive or pork and pickled cabbage, alongside potstickers, noodle soups, xiao long bao and steamed buns ([Hot Dinners](https://www.hot-dinners.com/2026120815586/Gastroblog/Latest-news/mr-dumpling-opening-london-chinatown)). For the rest of the neighbourhood, see [the best food in Chinatown](/articles/best-food-chinatown-london/).
 
 ### Kuchisabi at The Marquee Moon, Dalston
 

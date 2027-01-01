@@ -5,7 +5,7 @@ description: "All six of London's three-Michelin-star restaurants, the rooms wor
 heroImage: "../../assets/articles/special-occasion-restaurants-london/rules-exterior.jpg"
 heroImageAlt: "A vintage green Rolls-Royce parked outside Rules restaurant in Covent Garden, beneath red awnings reading Rules, Est 1798"
 publishedAt: 2026-06-25
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
@@ -413,7 +413,7 @@ A starred restaurant's lunch is the same kitchen and room as dinner for less.
 
 **Set lunches, cheapest first:**
 
-* **La Trompette**, Chiswick — **£45** for three courses, Wednesday to Friday.
+* **La Trompette**, Chiswick — **£45** for three courses, Wednesday to Friday. It reopens after its winter break at 6pm on 13 January 2027.
 * **Chez Bruce**, Wandsworth — **£68.50** for three courses at the standard lunch. The weekday set lunch, **£48.50** in 2026, returns in the new year. The restaurant is closed from 4 January until the evening of 19 January 2027.
 * **Hélène Darroze at The Connaught** — à la carte is served **at lunch only**, and two courses start at about £70, against £230 for the five-course tasting menu: the cheapest three-star lunch on this page.
 * **The Ledbury**, Notting Hill — **£220** for six courses at lunch against **£295** for dinner. A £75 saving on the same kitchen.

@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Draft_House,_Tower_Bri
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-12-19
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-19
 sites: [london]
 canonicalSite: london
@@ -107,7 +107,6 @@ A grand room of reclaimed oak and antique mirrors, with a gin bar of more than 3
 The egg: Traditional, in outdoor-reared pork
 Price: £4.50, or £24.95 for four
 Opening times: Mon–Sat 10am to 8pm, Sun noon to 6pm
-Christmas hours: 9am to 10pm, 14 to 23 December 2026
 Where: 181 Piccadilly, W1A 1ER · Green Park or Piccadilly Circus
 Booking: none | Sold in the food hall, lower ground floor
 Button: Visit the website | https://www.fortnumandmason.com/

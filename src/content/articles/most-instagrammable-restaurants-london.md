@@ -3,9 +3,9 @@ title: "The Most Instagrammable Restaurants in London, Ranked by How Many Lists 
 seoTitle: "Most Instagrammable Restaurants London 2027: Ranked"
 description: "The rooms London's guides keep naming — a Mayfair Greco-Roman fantasy with Damien Hirst marbles, a townhouse of rooms with egg-pod lavatories, a courthouse atrium — and which ones cook as well as they photograph."
 publishedAt: 2026-07-03
-updatedAt: 2026-12-01
+updatedAt: 2027-01-01
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-05
+reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
 heroImage: "../../assets/articles/most-instagrammable-restaurants-london/circolo-popolare-room.jpg"
@@ -207,8 +207,8 @@ Built around **a 24-foot crystal-encrusted Damien Hirst Pegasus** that soars ove
 *£££ · Bloomsbury · 2 min from Tottenham Court Road · Cited by 4 sources · book a few days ahead*
 
 ```venue-card
-What to photograph: The seasonal flowers, dressed for Christmas in December 2026
-What to order: Festive afternoon tea with champagne, £78
+What to photograph: The flowers, which change with the season
+What to order: Afternoon tea on the terrace
 Price: £££
 Opening times: From 12pm Mon–Fri, 11am weekends; to 11.30pm
 Where: 16–22 Great Russell Street, WC1B 3NN · 2 min from Tottenham Court Road
@@ -216,7 +216,7 @@ Booking: ahead | A few days' notice is usually enough
 Button: Book a table | https://www.sevenrooms.com/reservations/dallowayterrace/web?venues=dallowayterrace,thecoralroom
 ```
 
-A botanical terrace at The Bloomsbury Hotel whose installation **changes with the season**, from wisteria in spring to dried autumn foliage. Check what is up before travelling for a specific photograph; in December 2026 it is dressed for Christmas.
+A botanical terrace at The Bloomsbury Hotel whose installation **changes with the season**, from wisteria in spring to dried autumn foliage. Check what is up before travelling for a specific photograph.
 
 ![Dalloway Terrace dressed in dried autumn foliage in copper, cream and gold across the walls and ceiling, with marble tables and rattan chairs](../../assets/articles/most-instagrammable-restaurants-london/dalloway-terrace-autumn.jpg)
 ![The same terrace in summer, green climbing plants and blue flowers on the walls over the same marble tables and rattan chairs](../../assets/articles/most-instagrammable-restaurants-london/dalloway-terrace-summer.jpg)
@@ -465,6 +465,6 @@ Two other guides are worth reading alongside this one: [unusual restaurants](/ar
 
 ## What to know
 
-**Seasonal rooms change.** Dalloway Terrace changes its installation with the season; in December 2026 it is dressed for Christmas.
+**Seasonal rooms change.** Dalloway Terrace changes its installation with the season, so the flowers in someone else's photo may have gone.
 
 **One room, several rooms.** At Sketch, the Gallery, the Lecture Room and the lavatory pods are all "Sketch" to a source.

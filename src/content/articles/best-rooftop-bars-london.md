@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_Sk
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 lastFullCheck: 2026-12-01
 sites: [london]
@@ -165,8 +165,6 @@ Button: Book a table | https://www.sevenrooms.com/explore/12thknot/reservations/
 
 The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked**. The Golden Hour cocktail is Laurent-Perrier, Grey Goose, strawberry and basil.
 
-**It is closed until 30 December 2026**, then opens from 7pm to 2am on New Year's Eve for a ticketed party. {until=2026-12-31}
-
 ## Named by nine sources
 
 Time Out's number one is the **Queen Elizabeth Hall Roof Garden**, which Ugo Arinzeh puts tenth. Her number one is **Brooklands**, the two-Michelin-star dining room at the Peninsula, which closes in January 2027 and which Time Out's bar list leaves out; it is in the [rooftop restaurants guide](/articles/best-rooftop-restaurants-london/).
@@ -191,25 +189,21 @@ Button: Book a table | https://www.sevenrooms.com/reservations/flute
 
 The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls, mirrored ceilings and a palm-frond carpet inside, a landscaped wraparound terrace outside. Life on Mars?, with pisco and Midori, is £19; Back to Black, a Hennessy VSOP sour with coconut and saffron, is £24.
 
-### Coq d'Argent — leaving Bank for One Millennium Bridge
+### Coq d'Argent — reopening at One Millennium Bridge in February
 
-*Bank · roof of No. 1 Poultry · Cited by 9 sources · [venue's site](https://coqdargent.co.uk/)*
+*City · closed until February 2027 · Cited by 9 sources · [venue's site](https://coqdargent.co.uk/)*
 
 ```venue-card
-What to drink: Cloud Nine or the White Gold Martini
-Last night at Bank: New Year's Eve closing party, 31 December 2026
+Opening times: Closed until February 2027
 Reopens: One Millennium Bridge, February 2027
-Where: No. 1 Poultry, Bank, to 31 December 2026; closed until the move
 Button: Visit the website | https://coqdargent.co.uk/
 ```
 
 ![A roof terrace with set tables and parasols among trees and planting, with the City behind.](../../assets/articles/best-rooftop-bars-london/coq-d-argent-the-bank-roof-until-february-2027.jpg)
 
-*The roof terrace at Coq d'Argent, Poultry. Photo: [Coq d'Argent](https://maps.google.com/maps/contrib/115940935511267065976) on Google Maps.*
+*Coq d'Argent's old roof terrace at Poultry. Photo: [Coq d'Argent](https://maps.google.com/maps/contrib/115940935511267065976) on Google Maps.*
 
-After nearly 30 years on the roof of No. 1 Poultry, over the Bank of England, **Coq d'Argent leaves after New Year's Eve 2026 and reopens on a new roof at One Millennium Bridge in February 2027**. Cloud Nine is Belvedere, St-Germain, lychee and Prosecco.
-
-It is closed from 26 to 30 December, and the closing party runs from 4pm to 3am on 31 December. {until=2026-12-31}
+After nearly 30 years on the roof of No. 1 Poultry, over the Bank of England, **Coq d'Argent closed there after New Year's Eve 2026 and reopens on a new roof at One Millennium Bridge in February 2027**.
 
 ### Boundary Shoreditch — Redchurch Street
 
@@ -267,7 +261,7 @@ Button: Book Sweeties | https://www.sevenrooms.com/reservations/sweeties
 
 An open-air roof eleven floors above King's Cross, on the former Camden Town Hall annexe opposite St Pancras. One floor down, **Sweeties** is open: a cocktail bar and discotheque with floor-to-ceiling windows and DJs.
 
-Sweeties is closed 20 to 30 December and 1 to 5 January, with a New Year's Eve party on 31 December from 9pm. {until=2027-01-05}
+Sweeties is closed from 1 to 5 January 2027. {until=2027-01-05}
 
 ### Radio Rooftop — Strand, heated patios, 21 and over
 
@@ -449,8 +443,6 @@ Button: Visit the website | https://jinbolaw.co.uk/
 
 A terrace bar on top of the hotel at 9 Aldgate High Street, looking at Tower Bridge, the Shard, the Walkie Talkie and the Gherkin. There is an indoor bar as well as the terrace. The draw is a cocktail menu built on unusual ingredients, and DJs at weekends.
 
-There is a New Year's Eve party on 31 December 2026. {until=2026-12-31}
-
 ### 1864 Rooftop Bar and Kitchen — igloos on John Lewis
 
 *Oxford Street · 6th floor, John Lewis · Cited by 7 sources · [venue's site](https://1864rooftopbar.co.uk/)*
@@ -498,7 +490,7 @@ Where: Bussey Building, next to Peckham Rye station
 Button: Visit the website | https://busseyrooftopbar.com/
 ```
 
-*JOIA · Battersea · Cited by 7 sources · [Christmas film nights](https://www.designmynight.com/london/bars/battersea/joia/joia-rooftop-christmas-movie-pop-up-dinner-at-artotel-london-battersea-power-station-2?t=tickets)*
+*JOIA · Battersea · Cited by 7 sources · [JOIA's site](https://www.joiabattersea.co.uk/)*
 
 ```venue-card
 Bar: JOIA
@@ -509,8 +501,6 @@ Button: Visit the website | https://www.joiabattersea.co.uk/
 ```
 
 **Bussey** is a tropical-themed roof with pizza and an open shelter over the seats. **JOIA** is the roof of the art'otel at Battersea Power Station, looking at the chimneys. Henrique Sá Pessoa's Portuguese cooking in JOIA and the Perola cocktail bar stay open.
-
-Christmas film nights run on JOIA's roof to 24 December 2026, after dinner in the restaurant, at £75 to £95 a head. {until=2026-12-24}
 
 ## Named by five or six sources
 
@@ -735,6 +725,6 @@ The roof of the Vintry & Mercer hotel on Garlick Hill, between Mansion House and
 - 🌆 **[The Best Views in London](/articles/best-views-london/)** — the free viewpoints and the ticketed ones
 - 🌿 **[Sky Garden Guide](/articles/sky-garden-guide/)** — how the free tickets work
 - 🪑 **[The Best Places to Eat Outside in London](/articles/eat-outside-london/)**
-- 🎄 **[Christmas in London](/articles/christmas-in-london/)** and **[things to do in December](/articles/things-to-do-in-london-in-december/)**
+- ❄️ **[Things to do in January](/articles/things-to-do-in-london-in-january/)** and **[Christmas in London](/articles/christmas-in-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🛍️ **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**, **[Peckham Area Guide](/articles/peckham-area-guide/)** and **[City of London Area Guide](/articles/city-of-london-area-guide/)**

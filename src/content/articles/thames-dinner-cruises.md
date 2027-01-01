@@ -3,7 +3,7 @@ title: "Thames Dinner Cruises Compared: Prices, Piers, Menus and the Bus Alterna
 seoTitle: "Thames Dinner Cruise London: Prices, Piers and Menus"
 description: "City Cruises' three-hour Thames dinner cruise leaves Westminster Pier at 7.45pm every evening, from £79 to £120 a head in late December 2026. The jazz, Elvis and murder mystery nights, the £45 canapé cruise, window tables, dress code, New Year's Eve and the Bustronome dinner bus compared."
 publishedAt: 2026-12-21
-updatedAt: 2026-12-21
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -22,7 +22,7 @@ faq:
   - q: "Are children allowed on Thames dinner cruises?"
     a: "City Cruises sells the dinner, jazz, Elvis and murder mystery cruises as tickets for ages 13 and over. The lunch and afternoon tea cruises take children, with a family ticket. On the Bustronome dinner bus, children up to 12 have their own £50 menu."
   - q: "Is there a Thames dinner cruise on New Year's Eve?"
-    a: "Yes, and they cost several times a normal night. On 31 December 2026 City Cruises runs the Celestial cruise from Tower Millennium Pier at £449 an adult and £399 for ages 5 to 17, and a Dinner Plus cruise at £599 an adult, both watching the midnight fireworks from the river."
+    a: "Yes, and they cost several times a normal night. On 31 December 2026 City Cruises ran the Celestial cruise from Tower Millennium Pier at £449 an adult and £399 for ages 5 to 17, and a Dinner Plus cruise at £599 an adult, both watching the midnight fireworks from the river."
 heroImage: "../../assets/articles/thames-dinner-cruises/westminster-at-night.jpg"
 heroImageAlt: "The Houses of Parliament and Big Ben floodlit at dusk above Westminster Bridge, its arches lit green and reflected in the Thames"
 heroImageCredit: "The wub"
@@ -87,7 +87,7 @@ City Cruises calls this London's original dinner cruise, and it sails every even
 
 These three are the same three-hour format with a different act, and each runs a few nights a month rather than nightly. All are **£109** an adult in January 2027, with **window tables for two at £243**.
 
-- **Jazz dinner cruise:** Westminster Pier, 8pm to 11pm. Lounge jazz plays through the meal, then the band's second set reworks modern songs as jazz. The next date on City Cruises' calendar is **1 January 2027**. GetYourGuide sells it as the <a href="https://www.getyourguide.com/activity/-t37172?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thames dinner cruise with live jazz</a>, £109, rated 4.0 from 246 reviews (December 2026).
+- **Jazz dinner cruise:** Westminster Pier, 8pm to 11pm. Lounge jazz plays through the meal, then the band's second set reworks modern songs as jazz. GetYourGuide sells it as the <a href="https://www.getyourguide.com/activity/-t37172?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thames dinner cruise with live jazz</a>, £109, rated 4.0 from 246 reviews (December 2026).
 - **Elvis tribute cruise:** Westminster Pier, 8pm, next on **23 January 2027**. GetYourGuide's <a href="https://www.getyourguide.com/activity/-t412541?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">dinner cruise with an Elvis tribute</a> is £109, rated 4.7 from 55 reviews.
 - **Murder mystery dinner cruise:** **Tower Millennium Pier, not Westminster**, 8pm, next on **30 January 2027**. Actors play the suspects between courses and the tables work out who did it.
 
@@ -118,8 +118,8 @@ A smaller operator sells a <a href="https://www.getyourguide.com/activity/-t1531
 
 > ⚠️ **Valentine's Day and New Year's Eve sell out weeks ahead, and window tables go first.** 14 February 2027 is a Sunday, and City Cruises' 7.45pm sailing from Westminster is the one to book early.
 
-- **Christmas Day:** no evening dinner cruise. City Cruises runs a **Christmas Day lunch cruise** from Westminster Pier, from 12 noon, at **£175** for over-18s and £169 for ages 5 to 17, and one-hour sightseeing sailings at £32.
-- **New Year's Eve:** the boats sit on the river for the midnight fireworks. From Tower Millennium Pier, the **Celestial** cruise is **£449** an adult and £399 for ages 5 to 17, and **Dinner Plus** is **£599** an adult. Our [New Year's Eve guide](/articles/new-years-eve-london/) has the party boats and the ticketed riverbank.
+- **Christmas Day:** no evening dinner cruise. City Cruises runs a **Christmas Day lunch cruise** from Westminster Pier, which in 2026 left from 12 noon at **£175** for over-18s and £169 for ages 5 to 17, and one-hour sightseeing sailings, at £32.
+- **New Year's Eve:** the boats sit on the river for the midnight fireworks. In 2026 they left from Tower Millennium Pier: the **Celestial** cruise was **£449** an adult and £399 for ages 5 to 17, and **Dinner Plus** was **£599** an adult. Our [New Year's Eve guide](/articles/new-years-eve-london/) has the party boats and the ticketed riverbank.
 - **Valentine's Day:** see our [Valentine's Day guide](/articles/valentines-day-london/) for the restaurants and viewpoints that open bookings in January.
 
 ## What people get wrong

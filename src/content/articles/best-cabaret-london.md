@@ -3,7 +3,7 @@ title: "The Best Cabaret in London: What's Actually Still Open"
 seoTitle: "Best Cabaret London 2027: Venues Still Open"
 description: "London's biggest cabaret operator has collapsed. Every venue here is open, and the closed ones are named."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-01-11
 sites: [london]
 canonicalSite: london
@@ -489,8 +489,6 @@ Booking: ticket
 
 Shows rotate: All About Gatsby runs to 27 March 2027, with a Valentine's edition on 13 February, and La Notte Italiana, a show of Italian music and dance, follows from 15 April to 28 August 2027. You are seated at tables.
 
-The Great Gatsby NYE Party is on 31 December 2026. {until=2026-12-31}
-
 **Four tiers:** **Silver, from £52.49,** gets a reserved area, the show and the after-party but **no food at all**. **Gold, from £103.99,** adds a premium table and a three-course menu, **Diamond, from £160.64,** adds canapés, a welcome drink and a VIP table, and **Royal Diamond, from £206.99,** adds half a bottle of Moët, cloakroom and petit fours.
 
 It is one of the few cabaret rooms in London that takes children.
@@ -540,8 +538,6 @@ The setting is 1930s New York: **three sets of live jazz** wrapped in theatrical
 *Photo: The Lost Estate.*
 
 Plan your route home from Peckham.
-
-The same company's **Great Christmas Feast**, its Dickens and *A Christmas Carol* show, runs **6 November to 31 December 2026**, with three courses included in every ticket: Classic Dining from £150, Private Dining from £195 and VIP Dining from £235, plus a £4.85 booking fee. {until=2026-12-31}
 
 ### Sarastro
 

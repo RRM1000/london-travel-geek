@@ -3,8 +3,8 @@ title: "The Best Street Food in London: Every Market and Food Hall Compared"
 seoTitle: "Best Street Food in London 2027: Markets & Food Halls"
 description: "Every multi-trader street food venue in London compared on traders, variety, seating, vibe — and, most usefully, which days it actually exists."
 publishedAt: 2026-06-01
-updatedAt: 2026-12-27
-reviewBy: 2027-01-05
+updatedAt: 2027-01-01
+reviewBy: 2027-01-10
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -48,8 +48,6 @@ The covered food halls trade every day, so this lists only the markets that do n
 | **Friday** | Broadway Market, Maltby Street | The Southbank Centre from noon, the full Canopy Market, hot food stalls on Portobello Road |
 | **Saturday** | Leather Lane and Whitecross Street | Everything: Borough from 9am, Broadway Market 9am–5pm, Maltby Street 10.30am–5pm, Brockley Market 10am–2pm, Portobello Road at its fullest |
 | **Sunday** | Leather Lane, Whitecross Street, Vinegar Yard, Market Place St Paul's | Borough 10am–4pm, Broadway Market 10am–4pm, Maltby Street 11am–4pm, Southbank Centre noon–6pm, Herne Hill Market, Upmarket from 10am |
-
-**Borough also opens on Monday 28 December**, the last Monday of its December hours. {until=2026-12-28}
 
 The Cutty Sark street food market finished for 2026 on 29 November.
 
@@ -289,8 +287,6 @@ A wholesale market since at least the 12th century, now produce traders and hot 
 
 Saturday is heaving. Seating is scarce.
 
-On 31 December it closes at 3pm. {until=2026-12-31}
-
 ![Crowds moving between produce stalls under the iron roof of Borough Market](../../assets/articles/best-street-food-london/borough-market.jpg)
 
 *Borough Market, on a weekday morning.*
@@ -442,7 +438,7 @@ Outdoor and drink-led.
 
 *Inside Boxpark Wembley.*
 * **Hackney Bridge**, Hackney Wick — eight international food traders plus a garden, **open Tuesday to Sunday**.
-* **Vinegar Yard**, London Bridge — five food traders (Charwarma, Nanny Bill's, Bad Boy Pizza Society, Japanese Chicken Shop and Taco Collective), a bar and art, under tents in winter. **Closed Monday and Sunday; Tuesday and Wednesday 2pm–10.30pm, Thursday to Saturday from noon.** Book or walk in.
+* **Vinegar Yard**, London Bridge — five food traders (Charwarma, Nanny Bill's, Bad Boy Pizza Society, Japanese Chicken Shop and Taco Collective), a bar and art, under tents in winter. **Closed Monday and Sunday; Tuesday and Wednesday 2pm–10.30pm, Thursday to Saturday from noon.** Book or walk in. It is shut until 20 January 2027.
 * **Flat Iron Square**, Southwark — souvlaki, Korean fried chicken and New York-style pizza slices in front of 19 screens. **Closed Monday**; Tuesday noon–11pm, Wednesday to Saturday noon–midnight, Sunday noon–8pm.
 * **Corner Corner**, Canada Water — street food curated by KERB, a bar, free live music and an indoor vertical farm (tours on the second and fourth Saturday, £10). **Open 8am to 8pm Sunday to Thursday and 8am to 10pm Friday and Saturday.**
 
@@ -464,7 +460,7 @@ Standing only, with a short window.
 
 * **Broadway Market Tooting** — an indoor food market with restaurants and bars among more than a hundred stalls. **Many units close Monday and open only from late afternoon midweek**; weekends are the reliable time.
 * **Brixton Village and Market Row** — covered arcades of more than 100 independent traders, including restaurants, bars and cafés rather than stalls, so everybody seats their own. Opening days vary by unit.
-* **Greenwich Market** — open daily 10am–5.30pm, closed on Christmas Day, and the market stalls close on Mondays from 4 January to 8 February 2027. The **Cutty Sark street food market alongside it is Friday to Sunday only, and finished for 2026 on 29 November.**
+* **Greenwich Market** — open daily 10am–5.30pm, closed on Christmas Day, and the market stalls close on Mondays from 4 January to 8 February 2027. The **Cutty Sark street food market** alongside it is Friday to Sunday only, and its 2026 season ended on 29 November.
 
 ![Stalls under the glass and timber roof of Greenwich Market](../../assets/articles/best-street-food-london/greenwich-market-stalls.jpg)
 
@@ -479,10 +475,10 @@ Standing only, with a short window.
 
 Ticketed festivals such as Taste of London, Meatopia and Foodies Festival are in [London food festivals 2027](/articles/london-food-festivals-2027/).
 
-* **Tod's Festive Feast** — a Christmas market of street-food stalls only, run by Eating with Tod outside Tottenham Court Road station, **until 3 January 2027**, closed Christmas Day. The traders include Magma by Ikoyi, Temper, Pecking House and Fabel Friet; weekend food queues reach 45 minutes from 2pm. Hours are in the [Christmas markets guide](/articles/christmas-markets-london/#tods-festive-feast-tottenham-court-road).
-* **Southbank Centre Winter Market** — Alpine chalets on the Queen's Walk, **2 November 2026 to 2 January 2027**, closed 25 and 31 December and 1 January; the [London Christmas markets guide](/articles/christmas-markets-london/) has the details.
-* **Hyde Park Winter Wonderland** — **19 November 2026 to 3 January 2027**, with many food stalls; entry needs a timed ticket.
-* **Wembley Park Market** — weekend market days scheduled through December 2026; the dates are listed on its site.
+* **Tod's Festive Feast** — a Christmas market of street-food stalls only, run by Eating with Tod outside Tottenham Court Road station, **until 3 January 2027**, closed Christmas Day. The traders include Magma by Ikoyi, Temper, Pecking House and Fabel Friet; weekend food queues reach 45 minutes from 2pm. Hours are in the [Christmas markets guide](/articles/christmas-markets-london/#tods-festive-feast-tottenham-court-road). {until=2027-01-03}
+* **Southbank Centre Winter Market** — Alpine chalets on the Queen's Walk, **2 November 2026 to 2 January 2027**, closed 25 and 31 December and 1 January; the [London Christmas markets guide](/articles/christmas-markets-london/) has the details. {until=2027-01-02}
+* **Hyde Park Winter Wonderland** — **19 November 2026 to 3 January 2027**, with many food stalls; entry needs a timed ticket. {until=2027-01-03}
+* **Wembley Park Market** — weekend market days, with the dates listed on its site.
 * **Alexandra Palace Farmers' Market** — Sundays.
 * **Brockley Market** — **Saturdays only, 10am–2pm.** A four-hour window with hot breakfast stalls.
 * **Herne Hill Market** — **Sundays only.**

@@ -5,7 +5,7 @@ description: "London gym chains compared on monthly price, joining fee, contract
 heroImage: "../../assets/articles/best-gyms-london/uk-fitness-club.jpg"
 heroImageAlt: "UK Fitness Club's East Ham gym floor under blue light: neon chevrons across a black ceiling, a long row of cross-trainers down the right and resistance machines along the left"
 publishedAt: 2026-09-11
-updatedAt: 2026-12-28
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -88,15 +88,14 @@ Ordered cheapest first within each block: budget chains, then mid-range, then pr
 
 ## January 2027 joining offers
 
-London gym chains advertising a joining offer on 28 December 2026:
+London gym chains advertising a joining offer at the start of January 2027:
 
-- **Fitness4Less:** code **FUTURE** gives a reduced first month and **no joining fee** on a Flexible Monthly membership at selected clubs, until 31 December 2026; the normal rate starts with the January 2027 payment. {until=2026-12-31}
+- **Fitness4Less:** **no joining fee** on a Flexible Monthly membership, with the discount taken off at checkout, plus three free day passes for guests, to use by 28 February 2027. {until=2027-01-31}
 - **Virgin Active:** **the first two months free** on a 12-month membership at selected clubs, if you join between 26 December 2026 and 31 January 2027. You still pay the full joining fee. Strand, Aldersgate, Bank, Walbrook, Chiswick Riverside and Mayfair are excluded. {until=2027-01-31}
 - **Nuffield Health:** **January, February and March at half price** on a 12-month contract at selected clubs, if you join by 20 January 2027. The joining fee still applies, and off-peak memberships are excluded. {until=2027-01-20}
-- **Fitness First:** **half price until April** for new members.
-- **PureGym:** a **free three-day pass** at selected gyms with code **FREEPASS**, until 31 December 2026. {until=2026-12-31}
+- **Fitness First:** **the first month at half price**. Its prices go up in January, so join before 6 January 2027 for the old rate. {until=2027-01-05}
 - **PureGym for students:** they pay **no joining fee and up to 30% off the first six months**.
-- **JD Gyms:** **the first month for £9.99** at Charlton, then £29.99 a month. It charges no joining fee all year, offer or not.
+- **JD Gyms:** **the first month for £9.99**, then £29.99 a month at Charlton. It charges no joining fee all year, offer or not.
 
 ---
 

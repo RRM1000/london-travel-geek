@@ -5,7 +5,7 @@ description: "Not our opinion. Every rooftop and riverside restaurant here is ra
 heroImage: "../../assets/articles/best-rooftop-restaurants-london/coq-dargent-terrace.jpg"
 heroImageAlt: "A rooftop restaurant terrace with white-clothed tables and rattan chairs under furled parasols, climbing greenery along the parapet and City buildings beyond"
 publishedAt: 2026-09-23
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 lastFullCheck: 2026-12-01
 sites: [london]
@@ -329,27 +329,25 @@ Alongside the open garden — shrubs, trees, the City skyline to the west — th
 
 The food is grill-led Mediterranean: besides the prawns, lamb köfte, octopus with sundried tomato and a vegan moussaka.
 
-### Coq d'Argent, Bank
+### Coq d'Argent, moving to One Millennium Bridge
 
-*£££ · Bank · roof of 1 Poultry · Cited by 4 sources · [book a table](https://coqdargent.co.uk/book-a-table/)*
+*£££ · City · closed until February 2027 · Cited by 4 sources · [its site](https://coqdargent.co.uk/)*
 
 ```venue-card
 What to order: Escargots de Bourgogne, filet de bœuf
 Price: £35 and over a head
-Last night at Bank: New Year's Eve closing party, 31 December 2026
+Opening times: Closed until February 2027
 Reopens: One Millennium Bridge, February 2027
-Where: 1 Poultry, Bank, to 31 December 2026; closed until the move
-Booking: ahead | Groups of up to 12
-Button: Book a table | https://coqdargent.co.uk/book-a-table/
+Button: Visit the website | https://coqdargent.co.uk/
 ```
 
-Eighty feet above the junction at Bank, with a formal French menu that runs to caviar, and a roof garden of lawn and hedging looking down onto the Royal Exchange.
+A formal French menu that runs to caviar, served for nearly 30 years eighty feet above the junction at Bank, beside a roof garden of lawn and hedging.
 
 ![The indoor dining room at Coq d'Argent: round tables under white cloths with sage-green leather tub chairs, a bar along the far wall, and full-height glass doors standing open onto the planting of the roof garden](../../assets/articles/best-rooftop-restaurants-london/coq-dargent-dining-room.jpg)
 
-*The dining room at Coq d'Argent.*
+*Coq d'Argent's old dining room at 1 Poultry.*
 
-**It leaves 1 Poultry after New Year's Eve 2026 and reopens on a new roof at One Millennium Bridge in February 2027.**
+**It closed at 1 Poultry after New Year's Eve 2026 and reopens on a new roof at One Millennium Bridge in February 2027.**
 
 ### Smiths of Smithfield, Farringdon
 
@@ -669,8 +667,6 @@ Attached to Shakespeare's Globe on Bankside, with St Paul's lit up across the ri
 
 Dinner stops early if you are eating after a performance.
 
-It is closed on 25 and 26 December. {until=2026-12-26}
-
 ### Also on the water
 
 Linked names, one line each, all named by two or more independent sources.
@@ -770,7 +766,7 @@ Named by the sources but without a full entry.
 * **Several roofs cannot be booked at all.** The Devonshire's terrace, The Marksman's twenty seats, Frank's Cafe, Towpath, Rick Stein Barnes's courtyard and Riverside Bar and Forza Taps are all walk-in. The Culpeper's roof takes food bookings only when it reopens, and Peggy Jean's terrace can be booked in parties of up to six.
 * **Check the roof before you check the forecast.** Only Alto by San Carlo and Angler have a roof that closes over the terrace. Boundary's orangery and the glass rooms at Smiths, Mercer and SUSHISAMBA keep you dry beside the view. Heaters solve cold, not rain.
 * **Some of it closes for the winter.** Frank's Cafe is summer only and is closed until May 2027; The Culpeper's roof is closed until spring 2027; Towpath is closed until March 2027; JOIA's rooftop is closed for the winter season; Kioku's terrace is summer only.
-* **Coq d'Argent is leaving 1 Poultry.** Its last night there is New Year's Eve 2026, and it reopens at One Millennium Bridge in February 2027.
+* **Coq d'Argent has left 1 Poultry.** It reopens at One Millennium Bridge in February 2027.
 * **You never have to buy a meal for the view.** [Sky Garden](/articles/sky-garden-guide/) is free with a timed ticket, and Horizon 22 on Level 58 of 22 Bishopsgate is a free viewing platform two floors below a Michelin-starred restaurant.
 * **A cheaper way onto a good roof** is the oyster happy hour at Seabird, 3–6pm (not Mondays), or Frank's Cafe in season (May to September).
 * **Two family notes.** Children are not allowed in The Devonshire's pub after 5pm on weekdays or at all at weekends, though they are welcome in the restaurant; and Peggy Jean sits on a working pontoon on tidal water with open edges, so children need supervising and prams have to be folded at the entrance.

@@ -5,8 +5,8 @@ description: "The individual traders, not the markets: which stalls at Borough, 
 heroImage: "../../assets/articles/best-street-food-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Shoppers walking past the Mamma Focaccia and Yorkshire Burrito stalls in Camden Market's West Yard under a blue sky"
 publishedAt: 2026-11-21
-updatedAt: 2026-12-01
-reviewBy: 2027-01-05
+updatedAt: 2027-01-01
+reviewBy: 2027-01-10
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -41,7 +41,7 @@ These are the individual traders, not the markets. Every stall below is ranked b
 > *Evidence rebuilt 21 November 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **When to go.**
-> **Borough Market opens Tuesday to Sunday, and every day through December**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades at weekends only**, and reopens after Christmas on 9 January 2027. Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
+> **Borough Market opens Tuesday to Sunday.** It adds Mondays in December only, when many stalls stay shut, Kappacasein, JUMA and Bread Ahead among them. **Maltby Street trades at weekends only**, and reopens after Christmas on 9 January 2027. Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
 
 ---
 
@@ -90,7 +90,7 @@ Uzbek cooking from Muzaffar Sadykov: steamed manty dumplings, plov rice bowls an
 What to order: The slow-cooked goat curry
 Price: £
 Opening times: Mon–Wed, 11am to 3pm
-Closed: From 25 December to 4 January
+Closed: Until 4 January 2027
 Where: Lower Marsh Market, Waterloo
 Button: See the market listing | https://www.lowermarshmarket.com/current-traders/joy-%26-gladness
 ```
@@ -116,7 +116,7 @@ Iraqi street food built around kubba, dumplings of spiced meat in a rice or bulg
 
 ## Borough Market
 
-The densest run of named traders in London. Borough Market is open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm, and on Mondays too in December, when many stalls still stay shut. Arrive before noon: by 1pm on a Saturday the popular stalls queue into the walkways. Our [Borough Market guide](/articles/borough-market-guide/) maps the market's three areas and has its Christmas hours.
+The densest run of named traders in London. Borough Market is open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm, and on Mondays too in December, when many stalls still stay shut. Arrive before noon: by 1pm on a Saturday the popular stalls queue into the walkways. Our [Borough Market guide](/articles/borough-market-guide/) maps the market's three areas.
 
 ### Richard Haward's Oysters
 

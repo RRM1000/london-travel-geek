@@ -38915,6 +38915,23 @@
   "quote": "From 4th to 31st January 2027, we're giving you 30% off your food bill at Crust Bros Waterloo and Covent Garden."
  },
  {
+  "name": "OXO Tower Restaurant",
+  "slug": null,
+  "site": "https://oxotowerrestaurant.com/",
+  "type": "percent-off",
+  "offer": "25% off food at lunch, dinner and afternoon tea",
+  "price": "25% off",
+  "days": "Daily",
+  "times": "Afternoon tea 2pm to 4.40pm",
+  "conditions": "Book through the Hot Dinners offer page and write “Hot Dinners” in the special requests box. Food only, up to 12 people",
+  "branches": "OXO Tower Wharf, South Bank",
+  "startDate": "2026-12-21",
+  "endDate": "2027-02-05",
+  "sourceUrl": "https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/oxo-tower-restaurant-winter-offer",
+  "checked": "2027-01-01",
+  "quote": "Hot Dinners readers can enjoy 25% off their food bill at OXO Tower Restaurant from 21 December – 5 February 2027."
+ },
+ {
   "name": "Gaucho",
   "slug": null,
   "site": "https://gauchorestaurants.com/",

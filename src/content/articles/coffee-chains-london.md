@@ -5,8 +5,8 @@ description: "Starbucks, Costa, Caffè Nero, Pret, Black Sheep, Blank Street, Ga
 heroImage: "../../assets/articles/coffee-chains-london/watchhouse-bermondsey-exterior.jpg"
 heroImageAlt: "The cream-painted former watch house on Bermondsey Street that holds the original WatchHouse, with one customer walking past and another stepping in"
 publishedAt: 2026-11-30
-updatedAt: 2026-12-27
-reviewBy: 2027-01-10
+updatedAt: 2027-01-01
+reviewBy: 2027-01-11
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -272,7 +272,7 @@ Button: See the rewards | https://grind.co.uk/pages/grind-rewards
 
 Grind began in 2011 when its founders turned a former mobile phone shop in Shoreditch into a café by day and cocktail bar by night. Grind also sells matcha.
 
-At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-restaurant-apps-london/) offers 50% off food at off-peak tables until 9 January 2027, with a £3 booking fee for two at Greenwich breakfast and £6 at lunch and dinner. See [Grind's site](https://grind.co.uk/pages/grind-rewards).
+At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-restaurant-apps-london/) offers 50% off food at off-peak tables until 9 January 2027, with a £3 booking fee for two at Greenwich breakfast and £6 at lunch and dinner. See [Grind's site](https://grind.co.uk/pages/grind-rewards). {until=2027-01-09}
 
 ## The specialists
 

@@ -3,8 +3,8 @@ title: "Eating Alone in London: Counters, Bars and Restaurants That Suit a Table
 seoTitle: "Eating Alone in London: Counters That Take Solo Diners"
 description: "London restaurants where one person sits at a counter or bar, with what to order and how each takes a solo diner: walk-in only, a queue, a booking for one, or a seat held back."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-27
-reviewBy: 2027-01-05
+updatedAt: 2027-01-01
+reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -202,7 +202,6 @@ The kubaneh is served with tahini and grated tomato. If nothing is free, it says
 ```venue-card
 What to order: A mix of regional small plates
 Opening times: Mon–Sat 12 to 3pm, 5 to 11pm; Sun 12 to 3.30pm, 5 to 9.30pm
-Closed: 24 to 26 December
 Where to sit: The seats up at the pass
 Where: 12 Archer Street, W1D 7BB
 Booking: walk-in | Ring or turn up; online the counter is for two
@@ -339,12 +338,12 @@ Eight to eleven kitchens per site. **Gopal's Corner** is from the founder of Rot
 
 ### Borough Market, London Bridge
 
-*Southwark · usually **closed Mondays** · open daily from 30 November*
+*Southwark · **closed Mondays** except in December*
 
 ```venue-card
 What to order: A bao, or a shawarma from Arabica
-Opening times: Seven days a week from 30 November
-Closed: 25 to 27 December and 1 January
+Opening times: Tue–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm
+Closed: Mondays, except in December; 1 January
 Best time: Tuesday or Wednesday morning
 Where: Southwark
 Button: Visit the website | https://boroughmarket.org.uk/
@@ -362,7 +361,7 @@ Hot food stalls among the cheese, fish and produce traders under the railway. Th
 
 ```venue-card
 What to order: Oysters, then a Bread Ahead doughnut
-Opening times: Tuesday to Sunday until 23 December, then usually Wednesday to Sunday
+Opening times: Wed noon–7pm, Thu–Fri noon–8pm, Sat–Sun 11am–6pm
 Closed: Monday and Tuesday
 Shelter: Covered but open-sided
 Where: Granary Square

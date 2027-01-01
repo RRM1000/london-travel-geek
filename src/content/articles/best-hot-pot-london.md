@@ -3,7 +3,7 @@ title: "The Best Hot Pot in London, and How to Order One if You Never Have"
 seoTitle: "Best Hot Pot in London: Where to Eat, What It Costs"
 description: "The best hot pot (hotpot) in London: Haidilao is named by seven of 17 sources, Shu Xiang Ge and Tian Fu lead the independents. Budget £25 to £40 a head."
 publishedAt: 2026-09-06
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-03-01

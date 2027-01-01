@@ -5,7 +5,7 @@ description: "London's three-star, two-star and one-star restaurants in the 2026
 heroImage: "../../assets/articles/special-occasion-restaurants-london/core-by-clare-smyth-entrance.jpg"
 heroImageAlt: "The black front door of Core by Clare Smyth at number 92, with a red Michelin 2026 plaque mounted beside it"
 publishedAt: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2027-01-01
 reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
@@ -55,7 +55,7 @@ Lunch is the way to eat at these restaurants for less. Each of these is a set me
 | [Chez Bruce](https://www.chezbruce.co.uk/) | Wandsworth | £40.50 / £48.50 | Two or three courses, Tuesday to Friday, except in December. Closed until 19 January 2027 |
 | [HIDE](https://hide.co.uk/our-menus/set-menu/) | Piccadilly | £45 / £58 | Two or three courses at lunch |
 | [Veeraswamy](https://www.veeraswamy.com/reservations/) | Piccadilly | £45 / £52 | Two or three courses, Saturday and Sunday lunch |
-| [Wild Honey St James](https://wildhoneystjames.com/) | St James's | £45 | Three courses, noon to 2.15pm and 5pm to 6.15pm |
+| [Wild Honey St James](https://wildhoneystjames.com/) | St James's | £45 | Three courses, noon to 2.15pm and 5pm to 6.15pm. Closed until dinner on 20 January 2027 |
 | [Kitchen W8](https://www.kitchenw8.com/reservations/) | Kensington | £49.50 | Three courses at lunch and early evening, Monday to Saturday |
 | [Benares](https://benaresrestaurant.com/booking-form/) | Mayfair | £51 / £57 | A two- or three-course thali |
 | [Murano](https://www.muranolondon.com/) | Mayfair | £55 / £60 | Two or three courses at lunch |
@@ -65,7 +65,7 @@ Lunch is the way to eat at these restaurants for less. Each of these is a set me
 | [Behind](https://www.behindrestaurant.co.uk/book) | London Fields | £64 | Six courses of mostly fish, Thursday and Friday |
 | [Akoko](https://akoko.co.uk/) | Fitzrovia | £65 | The short lunch menu, from 21 January 2027 at its new address |
 | [Dysart Petersham](https://www.thedysartpetersham.co.uk/book-a-table/) | Richmond | £65 | Three courses, Thursday and Friday lunch, and three evenings |
-| [La Trompette](https://www.latrompette.co.uk/booking/) | Chiswick | £65 | Three courses at lunch |
+| [La Trompette](https://www.latrompette.co.uk/booking/) | Chiswick | £65 | Three courses at lunch. Closed until dinner on 13 January 2027 |
 | [River Café](https://www.rivercafe.co.uk/) | Hammersmith | £65 / £80 | Two or three courses with dessert, booked as a "Set Lunch" table |
 
 ## Starred set lunches and pubs to book first
@@ -508,7 +508,7 @@ Four more London restaurants were given a star in the 2026 guide, and you can no
 - **Expect to pay up front.** Humble Chicken and Aulis take the full price when you book. Restaurant Gordon Ramsay takes £150 a head and Plates £65.
 - **Check the cancellation terms.** Core charges £175 a head and The Harwood Arms £50. A. Wong needs 72 hours' notice.
 - **Say what you cannot eat when you book.** Tasting-menu kitchens plan days ahead, and some, such as Humble Chicken, make no changes.
-- **For January:** Chez Bruce, Chishuru, Luca, Trivet, Dysart Petersham, Sushi Kanesaka and Angler all close for part of the month. {until=2027-01-31}
+- **For January:** Chez Bruce, Chishuru, Luca, La Trompette, Wild Honey St James, Trivet, Dysart Petersham, Sushi Kanesaka and Angler all close for part of the month. {until=2027-01-31}
 
 ## When the next stars are announced
 
