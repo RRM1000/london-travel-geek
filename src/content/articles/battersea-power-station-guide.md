@@ -178,7 +178,7 @@ The Power Station lists more than 50 places to eat and drink. These are the ones
 
 ## What's on, winter 2026–27
 
-- **[Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/), until 3 January 2027:** three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). {until=2027-01-03}
+- **[Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/), until 3 January 2027:** three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Book <a href="https://www.getyourguide.com/activity/-t1570404?partner_id=WWP7I0R&amp;cmp=battersea-power-station-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Glide tickets on GetYourGuide</a>. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). {until=2027-01-03}
 - **Winter Warmers, until 3 January 2027:** food and drink huts in Malaysia Square. {until=2027-01-03}
 - **Horrible Histories Live at the Museum, until 3 January 2027:** at NEON, 2 Circus Road East. {until=2027-01-03}
 - **New Year's Eve, 31 December:** Control Room B's Silent Disco Ball and Joia's Cirque de JOIA party. {until=2026-12-31}

@@ -41,7 +41,7 @@ London's outdoor rinks open between the end of October and the third week of Nov
 | --- | --- | --- | --- | --- |
 | **Somerset House** | Strand, WC2 | 11 Nov – 10 Jan | £13–£28.50 + £1.50 fee | Prices vary by session; book early for the lowest |
 | **Hampton Court Palace** | East Molesey, Surrey | 20 Nov – 3 Jan | £21.50; every session peak from 12 Dec | 35 minutes by train from Waterloo |
-| **Glide, Battersea Power Station** | Battersea, SW11 | 6 Nov – 3 Jan | Adult, child, family and student tickets | Sold out online means sold out on the door |
+| **Glide, Battersea Power Station** | Battersea, SW11 | 6 Nov – 3 Jan | <a href="https://www.getyourguide.com/activity/-t1570404?partner_id=WWP7I0R&amp;cmp=ice-skating-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Glide tickets on GetYourGuide</a> | Sold out online means sold out on the door |
 | **The Queen's House** | Greenwich, SE10 | 18 Nov – 3 Jan | £16.80–£26.88 with booking fee | Peak and super-peak prices at weekends and holidays |
 | **Winter Wonderland** | Hyde Park, W2 | 19 Nov – 3 Jan | £12.65–£19.25 | A separate entry ticket, £5.50 or £8.25, as well |
 | **Alexandra Palace** (indoor) | Wood Green, N22 | Open all year; Festive Skate 9 Dec – 4 Jan | Festive Skate £18, under-12s £15 | Up a steep hill, and indoors |
@@ -117,7 +117,7 @@ The palace itself, from the Tudor kitchens to the maze, is in our [Hampton Court
 
 **Dates and hours:** **Friday 6 November 2026 to Sunday 3 January 2027**. Sessions last about **45 minutes**; arrive 40 minutes early. The last session is 9pm on Christmas Eve and Boxing Day and 8pm on New Year's Day. **Christmas Day is closed**, and **New Year's Eve** adds a New Year's Skate from 11pm to 12.15am.
 
-**Price and booking:** adult (13+), child (3–12), family (2 adults and 2 children, or 1 and 3) and wheelchair-user tickets, sold by session on the [Glide booking calendar](https://glidebatterseapowerstation.co.uk/tickets/), with a **£2.50 fee per order**. An unlimited season pass is **£290**. You can move to another date up to a week ahead for £3 a ticket plus any price difference; there are no refunds.
+**Price and booking:** adult (13+), child (3–12), family (2 adults and 2 children, or 1 and 3) and wheelchair-user tickets, sold by session. Book <a href="https://www.getyourguide.com/activity/-t1570404?partner_id=WWP7I0R&amp;cmp=ice-skating-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Glide tickets on GetYourGuide</a>, or on the [Glide booking calendar](https://glidebatterseapowerstation.co.uk/tickets/), which adds a **£2.50 fee per order**. An unlimited season pass is **£290**. You can move to another date up to a week ahead for £3 a ticket plus any price difference; there are no refunds.
 
 **Children:** 3 and over only, and children 3 to 12 must be with an adult aged 18 or over who is skating. Thirty penguin skate aids are hired at the counter for **£6**, first come first served, for children under a metre tall in skates. Bob skates, two blades that strap on over a shoe, start at a child's size 6.
 
