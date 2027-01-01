@@ -35,7 +35,7 @@ faq:
 
 The New Year's Day Parade opens the month, and Winter Wonderland and the Christmas trails close on the 3rd. The snooker moves into Alexandra Palace, and the art fair and the first West End openings of the year follow. Sunset is before 4.50pm all month.
 
-> 💡 **The Short Version:** The last of Christmas closes on **Sunday 3 January**, and Somerset House's rink on **10 January**, the same day as the free **Twelfth Night** procession on Bankside. **MimeLondon** (the successor to the London International Mime Festival) opens at the Barbican on **12 January**, the **Masters snooker** is at Alexandra Palace on **10 to 17 January**. **London Art Fair** is at the Business Design Centre on **19 to 24 January**, and two free light festivals open: **Winter Lights** at Canary Wharf from **19 to 30 January**, and **Battersea Power Station's Light Festival** from **21 January**. **Official London Theatre's New Year Sale launches on 5 January.** The **Bayeux Tapestry** is sold out to 31 March, and the **National Gallery is closed on 1 January**.
+> 💡 **The Short Version:** The last of Christmas closes on **Sunday 3 January**, and Somerset House's rink on **10 January**, the same day as the free **Twelfth Night** procession on Bankside. **MimeLondon** (the successor to the London International Mime Festival) opens at the Barbican on **12 January**, the **Masters snooker** is at Alexandra Palace on **10 to 17 January**. **London Art Fair** is at the Business Design Centre on **19 to 24 January**, and two free light festivals open: **[Winter Lights](/articles/canary-wharf-winter-lights/)** at Canary Wharf from **19 to 30 January**, and **Battersea Power Station's Light Festival** from **21 January**. **Official London Theatre's New Year Sale launches on 5 January.** The **Bayeux Tapestry** is sold out to 31 March, and the **National Gallery is closed on 1 January**.
 
 | Date | What | Cost |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ The New Year's Day Parade opens the month, and Winter Wonderland and the Christm
 | Wed 13 Jan | Last night of the Royal Ballet's Nutcracker | Ticketed |
 | Thu 14 Jan | English National Ballet's Romeo & Juliet opens at the Coliseum | From £28 |
 | Sun 17 Jan | Masters snooker ends; Matthew Bourne's Cinderella ends | Ticketed |
-| Tue 19 Jan | Winter Lights opens at Canary Wharf, to 30 January; London Art Fair preview evening; Dirty Dancing opens at the Prince Edward Theatre | Winter Lights free |
+| Tue 19 Jan | [Winter Lights](/articles/canary-wharf-winter-lights/) opens at Canary Wharf, to 30 January; London Art Fair preview evening; Dirty Dancing opens at the Prince Edward Theatre | Winter Lights free |
 | Wed 20 to Sun 24 Jan | London Art Fair open to the public | From £27.75 |
 | Thu 21 Jan | The Light Festival opens at Battersea Power Station, to 21 February | Free |
 | Wed 27 Jan | Irish Film Festival London opens, to 31 January | Ticketed |
@@ -109,7 +109,7 @@ The London Short Film Festival runs from 22 to 31 January, with filmmaker Q&As a
 
 - **Getting there:** Canary Wharf station is on the Elizabeth line, the Jubilee line and the DLR, and Uber Boat by Thames Clippers stops at Canary Wharf Pier.
 - **Access:** the trail is fully accessible, and there is an accessible A3 map at the information point outside the Jubilee line station. Some of the works use flashing lights.
-- **Indoors when it is cold:** the shopping malls run under the estate, and the [Crossrail Place Roof Garden](/articles/canary-wharf-area-guide/#top-sights-and-activities) is under cover above the Elizabeth line station. The [Canary Wharf guide](/articles/canary-wharf-area-guide/) has where to eat before or after.
+- **Indoors when it is cold:** the shopping malls run under the estate, and the [Crossrail Place Roof Garden](/articles/canary-wharf-area-guide/#top-sights-and-activities) is under cover above the Elizabeth line station. Our [Winter Lights guide](/articles/canary-wharf-winter-lights/) has where to eat and warm up along the route.
 
 ![The WINTER LIGHTS sign lit up in white at Canary Wharf at night, with a large illuminated globe and office towers behind it](../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-sign.jpg)
 
