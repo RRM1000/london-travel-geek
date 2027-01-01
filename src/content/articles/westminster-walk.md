@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Albert_Embank
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-05
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -265,6 +265,8 @@ A ten-minute walk south-west from the Abbey.
 **Westminster Cathedral is not Westminster Abbey.** It is the Roman Catholic mother church of England and Wales, finished in 1903 in striped red brick and Byzantine style, with a campanile, domes and a dark interior that was never fully decorated, so the upper walls are still bare brick.
 
 **Entry is free and it is open every day.** The Cathedral Café opens **10am to 4pm, Tuesday to Saturday**.
+
+**<a href="https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&amp;cmp=westminster-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LUMINISCENCE</a> fills the cathedral with light until 6 February 2027.** Projections cover the walls and domes while a live choir sings, for about 50 minutes, from £32.50. Saturdays add an orchestra. Book online and arrive 20 minutes early, because there is no late entry. The details are in our [immersive experiences guide](/articles/immersive-experiences-london/#luminiscence-westminster-cathedral). {until=2027-02-06}
 
 **Come for the tower.** The viewing gallery — the Cathedral calls it **The Campanile** — sits **210 feet above Victoria Street**, and it has **a lift rather than a staircase**. **£10 adult, £5 concession, £22 family.**
 

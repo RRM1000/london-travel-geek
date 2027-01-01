@@ -3,7 +3,7 @@ title: "Birthday Ideas in London: Parties, Days Out and Dinners for Every Age"
 seoTitle: "Birthday Ideas London: Parties for Adults and Children"
 description: "Birthday ideas in London with prices, group sizes and cake rules: karaoke rooms, private boats, immersive shows, tea on a bus, children's parties from £16 a head and what to book for an 18th, 30th, 50th or 60th."
 publishedAt: 2026-12-27
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -676,6 +676,7 @@ There are no scares, and teams of up to seven race each other through the same m
 ### More for teenagers
 
 - **A karaoke room:** Lucky Voice sells two-hour parties for ages 6 and over at £25, £30 with half a pizza each, or £35 with mocktails and a cake. They run on Sundays in Soho and Liverpool Street and Saturdays in Holborn, with 72 hours' notice.
+- **Virtual reality, ages 8 and over:** walk the Titanic in Camden for £19 (ages 8 to 15), or fight zombies as a team. Prices, ages and group sizes are in the [best VR experiences in London](/articles/best-vr-experiences-london/).
 - **Archery, ages 10 and over:** Junior Archery near London Bridge is £30 a head for an hour and a half, with a minimum charge of £360, which is twelve people.
 - **THE CUBE, ages 9 and over:** the television challenges, played in fours, from £34.06 for ages 9 to 17.
 - **Treetop ropes:** Go Ape in Battersea Park, from £28.95, with height limits of 1.2m and 1.4m for the two courses.

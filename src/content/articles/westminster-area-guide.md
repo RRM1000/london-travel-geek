@@ -3,7 +3,7 @@ title: "Westminster Area Guide: Big Ben, the Abbey and Whitehall"
 seoTitle: "Westminster Guide: Big Ben, Westminster Abbey & Timings"
 description: "A complete Westminster guide: the best view of Big Ben, what to book ahead, Abbey opening days, the Churchill War Rooms and how to avoid the worst crowds."
 publishedAt: 2026-08-04
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-21
 sites:
   - london
@@ -168,6 +168,8 @@ The ceremonial route to Buckingham Palace, walk it for the park rather than take
 South-west of the Abbey, and mostly offices and chain shops, not sights — but the cathedral at the end is worth the ten-minute walk and almost nobody makes it.
 
 **Westminster Cathedral is not the Abbey.** It is the Roman Catholic mother church, finished in 1903 in striped red brick and Byzantine style, and it looks like nothing else in London. **Entry to the cathedral is free.**
+
+**<a href="https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&amp;cmp=westminster-area-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LUMINISCENCE</a> fills the cathedral with light until 6 February 2027.** Projections cover the walls and domes while a live choir sings, for about 50 minutes, from £32.50. Saturdays add an orchestra. Book online and arrive 20 minutes early, because there is no late entry. The details are in our [immersive experiences guide](/articles/immersive-experiences-london/#luminiscence-westminster-cathedral). {until=2027-02-06}
 
 **The bell tower is the hidden viewpoint.** £10 adult, £5 concession, £22 family, and **it has a lift rather than a staircase** — the only central London tower view that is not a climb. The gallery sits 210 feet above Victoria Street looking straight down it.
 

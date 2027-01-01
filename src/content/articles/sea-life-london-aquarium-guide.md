@@ -3,7 +3,7 @@ title: "SEA LIFE London Aquarium: Tickets, Combos, Hours and What's Inside"
 seoTitle: "SEA LIFE London Aquarium Tickets: Prices, Times, Tips"
 description: "SEA LIFE London Aquarium tickets are from £28 online and £39 at the door. Combos with the London Eye, the zones from the shark tank to the penguins, hours and the quiet times."
 publishedAt: 2026-11-16
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-01-24
 sites:
   - london
@@ -268,6 +268,7 @@ Our [South Bank walk](/articles/south-bank-walk/) starts at Westminster Bridge a
 ## Continue planning your London trip
 
 - 🎡 **[London Eye guide](/articles/london-eye-guide/)** — prices, Fast Track and the sunset slot, for the other half of the most popular combo.
+- 🥽 **[The best VR experiences in London](/articles/best-vr-experiences-london/)** — if the VR pods leave them wanting more
 - 🕴️ **[Madame Tussauds London guide](/articles/madame-tussauds-london-guide/)** — prices, Fast Track and the zones inside.
 - 🏛️ **[South Bank area guide](/articles/south-bank-area-guide/)** — the riverside, the Southbank Centre and where to eat.
 - 🚶 **[South Bank walk](/articles/south-bank-walk/)** — Westminster Bridge to Tower Bridge along the river.

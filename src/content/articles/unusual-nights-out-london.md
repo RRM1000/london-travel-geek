@@ -3,7 +3,7 @@ title: "Unusual Nights Out in London: Supper on the Tube, Ceilidhs, Magic and Wr
 seoTitle: "Unusual Nights Out London: Tube Suppers & Ceilidhs"
 description: "Unusual nights out in London with prices, days and areas: dinner in a 1967 Tube carriage or a prison, ceilidhs and swing for beginners, made-up musicals, wrestling, candlelit houses, ghost talks and classes you can try for one night."
 publishedAt: 2026-12-28
-updatedAt: 2026-12-28
+updatedAt: 2027-01-01
 reviewBy: 2027-01-28
 sites: [london]
 canonicalSite: london
@@ -531,6 +531,8 @@ You throw the cheese 21 feet through the air instead of rolling it. Three throws
 
 ## More evenings to look at
 
+- **A light show in a cathedral.** <a href="https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&amp;cmp=unusual-nights-out-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LUMINISCENCE</a> projects the story of London on the walls and domes of Westminster Cathedral, with a live choir, until 6 February 2027. It is from £32.50 and lasts about 50 minutes, and Saturdays add an orchestra. {until=2027-02-06}
+- **The Titanic in a headset.** <a href="https://www.getyourguide.com/activity/-t1041537?partner_id=WWP7I0R&amp;cmp=unusual-nights-out-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Titanic: Echoes from the Past</a> in Camden is £26 for 30 minutes, and runs to 8pm. More like it is in the [best VR experiences in London](/articles/best-vr-experiences-london/).
 - **Silent disco through Theatreland.** Two hours of singing show tunes in the street with headphones on, £38 on <a href="https://www.getyourguide.com/activity/-t210975?partner_id=WWP7I0R&amp;cmp=unusual-nights-out-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide</a>. The full entry is in [the best walking tours](/articles/best-walking-tours-london/).
 - **A classical concert in a Hackney gig venue.** The Kaleidoscope Chamber Collective plays Mendelssohn and Enescu at [OSLO Hackney](https://www.throughthenoise.co.uk/noisenight254) on Thursday 28 January 2027. Doors are at 7pm and it's for ages 16 and over. {until=2027-01-28}
 - **Chinese tea under the Painted Hall ceiling.** A tasting of six teas and a private tour at the [Old Royal Naval College](https://ornc.org/whats-on/tea-ceremony-in-the-painted-hall/), Greenwich, on Saturday 27 February 2027 at 5pm and 8pm. Tickets are £66, or £56 for concessions. {until=2027-02-27}

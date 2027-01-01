@@ -5,7 +5,7 @@ description: "An escape room inside a disused Tube station, twenty-one glass cub
 heroImage: "../../assets/articles/competitive-socialising-london/babylon-park-rides.jpg"
 heroImageAlt: "Neon-lit alien-themed rides and arcade machines inside Babylon Park in Camden"
 publishedAt: 2026-08-31
-updatedAt: 2026-12-28
+updatedAt: 2027-01-01
 reviewBy: 2027-02-04
 sites: [london]
 canonicalSite: london
@@ -427,6 +427,7 @@ Ages: 8 and up
 Step-free: No, two flights of stairs down
 Where: 213–219 Camden High Street, NW1 7BT
 Booking: easy | Usually possible on the day
+Button: Check Titanic dates | https://www.getyourguide.com/activity/-t1041537?partner_id=WWP7I0R&cmp=competitive-socialising-london
 ```
 
 ![Players in VR headsets on the deck of the Titanic, rendered at sunset](../../assets/articles/competitive-socialising-london/eclipso.jpg)
@@ -435,7 +436,7 @@ Booking: easy | Usually possible on the day
 
 Three experiences run in rotation. **Colosseum: The Legendary Arena** is 35 minutes from £19, following a ten-year-old Roman boy through first-century Rome. **Everest** is 40 minutes from £20. **Titanic: Echoes from the Past** is 30 minutes from £19.
 
-It is a basement and **is not wheelchair accessible**. It holds up to 180 people.
+It is a basement and **is not wheelchair accessible**. It holds up to 180 people. The other headset games in London are compared in our guide to the [best VR experiences](/articles/best-vr-experiences-london/).
 
 ### Moonshine Saloon, City of London
 

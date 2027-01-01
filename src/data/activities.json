@@ -8263,7 +8263,7 @@
    "indoorOutdoor": "indoor",
    "servesFood": "no",
    "servesAlcohol": "no",
-   "whyGo": "A headset reconstruction of the Colosseum as it stood, walked rather than watched, in a Camden venue that also runs the ISS experience.",
+   "whyGo": "A headset reconstruction of the Colosseum as it stood, walked rather than watched, in a Camden venue that also runs the Titanic and Everest.",
    "opNote": "Headset-based, so it does not suit anyone prone to motion sickness. Book a slot.",
    "goodFor": [
     "families",
@@ -8277,10 +8277,10 @@
    "affiliateNetwork": "getyourguide"
   },
   {
-   "slug": "space-explorers-iss",
-   "name": "Space Explorers: The ISS Experience",
+   "slug": "titanic-echoes-from-the-past",
+   "name": "Titanic: Echoes from the Past",
    "type": "gallery-experience",
-   "style": "Free-roaming VR aboard the space station",
+   "style": "Free-roaming VR aboard the Titanic",
    "chainType": "mini-chain",
    "area": "Camden Town",
    "borough": "Camden",
@@ -8298,8 +8298,8 @@
    "indoorOutdoor": "indoor",
    "servesFood": "no",
    "servesAlcohol": "no",
-   "whyGo": "Free-roaming VR filmed aboard the actual International Space Station, so you walk the modules rather than sitting in a chair looking around.",
-   "opNote": "Free-roam means you move through a real room in a headset - more physical than seated VR, and better for it.",
+   "whyGo": "Dive to the wreck in a submersible, then walk the ship as it was in 1912, from third class to the grand staircase and the boat deck.",
+   "opNote": "30 minutes, £26 or £19 for ages 8 to 15. Ages 8 and over, at least 1.10m tall. Two flights of stairs down.",
    "goodFor": [
     "families",
     "groups",
@@ -8308,7 +8308,7 @@
    "lists": [
     "activities"
    ],
-   "affiliateUrl": "https://www.getyourguide.com/s/?q=Space%20Explorers%3A%20The%20ISS%20Experience%20London&partner_id=WWP7I0R",
+   "affiliateUrl": "https://www.getyourguide.com/activity/-t1041537?partner_id=WWP7I0R",
    "affiliateNetwork": "getyourguide"
   },
   {
@@ -8333,8 +8333,8 @@
    "indoorOutdoor": "indoor",
    "servesFood": "no",
    "servesAlcohol": "no",
-   "whyGo": "A Smithsonian-built space experience in the museum quarter, which is the obvious place for it and yet the only paid one of its kind on that street.",
-   "opNote": "Ticketed, unlike the three free national museums either side of it.",
+   "whyGo": "A Smithsonian-built space experience in the museum quarter, built from real telescope data and ending at a black hole.",
+   "opNote": "From £14.40, ages 10 and over. You need a free Science Museum ticket as well.",
    "goodFor": [
     "families",
     "groups"

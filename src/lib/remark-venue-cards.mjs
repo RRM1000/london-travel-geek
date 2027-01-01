@@ -151,7 +151,7 @@ function venueCard(value, strip, save, slug) {
     if (label === "Button") {
       const [words, url] = parts(v, 2, "Button");
       if (!/^(https?:\/\/|\/)/.test(url)) throw new Error(`venue card: button is not a URL: ${url}`);
-      const partner = url.startsWith("/") ? undefined : partnerButton(url, slug);
+      const partner = url.startsWith("/") ? undefined : /^https:\/\/www\.getyourguide\.com\/.*partner_id=/.test(url) ? { url, network: "gyg" } : partnerButton(url, slug);
       const attrs = partner
         ? ` target="_blank" rel="sponsored nofollow noopener" data-affiliate="${partner.network}"${partner.page ? ` data-page="${esc(partner.page)}"` : ""}`
         : url.startsWith("/") ? "" : ' target="_blank" rel="noopener"';

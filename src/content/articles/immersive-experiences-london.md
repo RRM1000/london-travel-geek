@@ -3,7 +3,7 @@ title: "The Best Immersive Experiences in London: What's Actually Still Open"
 seoTitle: "Best Immersive Experiences London 2027: Still Open"
 description: "Immersive shows close constantly. What is open, what opens next and what has shut, with prices and dates from the operators."
 publishedAt: 2026-07-02
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -29,9 +29,9 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 ---
 
-> 💡 **The Short Version:** **Bridge Command** is the most interactive: you crew a starship with a real job. **Mamma Mia! The Party** is the big night out. **Faulty Towers** is the funniest, and you cannot hide from it. **Frameless** is for people who hate being spoken to. **Outernet is free.** Ending soon: Monopoly Lifesized (January 2027), Wallace & Gromit at Lightroom (21 February) and Alice Immersive Wonderland (21 March). Opening next: Lightroom's Matisse (27 January), Phantom Peak at Stratford (12 February), Secret Cinema's Pirates of the Caribbean (16 February) and Lightroom's dinosaurs (27 March). Closed: Jeff Wayne's War of the Worlds, Vikings, the Gunpowder Plot and LUMINISCENCE.
+> 💡 **The Short Version:** **Bridge Command** is the most interactive: you crew a starship with a real job. **Mamma Mia! The Party** is the big night out. **Faulty Towers** is the funniest, and you cannot hide from it. **Frameless** is for people who hate being spoken to. **Outernet is free.** Ending soon: Monopoly Lifesized (January 2027), LUMINISCENCE at Westminster Cathedral (6 February), Wallace & Gromit at Lightroom (21 February) and Alice Immersive Wonderland (21 March). Opening next: Lightroom's Matisse (27 January), Phantom Peak at Stratford (12 February), Secret Cinema's Pirates of the Caribbean (16 February), CAESAR (23 February) and Lightroom's dinosaurs (27 March). Closed: Jeff Wayne's War of the Worlds, Vikings and the Gunpowder Plot.
 
-*Prices and dates as of December 2026, except Arcade Arena and Absurd City, which are October 2026.*
+*Prices and dates as of January 2027, except Arcade Arena and Absurd City, which are October 2026.*
 
 ---
 
@@ -57,6 +57,7 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **Moulin Rouge! The Musical** | Piccadilly Circus | see below | **Only at the Can Can tables** |
 | **Witness for the Prosecution** | Waterloo | £29.50 under-26 | Only if you have a jury seat |
 | **ABBA Voyage** | Pudding Mill Lane | £40.50 | No |
+| **[LUMINISCENCE](#luminiscence-westminster-cathedral)** | Victoria | £32.50 · **to 6 February** | No |
 | **Frameless** | Marble Arch | £29.50 | No |
 | **Absurd City** | White City | see below | Optional |
 | **Alice Immersive Wonderland** | Canada Water | £26 · **to 21 March** | Live performers |
@@ -74,7 +75,10 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **Twist Museum** | Oxford Circus | £24.50 + £2.50 fee | **Yes — all 80+ exhibits** |
 | **Arcade Arena** | Lambeth | £30 | **Yes — three games** |
 | **Immersive Gamebox** | Several sites | £37 | Yes |
-| **Sandbox VR** | Holborn, White City, Wandsworth | £35 | Yes |
+| **[The Magician's Table](https://www.magicianstablelive.com/)** | Waterloo | £69 | Close-up magic at your table |
+| **[CAESAR](#caesar-hoxton-hall--23-february-to-21-march-2027)** | Hoxton | £54 · **23 February to 21 March** | You follow the actors |
+| **[Titanic: Echoes from the Past](#titanic-echoes-from-the-past-eclipso-camden)** | Camden | £26, ages 8–15 £19 | You walk, in a headset |
+| **[Sandbox VR](/articles/best-vr-experiences-london/#sandbox-vr-three-branches)** | Holborn, White City, Wandsworth | £25 | Yes |
 
 ---
 
@@ -113,6 +117,23 @@ Button: Book tickets | https://lightroom.uk/whats-on/matisse-joy/
 ```
 
 The work covers four 11-metre walls and the floor, with new artwork by Yinka Ilori. BSL and relaxed showings run in March and April. A £2 transaction fee applies per order.
+
+### CAESAR, Hoxton Hall — 23 February to 21 March 2027
+
+*From £54 · ages 18 and over · free-roam over four floors · Hoxton*
+
+```venue-card
+What it is: Julius Caesar, moved to 1940s Chinatown
+Price: From £54
+Ages: 18 and over
+Opening times: Tue to Fri 7.30pm, Sat 3pm and 7.30pm, Sun 4pm
+Dates: 23 February to 21 March 2027
+Where: Hoxton Hall, 130 Hoxton Street
+Booking: ticket
+Button: Visit the venue's site | https://www.hoxtonhall.co.uk/
+```
+
+Sleepwalk Immersive stages Shakespeare's conspiracy across four floors of a Victorian music hall. You walk where you like and choose whom to follow, so two people can leave having seen different plays. Wear shoes you can stand in all evening.
 
 ### Lightroom: Prehistoric Planet, King's Cross — 27 March to 6 June 2027
 
@@ -504,6 +525,29 @@ The prison is for dark magic. You are issued a uniform and locked up, and workin
 
 ## Art, light and spectacle
 
+### LUMINISCENCE, Westminster Cathedral
+
+*From £32.50 · about 50 minutes · all ages · ends 6 February 2027 · Victoria*
+
+```venue-card
+What it is: A light show on the cathedral's walls and domes
+Price: From £32.50; under-6s free with a ticket
+How long: About 50 minutes
+Ages: All
+Dates: Ends 6 February 2027
+Where: Victoria Street, SW1P 1LT · 5 min from Victoria
+Booking: ticket | Online only; no late entry
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&cmp=immersive-experiences-london
+```
+
+The projections cover the walls and domes all around you, with a live choir singing. Hugh Bonneville narrates the story of London. You watch and listen, and there's nothing to join in with.
+
+![The nave of Westminster Cathedral, with lit chandeliers hanging below dark brick domes and a large cross over the altar](../../assets/articles/immersive-experiences-london/westminster-cathedral-nave.jpg)
+
+*The nave of Westminster Cathedral. Photo: [Diego Delso](https://commons.wikimedia.org/wiki/File:Catedral_de_Westminster,_Londres,_Inglaterra,_2022-11-23,_DD_55-57_HDR.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
+**Saturday is Orchestra Night**, with a 14-piece orchestra as well as the choir. Arrive 20 minutes early, because there is no late entry. No food or drink is sold. Tickets are also on [the show's own site](https://luminiscence.com/london/).
+
 ### Absurd City, Westfield London
 
 *From £21 plus booking fee · open daily 11am–8pm · 80,000 sq ft · 3+ hours · all ages, under-13s with an adult · White City · opened 15 October 2026*
@@ -747,11 +791,37 @@ The history is played for laughs, with Jack the Ripper and Sweeney Todd as set p
 
 ---
 
+## In a headset
+
+### Titanic: Echoes from the Past, Eclipso, Camden
+
+*£26 · ages 8 to 15 £19 · 30 minutes · ages 8 and over · Camden Town*
+
+```venue-card
+What it is: A VR walk through the Titanic
+Price: £26, ages 8 to 15 £19, groups of four £24 each
+How long: 30 minutes
+Ages: 8 and over, at least 1.10m tall
+Step-free: No, two flights of stairs down
+Where: 213–219 Camden High Street · Camden Town
+Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1041537?partner_id=WWP7I0R&cmp=immersive-experiences-london
+```
+
+You dive 3,800 metres to the wreck in a research submersible, then step back to 1912 and walk the ship: cabins in first and third class, the engine room, the grand staircase and the boat deck. You are on your feet in a real room the whole time, and the headset moves the ship around you.
+
+![Visitors in VR headsets on the deck of the Titanic at sunset, with two funnels smoking behind them](../../assets/articles/competitive-socialising-london/eclipso.jpg)
+
+*Titanic: Echoes from the Past at Eclipso.*
+
+It isn't for anyone with epilepsy, a heart problem or a pacemaker. Eclipso also runs Everest and the Colosseum, and those, Starstruck at the Science Museum and the VR games are in our guide to the [best VR experiences in London](/articles/best-vr-experiences-london/).
+
+---
+
 ## Closed
 
 * **Jeff Wayne's The War of the Worlds:** closed 30 April 2026, after seven years, when the company licensed to operate it ceased trading. The producers say they are exploring ways to bring it back, with no timeline.
 * **Elvis Evolution:** closed in the same collapse, in April 2026, after nine months.
-* **LUMINISCENCE at Westminster Cathedral:** ended in 2026.
 * **Vikings: The Immersive Experience:** a limited run that ended 29 June 2026.
 * **Squid Game: The Experience:** closed 4 January 2026.
 * **The FRIENDS Experience:** closed 4 January 2026.
@@ -770,6 +840,7 @@ The history is played for laughs, with Jack the Ripper and Sweeney Todd as set p
 ## Continue planning your London trip
 
 - 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: everything opening in the year, from Phantom Peak to the Beatles at 3 Savile Row
+- 🥽 **[The Best VR Experiences in London](/articles/best-vr-experiences-london/)**: the Titanic, Everest, zombies and space, with prices and ages
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
 - 🎭 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**

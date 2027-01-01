@@ -3,7 +3,7 @@ title: "Stag Do in London (2027): Activities, Prices, Where to Stay and How to P
 seoTitle: "Stag Do London 2027: Real Prices, Rules & Where to Stay"
 description: "Cirque le Soir turns away all-male groups, Swift refuses stag parties outright and Bodean's has closed. Prices, group limits and door policies for activities, bars and where to stay."
 publishedAt: 2026-07-05
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 sites:
   - london
@@ -232,6 +232,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 ## Continue planning your London trip
 
 - ⚽ **[Sports Bars in London](/articles/best-sports-bars-london/)** — where to watch football, rugby and the NFL, and which bars take bookings
+- 🥽 **[The Best VR Experiences in London](/articles/best-vr-experiences-london/)** — zombie shooters for groups of up to 24
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**
 - 🎤 **[The Best Karaoke in London](/articles/best-karaoke-london/)** — private rooms, KTV and free pub nights
 - 🎲 **[Casinos in London: Which Are Still Open](/articles/casinos-london/)**

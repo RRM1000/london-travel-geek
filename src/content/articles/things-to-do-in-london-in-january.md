@@ -5,7 +5,7 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -119,6 +119,10 @@ The London Short Film Festival runs from 22 to 31 January, with filmmaker Q&As a
 ### The Light Festival, Battersea Power Station — 21 January to 21 February
 
 **Battersea Power Station's free Light Festival is back from Thursday 21 January to Sunday 21 February, after a year off in 2026.** There are six light works in and around the building. Two have been announced: **Arc ZERO: Eclipse** by James Tapscott, a ring of light over the water on the riverwalk, and **Aurora** by James Glancy Design, a forest of glowing blue and green strands hanging in Turbine Hall A. Performers in lights walk the riverside on the first two weekends, so go then with children and on a weekday evening for a clear view of the works. Battersea Power Station has its own station on the Northern line. Details are on the [Light Festival page](https://batterseapowerstation.co.uk/events/the-light-festival/), and the [Battersea Power Station guide](/articles/battersea-power-station-guide/) covers the Chimney Lift and where to eat.
+
+### LUMINISCENCE, Westminster Cathedral — to 6 February
+
+**The light show inside Westminster Cathedral ends on 6 February, so January is the last full month to see it.** Projections cover the walls and domes while a live choir sings and Hugh Bonneville narrates the story of London. It lasts about 50 minutes and starts at £32.50. Saturdays are Orchestra Nights, with 14 more musicians. Arrive 20 minutes early, because there is no late entry. Tickets are on <a href="https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&amp;cmp=things-to-do-in-london-in-january" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide</a> and [the show's own site](https://luminiscence.com/london/).
 
 ### London Art Fair — 19 to 24 January
 

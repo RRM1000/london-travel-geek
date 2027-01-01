@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/rainy-day-in-london-s-seven-dials
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-06-24
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-02-12
 sites: [london]
 canonicalSite: london
@@ -181,6 +181,7 @@ London's two Westfield centres are fully roofed malls.
 ## Continue planning your London trip
 
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for and the best day to go
+- 🥽 **[The Best VR Experiences in London](/articles/best-vr-experiences-london/)** — the Titanic, space and zombies, all indoors
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)** — small ones to fill a wet hour, by area
 - 🎭 **[London Theatre: How to Choose a Show and Pay Less](/articles/london-theatre-guide/)**

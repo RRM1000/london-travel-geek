@@ -3,7 +3,7 @@ title: "Camden Market Guide: Where to Eat, What to See and How to Find Your Way"
 seoTitle: "Camden Market guide: food stalls, shops and hours"
 description: "Camden Market explained: Camden Lock, the Stables, Hawley Wharf and BOXPARK, the food stalls to queue for and what to order, the shops worth finding, opening hours and toilets."
 publishedAt: 2026-11-26
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -446,6 +446,7 @@ The stock leans to the classics, with music on the stereo. If they do not have s
 ## Continue planning your London trip
 
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)** — Primrose Hill, the music venues and where to eat away from the market
+- 🥽 **[The Best VR Experiences in London](/articles/best-vr-experiences-london/)** — walk the Titanic in a headset on Camden High Street
 - 🛒 **[London's Best Markets](/articles/best-london-markets/)** — Borough, Portobello, Columbia Road and the rest, compared
 - 🌮 **[The Best Street Food in London](/articles/best-street-food-london/)** — every market and food hall, with the days they trade
 - 🧀 **[Borough Market Guide](/articles/borough-market-guide/)** — London Bridge's food market, stall by stall, and the days each trades

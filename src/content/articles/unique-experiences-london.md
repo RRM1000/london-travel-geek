@@ -3,7 +3,7 @@ title: "Unique Experiences in London: Boats, Climbs, Classes and Other Things to
 seoTitle: "Unique Things to Do in London: Experiences to Book"
 description: "Unique things to do in London that you take part in rather than look at: self-drive boats, a roof climb, a tunnel slide, Olympic rapids, guided mudlarking, classes and drag brunch, with prices, age limits and how to book."
 publishedAt: 2026-11-30
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -476,6 +476,8 @@ Two rooftops show the Christmas films in winter 2026 to 2027. The £14 is Roofto
 If none of these suits, there are more guides to browse:
 
 - **Staged and immersive:** [immersive experiences in London](/articles/immersive-experiences-london/) for theatre you walk through, and [competitive socialising](/articles/competitive-socialising-london/) for darts, crazy golf, karaoke and the bigger games, and [board game cafés](/articles/board-game-cafes-london/) for a table and a library by the hour.
+- **In a headset:** the [best VR experiences in London](/articles/best-vr-experiences-london/), from walking the Titanic to escaping zombies.
+- **Until 6 February:** [LUMINISCENCE](/articles/immersive-experiences-london/#luminiscence-westminster-cathedral), a light show inside Westminster Cathedral with a live choir. {until=2027-02-06}
 - **Walks on odd subjects:** [unusual walking tours](/articles/unusual-walking-tours-london/), from plague pits and MI5 files to a history of public toilets.
 - **Nights out:** [unusual nights out in London](/articles/unusual-nights-out-london/), from dinner in a 1967 Tube carriage to dining in the dark.
 - **Off the usual route:** [hidden London and secret places](/articles/hidden-london-secret-places/) and [London food tours](/articles/london-food-tours/).

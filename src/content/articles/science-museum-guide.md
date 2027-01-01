@@ -3,7 +3,7 @@ title: "Science Museum London: Tickets, Opening Hours, Galleries & Tips"
 seoTitle: "Science Museum London 2027: Tickets, Hours, What to See"
 description: "How to visit the Science Museum: the free timed ticket, Wonderlab, Power Up and IMAX prices, opening hours and Christmas closures, the galleries worth the walk, Lates, food, lockers and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-15
+updatedAt: 2027-01-01
 reviewBy: 2027-01-16
 sites:
   - london
@@ -62,6 +62,7 @@ Enter by the Main Entrance on Exhibition Road. Your arrival slot is printed on y
 | **[Wonderlab](https://www.sciencemuseum.org.uk/see-and-do/wonderlab)** | Level 3 | £13.50 | Ages 7–14. Free for ages 3 and under. Annual pass £29. Family groups of 3–5 with up to two adults get £3 off each pass. |
 | **[Power Up](https://www.sciencemuseum.org.uk/see-and-do/power)** | Level -1 | £10 | Ages 5 and over; under-16s need an adult. Annual pass £26. |
 | **[IMAX: The Ronson Theatre](https://www.sciencemuseum.org.uk/imax-cinema)** | West Hall, level 0 | £11 | Documentaries and some blockbusters. |
+| **[Smithsonian Starstruck](https://www.sciencemuseum.org.uk/see-and-do/smithsonian-starstruck-immersive-experience)** | Level 1 | £14.40 | A 40-minute VR trip through space for ages 10 and over. |
 | **[Becoming America](https://www.sciencemuseum.org.uk/see-and-do/becoming-america)** | Special Exhibition Gallery 2, level 2 | Free | Ticketed, to 25 April 2027. Recommended for ages 11 and over. |
 
 Day-pass prices fall if you book at least a day ahead, and the earliest and latest slots of the day are cheapest. Wonderlab also has a limited number of £5 adult tickets for people receiving Universal Credit or certain other benefits, bookable at least a day before and for up to five people per household.
@@ -206,6 +207,7 @@ Our [step-free London guide](/articles/step-free-london/) covers the station and
 ## Continue planning your London trip
 
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
+- 🥽 **[The best VR experiences in London](/articles/best-vr-experiences-london/)**: Starstruck, the Titanic in Camden and the group games.
 - 🏛️ **[South Kensington Area Guide](/articles/south-kensington-area-guide/)**: the station subway, the three museums and where to eat.
 - 🦕 **[Natural History Museum Guide](/articles/natural-history-museum-guide/)**: the three entrances, Hope the blue whale and paid exhibitions.
 - 🎨 **[V&A Guide](/articles/v-and-a-guide/)**: Friday late opening, the Cast Courts and the Raphael Cartoons.

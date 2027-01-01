@@ -5,7 +5,7 @@ description: "The free museum built entirely around children, a zoo scaled for u
 heroImage: "../../assets/articles/london-with-children/granary-square-fountains.jpg"
 heroImageAlt: "Children running through the ground fountains at Granary Square in King's Cross on a summer afternoon"
 publishedAt: 2026-06-27
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-02-14
 sites: [london]
 canonicalSite: london
@@ -517,6 +517,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 ## Continue planning your London trip
 
 - 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: the walrus, LEGO, dinosaurs and Minecraft World, with dates
+- 🥽 **[The best VR experiences in London](/articles/best-vr-experiences-london/)**: what each one costs and the youngest age it takes
 - 👪 **[Best family-friendly restaurants in London](/articles/best-family-restaurants-london/)**: where to eat with children, with each kids' menu and price
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎳 **[Bowling in London](/articles/bowling-london/)**: which alleys have ramps and bumpers, and when under-18s must leave

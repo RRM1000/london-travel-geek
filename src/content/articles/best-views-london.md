@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB062_R
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-26
-updatedAt: 2026-12-07
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -465,6 +465,8 @@ Obscure, and the practical detail that sells it: **it is the only central London
 The gallery sits **210 feet above Victoria Street** and looks straight down it towards Westminster, over a part of London that has no other viewpoint whatsoever. The cathedral's own wording puts it above Victoria Street and Buckingham Palace.
 
 There is no online booking for the tower, so the Cathedral Shop's hours are the tower's hours.
+
+The cathedral itself has an evening light show, <a href="https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&amp;cmp=best-views-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LUMINISCENCE</a>, until 6 February 2027, from £32.50. {until=2027-02-06}
 
 > 💡 **The cathedral now calls it The Campanile**, and there is no longer a standalone tower page on its site — the details sit under Tours.
 

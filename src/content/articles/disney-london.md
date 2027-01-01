@@ -3,7 +3,7 @@ title: "Disney in London: The Shows, Shops and Experiences a Disney and Pixar Fa
 seoTitle: "Disney in London 2027: Shows, Shops and Experiences"
 description: "The Lion King from £38, or £29.50 on a Monday. Secret Cinema's Pirates of the Caribbean, Mundo Pixar at Wembley, Disney On Ice, two Disney Stores and the Greenwich college where Jack Sparrow was filmed."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-04
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -36,7 +36,7 @@ faq:
 
 **The Lion King has played the Lyceum since 1999, and seats start at £38, or £29.50 if you book on a Monday for that week.** Around it, London has a Secret Cinema staging of *Pirates of the Caribbean*, a Pixar walk-through at Wembley, Disney On Ice twice in a season, two Disney Stores and a Greenwich college where Jack Sparrow was filmed.
 
-> 💡 **The Short Version:** **The Lion King from £38, booking to 25 July 2027, no under-3s.** **Magical Mondays: £29.50 seats for the same week, released at noon every Monday.** **Secret Cinema's Pirates of the Caribbean runs 16 February to 6 June 2027, from £49, no under-7s.** **Mundo Pixar at Wembley Park ends on 3 January 2027.** **The Disney Store on Oxford Street is open until 10pm.** **The official Disney afternoon tea, on Park Lane, turns Frozen from 26 November.** **Hercules has closed.** The Old Royal Naval College grounds, where *On Stranger Tides* and *Cruella* were filmed, are free.
+> 💡 **The Short Version:** **The Lion King from £38, booking to 25 July 2027, no under-3s.** **Magical Mondays: £29.50 seats for the same week, released at noon every Monday.** **Secret Cinema's Pirates of the Caribbean runs 16 February to 6 June 2027, from £49, no under-7s.** **Mundo Pixar at Wembley Park is open until 11 April 2027.** **The Disney Store on Oxford Street is open until 10pm.** **The official Disney afternoon tea, on Park Lane, turns Frozen from 26 November.** **Hercules has closed.** The Old Royal Naval College grounds, where *On Stranger Tides* and *Cruella* were filmed, are free.
 
 > ⚠️ **Official, licensed and Disney-adjacent are three different things.** Disney produces The Lion King, runs the Disney Stores and puts its name to the Park Lane afternoon tea. Disney On Ice (made by Feld Entertainment), Secret Cinema and Mundo Pixar are licensed, and all three are sold on Disney's own ticket site. The filming locations, the Peter Pan statue and Winnie at the zoo are places with a story attached and nothing Disney on site. We say which is which.
 
@@ -114,11 +114,11 @@ For everything else on in the West End, see [the London theatre guide](/articles
 
 ## Mundo Pixar Experience, Wembley Park
 
-*From about £26 adult, £20 child · 45 to 55 minutes · all ages, under-2s £2 · until 3 January 2027 · Fulton Road, HA9 0TF, five minutes from Wembley Park station*
+*From about £26 adult, £20 child · 45 to 55 minutes · all ages, under-2s £2 · until 11 April 2027 · Fulton Road, HA9 0TF, five minutes from Wembley Park station*
 
 Fourteen life-size sets from the Pixar films across 3,500 square metres, among them Andy's room from *Toy Story*, the *Monsters, Inc.* scream floor and Riley's mind from *Inside Out*, plus a *Toy Story 3* room built only for the London run. It is licensed by Disney and Pixar and run by Golden Peak.
 
-**Prices move with the date.** [Wembley Park](https://wembleypark.com/attractions/mundo-pixar-exhibition-london/) quotes £26 for an adult and £20 for a child on a November weekday morning, against £38 and £26 on Christmas Eve. **Buggies cannot go in**, and bags bigger than A4 go in the cloakroom at £3 each. [Tickets](https://www.disneytickets.co.uk/mundo-pixar-experience-tickets).
+**Prices move with the date.** [Wembley Park](https://wembleypark.com/attractions/mundo-pixar-exhibition-london/) quotes £26 for an adult on a Monday, £31 on a Friday, £36 on a Sunday or in the school holidays and £38 on a Saturday. From 4 January it opens Friday to Monday, and daily in February half term and the Easter holidays. **Buggies cannot go in**, and bags bigger than A4 go in the cloakroom at £3 each. [Tickets](https://www.disneytickets.co.uk/mundo-pixar-experience-tickets).
 
 ## Disney On Ice
 

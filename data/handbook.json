@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "inProgress": [],
   "nextUp": [
     {
@@ -55,7 +55,7 @@
     }
   ],
   "waitingOnRob": [
-    "Winter Lights guide: say when it can go live (festival 19 to 30 January).",
+    "London push: VR guide, LUMINISCENCE, Winter Lights, the page-freeze fix, Glide links and the smaller newsletter box are ready. Say when to publish.",
     "Supabase: over the free plan's 5 GB (8 GB by 29 December); restrictions from 25 January 2027. Cause found: Theatre Geek's local test copy. Fix is on branch supabase-usage (cbc0cfd); the backup part goes live with the next Theatre Geek push. Check usage after the reset around 11 January before paying for Pro (about $35 a month).",
     "Museum details whose sites we can't read: London Museum hours, bag rules and tickets after 31 December; Postal Museum prices and opening days; Wallace Collection hours and 2027 exhibition prices.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
@@ -119,6 +119,18 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2027-01-01",
+      "what": "Best VR experiences guide written: Titanic, Everest and Colosseum at Eclipso, Starstruck, Sandbox VR, Omescape, Hologate, Chelsea and Babylon Park, plus augmented reality and simulators. Linked from 16 guides. Not published yet."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Immersive guide: LUMINISCENCE at Westminster Cathedral (to 6 February), the Titanic, CAESAR at Hoxton Hall and The Magician's Table added. LUMINISCENCE is also on the Westminster, views, January, February and nights-out pages. Mundo Pixar now runs to 11 April."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Winter Lights guide switched on, so it goes live with the next London push. Also ready: the page-freeze fix for visitors with ad blockers, Glide ice rink links, a smaller newsletter box, and GetYourGuide buttons on cards now marked as ads."
+    },
     {
       "date": "2026-12-29",
       "what": "London pushed live (commit 297345ec), with the trip planner's email function (newsletter version 13). The Canary Wharf Winter Lights guide is held back as a draft, visible only in the local preview. To put it live, revert commit cb0d3d74 and push."

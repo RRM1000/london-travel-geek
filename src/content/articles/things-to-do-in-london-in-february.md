@@ -5,7 +5,7 @@ description: "Lunar New Year in Chinatown from 6 February, England v France at T
 heroImage: "../../assets/articles/soho-chinatown-walk/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Newport Place in Chinatown, with market-stall canopies below and red-brick buildings behind"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -43,6 +43,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 | --- | --- | --- |
 | Wed 3 to Sat 6 Feb | MimeLondon's last show, Plexus Polaire's *A Doll's House*, at the Barbican Theatre | Ticketed |
 | Fri 5 Feb | Ireland v England, Six Nations, in Dublin, 8.10pm | Away game |
+| Sat 6 Feb | Last night of <a href="https://www.getyourguide.com/activity/-t1168261?partner_id=WWP7I0R&amp;cmp=things-to-do-in-london-in-february" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LUMINISCENCE</a>, the light show in Westminster Cathedral | From £32.50 |
 | Sat 6 Feb | Lunar New Year; Chinatown's celebrations run to 20 Feb | Free |
 | Sun 7 Feb | Tim Walker's Fairyland closes at the National Portrait Gallery | £23 to £25 |
 | Tue 9 Feb | Shrove Tuesday ([Pancake Day](/articles/pancake-day-london/)); Inter-Livery Pancake Race, Guildhall Yard, 12pm | Free |
@@ -57,7 +58,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm | Ticketed |
 | Sun 21 Feb | Light and Magic closes at Tate Modern | £20 |
 | Sun 21 Feb | Last night of the Light Festival at Battersea Power Station | Free |
-| Tue 23 Feb | RMT Tube strike called, from noon | — |
+| Tue 23 Feb | RMT Tube strike called, from noon; [CAESAR](/articles/immersive-experiences-london/#caesar-hoxton-hall--23-february-to-21-march-2027) opens at Hoxton Hall, to 21 March | Show from £54 |
 | Thu 25 Feb | RMT Tube strike called, from noon; Monet: Painting Time opens at Tate Modern | £26 |
 | Fri 26 to Sun 28 Feb | Motorsport Expo at ExCeL | Ticketed |
 | Sun 28 Feb | WhatsOnStage Awards at the London Palladium; Robert Ryman closes at the Barbican | Ticketed |

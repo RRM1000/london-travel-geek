@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Turbine_Hall_-_geograp
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-08-24
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -528,7 +528,7 @@ A headset reconstruction you **walk through rather than watch**: the Colosseum a
 
 You move through a physical space that the VR maps onto, so walking forward in the room walks you forward in Rome. The early arrival is for check-in and fitting.
 
-The same venue also runs *Titanic: Echoes from the Past* (30 minutes, from £19) and *Everest* (40 minutes, from £20).
+The same venue also runs *<a href="https://www.getyourguide.com/activity/-t1041537?partner_id=WWP7I0R&amp;cmp=best-galleries-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Titanic: Echoes from the Past</a>* (30 minutes, from £19) and *Everest* (40 minutes, from £20). Our guide to the [best VR experiences in London](/articles/best-vr-experiences-london/) compares them with the rest.
 
 > ⚠️ **It is not wheelchair accessible.**
 

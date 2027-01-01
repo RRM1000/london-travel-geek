@@ -3,7 +3,7 @@ title: "Adrenaline Activities in London: Bungee Jumps, Speedboats, Indoor Skydiv
 seoTitle: "Adrenaline Activities London: Prices and Age Limits"
 description: "Adrenaline activities in London with the price, minimum age, height and weight limits for each: a 160ft bungee jump, Thames speedboats, indoor skydiving, white water rafting, karting, roof climbs and flying trapeze, and which ones run in winter."
 publishedAt: 2026-12-27
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -491,6 +491,7 @@ Button: Read the guide | /articles/thorpe-park-day-trip/
 ## Continue planning your trip
 
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: self-drive boats, classes and other things to book
+- 🥽 **[The best VR experiences in London](/articles/best-vr-experiences-london/)**: Everest, zombies and space in a headset
 - 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)**: group plans by age, with prices a head
 - 🤸 **[Trampoline parks in London](/articles/trampoline-parks-london/)**: session prices and age rules
 - 💘 **[Date ideas in London](/articles/date-ideas-london/)**: first dates and evenings out

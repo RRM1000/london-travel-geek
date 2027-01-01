@@ -3,7 +3,7 @@ title: "Football Stadium Tours in London: Chelsea, Arsenal, Tottenham, West Ham,
 seoTitle: "Football Stadium Tours in London: Prices and Booking"
 description: "Stadium tours at Stamford Bridge, Emirates Stadium, Tottenham Hotspur Stadium, London Stadium, Wembley and Craven Cottage, with what each includes, how long it lasts, prices, opening days and what happens on match days."
 publishedAt: 2026-11-09
-updatedAt: 2026-11-10
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -73,6 +73,8 @@ Note: Prices are for one adult booking ahead. Check the date first: matches and 
 *The pitch at Stamford Bridge. Photo: [Ank kumar](https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_08.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 Tours are booked by date and time slot. On the dates listed, weekday slots run from about 9.40am to 4pm and Sundays from 11am to 3.20pm. There is a longer **Classic Tour** at £49 on the club's site, and the stadium tour is also on <a href="https://www.getyourguide.com/activity/-t52605?partner_id=WWP7I0R&amp;cmp=football-stadium-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide</a> at £34, rated 4.8 from 5,478 reviews. Our [Chelsea area guide](/articles/chelsea-area-guide/) covers the neighbourhood.
+
+**Mission: Into the Blue** is the club's virtual reality game at the museum, played as a group in headsets. It is £12 a head or £40 for two adults and two children, and £45 with the stadium tour (£35 for a child). Book on the club's site or <a href="https://www.getyourguide.com/activity/-t1556502?partner_id=WWP7I0R&amp;cmp=football-stadium-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide</a>. More like it is in the [best VR experiences in London](/articles/best-vr-experiences-london/).
 
 ## Arsenal — Emirates Stadium
 

@@ -5,7 +5,7 @@ description: "Escape rooms in London compared: prices per person, group sizes, a
 heroImage: "../../assets/articles/escape-rooms-london/south-kentish-town-station.jpg"
 heroImageAlt: "South Kentish Town Underground station in a black and white photograph, a tiled brick building with a canopy over the entrance"
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -264,7 +264,7 @@ Button: Visit the booking page | https://omescapelondon.co.uk/book/
 
 Your team shares one virtual world. The rooms include **Eclipse**, a sci-fi space adventure, and **Jumpers**, an Indiana Jones-style adventure that costs £5 a head extra.
 
-**The deciding fact is the group size.** Three players pay £36.33 a head, four £34.75 and five £33.80, and **a team of two may be joined by another pair**. Glasses fit inside the headsets, although contact lenses are recommended. The Greenfield Road rooms are on the first floor.
+**The deciding fact is the group size.** Three players pay £36.33 a head, four £34.75 and five £33.80, and **a team of two may be joined by another pair**. Glasses fit inside the headsets, although contact lenses are recommended. The Greenfield Road rooms are on the first floor and aren't wheelchair accessible; the Southbank arch is. Shooting games, zombies and the other headset venues are in the [best VR experiences in London](/articles/best-vr-experiences-london/).
 
 ### clueQuest outdoor missions, Seven Dials and the City
 

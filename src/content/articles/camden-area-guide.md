@@ -3,7 +3,7 @@ title: "Camden Area Guide: The Markets, the Canal and Primrose Hill"
 seoTitle: "Camden Guide: Markets, Camden Lock & Primrose Hill"
 description: "A complete Camden guide: which of the markets is which, the canal walk to Little Venice, Primrose Hill, the music history, and when to avoid the crowds."
 publishedAt: 2026-08-22
-updatedAt: 2026-11-28
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 sites:
   - london
@@ -129,6 +129,8 @@ From the Tube station north: chain shops, tattoo studios and the oversized shop-
 *The High Street sculptures.*
 
 **BOXPARK Camden**, by the station, is a container development with street food counters, bars and a roof terrace; its hours and traders are in our [Camden Market guide](/articles/camden-market-guide/#boxpark-camden-the-old-buck-street-market).
+
+**Eclipso**, at 213–219, is a basement where you put on a headset and walk the Titanic, climb Everest or stand in the Colosseum. <a href="https://www.getyourguide.com/activity/-t1041537?partner_id=WWP7I0R&amp;cmp=camden-area-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Titanic tickets</a> are £26, or £19 for ages 8 to 15. All three are in our guide to the [best VR experiences in London](/articles/best-vr-experiences-london/).
 
 ### Inverness Street and Parkway
 West of the High Street. **Inverness Street** was a fruit and veg market for a century and is now a handful of stalls, but it is lined with pubs and small restaurants that serve locals rather than the market crowd.
