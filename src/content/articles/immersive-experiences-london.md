@@ -73,6 +73,7 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **Paddington Bear Experience** | Waterloo | £34 | Gently |
 | **COME ALIVE!** | Earls Court | £58 | **In the pre-show, yes** |
 | **Twist Museum** | Oxford Circus | £24.50 + £2.50 fee | **Yes — all 80+ exhibits** |
+| **[Museum of Illusions](#museum-of-illusions-tottenham-court-road)** | Tottenham Court Rd | £29 | Yes, 70+ exhibits |
 | **Arcade Arena** | Lambeth | £30 | **Yes — three games** |
 | **Immersive Gamebox** | Several sites | £37 | Yes |
 | **[The Magician's Table](https://www.magicianstablelive.com/)** | Waterloo | £69 | Close-up magic at your table |
@@ -333,10 +334,10 @@ Ages: Both 18+ with ID
 Joining in: Yes, and you smuggle
 Where: 127 Hackney Road, and 28-30 Houndsditch
 Booking: ticket
-Button: Visit the website | https://www.alcotraz.co.uk/
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
-In both, someone is paid to catch you, and the cast mix the drinks. **Alcotraz** in Shoreditch puts you in an orange jumpsuit in Cell Block 212 under the Warden's eye. **Moonshine Saloon** in Aldgate is a Wild West saloon with a Sheriff to avoid. Non-drinkers get mocktails and smuggle nothing.
+In both, someone is paid to catch you, and the cast mix the drinks. **[Alcotraz](https://www.alcotraz.co.uk/)** in Shoreditch puts you in an orange jumpsuit in Cell Block 212 under the Warden's eye. **Moonshine Saloon** in Aldgate is a Wild West saloon with a Sheriff to avoid (<a href="https://www.getyourguide.com/activity/-t635288?partner_id=WWP7I0R&amp;cmp=immersive-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>). Non-drinkers get mocktails and smuggle nothing.
 
 ![The Moonshine Saloon frontage on Houndsditch, with a wagon wheel and sacks in the windows](../../assets/articles/immersive-experiences-london/alcotraz.jpg)
 
@@ -396,10 +397,10 @@ Group size: Teams of up to eight
 Joining in: Yes, constantly
 Where: Piccadilly Circus
 Booking: ticket
-Button: Visit the website | https://the-crystal-maze.com/london/
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t420831?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
-The zones are Aztec, Medieval, Industrial and Futuristic. In school holidays, family tickets start at £39.50 per adult, with one adult (18+) per team that includes children aged 8 to 15.
+The zones are Aztec, Medieval, Industrial and Futuristic. In school holidays, family tickets on [its own site](https://the-crystal-maze.com/london/) start at £39.50 per adult, with one adult (18+) per team that includes children aged 8 to 15.
 
 ![Players in bomber jackets grabbing at gold and silver tokens blowing around inside the Crystal Dome](../../assets/articles/immersive-experiences-london/the-crystal-maze-live-experience.jpg)
 
@@ -439,14 +440,29 @@ Ages: All; under-15s accompanied
 Step-free: Yes, all on one level
 Where: 248 Oxford Street · next to Oxford Circus
 Booking: ticket | Arrive 15 minutes before your slot
-Button: Visit the website | https://twistmuseum.com/
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t901656?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
-The hands-on exhibits are about how perception fails. A family of four pays £10 in fees. The museum is wheelchair accessible, and lockers are free.
+The hands-on exhibits at [Twist Museum](https://twistmuseum.com/) are about how perception fails. A family of four pays £10 in fees. The museum is wheelchair accessible, and lockers are free.
 
 ![Children posing in a pink and orange forced-perspective corridor at Twist Museum](../../assets/articles/immersive-experiences-london/twist-museum.jpg)
 
 *A forced-perspective corridor at Twist Museum.*
+
+### Museum of Illusions, Tottenham Court Road
+
+*Adults from £29, children £24, family ticket £96.30 · 15-17 Tottenham Court Road*
+
+```venue-card
+What it is: More than 70 illusions, rooms and puzzles
+Price: From £29, children £24, family £96.30
+Joining in: Yes, you are in the pictures
+Where: 15-17 Tottenham Court Road, W1T 1BJ
+Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1314890?partner_id=WWP7I0R&cmp=immersive-experiences-london
+```
+
+The exhibits are made for photographs, and one is a kaleidoscope you walk into. It is the London branch of an international chain and does much the same job as Twist Museum, one Tube stop away at Oxford Circus. Twist costs less for an adult, so pick one rather than both.
 
 ---
 
@@ -469,6 +485,7 @@ Joining in: Dancing, not acting
 Step-free: Yes, with wheelchair spaces
 Where: North Greenwich
 Booking: ticket | Prices to 4 April 2027
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1064445?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
 The four courses are served in a taverna on the island of Skopelos while the story plays out around, above and below you. Then the tables clear for the disco.
@@ -594,7 +611,7 @@ Button: Book Euphoria | https://london.balloonmuseum.world/en/shop/tickets
 
 **[House of Dreamers](https://www.immerseldn.com/events/house-dreamers-london)** (to 25 February 2027) is 16 installations by the designers Elena and Giulia Sella.
 
-**[Timewalk](https://www.immerseldn.com/events/timewalk-immersive-experience-museum)** (to October 2027) tells the story of ancient civilisations, from Babylon and Egypt to the Maya and Rapa Nui, in projection and sound. It has narration in 25 languages and a separate children's version.
+**[Timewalk](https://www.immerseldn.com/events/timewalk-immersive-experience-museum)** (to October 2027) tells the story of ancient civilisations, from Babylon and Egypt to the Maya and Rapa Nui, in projection and sound. It has narration in 25 languages and a separate children's version. <a href="https://www.getyourguide.com/activity/-t1373511?partner_id=WWP7I0R&amp;cmp=immersive-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Check Timewalk dates on GetYourGuide</a>.
 
 ### Frameless, Marble Arch
 
@@ -609,12 +626,12 @@ Last entry: Two hours before closing
 Joining in: No
 Where: Marble Arch
 Booking: ticket | Online is 20% cheaper than at the door
-Button: Visit the website | https://frameless.com/
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t441877?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
-The four galleries show more than forty works by Van Gogh, Monet, Klimt, Dalí, Kandinsky and Canaletto, with an original score.
+The four galleries at [Frameless](https://frameless.com/) show more than forty works by Van Gogh, Monet, Klimt, Dalí, Kandinsky and Canaletto, with an original score.
 
-Friday and Saturday close at 10pm, Sunday at 6pm. The Lates are on Friday and Saturday evenings: child tickets stop at 4pm on those days, and under-18s must leave by 6pm. An adult ticket rises to £33.50, plus a £1.25 booking fee, over the Christmas holidays. Chilled sessions and deaf and hard-of-hearing support run, and carers get a free ticket.
+Friday and Saturday close at 10pm, Sunday at 6pm. The Lates are on Friday and Saturday evenings (<a href="https://www.getyourguide.com/activity/-t978443?partner_id=WWP7I0R&amp;cmp=immersive-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Lates tickets on GetYourGuide</a>): child tickets stop at 4pm on those days, and under-18s must leave by 6pm. An adult ticket rises to £33.50, plus a £1.25 booking fee, over the Christmas holidays. Chilled sessions and deaf and hard-of-hearing support run, and carers get a free ticket.
 
 ![A visitor silhouetted against Van Gogh's Starry Night Over the Rhone projected across two walls and the floor at Frameless](../../assets/articles/immersive-experiences-london/frameless-van-gogh.jpg)
 
@@ -688,6 +705,7 @@ Best spot: The dance floor
 Ages 16–25: £35 dance floor tickets
 Where: Opposite Pudding Mill Lane DLR
 Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1098882?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
 The performers were made with motion capture and the arena was purpose-built. The dance floor is general admission. Half-price child tickets are on offer for a limited time. Wheelchair spaces, ambulant seating and transfer-friendly seats are available, and ear defenders are free but limited.
@@ -739,7 +757,7 @@ Booking: ticket
 Button: Read our Shrek guide | /articles/shreks-adventure-london-guide/
 ```
 
-**Shrek's Adventure** has live actors and a DreamWorks 4D flying-bus ride; our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours. **The Paddington Bear Experience** puts you on the train to 32 Windsor Gardens to help the Browns prepare for the Marmalade Day Festival, with themed rooms, puzzles and character meets. Paddington takes only one wheelchair user per hour, on quarter-past slots, so book well ahead.
+**Shrek's Adventure** has live actors and a DreamWorks 4D flying-bus ride; our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours. **The Paddington Bear Experience** puts you on the train to 32 Windsor Gardens to help the Browns prepare for the Marmalade Day Festival, with themed rooms, puzzles and character meets. Paddington takes only one wheelchair user per hour, on quarter-past slots, so book well ahead. <a href="https://www.getyourguide.com/activity/-t721417?partner_id=WWP7I0R&amp;cmp=immersive-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Check Paddington dates on GetYourGuide</a>.
 
 ![Shrek and Fiona on a screen in front of a Beware Ogre sign at Shrek's Adventure](../../assets/articles/immersive-experiences-london/shreks-adventure-and-the-paddington-bear-experience.jpg)
 
