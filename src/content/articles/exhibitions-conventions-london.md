@@ -5,7 +5,7 @@ description: "The public exhibitions and conventions in London in 2027: London A
 heroImage: "../../assets/articles/exhibitions-conventions-london/excel-london.jpg"
 heroImageAlt: "Visitors queuing beside the Royal Victoria Dock outside ExCeL London, with dockside cranes, moored boats and a large screen advertising a show at the entrance"
 publishedAt: 2026-06-17
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -14,7 +14,7 @@ tags: [exhibitions, conventions, events, ExCeL, Olympia, things to do, London ev
 draft: false
 faq:
   - q: "What is the biggest comic con in London?"
-    a: "MCM Comic Con London, at ExCeL — the organiser's own site calls it the UK's biggest. The next show is 28 to 30 May 2027, with tickets already on sale; at the October 2026 show the Weekend ticket and both VIP tiers sold out more than a month before the doors opened. Olympia has a separate show, Comic Con London, on 3 and 4 July 2027."
+    a: "MCM Comic Con London, at ExCeL — the organiser's own site calls it the UK's biggest. The next show is 28 to 30 May 2027, with tickets already on sale. The Weekend ticket and both VIP tiers can sell out more than a month before the doors open. Olympia has a separate show, Comic Con London, on 3 and 4 July 2027."
   - q: "What's on at ExCeL London?"
     a: "ExCeL runs almost entirely on trade and B2B events, but a handful of consumer shows each year are open to the public: MegaCon Live on 23 and 24 January 2027, the London International Motor Show from 26 to 28 February, The Baby Show and The Photography & Video Show in March, Grand Designs Live from 30 April and MCM Comic Con on 28 to 30 May. The London International Horse Show fills the week before Christmas. Our [ExCeL London travel guide](/articles/excel-london-guide/) covers the stations, parking and campus hotels in full."
   - q: "How do you get to Olympia London?"
@@ -35,12 +35,10 @@ This is a calendar of the exhibitions, conventions, consumer shows and fairs in 
 
 Dates and prices come from each show's own organiser site. A show that sells tiered tickets, such as MCM Comic Con, can have its cheapest tickets gone well before the date below.
 
-### December 2026 and January 2027
+### January 2027
 
 | Show | Venue | Dates | From | What it is |
 | --- | --- | --- | --- | --- |
-| **Wundrful World of Christmas** | ExCeL London | Until 24 Dec | £29.90–£34.90 adult | A timed meet-Santa walk-through for ages 3 to 8, with children from £24.90. [Tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas). {until=2026-12-24} |
-| **Scrooge: Cirque Extravaganza** | ExCeL London | 23, 24, 27, 28 Dec | Sold in bands | A festive circus and theatre show for families, with a £1,000 cash prize drawn at every performance. [Tickets](https://scroogecirque.com/london). {until=2026-12-28} |
 | **[The Collector's Cabinet](https://www.olympia.co.uk/events/the-collectors-cabinet)** | Olympia London | Until 22 Jan | Free | A light projection on the front of the Grand Hall, every night from 5pm to 10pm. {until=2027-01-22} |
 | **[Adventure Travel Show](https://www.adventureshow.com/)** | Business Design Centre | 9–10 Jan | £11 in advance, £4 ages 5–15 | Talks and tour companies for trekking, wildlife and overland trips. {until=2027-01-10} |
 | **[London Art Fair](https://www.londonartfair.co.uk/tickets/)** | Business Design Centre | 20–24 Jan, preview 19 Jan | £21.25 for the Wednesday late, £27.75 for a day | Modern and contemporary art from galleries, with talks and tours. {until=2027-01-24} |

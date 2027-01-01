@@ -403,7 +403,7 @@ Booking: ahead | £39 and £35 if you walk up
 Button: Visit the website | https://www.londoneye.com/
 ```
 
-One slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booking ahead saves a family of four around £38.** The wheel is closed for maintenance from 11 to 23 January 2027.
+One slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booking ahead saves a family of four around £38.** The wheel is closed for maintenance from 11 to 24 January 2027.
 
 ### Westminster Abbey and Buckingham Palace
 
@@ -497,9 +497,7 @@ Two of the five are narrow: the **Dungeon is 12+** and **Shrek's Adventure is pi
 
 London's family Christmas season runs from mid-November to the first weekend of January. Pantomimes, Nutcrackers and the shows at Little Angel and the Unicorn are in our [Christmas shows guide](/articles/christmas-shows-london/), and the big Disney shows in [Disney in London](/articles/disney-london/).
 
-- **[Wundrful World of Christmas](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas)**, ExCeL, until 24 December 2026. A 50-minute timed walk-through to Santa's grotto for ages 3 to 8, then a playground with rides and food stalls. Adults £29.90 to £34.90, children £24.90 to £29.90. {until=2026-12-24}
-- **[Scrooge: Cirque Extravaganza](https://scroogecirque.com/london)**, ExCeL, on 23, 24, 27 and 28 December 2026. A circus version of *A Christmas Carol*, with strobe lights, loud noises and pyrotechnics, so it is not a first show for a nervous toddler. {until=2026-12-28}
-- **[Disney On Ice presents Discover the Magic](https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic)**, The O2, 24 December 2026 to 3 January 2027. Scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*. Doors open at 12pm and 3.30pm on Christmas Eve and at 9.30am and 1.30pm on 2 and 3 January. {until=2027-01-03}
+- **[Disney On Ice presents Discover the Magic](https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic)**, The O2, until 3 January 2027. Scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*. Doors open at 9.30am and 1.30pm on 2 and 3 January. {until=2027-01-03}
 - **[Room on the Broom](https://thelyrictheatre.co.uk/tickets/room-on-the-broom-live-on-stage/)**, Lyric Theatre, until 3 January 2027. Ages three and over, 60 minutes with no interval, from £10. {until=2027-01-03}
 - **[Peppa Pig's Big Family Show!](https://trh.co.uk/whatson/peppa-pigs-big-family-show/)**, Theatre Royal Haymarket, until 3 January 2027. About 1 hour 20 minutes, from £10. {until=2027-01-03}
 - **[Pinocchio](https://www.shakespearesglobe.com/whats-on/pinocchio/)**, [Shakespeare's Globe](/articles/shakespeares-globe-guide/), until 3 January 2027. Ages five and over, with half-price seats for under-16s. {until=2027-01-03}

@@ -3,7 +3,7 @@ title: "London Black Cab Tours: Private Taxi Tours Compared, with Prices"
 seoTitle: "London Black Cab Tours: Private Taxi Tours Compared"
 description: "A private black cab tour of London costs about £300 to £320 for a cab of up to six on GetYourGuide, or from £185 for two hours booked direct. What the tours cover, the Beatles and night versions, pick-up, wheelchair access and when a bus is better value."
 publishedAt: 2026-12-21
-updatedAt: 2026-12-21
+updatedAt: 2027-01-01
 reviewBy: 2027-06-01
 sites: [london]
 canonicalSite: london
@@ -12,7 +12,7 @@ tags: [black cab tours, taxi tours, private tours, sightseeing, things to do]
 draft: false
 faq:
   - q: "How much is a black cab tour of London?"
-    a: "On GetYourGuide in December 2026 a private 3 to 4 hour sightseeing tour is £318 for the cab, which takes up to six people, and the electric-cab version is from £310. Black Taxi Tours of London, booked direct, starts at £185 for two hours and charges £515 for a seven-hour day. With four people in the cab, £318 is about £80 each."
+    a: "On GetYourGuide a private 3 to 4 hour sightseeing tour is £318 for the cab, which takes up to six people, and the electric-cab version is from £310. Black Taxi Tours of London, booked direct, starts at £185 for two hours and charges £515 for a seven-hour day. With four people in the cab, £318 is about £80 each."
   - q: "How many people fit in a London black cab tour?"
     a: "Up to six. GetYourGuide sells the tours per group of up to six, and Black Taxi Tours of London takes one to six passengers. Two of the six seats in most cabs are fold-down seats facing backwards."
   - q: "Do black cab tours pick you up from your hotel?"
@@ -29,11 +29,11 @@ heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
 ---
 
-**A private black cab tour of London costs about £310 to £320 for the cab, carrying up to six people for three to four hours, on GetYourGuide in December 2026.** A licensed London taxi driver collects you from your hotel, drives you past the sights and stops for photos where you ask. Booked direct with an independent operator, a two-hour tour starts at £185.
+**A private black cab tour of London costs about £310 to £320 for the cab, carrying up to six people for three to four hours on GetYourGuide.** A licensed London taxi driver collects you from your hotel, drives you past the sights and stops for photos where you ask. Booked direct with an independent operator, a two-hour tour starts at £185.
 
 > 💡 **The Short Version.**
-> - **The classic:** a 3 to 4 hour sightseeing tour, **£318 for up to six**, hotel pick-up included, rated 5.0 from 333 reviews (December 2026).
-> - **The themes:** Beatles and rock'n'roll (Abbey Road), London by night, Christmas lights, Ted Lasso in Richmond, all **£248 to £378 a cab**.
+> - **The classic:** a 3 to 4 hour sightseeing tour, **£318 for up to six**, hotel pick-up included, rated 5.0 from 333 reviews.
+> - **The themes:** Beatles and rock'n'roll (Abbey Road), London by night, Ted Lasso in Richmond, all **£248 to £378 a cab**.
 > - **Cheapest by the hour:** Black Taxi Tours of London, **from £185 for two hours**, paid to the driver on the day.
 > - **Value depends on numbers:** £318 is £53 each for six and £159 each for two. For one or two people an [open-top bus](/articles/london-tour-buses-compared/) at about £25 to £35 a head does the same route.
 > - **Book a tour instead of a taxi on the meter:** the tour fixes the price for three or four hours, includes the commentary and lets you leave bags in the cab while you get out at each stop.
@@ -57,7 +57,6 @@ Note: Prices are per cab in December 2026 and do not include entry tickets. For 
 | **Iconic London Taxi Tour** | **£310** | 3–8 hours | The same landmarks in an electric cab with a panoramic glass roof; longer versions add more stops |
 | **Rock 'n' Roll and Beatles** | **£318** | 3–4 hours | Abbey Road Studios and the zebra crossing, the Beatles shop, and the homes of Hendrix, Jimmy Page and Freddie Mercury |
 | **Night tour** | **£248** | 2–3 hours | The floodlit sights after dark; see our [London night tours](/articles/london-night-tours/) |
-| **Christmas lights** | **£318–£329** | 2.5–3 hours | The lit West End streets in November and December; see [Christmas lights bus tours](/articles/christmas-lights-bus-tours-london/) |
 | **Ted Lasso locations** | **£378** | 4 hours | Richmond, out of the centre; see [Ted Lasso filming locations](/articles/ted-lasso-filming-locations-richmond/) |
 | **Black Taxi Tours of London, direct** | **from £185** | 2, 3 or 4 hours; 7-hour day £515 | Sightseeing, themed (Secret London, Beatles, Harry Potter, Royal London) or a route you choose |
 

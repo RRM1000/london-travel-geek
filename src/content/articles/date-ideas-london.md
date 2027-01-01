@@ -5,7 +5,7 @@ description: "Where to go on a date in London: first-date bars and Friday galler
 heroImage: "../../assets/articles/date-ideas-london/electric-portobello-lamps.jpg"
 heroImageAlt: "Red leather armchairs at the Electric Cinema on Portobello Road, with a lit lamp on a small round table between each pair, under the auditorium's barrel-vaulted ceiling"
 publishedAt: 2026-11-24
-updatedAt: 2026-11-30
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -20,7 +20,7 @@ faq:
   - q: "What are free date ideas in London?"
     a: "Sky Garden with a free timed ticket, released every Monday three weeks ahead; the National Gallery's Friday evenings until 9pm; Parliament Hill on Hampstead Heath; Columbia Road flower market on a Sunday morning; free stand-up every night at Angel Comedy; and live blues at Ain't Nothin' But in Soho, which charges nothing before 9pm on Wednesdays and Thursdays."
   - q: "Where can I propose in London?"
-    a: "The London Eye's Cupid's Pod is a private capsule for two for a 30-minute rotation; it was £750 a pod on November 2026 dates, and the Eye says most are booked for proposals. Clos Maggiore's blossom-covered conservatory takes bookings for that room if you ask for it by name. The Ritz Restaurant has live music on Friday and Saturday evenings and a jacket-and-tie dress code."
+    a: "The London Eye's Cupid's Pod is a private capsule for two for a 30-minute rotation; it is from £750 a pod, and the Eye says most are booked for proposals. Clos Maggiore's blossom-covered conservatory takes bookings for that room if you ask for it by name. The Ritz Restaurant has live music on Friday and Saturday evenings and a jacket-and-tie dress code."
   - q: "What can couples do in London on a rainy evening?"
     a: "A film in an armchair at the Electric Cinema on Portobello Road, where the front row is double beds sold for two; a seated jazz set at Ronnie Scott's, whose 11.15pm Late Late Show is £12 from Wednesday to Saturday; or Sky Garden, which is under glass and open until 9pm at weekends."
 ---
@@ -250,7 +250,6 @@ Button: Book a table | https://www.closmaggiore.com/reservations
 
 Provençal and Tuscan cooking in a conservatory with blossom across the ceiling, fairy lights and an open fire; in summer it opens to the air. The restaurant has several rooms, so say which one you want when you book. The prices are from the November 2026 menu.
 
-**From 1 to 30 December 2026** an early-evening menu, 4.30pm to 5.45pm, is £37.50 for two courses or £44.50 for three, each with a glass of fizz. {until=2026-12-30}
 
 ### Chez Bruce, Wandsworth Common
 
@@ -471,7 +470,7 @@ Opened in 1911, with **98 leather armchairs**, sofas across the back row and **d
 ## Cheap and free dates
 
 - **Galleries:** the national museums are free, and the [National Gallery](#national-gallery-friday-lates-trafalgar-square) is open until 9pm on Fridays.
-- **The Barbican Conservatory** is free with a timed ticket on selected days from **28 November 2026 to 3 January 2027**: plants under glass in the middle of the Barbican estate. {until=2027-01-03}
+- **The Barbican Conservatory** is free with a timed ticket on selected days to **3 January 2027**, when it closes until 2030: plants under glass in the middle of the Barbican estate. {until=2027-01-03}
 - **Viewpoints:** [Sky Garden](#sky-garden-city-of-london), Horizon 22 and The Garden at 120 are free; Parliament Hill and Primrose Hill cost nothing at any hour, although Primrose Hill is locked from 10pm to 6am on Friday, Saturday and Sunday nights in summer.
 - **Live music and comedy:** [Ain't Nothin' But](#aint-nothin-but-soho) before its cover charge starts, and Angel Comedy every night.
 - **Columbia Road** on a Sunday morning, for flowers you can carry home.
@@ -486,7 +485,7 @@ Offers as at November 2026, with each operator's conditions:
 | --- | --- | --- |
 | **£5 corkage** | Hawksmoor | Mondays; bring any bottle; book a table |
 | **2-for-1 orange wine** | The Hoxton, Holborn | Wednesdays from 6pm, in the hotel lobby, with popcorn |
-| **2-for-1 mains** | The Waterway, Little Venice | Sunday evenings with the free Winter Club card; to 31 March 2027, not in December {until=2027-03-31} |
+| **2-for-1 mains** | The Waterway, Little Venice | Sunday evenings with the free Winter Club card; to 31 March 2027 {until=2027-03-31} |
 | **£29.50 for three courses and a drink** | Manzi's, Soho | Evening theatre menu, daily, with a glass of wine, a beer or a soft drink |
 | **£19.50 for two courses** | Blanchette, Soho | Lunch and pre-theatre, Monday to Saturday; a card is needed to book and no-shows are charged £50 a head |
 
@@ -534,10 +533,8 @@ For a proposal over dinner, book the room rather than the restaurant: **Clos Mag
 ### Winter
 
 - **Skating at Somerset House**, in the courtyard under a 40ft tree, runs **to 10 January 2027**, at £13 to £28.50 plus a £1.50 fee; Skate Lates bring DJs on selected evenings. Our [ice skating guide](/articles/ice-skating-london/) has the other five outdoor rinks. {until=2027-01-10}
-- **The Christmas lights**: start at Selfridges at about 4.30pm and walk Oxford Street, Regent Street and Carnaby Street to Covent Garden. Trafalgar Square's tree is lit on **Thursday 3 December 2026**. The route is our [Christmas lights walk](/articles/christmas-lights-walk-london/). {until=2027-01-04}
+- **The Christmas lights**: start at Selfridges at about 4.30pm and walk Oxford Street, Regent Street and Carnaby Street to Covent Garden. The route is our [Christmas lights walk](/articles/christmas-lights-walk-london/). {until=2027-01-04}
 - **Christmas at Kew**, an evening light trail through the gardens, runs on selected dates **to 3 January 2027**, 4.20pm to 10pm, with tickets from £25.50; see our [Christmas at Kew guide](/articles/christmas-at-kew/). {until=2027-01-03}
-- **Columbia Road's late openings**: the shops open from 5pm to 9pm with mulled wine on **Wednesday 25 November and 2, 9 and 16 December 2026**. {until=2026-12-16}
-- **Christmas films on a roof, with dinner**: JOIA at Battersea Power Station every night to 24 December, and Kitchen at Holmes in Marylebone from 26 November to 20 December, both from £75 a head; see our [outdoor cinema guide](/articles/outdoor-cinema-london/). {until=2026-12-24}
 - **Christmas markets and mulled wine**: our [Christmas markets guide](/articles/christmas-markets-london/) has where and when each market runs.
 - **Valentine's Day 2027** is a Sunday; our [Valentine's Day guide](/articles/valentines-day-london/) has when each restaurant opens its bookings.
 
@@ -545,7 +542,7 @@ For a proposal over dinner, book the room rather than the restaurant: **Clos Mag
 
 - **Rooftops reopen**: the Queen Elizabeth Hall Roof Garden and the other summer-only roofs in our [rooftop bars guide](/articles/best-rooftop-bars-london/) are shut until spring 2027, and Frank's Cafe in Peckham until May.
 - **Hampstead Heath**: Parliament Hill for the view, and the Mixed Pond, open to everyone from April to October for £5 a swim.
-- **Regent's Park Open Air Theatre** plays only in summer. Its 2027 season had not been announced on 24 November 2026; [the theatre's what's on page](https://openairtheatre.com/whats-on) will list it.
+- **Regent's Park Open Air Theatre** plays only in summer. Its 2027 season is still to be announced, on [the theatre's what's on page](https://openairtheatre.com/whats-on).
 - **Outdoor film**: Everyman's free Screen on the Canal at King's Cross runs from late June to mid-August, watched from the steps above the Regent's Canal, and Rooftop Cinema Club, deckchairs and headphones from £14, is adults only after 5pm. Details are in the [outdoor cinema guide](/articles/outdoor-cinema-london/).
 - **Parks**: picnics on Primrose Hill or by the Serpentine; our [parks and gardens guide](/articles/best-parks-gardens-london/) has the rest.
 

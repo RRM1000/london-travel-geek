@@ -3,7 +3,7 @@ title: "The Harry Potter Studio Tour: Tickets, Extras and How to Get There"
 seoTitle: "Harry Potter Studio Tour London: Prices and Travel"
 description: "Warner Bros. Studio Tour London costs £61 for 2027 dates and cannot be bought on the door. Every optional extra with its price, the cheapest ways to get there from London, and what is included."
 publishedAt: 2026-09-20
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-18
 sites: [london]
 canonicalSite: london
@@ -14,7 +14,7 @@ tags: [harry potter, Watford, family, things to do, days out, day trips]
 draft: false
 faq:
   - q: "How much is the Harry Potter Studio Tour?"
-    a: "For 2027 dates it is £61 for an adult, £48 for a child aged 5 to 15, and free for under-4s, who still need a booked ticket. A family of two adults and two children pays £192. Dates up to 31 December 2026 are £58.50, £47 and £188."
+    a: "In 2027 it is £61 for an adult, £48 for a child aged 5 to 15, and free for under-4s, who still need a booked ticket. A family of two adults and two children pays £192."
   - q: "Can you buy Studio Tour tickets on the day?"
     a: "No. Every ticket is pre-booked, nothing is held back for the day, and you need a booking confirmation just to get into the car park. Even the Studio Shop is ticket holders only."
   - q: "How do you get to the Harry Potter Studio Tour from London?"
@@ -48,13 +48,13 @@ Note: Prices are for one adult. If the studio's own site is sold out for your da
 
 ## What it costs
 
-| Ticket | 2027 dates | To 31 December 2026 |
-| --- | --- | --- |
-| **Adult (16+)** | **£61** | £58.50 |
-| **Child (5–15)** | **£48** | £47 |
-| **Under 4** | Free, but needs a booked ticket | Free |
-| **Family** (two adults and two children, or one adult and three children) | **£192** | £188 |
-| Essential companion or carer | Free | Free |
+| Ticket | 2027 price |
+| --- | --- |
+| **Adult (16+)** | **£61** |
+| **Child (5–15)** | **£48** |
+| **Under 4** | Free, but needs a booked ticket |
+| **Family** (two adults and two children, or one adult and three children) | **£192** |
+| Essential companion or carer | Free |
 
 The family price is not a separate product: put the four tickets in the basket and the saving appears at checkout.
 
@@ -190,10 +190,10 @@ The photo package covers the green screen broomstick flight and the printed extr
 | Package | Price | What you get |
 | --- | --- | --- |
 | **Twilight Tour** | **£105** | Selected Fridays. A 20-minute drink reception in the Great Hall with a glass of Champagne, then a part-guided tour of the Hogwarts sets |
-| Breakfast package | £129.50 (£127 for 2026 dates) | Entry, a premium breakfast at The Hogwarts Table, Butterbeer in a souvenir tankard and the guidebook |
-| Dinner package | £160 (£157.50 for 2026 dates) | Entry and dinner at The Hogwarts Table |
+| Breakfast package | £129.50 | Entry, a premium breakfast at The Hogwarts Table, Butterbeer in a souvenir tankard and the guidebook |
+| Dinner package | £160 | Entry and dinner at The Hogwarts Table |
 | **Deluxe Tour** | **£250** (same for children) | A 2½-hour guided tour in a small group, breakfast, priority parking, every green screen photo and video, Butterbeer, a photo at the Great Hall doors, the guidebook, and re-entry to walk round again afterwards |
-| **Relaxed Tours** | £61 (£58.50 for 2026 dates) | Standard price, adapted for visitors with autism: reduced numbers, changed lighting and quieter sound from 08:00 to 10:00 on three dates a year |
+| **Relaxed Tours** | £61 | Standard price, adapted for visitors with autism: reduced numbers, changed lighting and quieter sound from 08:00 to 10:00 on three dates a year |
 
 **The Hogwarts Table is not in the Great Hall.** The breakfast, dinner and afternoon tea all happen in a dining room in the entrance hub, not on the set.
 
@@ -233,7 +233,7 @@ Elsewhere: the **Backlot Café** does burgers, hot dogs and salads halfway round
 | **Summer feature** | 13 May – 6 September 2027 | None |
 | **Dark Arts** | 24 September – 7 November 2027 | None |
 
-> ⚠️ **On 31 December the last tour starts at 14:30.** The tour is shut on 25 and 26 December and sometimes for a few days between seasons, so check the [opening times calendar](https://www.wbstudiotour.co.uk/plan-your-visit/opening-times/) before you book trains or a hotel.
+> ⚠️ **The tour shuts for a few days between some seasons.** It is also closed on 25 and 26 December, so check the [opening times calendar](https://www.wbstudiotour.co.uk/plan-your-visit/opening-times/) before you book trains or a hotel.
 
 <div data-stay-strip></div>
 

@@ -3,7 +3,7 @@ title: "How Much Does London Public Transport Cost? 2027 Fares Guide"
 seoTitle: "London Bus and Tube Fares 2027: Daily Caps and Singles"
 description: "A London bus costs £1.85, capped at £5.55 a day. A Zone 1 Tube single is £3.10 at peak, and Zones 1–2 cap at £8.90 a day."
 publishedAt: 2026-07-30
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites:
   - london
@@ -35,7 +35,7 @@ faq:
   - q: "How much is the Tube from Heathrow to central London?"
     a: "The Piccadilly line costs £5.90 at any time from Heathrow to Zone 1 with contactless or Oyster. The Elizabeth line costs £14.60 to Paddington and £15.50 to Tottenham Court Road, and Heathrow Express charges £26.00 pay as you go to Paddington."
   - q: "Are TfL fares going up in 2027?"
-    a: "Probably, in March. TfL's draft budget assumes a 4.2% rise from March 2027, but the Mayor had not confirmed it by late December 2026. Tube caps and Travelcards are frozen until then, and bus and tram fares went up to £1.85 on 1 November 2026."
+    a: "Probably, in March. TfL's draft budget assumes a 4.2% rise from March 2027. Until then Tube caps and Travelcards are frozen and a bus or tram ride is £1.85."
   - q: "How much is a monthly bus pass in London?"
     a: "The Monthly Bus & Tram Pass costs £100.30, loaded on an Oyster card. It pays off from 55 bus rides in the month, about two a day."
   - q: "How much is a weekly bus pass in London?"

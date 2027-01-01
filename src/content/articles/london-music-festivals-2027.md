@@ -3,8 +3,8 @@ title: "London Music Festivals 2027: Dates, Line-ups and Getting There"
 seoTitle: "London Festivals 2027: Dates, Line-ups, Tickets"
 description: "London festivals 2027 with dates: Field Day, Mighty Hoopla, BST Hyde Park (Bon Jovi, Muse, The Strokes, Raye), Kaleidoscope, All Points East, what is on sale, age rules."
 publishedAt: 2026-06-12
-updatedAt: 2026-12-15
-reviewBy: 2027-01-05
+updatedAt: 2027-01-01
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -14,7 +14,7 @@ faq:
   - q: "When are London's music festivals in 2027?"
     a: "Country to Country at The O2 on 12 to 14 March; GALA in Peckham Rye Park on 28 to 30 May; four in Brockwell Park, Field Day on Saturday 29 May, Cross the Tracks on Sunday 30 May, City Splash on Monday 31 May and Mighty Hoopla on 5 and 6 June; Meltdown at the Southbank Centre on 10 to 20 June, curated by FKA twigs; Hampton Court Palace Festival on 15 to 27 June; Embrace LDN in Finsbury Park on 2 to 4 July; Kaleidoscope at Alexandra Palace on Saturday 10 July; and Rock N Roll Circus in Gunnersbury Park on 22 to 25 July 2027. BST Hyde Park has announced Bon Jovi on Thursday 24 June, Muse on Saturday 26 June, The Strokes on Friday 2 July, Billie Eilish on Saturday 3 July, Céline Dion on Sunday 4, Thursday 8 and Friday 9 July, and Raye on Saturday 10 July and Sunday 11 July, and All Points East has announced The Chemical Brothers on Friday 20 August and Phoebe Bridgers on Friday 27 August; the rest of both line-ups are still to come. In 2026 BST ran nine shows between 27 June and 12 July, and All Points East ran over two weekends, 21 to 23 and 28 to 30 August."
   - q: "Can I buy 2027 festival tickets yet?"
-    a: "For some. Reading (26 to 29 August 2027) is on sale from £296 for a weekend without camping, with a £20 deposit. Boomtown (11 to 15 August) starts at £325 with a public transport ticket. Truck's third tier starts at £182 including fees, and Cambridge Folk Festival's full festival ticket starts at £170. BST Hyde Park's Bon Jovi (24 June), Muse (26 June) and The Strokes (2 July) shows are on sale, as is Raye's extra date on 11 July, while Raye's first show (10 July) has sold out Billie Eilish (3 July) has sold out apart from a few Great Oak Roof Garden tickets, and all three Céline Dion nights have sold out; BST and All Points East prices move with demand, so read the current figure on each show's page. Mighty Hoopla's Saturday has sold out and its Sunday is on sale with £20 deposits, and all eight Hampton Court Palace Festival concerts are on sale. All three days of Embrace LDN in Finsbury Park have sold out."
+    a: "For some. Reading (26 to 29 August 2027) is on sale from £296 for a weekend without camping, with a £20 deposit. Boomtown (11 to 15 August) starts at £325 with a public transport ticket. Truck's third tier starts at £182 including fees, and Cambridge Folk Festival's full festival ticket starts at £170. BST Hyde Park's Bon Jovi (24 June), Muse (26 June) and The Strokes (2 July) shows are on sale, as is Raye's extra date on 11 July, while Raye's first show (10 July) has sold out. Billie Eilish (3 July) has sold out apart from a few Great Oak Roof Garden tickets, and all three Céline Dion nights have sold out; BST and All Points East prices move with demand, so read the current figure on each show's page. Mighty Hoopla's Saturday has sold out and its Sunday is on sale with £20 deposits, and all eight Hampton Court Palace Festival concerts are on sale. All three days of Embrace LDN in Finsbury Park have sold out."
   - q: "Which London festivals can children go to?"
     a: "Cross the Tracks and City Splash are all ages; at City Splash under-18s need an adult over 26, and child tickets were £20 for under-10s in 2026. BST Hyde Park sells Child + Guardian tickets for ages 2 to 9, and under-2s go free. Kaleidoscope at Alexandra Palace has child tickets for 5 to 15s and lets parents leave and come back between 4pm and 8.30pm. All Points East set its age limit show by show in 2026, from 12+ to 16+. Field Day, Mighty Hoopla, Junction 2, Boomtown and Lovebox are 18+."
   - q: "What can I take into BST Hyde Park or All Points East?"
@@ -47,7 +47,7 @@ Looking for 2027 stadium and arena concerts rather than festivals? See [London C
 | Wireless | Not yet announced | Not yet announced | — |
 | Somerset House Summer Series | Somerset House | Not yet announced | 16–26 July |
 | Rock N Roll Circus | Gunnersbury Park | **22–25 July** | First London edition |
-| Junction 2 and The Bridge | Boston Manor Park | The Bridge: **25 July** (Modern Funktion) and **30 July** (Noisia) | 25–26 July and 2 August |
+| Junction 2 and The Bridge | Boston Manor Park | Junction 2 with fabric: **24 July**; The Bridge: **25 July** (Modern Funktion) and **30 July** (Noisia) | 25–26 July and 2 August |
 | BBC Proms | Royal Albert Hall | Not yet announced | 17 July – 12 September |
 | All Points East | Victoria Park | **20 August** (The Chemical Brothers) and **27 August** (Phoebe Bridgers); rest not yet announced | 21–23 and 28–30 August |
 | LIDO | Lido Field, Victoria Park | Not yet announced | 31 August |
@@ -65,11 +65,11 @@ Looking for 2027 stadium and arena concerts rather than festivals? See [London C
 
 ### Country to Country, The O2
 
-**Friday 12 – Sunday 14 March 2027.** [C2C: Country to Country](https://www.c2c-countrytocountry.com/london/) is three days of country music at The O2, running the same weekend in Glasgow and, for the first time in 2027, Manchester, with the bill rotating between the three cities. In London, **Ashley McBryde** headlines the Friday, **Riley Green** the Saturday and **Jelly Roll** the Sunday; Midland, Cole Swindell, Dasha and Cooper Alan are among the rest of the line-up. Tickets for 2027 went on general sale on 2 October 2026. Our [O2 travel guide](/articles/the-o2-travel-guide/) covers getting there and back.
+**Friday 12 – Sunday 14 March 2027.** [C2C: Country to Country](https://www.c2c-countrytocountry.com/london/) is three days of country music at The O2, running the same weekend in Glasgow and, for the first time in 2027, Manchester, with the bill rotating between the three cities. In London, **Ashley McBryde** headlines the Friday, **Riley Green** the Saturday and **Jelly Roll** the Sunday; Midland, Cole Swindell, Dasha and Cooper Alan are among the rest of the line-up. Tickets are on sale. Our [O2 travel guide](/articles/the-o2-travel-guide/) covers getting there and back.
 
 ### GALA, Peckham Rye Park
 
-**Friday 28 – Sunday 30 May 2027.** [GALA](https://thisisgala.co.uk/festival/gala27/) is three days of electronic music in Peckham Rye Park over the late May bank holiday weekend. **Four Tet** heads the first 2027 announcement, with **HAAi**, **Blawan**, **DJ Harvey**, **Shy FX**, **Antal & Hunee** and **Egyptian Lover** among the rest. Labels, clubs and radio stations host the stages: Rinse FM on the Friday, Adonis on the Saturday and Rush Hour Records on the Sunday. A small batch of presale tickets was released on 30 October 2026; the festival's site takes sign-ups for the next release.
+**Friday 28 – Sunday 30 May 2027.** [GALA](https://thisisgala.co.uk/festival/gala27/) is three days of electronic music in Peckham Rye Park over the late May bank holiday weekend. **Four Tet** heads the first 2027 announcement, with **HAAi**, **Blawan**, **DJ Harvey**, **Shy FX**, **Antal & Hunee** and **Egyptian Lover** among the rest. Labels, clubs and radio stations host the stages: Rinse FM on the Friday, Adonis on the Saturday and Rush Hour Records on the Sunday. The festival's site has its ticket releases.
 
 ### Field Day, Brockwell Park
 
@@ -137,11 +137,11 @@ Every show is **standing only**. You can bring one bag no bigger than A4 and no 
 
 ### Rock N Roll Circus, Gunnersbury Park
 
-**Thursday 22 – Sunday 25 July 2027, on sale.** [Rock N Roll Circus](https://rocknrollcircus.co.uk/london) puts bands and circus acts on the same bill in a big top, and comes to London for the first time in 2027. **Royal Blood** headline Friday 23 July and **Madness** headline Saturday 24 July, with **Fat Freddy's Drop**, **Big Special**, **The Wailers** and **Hollie Cook**; the Thursday and Sunday headliners are still to be announced. Acton Town (District and Piccadilly lines) is the nearest Tube station.
+**Thursday 22 – Sunday 25 July 2027, on sale.** [Rock N Roll Circus](https://rocknrollcircus.co.uk/london) puts bands and circus acts on the same bill in a big top, and comes to London for the first time in 2027. **Royal Blood** headline Friday 23 July, **Madness** Saturday 24 July and **James** Sunday 25 July, when **The Cardigans**, **Gene** and **The Molotovs** also play. **Fat Freddy's Drop**, **Big Special**, **The Wailers** and **Hollie Cook** are on the bill earlier in the weekend, and the Thursday headliner is still to be announced. Acton Town (District and Piccadilly lines) is the nearest Tube station.
 
 ### Junction 2, Boston Manor Park
 
-**The Bridge: Sunday 25 July and Friday 30 July 2027.** [Junction 2](https://www.junction2.london/) ran in Boston Manor Park on **25 and 26 July and 2 August** in 2026. Its organisers have announced The Bridge, a summer 2027 series of electronic music in the same park: **Modern Funktion** on Sunday 25 July and **Noisia** on Friday 30 July, on general sale. Junction 2's own 2027 dates are still to come. The Bridge is **18+ only**, and the site takes sign-ups for first access to tickets and line-ups.
+**Junction 2 with fabric: Saturday 24 July 2027. The Bridge: Sunday 25 July and Friday 30 July 2027.** [Junction 2](https://www.junction2.london/) joins the club fabric for a day in Boston Manor Park, and its site takes sign-ups for the presale. In 2026 it ran on **25 and 26 July and 2 August**. The Bridge is a separate summer series of electronic music in the same park: **Modern Funktion** on Sunday 25 July and **Noisia** on Friday 30 July, on general sale. It is **18+ only**.
 
 ### BBC Proms, Royal Albert Hall
 
@@ -189,7 +189,7 @@ Each of these has a station about **90 minutes or less by train from central Lon
 
 ### Love Supreme
 
-**Friday 2 – Sunday 4 July 2027.** Jazz, soul and R&B at [Glynde Place](https://lovesupremefestival.com/) in the South Downs, with camping and glamping. The 2026 edition, 3 to 5 July, was headlined by **Loyle Carner**, **Ezra Collective** and **De La Soul**. Weekend tickets are on sale on its site, with monthly payments, and day tickets go on sale when the first acts are announced. Glynde station is on Southern, and a **free shuttle** takes about five minutes to the North Entrance; on Saturday and Sunday it runs back to the station until the last train. There's a children's area, Little Supremos, and bookable nannies. [Tickets on Skiddle](https://www.skiddle.com/festivals/love-supreme-festival/).
+**Friday 2 – Sunday 4 July 2027.** Jazz, soul and R&B at [Glynde Place](https://lovesupremefestival.com/) in the South Downs, with camping and glamping. The 2026 edition, 3 to 5 July, was headlined by **Loyle Carner**, **Ezra Collective** and **De La Soul**. **Jorja Smith** headlines the Saturday in 2027, with **Tom Misch** on the Friday and **Sons of Kemet**, **Jamie Cullum** and **Irma Thomas** also booked; the Friday and Sunday headliners are still to come. Weekend tickets are on sale on its site, with monthly payments. Glynde station is on Southern, and a **free shuttle** takes about five minutes to the North Entrance; on Saturday and Sunday it runs back to the station until the last train. There's a children's area, Little Supremos, and bookable nannies. [Tickets on Skiddle](https://www.skiddle.com/festivals/love-supreme-festival/).
 
 ### Henley Festival
 
@@ -257,4 +257,4 @@ Each of these has a station about **90 minutes or less by train from central Lon
 - 🌤️ **[The Best Time to Visit London](/articles/best-time-to-visit-london/)**
 - 🏨 **[Best Areas to Stay in London](/articles/best-areas-to-stay-in-london/)**
 
-*Dates and prices as at 9 November 2026; BST Hyde Park, All Points East, Mighty Hoopla, Hampton Court and Junction 2 as at 15 December 2026. Festivals change prices by ticket tier, so check the booking page.*
+*Dates as at 1 January 2027. Reading, Truck, Henley, Boomtown and Cambridge prices are as at 9 November 2026, and Mighty Hoopla and Hampton Court tickets as at 15 December 2026. Festivals change prices by ticket tier, so check the booking page.*

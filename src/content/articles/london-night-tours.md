@@ -3,7 +3,7 @@ title: "London by Night: Evening Bus, Boat and Black Cab Tours Compared"
 seoTitle: "London Night Tour: Evening Bus, Boat and Cab Tours"
 description: "London's evening tours compared: the open-top night bus from Green Park at 7.30pm and 9.20pm, the vintage Routemaster from Trafalgar Square, Big Bus, the Illuminated River boat on Saturdays at 9.30pm, dinner and canapé cruises, and a private black cab for up to six, with prices and where each leaves."
 publishedAt: 2026-12-21
-updatedAt: 2026-12-21
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -12,13 +12,13 @@ tags: [night tours, bus tours, Thames cruises, Illuminated River, black cab tour
 draft: false
 faq:
   - q: "What is the best way to see London at night?"
-    a: "For the landmarks in one go, an open-top night bus: See London by Night leaves Piccadilly by Green Park station at 7.30pm and 9.20pm from October to March, for about 90 minutes with a live guide, from £23 on GetYourGuide in December 2026. For the river, the Illuminated River boat tour leaves Tower Pier at 9.30pm on Saturdays for a 50-minute loop under nine lit bridges, from £19.90."
+    a: "For the landmarks in one go, an open-top night bus: See London by Night leaves Piccadilly by Green Park station at 7.30pm and 9.20pm from October to March, for about 90 minutes with a live guide, from £23 on GetYourGuide. For the river, the Illuminated River boat tour leaves Tower Pier at 9.30pm on Saturdays for a 50-minute loop under nine lit bridges, from £19.90."
   - q: "How long is a London night bus tour?"
     a: "75 to 90 minutes. The vintage Routemaster night tour from Trafalgar Square and Big Bus's panoramic night tour take about 75 minutes; See London by Night takes about 90, and up to two hours in heavy traffic."
   - q: "Do London night tours run all year?"
     a: "The open-top night buses do. See London by Night runs twice a night from October to March and six times a night from April to September, but not on Christmas Day or New Year's Eve. The Illuminated River boat tour runs on Saturdays and selected dates until 8 May 2027."
   - q: "Is there a private night tour of London?"
-    a: "Yes, by black cab. A private night tour for up to six people with hotel pickup costs £248 per cab on GetYourGuide in December 2026, for two to three hours, and the driver stops where you want to get out."
+    a: "Yes, by black cab. A private night tour for up to six people with hotel pickup costs £248 per cab on GetYourGuide for two to three hours, and the driver stops where you want to get out."
   - q: "Are London night bus tours wheelchair accessible?"
     a: "GetYourGuide lists the See London by Night tour from Green Park as wheelchair accessible. The vintage Routemaster tours are not: there is no space for a wheelchair. The Illuminated River boat boards at a step-free point on Tower Pier."
 heroImage: "../../assets/articles/london-night-tours/tower-bridge-at-night.jpg"
@@ -33,8 +33,8 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 > 💡 **The Short Version.**
 > - **Book a tour** rather than walking it: the bus covers Westminster to the Tower in one sitting with a live guide, which on foot takes the whole evening.
-> - **Open-top night bus:** See London by Night from **Piccadilly by Green Park station**, **7.30pm and 9.20pm** from October to March, about 90 minutes with a live guide, from **£23** on GetYourGuide (December 2026).
-> - **Vintage Routemaster:** The Classic Tour from **Trafalgar Square**, 75 minutes, live guide, from **£12.50** on GetYourGuide. Becomes the Christmas lights tour until 30 December.
+> - **Open-top night bus:** See London by Night from **Piccadilly by Green Park station**, **7.30pm and 9.20pm** from October to March, about 90 minutes with a live guide, from **£23** on GetYourGuide.
+> - **Vintage Routemaster:** The Classic Tour from **Trafalgar Square**, 75 minutes, live guide, from **£12.50** on GetYourGuide. It runs on selected evenings from January 2027.
 > - **Big Bus:** a 75- to 90-minute panoramic night tour from by the London Eye, **£29.99**.
 > - **On the river:** the **Illuminated River** boat, **Saturdays 9.30pm** from Tower Pier, 50 minutes, **£19.90**, until 8 May 2027; or a [Thames dinner cruise](/articles/thames-dinner-cruises/) at 7.45pm.
 > - **Private:** a black cab night tour for up to six, **£248** per cab, hotel pickup.
@@ -42,7 +42,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 ```book-box
 Title: Which night tour to book
 Option: Live guide | See London by Night open-top bus | £23 | 90 minutes from Green Park, at 7.30pm and 9.20pm from October to March. 4.5 from 6,161 reviews. | Check dates | 22275
-Option: Vintage bus | Open-top Routemaster with a live guide | £12.50 | 75 minutes from Trafalgar Square. The Christmas lights tour until 30 December. 4.6 from 980 reviews. | Check dates | 1236950
+Option: Vintage bus | Open-top Routemaster with a live guide | £12.50 | 75 minutes from Trafalgar Square, on selected evenings. 4.6 from 980 reviews. | Check dates | 1236950
 Option: By boat | Illuminated River boat tour | £19.90 | 50 minutes under nine lit bridges from Tower Pier. Mostly Saturdays, at 9.30pm. | Check dates | 933492
 Option: Private | Black cab night tour | £248 a cab | Two to three hours for up to six people, with hotel pickup and stops where you choose. | Check dates | 670329
 Note: Prices are for December 2026, per person except the cab. Shared by six, the cab is about £41 each.
@@ -55,7 +55,7 @@ Note: Prices are for December 2026, per person except the cab. Shared by six, th
 | Tour | From | Length | Price | When | Good to know |
 |---|---|---|---|---|---|
 | **See London by Night** | Piccadilly, by The Ritz (Green Park station) | 90 min | from £23 | 7.30pm and 9.20pm, Oct–Mar | Live guide; not on 25 or 31 Dec |
-| **The Classic Tour** (vintage Routemaster) | 8 Northumberland Avenue, by Trafalgar Square | 75 min | £25 adult on its own site; from £12.50 on GetYourGuide | Evenings; the Christmas lights tour until 30 Dec | Live guide, top-deck seat guaranteed; no wheelchairs |
+| **The Classic Tour** (vintage Routemaster) | 8 Northumberland Avenue, by Trafalgar Square | 75 min | £25 adult on its own site, from £19 booked ahead; from £12.50 on GetYourGuide | Selected evenings | Live guide, top-deck seat guaranteed; no wheelchairs |
 | **Big Bus** Panoramic Night Tour | By the London Eye | 75–90 min | £29.99 | Evenings | No stops; live or recorded commentary |
 | Open-top night tour from Waterloo | By Waterloo station | 90 min | £29 | Evenings | Rated 4.2 from 1,723 reviews |
 | **Illuminated River** boat | Tower Pier, Boarding Point D | 50 min | £19.90 | Saturdays 9.30pm, to 8 May 2027 | Live guides from the City and Westminster; step-free boarding |
@@ -84,8 +84,8 @@ The same night tour is included in City Sightseeing's 72-hour hop-on hop-off tic
 
 [The Classic Tour](https://www.theclassictour.com/) runs a 1960s open-top Routemaster from **8 Northumberland Avenue (WC2N 5BY)**, a minute from Trafalgar Square, with a live guide and a guaranteed top-deck seat for every passenger. The 75-minute loop takes in Downing Street, Big Ben, Westminster Abbey, the London Eye, the Embankment, St Paul's, the Shard, Tower Bridge, the Tower, Piccadilly Circus and Regent Street.
 
-- **Price:** **£25** an adult, £17 a child, £63 for a family on its own site. GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t1236950?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">vintage open-top night tour</a> from **£12.50** in December 2026.
-- **Christmas:** until 30 December the night bus runs as the Christmas lights tour; the regular day and night tours return in January 2027. Our [Christmas lights bus tours guide](/articles/christmas-lights-bus-tours-london/) has the dates.
+- **Price:** **£25** an adult, £17 a child, £63 for a family on its own site, with advance tickets from £19. GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t1236950?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">vintage open-top night tour</a> from **£12.50**.
+- **Dates:** selected evenings from January 2027, at times that move with the sunset. The operator's booking calendar has them, and evenings sell out.
 - **Access:** no room for a wheelchair or an unfolded pushchair; phone before booking.
 
 ### Big Bus and the tour from Waterloo
@@ -115,7 +115,7 @@ For a cheap version, the commuter Uber Boat runs into the evening: a single from
 
 ## Private black cab night tours
 
-A licensed London cabbie drives up to six people for two to three hours, picks up at your hotel and stops where you want to get out for a photo. The <a href="https://www.getyourguide.com/activity/-t670329?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">private black cab night tour</a> is **£248 per cab** on GetYourGuide in December 2026, rated 5.0 from 24 reviews, and black cabs take a wheelchair. Split six ways it is about £41 each. The daytime and themed cab tours are compared in [London black cab tours](/articles/london-black-cab-tours/).
+A licensed London cabbie drives up to six people for two to three hours, picks up at your hotel and stops where you want to get out for a photo. The <a href="https://www.getyourguide.com/activity/-t670329?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">private black cab night tour</a> is **£248 per cab** on GetYourGuide, rated 5.0 from 24 reviews, and black cabs take a wheelchair. Split six ways it is about £41 each. The daytime and themed cab tours are compared in [London black cab tours](/articles/london-black-cab-tours/).
 
 ## What people get wrong
 
@@ -128,7 +128,6 @@ A licensed London cabbie drives up to six people for two to three hours, picks u
 - ⛴️ **[Thames dinner cruises](/articles/thames-dinner-cruises/)** — the 7.45pm sailing, themed nights and Bustronome.
 - 🚢 **[Thames river cruises](/articles/thames-river-cruises-london/)** — every sightseeing boat by day.
 - 🚌 **[London tour buses compared](/articles/london-tour-buses-compared/)** — the daytime hop-on hop-off tickets.
-- 🎄 **[Christmas lights bus tours](/articles/christmas-lights-bus-tours-london/)** — until 30 December.
 - 🌇 **[The best views in London](/articles/best-views-london/)** — the viewpoints that open late.
 - 🎩 **[Unusual nights out in London](/articles/unusual-nights-out-london/)** — supper in a Tube carriage, candlelit houses and ghost talks.
 - 🌙 **[Late-night eating in London](/articles/late-night-eating-london/)** — food after the tour.

@@ -3,7 +3,7 @@ title: "Best Bike Tours in London: Guided Rides and E-Bike Tours Compared"
 seoTitle: "Best Bike Tours in London 2027: Prices and Routes"
 description: "London's guided bike and e-bike tours compared: which route covers Buckingham Palace and Big Ben, which goes east, the prices, the start points and the minimum ages."
 publishedAt: 2026-12-25
-updatedAt: 2026-12-25
+updatedAt: 2027-01-01
 reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
@@ -12,7 +12,7 @@ tags: [bike tours, e-bikes, cycling, tours, things to do]
 draft: false
 faq:
   - q: "How much is a bike tour in London?"
-    a: "A group tour of two and a half to four hours costs from £24.95 to £49.95 on an ordinary bike and from £62 to £74.95 on an e-bike, with the bike, helmet and guide included. Private family tours start at £199.50 for up to four people. Prices are from December 2026."
+    a: "A group tour of two and a half to four hours costs from £24.95 to £49.95 on an ordinary bike and from £62 to £74.95 on an e-bike, with the bike, helmet and guide included. Private family tours start at £199.50 for up to four people."
   - q: "What is the minimum age for a London bike tour?"
     a: "It depends on the tour. London Bicycle Tour Company takes children from 10 on its ordinary bike tours, Notting Hill Bike Tours recommends about 11 and 148cm tall, and Fat Tire Tours sets 12 for its Thames and Borough Market ride. For an e-bike it is 14, which is the legal minimum in Great Britain."
   - q: "Do you need to be fit for a bike tour in London?"
@@ -43,7 +43,7 @@ Option: First visit | Classic Gold tour | From £49.95 | 3½ hours, Big Ben to S
 Option: Quietest route | Parks and Palaces | From £39 | 3½ hours, mainly in the royal parks. | Check dates | 159101
 Option: E-bike | Best of London e-bike tour | From £62 | 3 hours from Waterloo. Ages 14 and up. | Check dates | 32335
 Option: Private | Gold Classic for your group | £265 for up to 4 | 3 hours at your own pace, on bikes or e-bikes. | Check dates | 68396
-Note: Prices are from December 2026.
+Note: Prices are for one rider, as at December 2026.
 ```
 
 ## London bike tours compared
@@ -105,11 +105,11 @@ A 3½-hour ride through the City and the East End, from medieval London to its s
 
 Fat Tire's <a href="https://www.getyourguide.com/activity/-t15882?partner_id=WWP7I0R&amp;cmp=best-bike-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thames, Tower Bridge and market tour</a> rides both banks of the river: Shakespeare's Globe, Tate Modern, Tower Bridge, the Tower of London, Leadenhall Market and the ruined church garden of St Dunstan in the East. Lunch at [Borough Market](/articles/borough-market-guide/) is on the route but not in the price. It spends more time on roads than the royal tour, and nobody under 12 can join.
 
-## Evening and Christmas rides
+## Evening rides
 
 - **[Sunset Tour](https://londonbicycle.com/tours/sunset-tour):** 5pm daily from April to October, three hours along the river to Tower Bridge and St Paul's. £49.95.
 - **<a href="https://www.getyourguide.com/activity/-t475751?partner_id=WWP7I0R&amp;cmp=best-bike-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">London by Night e-bike tour</a>:** the landmarks after dark. Our [London night tours guide](/articles/london-night-tours/) has the buses and walks that do the same.
-- **<a href="https://www.getyourguide.com/activity/-t41419?partner_id=WWP7I0R&amp;cmp=best-bike-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights bike tour</a>:** 3:30pm daily until 2 January 2027, £44.95, ages 14 and up. For the lights by bus, see [Christmas lights bus tours](/articles/christmas-lights-bus-tours-london/).
+- **<a href="https://www.getyourguide.com/activity/-t41419?partner_id=WWP7I0R&amp;cmp=best-bike-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights bike tour</a>:** 3:30pm daily until 2 January 2027, £44.95, ages 14 and up. {until=2027-01-02}
 
 ## Out of the centre
 

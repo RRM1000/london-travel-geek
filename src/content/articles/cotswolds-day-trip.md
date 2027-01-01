@@ -3,7 +3,7 @@ title: "The Cotswolds from London: Which Villages You Can Actually Reach"
 seoTitle: "Cotswolds Day Trip from London: Trains and Buses"
 description: "The Cotswolds is not one place and it has almost no buses between villages. Paddington to Moreton-in-Marsh is £54 return and the 801 bus gets you to Stow and Bourton hourly, including Sundays. Bibury and Broadway have no Sunday service at all."
 publishedAt: 2026-09-15
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -115,7 +115,7 @@ The **801** calls at Moreton-in-Marsh Railway Station, and on a weekday leaves a
 
 **The X52** starts in [Oxford](/articles/oxford-day-trip/) and runs through Witney to Burford, Northleach and Cheltenham every two hours, with five journeys on a Sunday, which makes Burford the one southern village you can reach on a Sunday without a car. Oxford is 55 minutes from Paddington by train, and a coach runs back to London from there through the night.
 
-> 💡 **Singles are £2 at most from 1 January 2027** under the national bus fare cap (£3 until then), so for two or three rides pay as you go. A **CotswoldZone day ticket is £8.00 in the Pulhams app or £8.50 on the bus**, £6.50 for 18s and under and £22 for a group of up to five, and only pays off from the fifth ride.
+> 💡 **Singles are £2 at most in 2027** under the national bus fare cap, so for two or three rides pay as you go. A **CotswoldZone day ticket is £8.00 in the Pulhams app or £8.50 on the bus**, £6.50 for 18s and under and £22 for a group of up to five, and only pays off from the fifth ride.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-cotswolds" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="215430,795342,593863"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

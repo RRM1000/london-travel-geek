@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Bacon_Street.
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-03
-updatedAt: 2026-12-21
+updatedAt: 2027-01-01
 reviewBy: 2027-03-21
 sites: [london]
 canonicalSite: london
@@ -37,7 +37,7 @@ Brick Lane, where much of the second half sits, is also ranked in our [best stre
 
 **Sixteen Banksys are still viewable as originals in situ**: the Cannon Street rat, the I Love London rat on Chiswell Street, the two Basquiat tributes, the two Foundry pieces now on the front of art'otel Hoxton, the Pink Car at the Old Truman Brewery, the Bermondsey fishing boy, the Royal Family in Stoke Newington, the Chelsea elephants, the Walthamstow pelicans, the Charlton rhino, the Finsbury Park tree, the Stargazing Children at Centre Point, Blind Patriotism at Waterloo Place, and the Michael Caine tribute on Whitehall. Everything else has been removed, stolen, boarded over, scrubbed off or replaced with a replica.
 
-> 💡 **The Short Version:** **Eleven of the sixteen are on one route**. Our [Banksy route](/articles/banksy-walk-london/) runs from the **Michael Caine tribute** on Whitehall, painted in December 2026, to the **Royal Family** in Stoke Newington in about three and three-quarter hours, with one Tube ride and one Overground train. The **2024 animal series** left work across the city, though six of the nine have gone. **Leake Street** is legal graffiti under Waterloo and repainted constantly. **Shoreditch** is the densest area.
+> 💡 **The Short Version:** **Eleven of the sixteen are on one route**. Our [Banksy route](/articles/banksy-walk-london/) runs from the **Michael Caine tribute** on Whitehall to the **Royal Family** in Stoke Newington in about three and three-quarter hours, with one Tube ride and one Overground train. The **2024 animal series** left work across the city, though six of the nine have gone. **Leake Street** is legal graffiti under Waterloo and repainted constantly. **Shoreditch** is the densest area.
 
 *Status of each work as of 7 December 2026.*
 

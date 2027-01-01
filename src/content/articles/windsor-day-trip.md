@@ -3,7 +3,7 @@ title: "Windsor from London: The Castle, the Trains and the Rest of the Day"
 seoTitle: "Windsor Day Trip from London: Trains and Tickets"
 description: "Windsor Castle is £33 in advance in 2027 and shut every Tuesday and Wednesday. Contactless works to both Windsor stations — £7.90 off-peak from Paddington — and St George's Chapel is closed to visitors on Sundays."
 publishedAt: 2026-07-12
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-12
 sites: [london]
 canonicalSite: london
@@ -76,7 +76,7 @@ Peak means **Monday to Friday, 06:30–09:30 and 16:00–19:00**. Trains run rou
 
 ### Coach
 
-Reading Buses' **Green Line 702** runs hourly between central London and LEGOLAND via Slough and Windsor, picking up at **Victoria, Hammersmith and the Royal Albert Hall**. Every single fare on it is **capped at £3**, and the national cap on bus fares in England is £2 for 2027. A return is £6 bought on the bus, and a group ticket for up to four people all day at £60 on the bus or £50 in the app. It takes considerably longer than the train and costs a third as much. The **703** does the same thing hourly from **Heathrow Terminal 5**, in under an hour.
+Reading Buses' **Green Line 702** runs hourly between central London and LEGOLAND via Slough and Windsor, picking up at **Victoria, Hammersmith and the Royal Albert Hall**. A single costs **£2 at most** in 2027 under the national bus fare cap, tapped or bought on the bus, and a return £4, and a group ticket for up to four people all day at £60 on the bus or £50 in the app. It takes considerably longer than the train and costs a third as much. The **703** does the same thing hourly from **Heathrow Terminal 5**, in under an hour.
 
 ### Driving
 
@@ -133,7 +133,7 @@ Swap Bath for Oxford and you get <a href="https://www.getyourguide.com/activity/
 - <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Inner Circle and Windsor</a> — **£189**, 11 hours, **4.9 from 444 reviews**. An hour **inside the stone circle outside opening hours**, which otherwise means booking English Heritage's Stone Circle Experience and getting to Stonehenge at dawn or dusk yourself (see [Stonehenge inner circle tours](/articles/stonehenge-inner-circle-tours/)), then 3¼ hours at Windsor. Castle entry comes only on the "with Windsor Castle Entry" option; the other options give you a walking tour of the town instead.
 - <a href="https://www.getyourguide.com/activity/-t388125?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Hampton Court Palace</a> — **£89**, 7 to 9 hours, 4.7 from 150 reviews. Two palaces on opposite sides of the western suburbs, which is an awkward pair by train. Both tickets read "if option selected", so book the "with Entrance Fees Included" option.
 
-And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the entry-and-coach package from Victoria</a> does include the park ticket — but at **£85** against a £32 online ticket, you are paying £53 for a coach seat, when a single on the Green Line 702 is £3 at most. It is rated 4.0 from 136 reviews, the lowest of any big Windsor product.
+And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the entry-and-coach package from Victoria</a> does include the park ticket — but at **£85** against a £32 online ticket, you are paying £53 for a coach seat, when a single on the Green Line 702 is £2 at most. It is rated 4.0 from 136 reviews, the lowest of any big Windsor product.
 
 > ⚠️ **"Entry" inside the includes list is not entry.** Nine of fourteen tour pages put the Castle in the **includes** list with a tick and then qualify it — "Entry to Windsor Castle (if option selected)" — and the from-price is always the option without the ticket. The worst-worded is <a href="https://www.getyourguide.com/activity/-t945?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge, Bath and Roman Baths</a>: "Admissions to Windsor Castle, Stonehenge and Roman Baths (IF PURCHASED)". Before you pay, check the **option name in the date picker** says "with Entry" — and remember the Castle is shut Tuesdays and Wednesdays whichever option you buy.
 

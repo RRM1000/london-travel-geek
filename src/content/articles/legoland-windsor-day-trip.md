@@ -3,7 +3,7 @@ title: "LEGOLAND Windsor from London: Tickets, Trains, Height Limits and Queues"
 seoTitle: "LEGOLAND Windsor Tickets and Travel from London"
 description: "LEGOLAND Windsor costs from £32 booked online at least a day ahead and £68 on the day. The train-and-bus route from Paddington or Waterloo, the 702 bus from Victoria, every height limit, Fastrack prices and the 2026–27 closed dates."
 publishedAt: 2026-10-03
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-02-11
 sites: [london]
 canonicalSite: london
@@ -20,7 +20,7 @@ faq:
   - q: "How much are LEGOLAND Windsor tickets?"
     a: "From £32 a person booked online at least a day ahead; the price rises on busier dates, and LEGOLAND's best online price needs at least five days' notice. Any ticket bought on the day of the visit, online or at the gate, costs £68. Adults and children pay the same, and children under 90cm get in free."
   - q: "How do you get to LEGOLAND Windsor from London?"
-    a: "Train from Paddington to Windsor & Eton Central, changing at Slough (28 to 38 minutes, £7.90 off-peak), or direct from Waterloo to Windsor & Eton Riverside (53 minutes, £8.90 off-peak). Then the 702 or 703 bus from Windsor Parish Church to the park gate, about 15 minutes, £3 at most. The 702 also runs direct from Victoria to the gate hourly, in about two hours, for the same capped single."
+    a: "Train from Paddington to Windsor & Eton Central, changing at Slough (28 to 38 minutes, £7.90 off-peak), or direct from Waterloo to Windsor & Eton Riverside (53 minutes, £8.90 off-peak). Then the 702 or 703 bus from Windsor Parish Church to the park gate, about 15 minutes, £2 at most. The 702 also runs direct from Victoria to the gate hourly, in about two hours, for the same capped single."
   - q: "Can you buy LEGOLAND tickets at the gate?"
     a: "Yes, but every ticket bought on the day costs £68, against from £32 online a day or more ahead. LEGOLAND asks everyone, Annual Pass holders included, to pre-book, and on a busy day the park can reach capacity."
   - q: "Do under-3s go free at LEGOLAND Windsor?"
@@ -35,7 +35,7 @@ faq:
 
 The park is built for children aged 2 to 12, with over 55 rides and attractions on a steep hillside two miles from Windsor town centre. From London it is a train and a short bus ride, or one direct bus from Victoria.
 
-> 💡 **The Short Version:** **Built for ages 2 to 12**; under-90cm children are free, and the fastest coaster tops out at 30mph. **Tickets from £32 online, booked at least a day ahead; £68 on the day.** Go by **train to Windsor and the 702 or 703 bus** (about 15 minutes, £3 at most), or the **702 direct from Victoria**. Parking is **£13 online, £15 on the day**. Arriving by National Rail? The **Days Out Guide takes a third off**. **Would rather keep the option to cancel?** <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells the same ticket from £32</a> with free cancellation up to 24 hours ahead, which LEGOLAND's own tickets do not have. **The trap is the calendar:** the park is shut most weekdays from November to February, and closed outright from **4 January to 11 February 2027**.
+> 💡 **The Short Version:** **Built for ages 2 to 12**; under-90cm children are free, and the fastest coaster tops out at 30mph. **Tickets from £32 online, booked at least a day ahead; £68 on the day.** Go by **train to Windsor and the 702 or 703 bus** (about 15 minutes, £2 at most), or the **702 direct from Victoria**. Parking is **£13 online, £15 on the day**. Arriving by National Rail? The **Days Out Guide takes a third off**. **Would rather keep the option to cancel?** <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells the same ticket from £32</a> with free cancellation up to 24 hours ahead, which LEGOLAND's own tickets do not have. **The trap is the calendar:** the park is shut most weekdays from November to February, and closed outright from **4 January to 11 February 2027**.
 
 ```book-box
 Title: Ways to book LEGOLAND Windsor
@@ -102,7 +102,7 @@ Two products:
 
 *Single fares on contactless; our [Windsor guide](/articles/windsor-day-trip/) has the peak times and the Oyster rules for both stations.*
 
-**From either station, walk to the Windsor Parish Church stop and take the 702 or 703.** Between them they run about every half hour to LEGOLAND's main entrance, in about 15 minutes, and every single fare on Reading Buses' Windsor Express routes is **capped at £3**. The national cap on bus fares in England is £2 for 2027. The buses take cash, contactless and the Windsor Express app. LEGOLAND mentions a separate chargeable shuttle from near both stations, not run by the park.
+**From either station, walk to the Windsor Parish Church stop and take the 702 or 703.** Between them they run about every half hour to LEGOLAND's main entrance, in about 15 minutes, and a single costs **£2 at most** in 2027 under the national bus fare cap, tapped or bought on the bus. The buses take cash, contactless and the Windsor Express app. LEGOLAND mentions a separate chargeable shuttle from near both stations, not run by the park.
 
 ### The 702 direct from Victoria
 
