@@ -3,7 +3,7 @@ title: "Battersea Area Guide: The Power Station, the Park and the Pagoda"
 seoTitle: "Battersea Guide: Power Station, Chimney Lift & the Park"
 description: "A complete Battersea guide: inside the restored Power Station, the Chimney Lift ride up the chimney, Battersea Park and the Peace Pagoda, and the new Tube link."
 publishedAt: 2026-08-18
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -92,7 +92,7 @@ Battersea has its own share of the commemorative plaques marking where notable p
 5. **Albert Bridge** — Cast-iron, painted pink and green, and still signed asking troops to break step. **Closed to motor traffic since February 2026** after a crack was found in a cast-iron component; **pedestrians and cyclists still cross**, and reopening to vehicles is promised for 2027.
 6. **Battersea Park Children's Zoo** — Small, and aimed at young children. Ticketed.
 7. **The Thames Path** — East towards Vauxhall and Westminster, west towards Wandsworth. Flat the whole way.
-8. **Glide ice rink** — Three linked rinks and a 200-metre riverside skate trail in front of the Power Station, **6 November 2026 to 3 January 2027**; dates and children's rules for it and the other rinks are in our [London ice skating guide](/articles/ice-skating-london/).
+8. **Glide ice rink** — Three linked rinks and a 200-metre riverside skate trail in front of the Power Station, **open until 3 January 2027**; children's rules for it and the other rinks are in our [London ice skating guide](/articles/ice-skating-london/). {until=2027-01-03}
 
 
 ![The restored interior of Battersea Power Station, with shops on multiple levels under the original steel roof](../../assets/articles/battersea-area-guide/battersea-control-room.jpg)

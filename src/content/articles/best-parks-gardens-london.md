@@ -1,11 +1,11 @@
 ---
 title: "London's Best Parks and Gardens: 17 Green Spaces"
 seoTitle: "Best Parks & Gardens in London 2027: Compared"
-description: "A Wren church left as a shell and filled with vines, dinosaurs built in 1854, and a tropical conservatory inside a brutalist fly tower — London's green spaces."
+description: "A Wren church left as a shell and filled with vines, dinosaurs built in 1854, and the bathing ponds on Hampstead Heath — London's green spaces."
 heroImage: "../../assets/articles/best-parks-gardens-london/greenwich-park-spring.jpg"
 heroImageAlt: "Greenwich Park in spring, the grass slope running down past the Old Royal Naval College to Canary Wharf beyond"
 publishedAt: 2026-09-11
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -16,7 +16,7 @@ faq:
   - q: "What is the best park in London?"
     a: "Depends what you want. Richmond Park is the largest and has free-roaming deer. Hampstead Heath has the swimming ponds and the Parliament Hill view. Regent's Park has the formal gardens, including London's largest rose collection. All three are free."
   - q: "Which London gardens are free?"
-    a: "All eight Royal Parks, Postman's Park, St Dunstan in the East, the Crystal Palace Dinosaurs and most local parks. The Barbican Conservatory is free with a timed ticket on selected dates to 3 January 2027, then closed until 2030. Kew Gardens and Chelsea Physic Garden charge."
+    a: "All eight Royal Parks, Postman's Park, St Dunstan in the East, the Crystal Palace Dinosaurs and most local parks. The Barbican Conservatory closes after 3 January 2027 and reopens in 2030. Kew Gardens and Chelsea Physic Garden charge."
   - q: "Where can I swim outdoors in London?"
     a: "Hampstead Heath has three bathing ponds — men's, women's and mixed — and a lido. The men's and women's ponds stay open through winter and the mixed pond closes for it; an adult pays £5. London Fields Lido and Brockwell Lido are heated 50-metre outdoor pools. The Serpentine in Hyde Park has a lido too."
   - q: "What are the Crystal Palace Dinosaurs?"
@@ -25,20 +25,20 @@ faq:
     a: "Battersea Park has a boating lake, a children's zoo and the Peace Pagoda on the river. Regent's Park has the Open Air Theatre and London Zoo. Both are free to enter."
 ---
 
-London is nearly half green space. Beyond the famous parks are a bombed Wren church filled with climbing plants, a tropical conservatory inside a brutalist fly tower and a set of dinosaur sculptures from 1854. Almost all of it is free.
+London is nearly half green space. Beyond the famous parks are a bombed Wren church filled with climbing plants, a wall of tiles to people who died saving strangers and a set of dinosaur sculptures from 1854. Almost all of it is free.
 
 > 💡 **The Short Version.**
 > - **The deer and the scale:** **Richmond Park**, free and 2,500 acres, so pick a gate near what you want. Keep 50 metres from the deer.
 > - **Swimming and a view:** **Hampstead Heath**, with three bathing ponds at £5 for an adult and the Parliament Hill view over the City.
 > - **A ruined Wren church:** **St Dunstan in the East**, free and now a garden. Early morning is quietest.
-> - **Under glass:** **The Barbican Conservatory**, 1,500 plant species. It is free but ticketed, and open on selected dates to 3 January 2027; it then closes until 2030.
+> - **Under glass:** **The Barbican Conservatory**, 1,500 plant species. It is free but ticketed, and the last open day is Sunday 3 January 2027; it then closes until 2030. {until=2027-01-03}
 > - **The dinosaurs:** **Crystal Palace Dinosaurs**, sculpted in 1854 and free to walk round whenever the park is open.
 
 ## Where they are
 
 | If you are near… | Where to go |
 | --- | --- |
-| **The City** | St Dunstan in the East, Postman's Park, Barbican Conservatory |
+| **The City** | St Dunstan in the East, Postman's Park |
 | **Central** | Regent's Park, Hyde Park, St James's Park, Green Park |
 | **Chelsea & Battersea** | Chelsea Physic Garden, Battersea Park |
 | **Hampstead & north** | Hampstead Heath, Primrose Hill, Kenwood |
@@ -279,22 +279,9 @@ It is the **Watts Memorial to Heroic Self-Sacrifice**, opened in 1900. Each tabl
 
 ### Barbican Conservatory, City of London
 
-*Free, but ticketed · selected dates only*
+> ⚠️ **The Conservatory closes to the public after Sunday 3 January 2027.** It is being restored and reopens in 2030. Around 1,500 species of plants and trees grow there, across 23,000 square feet under a steel and glass roof.
 
-```venue-card
-Don't miss: The pond of koi and terrapins
-Price: Free, with a ticket
-Opening days: Selected dates only
-Bags: No large bags, prams or buggies
-Where: Level 3 of the Barbican
-Booking: ticket | Released online at 9.30am on each open day
-```
-
-Around **1,500 species of plants and trees**, some rare or endangered in the wild, grow across 23,000 square feet under a steel and glass roof.
-
-> ⚠️ **The last open day is Sunday 3 January 2027.** The Conservatory then closes for restoration and reopens in 2030. Until then it is closed on any date not listed, and **the day tickets are limited**, for timed entry slots. Check the Barbican's own listing for the dates, then book.
-
-**Two practical things.** **There is nowhere to leave luggage, a pram or a buggy**, and none of them is allowed in. And there are **steps in parts of the Conservatory**, so wheelchair access is limited. Guide dogs are welcome; other dogs are not.
+Entry on the last open days is free with a timed ticket. [Book on the Barbican's site](https://www.barbican.org.uk/whats-on/2027/event/visit-the-conservatory), or try for the day tickets released online at 9.30am. Large bags, prams and buggies are not allowed in, and there is nowhere to leave them. {until=2027-01-03}
 
 ### Crystal Palace Dinosaurs
 

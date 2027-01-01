@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Kenwood-House-JBU_03.j
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 publishedAt: 2026-09-12
-updatedAt: 2026-12-04
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-13
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -20,7 +20,7 @@ faq:
   - q: "What is the best historic house in London?"
     a: "Sir John Soane's Museum: the architect's own house, preserved by Act of Parliament exactly as he left it in 1837, and free. For a different kind of house, Eltham Palace has a 1930s art deco mansion built onto Henry VIII's childhood palace."
   - q: "Which London palaces can you visit?"
-    a: "Hampton Court, Kensington Palace, the Tower of London and Eltham Palace are all open year-round, though Eltham opens weekends only from early November to mid-February and Kensington Palace opens Wednesday to Sunday from late October. Buckingham Palace's State Rooms open only in summer, with a guided winter tour of the East Wing, and sell out months ahead."
+    a: "Hampton Court, Kensington Palace, the Tower of London and Eltham Palace are all open year-round, though Eltham opens weekends only from 4 January to 14 February 2027 and Kensington Palace opens Wednesday to Sunday from late October. Buckingham Palace's State Rooms open only in summer, with a guided winter tour of the East Wing, and sell out months ahead."
   - q: "Which historic buildings in London are free?"
     a: "Sir John Soane's Museum, St Paul's the Actors' Church in Covent Garden, the Fitzrovia Chapel, All Saints Margaret Street, St Dunstan in the East and the grounds of the Old Royal Naval College and Royal Hospital Chelsea."
   - q: "Is St Paul's Cathedral worth the entry fee?"
@@ -33,12 +33,12 @@ London's historic interiors range from royal palaces to a chapel that is the las
 
 > 💡 **The Short Version.**
 > - **Free:** **Sir John Soane's Museum**, preserved as the architect left it in 1837. Open Wednesday to Sunday, 10am to 5pm.
-> - **Art deco on a medieval palace:** **Eltham Palace**, £17 booked ahead. From early November to mid-February it opens weekends only.
+> - **Art deco on a medieval palace:** **Eltham Palace**, from £15.38 booked ahead. It opens at weekends only from 4 January to 14 February 2027.
 > - **Britain's Sistine Chapel:** **The Painted Hall** in Greenwich, £19, with under-16s free. Open daily 10am to 5pm.
 > - **A garden in a ruin:** **St Dunstan in the East**, a bombed church filled with vines. Free, and the gates close around dusk.
 > - **Evensong at St Paul's:** free on most days.
 
-*Admission prices and hours as of 4 December 2026.*
+*Admission prices and hours as of 1 January 2027.*
 
 ## Where they are
 
@@ -192,12 +192,12 @@ Anyone on **Universal Credit or several other benefits can buy £1 tickets for u
 
 ### Eltham Palace
 
-*From £17 booked ahead · winter opening is weekends only*
+*From £15.38 booked ahead · weekends only until mid-February*
 
 ```venue-card
 Don't miss: The entrance hall and the gold-mosaic bathroom
-Price: £17 online, £20 on the door
-In winter: Weekends only, early November to mid-February
+Price: £15.38 online, £18.10 on the door
+In winter: Weekends only, 4 January to 14 February
 Step-free: No; the lift is out of service
 Where: Eltham
 Booking: easy | By midnight the day before, to save
@@ -210,7 +210,7 @@ The Courtaulds' half gives you a **circular entrance hall** lit from above and p
 
 Nineteen acres of garden outside, with a rock garden, a sunken rose garden and a medieval bridge over the moat.
 
-It runs daily through the summer, and closes early on some Saturdays for weddings. The upper floors are reached by stairs only; a virtual tour of them is on the multimedia guide.
+It opens daily from 15 to 21 February 2027 and Wednesday to Sunday from 22 February to 14 March, 10am to 4pm. It runs daily through the summer, and closes early on some Saturdays for weddings. The upper floors are reached by stairs only; a virtual tour of them is on the multimedia guide.
 
 ### Kensington Palace
 
@@ -218,7 +218,7 @@ It runs daily through the summer, and closes early on some Saturdays for wedding
 
 ```venue-card
 Don't miss: William Kent's painted King's Staircase
-Price: £16.00 until 3 January 2027, then £13.00
+Price: £13.00 from 6 January 2027
 Opening times: Wed to Sun 10am to 4pm in winter
 Last entry: 3pm
 Free: The Palace Gardens
@@ -232,7 +232,7 @@ Queen Victoria's birthplace and childhood home, where **the rooms she grew up in
 
 **Parts are shut.** The **Queen's State Apartments are closed until spring 2027** for re-presentation, and the **King's Gallery closes from 18 November until spring 2027** for roof repairs.
 
-The higher adult price includes Victoria's Countryside Christmas; the lower one runs from 6 January to 24 March 2027. Our [Kensington Palace guide](/articles/kensington-palace-guide/) has the detail. **£1 tickets** are available to anyone on Universal Credit and several other benefits, up to four per household. Free 15-minute talks and a free audio guide come with admission, and there are **free BSL tours Wednesday to Sunday**, booked ahead.
+The £13.00 adult price runs from 6 January to 24 March 2027; to 3 January it is £16.00, with Victoria's Countryside Christmas included. Our [Kensington Palace guide](/articles/kensington-palace-guide/) has the detail. **£1 tickets** are available to anyone on Universal Credit and several other benefits, up to four per household. Free 15-minute talks and a free audio guide come with admission, and there are **free BSL tours Wednesday to Sunday**, booked ahead.
 
 ![The statue of Queen Victoria outside the red-brick frontage of Kensington Palace](../../assets/articles/historic-houses-london/victoria-and-kensington-palace.jpg)
 
@@ -283,7 +283,7 @@ Where: Old Royal Naval College, Greenwich
 Button: Visit the website | https://ornc.org/explore-whats-here/painted-hall/
 ```
 
-**3,700 square metres of baroque painting and around 200 figures**, which took James Thornhill nineteen years and is often called Britain's Sistine Chapel. **2026 is the 300th anniversary of its completion.** There are mirrors to see the ceiling in, as well as the beanbags.
+**3,700 square metres of baroque painting and around 200 figures**, which took James Thornhill nineteen years and is often called Britain's Sistine Chapel. It was completed in 1726. There are mirrors to see the ceiling in, as well as the beanbags.
 
 **The free child tickets are limited to four per paying adult.** Anyone on Universal Credit pays £2. And **the adult ticket converts to an annual pass at no extra cost**: ask at the desk.
 
@@ -516,7 +516,7 @@ Admission covers the cloisters, College Garden, Chapter House and Pyx Chamber; t
 
 **Free:**
 
-* **Sir John Soane's Museum** — free entry. The candlelit evening Lates are ticketed and sell out; the December 2026 one was £25.
+* **Sir John Soane's Museum** — free entry. The candlelit evening Lates are ticketed and sell out.
 * **The [Wallace Collection](/articles/wallace-collection-guide/)** — a Manchester Square townhouse of paintings, furniture and armour, free, permanently.
 * **Guildhall Art Gallery** — free, and the Roman amphitheatre in the basement is included.
 * **Burgh House** in Hampstead — free, with the Hampstead Museum inside it.

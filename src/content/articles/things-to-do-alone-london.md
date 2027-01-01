@@ -1,10 +1,10 @@
 ---
 title: "Things to Do Alone in London: Lates, Single Seats, Lidos and Long Walks"
 seoTitle: "Things to Do Alone in London: Solo Picks That Work"
-description: "What to do in London on your own: the museum lates and which night they fall, the British Library and the Barbican Conservatory, single seats at the comedy and the cinema, live music, river boats, lidos, markets and day trips."
+description: "What to do in London on your own: the museum lates and which night they fall, the British Library, single seats at the comedy and the cinema, live music, river boats, lidos, markets and day trips."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-28
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-16
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,18 +18,18 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What is there to do alone in London at night?"
-    a: "The National Gallery stays open until 9pm every Friday with a Friday Lates programme of talks and drawing sessions, and the British Museum opens until 8.30pm on Fridays. The V&A's free Friday Late is on the last Friday of the month (none in December or January), and Tate Modern is open until 9pm on Fridays and Saturdays, with free ticketed live sessions in the Turbine Hall on 15 January. After that, Angel Comedy runs free stand-up seven nights a week in Islington, and Ronnie Scott's in Soho runs a Late Late Show as well as its main shows."
+    a: "The National Gallery stays open until 9pm every Friday with a Friday Lates programme of talks and drawing sessions, and the British Museum opens until 8.30pm on Fridays. The V&A's free Friday Late is on the last Friday of the month (none in January), and Tate Modern is open until 9pm on Fridays and Saturdays, with free ticketed live sessions in the Turbine Hall on 15 January. After that, Angel Comedy runs free stand-up seven nights a week in Islington, and Ronnie Scott's in Soho runs a Late Late Show as well as its main shows."
   - q: "Is it weird to go to the cinema or a comedy club alone in London?"
     a: "No. Both are seated in the dark facing a stage or a screen, so nobody is talking to the person next to them. A single seat is also the easiest ticket to get when a show is close to selling out."
   - q: "What are the best free things to do alone in London?"
-    a: "The national museums and galleries are free, and so is the British Library's Treasures Gallery, open until 8pm Monday to Thursday. The BFI Mediatheque at BFI Southbank lets you watch the BFI's archive for free, Sir John Soane's Museum is free from Wednesday to Sunday with no booking, and the Barbican Conservatory is free with a timed ticket on its open days, 28 November 2026 to 3 January 2027."
+    a: "The national museums and galleries are free, and so is the British Library's Treasures Gallery, open until 8pm Monday to Thursday. The BFI Mediatheque at BFI Southbank lets you watch the BFI's archive for free, and Sir John Soane's Museum is free from Wednesday to Sunday with no booking."
   - q: "Where can I swim outdoors in London in winter?"
     a: "Parliament Hill Lido on Hampstead Heath is a 60-metre unheated pool open 365 days a year, with booking only in summer; its sauna reopened on 17 October 2026. Brockwell Lido in Herne Hill is a 50-metre outdoor pool open all year, at £9.50 for an adult swim."
   - q: "What time of day is best for sightseeing alone in London?"
     a: "Weekday mornings at opening time and Friday evenings. A booked free ticket at the British Museum or National Gallery gets you in on a timed slot, and both galleries stay open late on Fridays, after most day visitors have gone."
 ---
 
-> 💡 **The Short Version:** London is good at things one person can do without anyone noticing they are alone. **Friday nights** are for the galleries: the [National Gallery](#national-gallery-every-friday-until-9pm) is open until 9pm every Friday, the [British Museum](#british-museum-fridays-until-830pm) until 8.30pm, the free [V&A Friday Late](#va-friday-late-last-friday-of-the-month) falls on the last Friday of the month, and [Tate Modern](#tate-modern-on-a-friday-night) is open until 9pm on Fridays and Saturdays. **By day**, the [British Library](#the-british-library-kings-cross) and the [Barbican](#the-barbican-conservatory) are free places to sit, read and look. **In the evening**, take a [single seat](#seats-for-one-comedy-film-and-music) at the [Prince Charles Cinema](#prince-charles-cinema-leicester-square), [BFI Southbank](#bfi-southbank) or [free comedy at Angel Comedy](#angel-comedy-islington). **For air**, swim at a [year-round lido](#swim-outdoors-all-year) or take the [river boat](#the-river-on-your-own) east.
+> 💡 **The Short Version:** London is good at things one person can do without anyone noticing they are alone. **Friday nights** are for the galleries: the [National Gallery](#national-gallery-every-friday-until-9pm) is open until 9pm every Friday, the [British Museum](#british-museum-fridays-until-830pm) until 8.30pm, the free [V&A Friday Late](#va-friday-late-last-friday-of-the-month) falls on the last Friday of the month, and [Tate Modern](#tate-modern-on-a-friday-night) is open until 9pm on Fridays and Saturdays. **By day**, the [British Library](#the-british-library-kings-cross) and the [Barbican](/articles/barbican-centre-guide/) are free places to sit, read and look. **In the evening**, take a [single seat](#seats-for-one-comedy-film-and-music) at the [Prince Charles Cinema](#prince-charles-cinema-leicester-square), [BFI Southbank](#bfi-southbank) or [free comedy at Angel Comedy](#angel-comedy-islington). **For air**, swim at a [year-round lido](#swim-outdoors-all-year) or take the [river boat](#the-river-on-your-own) east.
 
 *Hours, dates and prices are each venue's own, as at 19 November 2026.*
 
@@ -39,7 +39,6 @@ faq:
 | --- | --- | --- |
 | **Art after dark** | National Gallery, British Museum, V&A, Tate Modern | Fridays |
 | **A seat and a quiet room** | British Library, Sir John Soane's Museum | Weekdays |
-| **Plants under glass** | Barbican Conservatory (free, timed ticket) | 28 Nov 2026 to 3 Jan 2027, selected days |
 | **A film** | Prince Charles Cinema, BFI Southbank | Any night; weekday matinees cheapest |
 | **Laughs** | Angel Comedy (free), The Comedy Store | Every night at Angel Comedy |
 | **Music** | Ronnie Scott's, Wigmore Hall, St Martin-in-the-Fields | Evenings; Friday lunchtimes at St Martin's |
@@ -160,21 +159,6 @@ Button: Visit the website | https://www.soane.org/your-visit
 
 **The architect's own house, packed floor to ceiling with antiquities, casts and paintings exactly as he left it in 1837.** The rooms are small and the museum lets in only as many people as fit, which suits one person better than a group. At 2pm the Picture Room's hinged panels open to show Hogarth's *A Rake's Progress*. Free 30-minute tours of the private apartments run on Wednesdays, Fridays and Sundays at 2pm, first come first served, for eight people.
 
-### The Barbican Conservatory
-
-*Barbican Centre, Silk Street, EC2Y 8DS · selected days, 28 November 2026 to 3 January 2027 · free, timed ticket*
-
-```venue-card
-Price: Free
-Opening times: Selected days, 28 November 2026 to 3 January 2027
-Good to know: Day tickets online from 9.30am if sold out
-Where: Barbican Centre, Silk Street, EC2Y 8DS
-Booking: ticket | Free timed slot
-Button: Book a slot | https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory
-```
-
-**Palms and trailing plants spilling over tiers of concrete balconies under a glass roof**, which the Barbican calls the second-biggest conservatory in London. The day tickets are released on each open day. Our [Barbican guide](/articles/barbican-centre-guide/) covers the rest of the centre.
-
 More free places to go are in our [galleries guide](/articles/best-galleries-london/) and [museums guide](/articles/best-museums-london/).
 
 ---
@@ -207,7 +191,7 @@ Booking: ahead
 Button: Visit the website | https://london.thecomedystore.co.uk/
 ```
 
-**The club that has run since 1979**, with stand-up line-ups most nights and the Comedy Store Players, the long-running improv troupe with Josie Lawrence among its regulars, on Sundays. Through December most of the stand-up nights are *Christmas Best in Stand Up*. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
+**The club that has run since 1979**, with stand-up line-ups most nights and the Comedy Store Players, the long-running improv troupe with Josie Lawrence among its regulars, on Sundays. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
 
 ### Prince Charles Cinema, Leicester Square
 
@@ -241,7 +225,7 @@ Button: See the programme | https://www.bfi.org.uk/bfi-southbank
 
 ### Live music
 
-- **Ronnie Scott's, 47 Frith Street, Soho.** Besides the main shows, the jazz club runs a **Late Late Show** in the main room and another in the smaller Upstairs bar, where *Viva Cuba* plays Cuban music from 20 November 2026 to 29 January 2027. Main-room shows by big names sell out, so [book ahead](https://www.ronniescotts.co.uk/).
+- **Ronnie Scott's, 47 Frith Street, Soho.** Besides the main shows, the jazz club runs a **Late Late Show** in the main room and another in the smaller Upstairs bar, where *Viva Cuba* plays Cuban music until 29 January 2027. Main-room shows by big names sell out, so [book ahead](https://www.ronniescotts.co.uk/).
 - **Wigmore Hall, Marylebone.** The chamber music hall on Wigmore Street, where the audience comes to listen in silence. **Under-35s get £5 tickets** across the season by adding a date of birth to a free account; [the under-35 page](https://www.wigmore-hall.org.uk/whats-on/series/under-35) explains it.
 - **St Martin-in-the-Fields, Trafalgar Square.** **Friday lunchtime concerts at 1pm**, often young soloists: **£10, or £20 with fish and chips** in the Café in the Crypt, booked in advance. [The lunchtime concerts page](https://www.stmartin-in-the-fields.org/lunchtime-concerts/) lists the rest.
 

@@ -3,7 +3,7 @@ title: "Souvenirs and Gifts from London: What to Buy, and Where to Buy It"
 seoTitle: "What to Buy in London: Gifts and Souvenirs by Budget"
 description: "What to buy in London and where, by budget: tea from £5.95, maps, toy theatres, a Liberty silk scarf from £95, and the museum shops you can enter without a ticket."
 publishedAt: 2026-11-01
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-05
 sites:
   - london
@@ -25,7 +25,7 @@ faq:
   - q: "What is a good souvenir from London under £10?"
     a: "Fortnum & Mason's Royal Blend or Earl Grey pocket tin is £5.95 for five whole-leaf tea bags. Postcard Teas sells single-estate teas from £9.50, and Papersmiths in Chelsea has a pocket pencil at £6 and a pocket pen at £7. Prices as of 1 November 2026."
   - q: "Can you go into London museum shops without a ticket?"
-    a: "At the London Transport Museum, shop-only visitors do not pay the museum admission fee. The V&A in South Kensington is free with no booking. The British Museum is free too, but the museum asks visitors to book a timed ticket, and entry without one depends on capacity. The Royal Mews Christmas Shop needs no ticket and runs from 13 November 2026 to 4 January 2027."
+    a: "At the London Transport Museum, shop-only visitors do not pay the museum admission fee. The V&A in South Kensington is free with no booking. The British Museum is free too, but the museum asks visitors to book a timed ticket, and entry without one depends on capacity."
   - q: "How much is a Liberty silk scarf?"
     a: "Silk scarves start at £95 for the 45cm sizes. Most 70cm to 90cm silk scarves cost £185 to £245 and the 140cm size is £265, as of 1 November 2026."
   - q: "Can tourists get the VAT back on gifts bought in London?"
@@ -36,7 +36,7 @@ faq:
 > - **Under £10:** a **Fortnum & Mason** pocket tin of Royal Blend or Earl Grey tea (£5.95), **Postcard Teas** single-estate tea from £9.50, or a pencil (£6) or pen (£7) from **Papersmiths**.
 > - **£10 to £30:** a **Biscuiteers** gift box (£10.25), **Stanfords** maps from £10.99, a **Benjamin Pollock's** toy theatre (£25 to £30) or **Neal's Yard Dairy** cheese from £13.95.
 > - **£30 and over:** a **Fortnum & Mason** hamper from £40, or a **Liberty** silk scarf from £95.
-> - **No admission ticket needed:** the **London Transport Museum** shop, the **V&A** shops, and from 13 November 2026 to 4 January 2027 the **Royal Mews Christmas Shop**. The **British Museum** shops are free to enter, but the museum asks for a timed ticket.
+> - **No admission ticket needed:** the **London Transport Museum** shop, the **V&A** shops and the **Design Museum High Street Shop**. The **British Museum** shops are free to enter, but the museum asks for a timed ticket.
 > - **No VAT refund** for visitors on anything carried home; see [tax-free shopping](/articles/tax-free-shopping-london/).
 
 *Prices, dates and shop details as of 1 November 2026.*
@@ -59,7 +59,7 @@ Button: Visit the website | https://www.fortnumandmason.com/stores/piccadilly
 ![The spiral staircase at Fortnum & Mason seen from above, with a flower display at its base and shoppers on the steps](../../assets/articles/london-gifts-souvenirs/fortnum-and-mason-staircase.jpg)
 *The staircase at Fortnum & Mason. Photo: [Mark from Brighton](https://commons.wikimedia.org/wiki/File:Inside_Fortnum_%26_Mason_-_London_(48128427876).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-The third floor also arranges international delivery. Hampers are in the [£30 and over](#30-and-over) section. The store's hours, floors and Christmas opening are in our [Fortnum & Mason guide](/articles/fortnum-and-mason-guide/). The fourth-floor Diamond Jubilee Tea Salon is in our [afternoon tea guide](/articles/best-afternoon-tea-london/), and Fortnum's Christmas opening hours are in the Christmas section below.
+The third floor also arranges international delivery. Hampers are in the [£30 and over](#30-and-over) section. The store's hours and floors are in our [Fortnum & Mason guide](/articles/fortnum-and-mason-guide/). The fourth-floor Diamond Jubilee Tea Salon is in our [afternoon tea guide](/articles/best-afternoon-tea-london/).
 
 ### Postcard Teas
 
@@ -91,13 +91,13 @@ Button: Visit the website | https://www.papersmiths.co.uk/pages/visit-us
 
 ### Supermarkets
 
-The cheapest edible gifts are on the shelves of Marks & Spencer, Waitrose, Tesco and Sainsbury's: Cadbury chocolate, McVitie's biscuits and M&S's Percy Pig sweets all go into a suitcase without fuss. The Royal Mews Christmas Shop has stocking fillers under £10 from 13 November 2026; it is in the museum and palace table below.
+The cheapest edible gifts are on the shelves of Marks & Spencer, Waitrose, Tesco and Sainsbury's: Cadbury chocolate, McVitie's biscuits and M&S's Percy Pig sweets all go into a suitcase without fuss.
 
 ## £10 to £30
 
 ### Biscuiteers
 
-*Notting Hill · gift box £10.25 · An Iced Christmas Book £20*
+*Notting Hill · gift box £10.25 · dog treats £7.95*
 
 ```venue-card
 What to buy: Iced biscuits, gift box £10.25
@@ -106,7 +106,7 @@ Where: 194 Kensington Park Road, Notting Hill
 Button: Visit the website | https://www.biscuiteers.com/pages/biscuiteers-shop-icing-cafe-notting-hill
 ```
 
-[Biscuiteers](https://www.biscuiteers.com/pages/biscuiteers-shop-icing-cafe-notting-hill) is a shop and café in one. The 2026 Christmas catalogue has the gift box, a tote bag at £8.75 and *An Iced Christmas Book* at £20. Our [Notting Hill guide](/articles/notting-hill-area-guide/) covers the streets around it.
+[Biscuiteers](https://www.biscuiteers.com/pages/biscuiteers-shop-icing-cafe-notting-hill) is a shop and café in one. The shop also sells dog biscuits at £7.95 and a gingerbread and vanilla candle at £30. Our [Notting Hill guide](/articles/notting-hill-area-guide/) covers the streets around it.
 
 ### Stanfords
 
@@ -217,14 +217,14 @@ Button: Visit the website | https://www.twinings.co.uk/pages/twinings-flagship-s
 
 ## Museum and palace shops you can enter without an admission ticket
 
-The London Transport Museum, the V&A and the Royal Mews shops let you in without a ticket. The British Museum's shops are inside a free museum that asks for a timed ticket.
+The London Transport Museum and V&A shops, and the Design Museum's shop on the High Street, let you in without a ticket. The British Museum's shops are inside a free museum that asks for a timed ticket.
 
 | Shop | Entry | What to buy, and what it is like |
 | --- | --- | --- |
 | [London Transport Museum Shop](https://www.ltmuseum.co.uk/visit/shopping), Covent Garden Piazza | Shop-only visitors do not pay the museum admission fee | Two floors. The ground floor has souvenirs, designer gifts and accessories in moquette, the patterned seat fabric of London's trains and buses. The first floor has books and more than 5,000 posters and 700 original artworks, many of them Underground posters by named artists, all for sale. Lonely Planet's guide to [London's independent shops](https://www.lonelyplanet.com/articles/best-independent-shops-in-london) names it the best place to buy a souvenir. |
 | [British Museum shops](https://www.britishmuseum.org/visit), Great Russell Street | Museum entry is free; book a free timed ticket, or entry depends on capacity and queues | Four shops inside the building: the Bookshop, the Family shop, the Collections shop and the Grenville Room. They stay open until 8.15pm on Fridays. More in the [British Museum guide](/articles/british-museum-guide/). |
 | [V&A shops](https://www.vam.ac.uk/south-kensington/visit), South Kensington | Free, no booking | The Main Shop, the Fashion Shop and the Exhibition Road Quarter Shop. They stay open until 9.45pm on Fridays. More in the [South Kensington guide](/articles/south-kensington-area-guide/). |
-| [Royal Mews Christmas Shop](https://www.rct.uk/visit/the-royal-mews-buckingham-palace), Buckingham Palace Road, SW1W 0QH | No ticket; open 13 November 2026 to 4 January 2027, closed 24 to 26 December | A pop-up inside the Royal Mews gift shop, entered from Buckingham Palace Road while the Royal Mews itself is closed to the public for the winter. Stocking fillers under £10 include plush toys, keyrings made from recycled materials and confectionery from the Royal Sweet Shop range. There are necklaces with corgi or crown pendants and a reusable, fillable Buckingham Palace advent calendar. Its hampers are online only and delivered in the UK. |
+| [Royal Mews Christmas Shop](https://www.rct.uk/visit/the-royal-mews-buckingham-palace), Buckingham Palace Road, SW1W 0QH | No ticket; open until 4 January 2027 | A pop-up inside the Royal Mews gift shop, entered from Buckingham Palace Road while the Royal Mews itself is closed to the public for the winter. Stocking fillers under £10 include plush toys, keyrings made from recycled materials and confectionery from the Royal Sweet Shop range. There are necklaces with corgi or crown pendants. Its hampers are online only and delivered in the UK. {until=2027-01-04} |
 | [Design Museum High Street Shop](https://designmuseum.org/plan-your-visit/museum-shops), 224 to 238 Kensington High Street | No ticket: it stands outside the main building | Stock follows the exhibition on show. It closes at 5pm Monday to Thursday and 6pm Friday to Sunday, takes card payments only and is shut 24 to 26 December. |
 
 ![Shoppers on two floors of the London Transport Museum shop, with Underground-themed models, games and posters on display](../../assets/articles/london-gifts-souvenirs/london-transport-museum-shop.jpg)
@@ -331,15 +331,6 @@ Button: Visit the website | https://www.james-smith.co.uk/visit-us
 
 The London Transport Museum's Underground posters, the V&A's three shops and the Design Museum shop are in the museum table above. Liberty's scarves are in the £30 and over section, Papersmiths stationery is under £10, and House of MinaLima's illustrated books are in the £10 to £30 section. For prints, ceramics and food from the people who made them, see [the best London markets](/articles/best-london-markets/).
 
-## Christmas gifts in 2026
-
-The dates below are for 2026.
-
-- **Royal Mews Christmas Shop:** 13 November 2026 to 4 January 2027, closed 24 to 26 December. Details are in the museum and palace table.
-- **Liberty:** a Christmas Shop on the fourth floor and online. The shop is closed on Christmas Day.
-
-For the sales, see our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/). For gifts from the stalls, see [Christmas markets in London](/articles/christmas-markets-london/). The lights, grottos and shows are in [Christmas in London](/articles/christmas-in-london/).
-
 ## What to skip
 
 Union Jack goods and novelty royal items are the main stock of the souvenir shops on Oxford Street and around Piccadilly Circus. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the street's other shops, and [Shopping in London](/articles/shopping-in-london/) covers the streets, department stores and markets.
@@ -355,5 +346,6 @@ Union Jack goods and novelty royal items are the main stock of the souvenir shop
 - 🪡 **[Craft Workshops in London](/articles/craft-workshops-london/)** — make the present yourself, or give a voucher for a letterpress day
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — an experience as a gift, including a make-your-own-gin workshop
 - 📷 **[Photography Tours and Photoshoots in London](/articles/london-photography-tours/)** — a photoshoot as a gift, with edited photos of the trip
-- 🎄 **[Christmas Markets in London](/articles/christmas-markets-london/)** — where to buy gifts from stalls in 2026
+- 🎄 **[Christmas Markets in London](/articles/christmas-markets-london/)** — gifts from the stalls, in November and December
+- 🏷️ **[Boxing Day and January Sales in London](/articles/boxing-day-sales-london/)** — which shops have sales on, and until when
 - 💷 **[Tax-Free Shopping in London](/articles/tax-free-shopping-london/)** — what you can and cannot get back

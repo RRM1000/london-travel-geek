@@ -3,8 +3,8 @@ title: "Canterbury, Dover and Leeds Castle from London: Trains vs the Tour"
 seoTitle: "Canterbury and Dover Day Trip from London: Trains"
 description: "St Pancras to Canterbury West is under an hour on Southeastern's high-speed line, against 1h30 from Victoria to Canterbury East. Dover Castle costs from £24.65 and Canterbury Cathedral from £18. Leeds Castle has no useful station, so seeing all three in one day means the £79-£125 coach tours instead."
 publishedAt: 2026-06-20
-updatedAt: 2026-12-21
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-02-12
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -22,7 +22,7 @@ faq:
   - q: "What does Canterbury Cathedral cost and when is it open?"
     a: "£19.50 for an adult booked in the April–September season, dropping to £18.00 from October to March; weekends in July and August are £21.00. Kids go free every day. Opening hours are Monday to Saturday 10:00–17:00 (last admission 16:00) and Sunday 11:30–17:00, though the grounds and shop open from 11:30 on Sundays with the church itself opening at 12:30."
   - q: "How much is Dover Castle, and does it include the tunnels?"
-    a: "Yes — the Secret Wartime Tunnels tour is included in the standard admission. An adult pays £24.65 on the cheaper days and £27.03 on the dearer ones (add roughly 10% for Gift Aid); since 19 October 2026 the weekend has been the cheaper end and the castle opens 10:00–16:00."
+    a: "Yes — the Secret Wartime Tunnels tour is included in the standard admission. An adult pays £24.65 booked online or £29 at the gate on every open day to 14 March 2027 (Gift Aid adds about 10%). The castle opens 10:00–16:00, at weekends only from 4 January to 14 February."
   - q: "Is the White Cliffs walk free?"
     a: "Yes. The clifftop path is open access National Trust land, with the Gateway visitor centre at Langdon Cliffs as the usual starting point for the walk out towards South Foreland Lighthouse. There's no charge to walk it; the Trust charges for parking on site."
   - q: "What's the best tour for doing Leeds Castle, Canterbury and Dover in one day?"
@@ -31,7 +31,7 @@ faq:
 
 **Canterbury and Dover are each under an hour from London on Southeastern's high-speed line out of St Pancras, and both work well as their own day trip.** Leeds Castle is the odd one out: it has no useful station, so the only way to fit all three into a single day is one of the coach tours that link them, £105 to £109 from central London.
 
-> 💡 **The Short Version:** **Canterbury**: St Pancras to Canterbury West is **54–58 minutes direct** on the high-speed line; Victoria to Canterbury East is **1h30 direct** but cheaper. **Canterbury Cathedral is £19.50** (April–September) or **£18.00** (October–March), **kids free**. **Dover**: St Pancras to Dover Priory is **1h06 direct**; Victoria is **up to 2 hours**. **Dover Castle from £24.65** at weekends, includes the Secret Wartime Tunnels. **The White Cliffs walk is free.** **Leeds Castle has no useful station** — the nearest, Bearsted, is a 5-minute taxi or 30–40 minute walk from the gate — so seeing it alongside Canterbury and Dover in one day means **a coach tour, from £105**. **Or book the tour that does all three** — <a href="https://www.getyourguide.com/london-l57/leeds-castle-private-viewing-canterbury-cathedral-dover-t2257/?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury Cathedral & Dover at £105</a> covers the whole trio in one booking. For Canterbury and the cliffs in a small group, with more time at each stop, the <a href="https://www.getyourguide.com/activity/-t391446?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canterbury and White Cliffs of Dover tour</a> is from £75.
+> 💡 **The Short Version:** **Canterbury**: St Pancras to Canterbury West is **54–58 minutes direct** on the high-speed line; Victoria to Canterbury East is **1h30 direct** but cheaper. **Canterbury Cathedral is £19.50** (April–September) or **£18.00** (October–March), **kids free**. **Dover**: St Pancras to Dover Priory is **1h06 direct**; Victoria is **up to 2 hours**. **Dover Castle from £24.65**, including the Secret Wartime Tunnels; it opens **at weekends only from 4 January to 14 February**. **The White Cliffs walk is free.** **Leeds Castle has no useful station** — the nearest, Bearsted, is a 5-minute taxi or 30–40 minute walk from the gate — so seeing it alongside Canterbury and Dover in one day means **a coach tour, from £105**. **Or book the tour that does all three** — <a href="https://www.getyourguide.com/london-l57/leeds-castle-private-viewing-canterbury-cathedral-dover-t2257/?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury Cathedral & Dover at £105</a> covers the whole trio in one booking. For Canterbury and the cliffs in a small group, with more time at each stop, the <a href="https://www.getyourguide.com/activity/-t391446?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canterbury and White Cliffs of Dover tour</a> is from £75.
 
 ```book-box
 Title: Ways to book Canterbury and Dover
@@ -95,13 +95,15 @@ One station, and the fast line's advantage is bigger than on the Canterbury run.
 
 Admission includes the Secret Wartime Tunnels tour, the tunnels from which the Dunkirk evacuation was run.
 
-| Admission from 19 Oct 2026 (with 10% Gift Aid) | Weekday | Weekend |
+| Admission to 14 March 2027 (with 10% Gift Aid) | Booked online | At the gate |
 | --- | --- | --- |
-| Adult | £27.03 (£29.75) | **£24.65** (£27.20) |
-| Child | £13.51 | £12.32 |
-| Family (2+3) | £67.57 | £61.79 |
+| Adult | **£24.65** (£27.20) | £29.00 (£32.00) |
+| Child | £12.32 (£13.60) | £14.50 (£16.00) |
+| Family (2+3) | £61.79 (£68.00) | £72.70 (£80.00) |
 
-**The weekend is the cheaper end since 19 October 2026.** English Heritage members go free. **Hours are daily 10:00–16:00 since 19 October.**
+English Heritage members go free.
+
+> ⚠️ **The castle is shut on weekdays from 4 January to 14 February 2027.** It opens on Saturdays and Sundays only in those weeks, daily from 15 to 21 February, and Wednesday to Sunday from 22 February to 14 March. Hours are 10:00–16:00.
 
 ![Dover Castle's Great Tower, a square stone keep with battlements, rising above the lawn under a clear sky](../../assets/articles/canterbury-dover-day-trip/dover-castle.jpg)
 
@@ -124,7 +126,7 @@ Leeds Castle sits between Maidstone and Ashford, with no train near the gate. Ou
 | Family 2 (2 adults + up to 3 children) | £115.00 | £128.50 |
 | Under-3s | Free | Free |
 
-Admission covers unlimited return visits for a year. **Hours from 20 November 2026 to 3 January 2027: grounds 10:00–15:30, the Castle 10:30–15:00, last entry 14:30.** The castle is closed on 25 December, and from Monday to Friday between 4 January and 11 February 2027.
+Admission covers unlimited return visits for a year. **From 4 January to 11 February 2027 it is closed from Monday to Friday**, so go at a weekend.
 
 **By train, Southeastern runs to Bearsted and Hollingbourne**, 25–30 minutes from Ashford International or 70–75 minutes from Victoria — but from either station it's a 5-minute taxi ride or a 30–40 minute walk to the gate, with no shuttle bus. Leeds Castle's own green-travel offer gives 20% off admission if you show a same-day train, bus or cycling ticket at the Visitor Centre. From London, a 70-minute train plus a 30-minute walk each way eats most of a day, which is why people come by coach: Evan Evans, Golden Tours and Premium Tours all run scheduled sightseeing coaches here.
 
@@ -168,7 +170,7 @@ A **16-25 Railcard, Disabled Persons Railcard or Two Together Railcard** cuts a 
 - **Booking a "Canterbury and Dover" tour expecting to see Dover Castle.** Most of them stop at the White Cliffs for a walk; only one of the tours above takes you inside the castle.
 - **Trying to reach Leeds Castle by train without budgeting for the taxi or the walk.** The nearest stations are 70–75 minutes from Victoria, then 30–40 minutes on foot.
 - **Not showing a train ticket at Leeds Castle.** The 20% green-travel discount is given only at the Visitor Centre.
-- **Booking Dover Castle without checking the pricing calendar.** The cheap day swaps between weekday and weekend during the year; since 19 October 2026 it is the weekend.
+- **Going to Dover Castle on a winter weekday.** It is closed from Monday to Friday between 4 January and 14 February 2027. Booking online saves £4.35 on the gate price.
 
 ## Continue planning your day out
 

@@ -1,9 +1,9 @@
 ---
 title: "Fortnum & Mason, Piccadilly: Afternoon Tea, Hampers, the Food Hall and Christmas Hours"
 seoTitle: "Fortnum & Mason: Afternoon Tea, Hampers & Hours"
-description: "Fortnum & Mason on Piccadilly is open 10am to 8pm Monday to Saturday and noon to 6pm on Sunday. Afternoon tea at the Diamond Jubilee Tea Salon from £88, the hampers from £40, the floors, the clock and the Christmas windows."
+description: "Fortnum & Mason on Piccadilly is open 10am to 8pm Monday to Saturday and noon to 6pm on Sunday. Afternoon tea at the Diamond Jubilee Tea Salon from £88, the hampers from £40, the floors, the clock and the restaurants."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -28,7 +28,7 @@ faq:
   - q: "What time does Fortnum & Mason open?"
     a: "Normally 10am to 8pm Monday to Saturday and 12pm to 6pm on Sunday, with browsing from 11.30am. It closes on 25 and 26 December."
   - q: "How much is afternoon tea at Fortnum & Mason?"
-    a: "The Christmas 2026 Classic Afternoon Tea in the Diamond Jubilee Tea Salon is £88 a head, the High Tea £90, and the children's tea, for ages 4 to 10, £60. A discretionary 12.5% service charge is added. Book through the salon's SevenRooms page."
+    a: "On the Christmas 2026 menu, the Classic Afternoon Tea in the Diamond Jubilee Tea Salon was £88 a head, the High Tea £90, and the children's tea, for ages 4 to 10, £60. A discretionary 12.5% service charge is added. Book through the salon's SevenRooms page."
   - q: "Is there a dress code at Fortnum & Mason?"
     a: "No. Fortnum's says it does not enforce a dress code in the Diamond Jubilee Tea Salon or any of its restaurants."
   - q: "How much is a Fortnum & Mason hamper?"
@@ -41,9 +41,9 @@ faq:
 
 > 💡 **The Short Version:**
 > - **What it is for:** food and drink to give away. Tea (300 kinds), biscuits, preserves, chocolate and the hampers, across six floors at 181 Piccadilly, plus afternoon tea in the **Diamond Jubilee Tea Salon** on the fourth floor.
-> - **Hours:** **10am to 8pm Monday to Saturday**, **12pm to 6pm on Sunday**. The New Year hours are [below](#opening-hours).
+> - **Hours:** **10am to 8pm Monday to Saturday**, **12pm to 6pm on Sunday**.
 > - **Getting there:** **Green Park** (step-free) or **Piccadilly Circus**, both about five minutes' walk.
-> - **Afternoon tea:** **£88 a head** for the Christmas Classic Afternoon Tea, **£60** for a child aged 4 to 10, plus 12.5% service. Book ahead.
+> - **Afternoon tea:** **£88 a head** for the Classic Afternoon Tea and **£60** for a child aged 4 to 10 on the Christmas 2026 menu, plus 12.5% service. Book ahead.
 > - **What decides a visit:** the tea. Book the Diamond Jubilee Tea Salon ahead, and its last seating is 90 minutes before closing.
 
 ---
@@ -57,8 +57,6 @@ Fortnum & Mason has traded from Piccadilly since **1707**. The store's own histo
 | Dates | Open |
 | :--- | :--- |
 | **Normal hours** | Monday to Saturday 10am–8pm; Sunday 12pm–6pm, browsing from 11.30am |
-| **28 to 30 December** | 10am–9pm {until=2026-12-30} |
-| **Thursday 31 December** | 10am–6pm {until=2026-12-31} |
 | **Friday 1 January 2027** | 11am–7pm {until=2027-01-01} |
 
 *Hours from [Fortnum & Mason's Piccadilly store page](https://www.fortnumandmason.com/piccadilly), 7 December 2026.*
@@ -129,7 +127,9 @@ For how it compares with the Ritz, Claridge's and Harrods' Georgian, see our [af
 
 **The clock** went up over the Piccadilly entrance in **1964**, with bells from the foundry that cast Big Ben's. Every 15 minutes it plays on 18 bells, and on the hour the two figures come out of their doors. Stand on the opposite pavement, by the Royal Academy.
 
-**The Christmas windows for 2026**, under the line "Make It Merrier", fill the Piccadilly front with mice building snowmen and playing chess, and a Fortnum's Fairy with a wand. The characters are by the illustrator Olaf Hajek, and the father-and-daughter prop makers at Mojo Creative, who have worked with Fortnum's for more than 40 years, built the scenes. The building is lit red after dark, with 2026 lit down its corner. Our [Christmas lights walk](/articles/christmas-lights-walk-london/) passes it on the way to Piccadilly Circus. {until=2027-01-03}
+**The Christmas windows for 2026**, under the line "Make It Merrier", fill the Piccadilly front with mice building snowmen and playing chess, and a Fortnum's Fairy with a wand. The characters are by the illustrator Olaf Hajek, and the father-and-daughter prop makers at Mojo Creative, who have worked with Fortnum's for more than 40 years, built the scenes. Our [Christmas lights walk](/articles/christmas-lights-walk-london/) passes it on the way to Piccadilly Circus. {until=2027-01-03}
+
+Fortnum's fills its Piccadilly windows with scenes each Christmas.
 
 ![A Fortnum & Mason Christmas window: a cockerel and an owl in a jacket pulling a cracker in front of a wall of white clocks](../../assets/articles/fortnum-and-mason-guide/fortnum-and-mason-christmas-window.jpg)
 

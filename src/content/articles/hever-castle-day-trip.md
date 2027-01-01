@@ -3,7 +3,7 @@ title: "Hever Castle Day Trip from London: Train, Tickets and Opening Times"
 seoTitle: "Hever Castle Day Trip from London: Train and Tickets"
 description: "Hever Castle, Anne Boleyn's childhood home, has its own railway station, a mile's walk away. An adult ticket was £25.50 online in autumn 2026, the castle opens at midday in 2027, and private tours from London start at £480."
 publishedAt: 2026-11-28
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -14,7 +14,7 @@ faq:
   - q: "How do you get to Hever Castle from London by train?"
     a: "Southern runs trains from London Bridge and Victoria to Edenbridge Town via Oxted or East Croydon, and Hever station is the next stop along the line. Hever station is unmanned with no taxis, and the castle is about one mile away on a rural walk marked by red and white posts. Edenbridge Town and Edenbridge stations are about three miles from the castle and need a taxi."
   - q: "How much does Hever Castle cost?"
-    a: "Between 2 September and 19 November 2026, a Castle and Gardens adult ticket was £25.50 online and £28.40 on entry, a Gardens Only adult ticket £19.95 online and £22.20 on entry, a child aged 5 to 17 £14.05 online and a family ticket £66.60 online. Children aged 0 to 4 are free. Christmas tickets are sold separately."
+    a: "Between 2 September and 19 November 2026, a Castle and Gardens adult ticket was £25.50 online and £28.40 on entry, a Gardens Only adult ticket £19.95 online and £22.20 on entry, a child aged 5 to 17 £14.05 online and a family ticket £66.60 online. Children aged 0 to 4 are free."
   - q: "What time does Hever Castle open?"
     a: "From February 2027 the grounds open at 10:30 every day and the castle itself opens at 12:00. From February to March, and from October to November, final entry is 15:00 to the grounds and 15:30 to the castle. From March to October final entry is 16:30 to the grounds and 17:00 to the castle. Later in November the castle opens Wednesday to Sunday only."
   - q: "Can you visit Hever Castle on a tour from London?"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 **Hever Castle is a moated Kent castle, the childhood home of Anne Boleyn, and one of the few castles near London with a railway station of its own.** The station is a mile's walk away, and while the grounds open at 10:30 the castle itself opens at 12:00.
 
-> 💡 **The Short Version:** **Book a tour** only if you want it private: GetYourGuide lists a **Hever Castle and Chartwell private guided tour from £995** (10 hours) and a **Henry VIII, Hever Castle and Chiddingstone tour from £480** (8 hours); it saves the 1-mile walk from the station. **On your own,** take a **Southern train from London Bridge or Victoria** to **Hever station**, then walk about a mile. **An adult ticket was £25.50 online from 2 September to 19 November 2026.** **The castle opens at 12:00** in 2027, daily from February to early November.
+> 💡 **The Short Version:** **Book a tour** only if you want it private: GetYourGuide lists a **Hever Castle and Chartwell private guided tour from £995** (10 hours) and a **Henry VIII, Hever Castle and Chiddingstone tour from £480** (8 hours); it saves the 1-mile walk from the station. **On your own,** take a **Southern train from London Bridge or Victoria** to **Hever station**, then walk about a mile. **An adult ticket was £25.50 online from 2 September to 19 November 2026.** **The castle opens at 12:00** in 2027, daily from 10 February to early November.
 
 ```book-box
 Title: Ways to book Hever Castle
@@ -49,14 +49,14 @@ Note: Tour prices in December 2026. The castle ticket is the autumn 2026 online 
 
 | Dates | Grounds open | Castle opens | Final entry, grounds / castle |
 |---|---|---|---|
-| February to March 2027, daily | 10:30 | 12:00 | 15:00 / 15:30 |
+| 10 February to March 2027, daily | 10:30 | 12:00 | 15:00 / 15:30 |
 | March to October 2027, daily | 10:30 | 12:00 | 16:30 / 17:00 |
 | October to November 2027, daily | 10:30 | 12:00 | 15:00 / 15:30 |
 | Later in November 2027, Wednesday to Sunday | 10:30 | 12:00 | 15:00 / 15:30 |
 
 The Christmas event runs to Saturday 2 January 2027 with its own tickets and times. Daytime tickets run from Sunday 27 December to Saturday 2 January, with the lights on from 4pm; on 31 December the last exit is 16:30. {until=2027-01-02}
 
-The daily 2027 times start in February. Hever says the castle is usually busiest in the morning and early afternoon, and recommends at least an hour for it.
+Daily opening starts on 10 February 2027. Hever says the castle is usually busiest in the morning and early afternoon, and recommends at least an hour for it.
 
 ## Tickets
 
@@ -69,7 +69,7 @@ The daily 2027 times start in February. Hever says the castle is usually busiest
 | Adult, Gardens Only | £19.95 | £22.20 |
 | Child (0 to 4) | Free | Free |
 
-**Audio guides in six languages are included with castle admission.** Hever is privately owned and is not part of the National Trust or English Heritage, so those memberships do not get you in. Annual Membership gives free daytime entry through the year. Christmas tickets go through Hever's separate Christmas booking page, and partner offers are not valid during the Christmas event.
+**Audio guides in six languages are included with castle admission.** Hever is privately owned and is not part of the National Trust or English Heritage, so those memberships do not get you in. Annual Membership gives free daytime entry through the year.
 
 ![Hever Castle's gatehouse, with a wooden bridge over the moat and the portcullis raised, under a blue sky](../../assets/articles/hever-castle-day-trip/gatehouse.jpg)
 *The gatehouse and drawbridge at Hever Castle. Photo: [HARTLEPOOLMARINA2014](https://commons.wikimedia.org/wiki/File:HEVER_CASTLE_AND_GARDENS_Castle_Gatehouse.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
@@ -115,7 +115,7 @@ Dogs are welcome in the grounds on a lead, but not in the castle, cafés or maze
 
 - **Arriving at 10:30 for the castle.** It opens at 12:00; only the grounds are open before that.
 - **Planning the walk from Edenbridge.** The Edenbridge stations are three miles away. Hever station is the one to walk from.
-- **Going in January.** The daily opening times start in February.
+- **Going in January.** Daily opening starts on 10 February.
 - **Expecting a taxi at Hever station.** There are none.
 - **Using a National Trust or English Heritage card.** Hever is privately owned and accepts neither.
 

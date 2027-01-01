@@ -5,7 +5,7 @@ description: "Dog and pet-friendly London hotels by area, from free at Rosewood 
 heroImage: "../../assets/articles/dog-friendly-hotels-london/dog-on-hotel-bed.jpg"
 heroImageAlt: "A golden retriever lying on a bed with a grey star-print duvet, chin resting on its paw, in a softly lit room"
 publishedAt: 2026-09-27
-updatedAt: 2026-12-19
+updatedAt: 2027-01-01
 reviewBy: 2027-03-27
 sites: [london]
 canonicalSite: london
@@ -157,7 +157,7 @@ Nearest park: Hyde Park, 2 min
 Where: 66 Knightsbridge, SW1X 7LA · Knightsbridge
 ```
 
-**[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** takes cats too. Its [FAQ](https://www.mandarinoriental.com/en/london/hyde-park/about) lets pets into every public space except the main restaurant (Dinner by Heston Blumenthal until 9 January 2027), the spa and the event rooms, and The Aubrey has a dog menu at brunch. Bowls are supplied.
+**[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** takes cats too. Its [FAQ](https://www.mandarinoriental.com/en/london/hyde-park/about) lets pets into every public space except the main restaurant, the spa and the event rooms, and The Aubrey has a dog menu at brunch. Bowls are supplied.
 
 <div class="photo-row">
 

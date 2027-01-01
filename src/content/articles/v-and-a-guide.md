@@ -3,8 +3,8 @@ title: "V&A South Kensington: Free Entry, Opening Hours, Exhibitions & Highlight
 seoTitle: "V&A Museum London 2027: Hours, Exhibitions, What to See"
 description: "How to visit the V&A in South Kensington: free entry and when to book, Friday late opening, paid exhibition dates and prices, the Cast Courts, Raphael Cartoons and Jewellery galleries, cafés, cloakrooms and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-27
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-11
 sites:
   - london
 canonicalSite: london
@@ -45,7 +45,7 @@ faq:
 
 > ⚠️ **The Fashion and South Asia galleries are closed.** The Fashion Gallery (Room 40) reopens in autumn 2028 and the South Asia gallery, home to Tippoo's Tiger, in spring 2028. If either is why you are coming, pick another gallery on the day.
 
-*Prices, hours and event dates as of 4 December 2026.*
+*Prices, hours and event dates as of 1 January 2027.*
 
 ---
 
@@ -62,11 +62,11 @@ The V&A is usually quieter when it opens at 10:00 and towards closing, and busie
 | Exhibition | Dates | Price | What it covers |
 | --- | --- | ---: | --- |
 | **[Constantinople to Istanbul: One City, Two Empires](https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires)** | To 9 May 2027 | £25 weekday, £27 weekend | 1,600 years of art and design from one city, in Galleries 38 and 39. The V&A calls it a UK first. Concessions apply and advance booking is recommended. |
-| **[Rising Voices: Contemporary Art from Asia, Australia and the Pacific](https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific)** | To 10 Jan 2027 | £17 | Works by over 40 creatives, made with QAGOMA in Brisbane, in the Porter Gallery. Concessions apply and advance booking is recommended. |
+| **[Rising Voices: Contemporary Art from Asia, Australia and the Pacific](https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific)** | To 10 Jan 2027 | £17 | Works by over 40 creatives, made with QAGOMA in Brisbane, in the Porter Gallery. Concessions apply and advance booking is recommended. {until=2027-01-10} |
 
 Disabled visitors get discounted exhibition tickets, and you can add a free companion or carer ticket to each one. Later in 2027 the V&A lists **Punk to Pop** (opens 13 March), **Sculpture in Clay** (29 May) and **Chintz** (18 September), with tickets on sale soon.
 
-**Free displays** run alongside them. **[Freddie Mercury | Splendid Things](https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things)** is a no-ticket trail of eight looks from his career across the museum, to 17 January 2027. **The Burberry Trench: Crafting an Icon** runs to 3 January 2027 and **Bharti Kher at the V&A** to 24 January 2027.
+**Free displays** run alongside them. **[Freddie Mercury | Splendid Things](https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things)** is a no-ticket trail of eight looks from his career across the museum, to 17 January 2027. **[Bharti Kher at the V&A](https://www.vam.ac.uk/exhibitions/bharti-kher-at-the-va)** runs to 24 January and **[The Burberry Trench: Crafting an Icon](https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon)** to 31 January.
 
 For a guided visit, <a href="https://www.getyourguide.com/activity/-t879664?partner_id=WWP7I0R&amp;cmp=v-and-a-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells entry with a guide</a> for about 80 minutes, from £20; a separate <a href="https://www.getyourguide.com/activity/-t1218701?partner_id=WWP7I0R&amp;cmp=v-and-a-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute guided tour</a> takes in the Fashion Galleries and the Raphael Cartoons, from £25. Check live availability below:
 
@@ -117,7 +117,7 @@ The Jewellery galleries hold over 3,000 jewels covering Europe from ancient time
 - **Britain Galleries (level 1):** the Great Bed of Ware, which Shakespeare mentions in *Twelfth Night*, stands here, and the Shakespeare's magic trail threads through them.
 - **Ardabil Carpet:** woven in 1539–40 for a shrine in north-west Iran, dated by an inscription and described by the V&A as the oldest dated carpet in the world.
 - **Rodin's *Cybele*, Giambologna's *Samson Slaying a Philistine* and the Mazarin Chest:** all in the ground-floor and Europe 1600–1815 galleries on the Collection highlights trail.
-- **Korea Gallery (Room 47g):** closed for redevelopment until December 2026.
+- **Korea Gallery (Room 47g):** closed for redevelopment. The V&A has given December 2026 for the end of the work, so check before you go for it.
 
 ### The refreshment rooms and the courtyards
 
@@ -137,7 +137,7 @@ The Jewellery galleries hold over 3,000 jewels covering Europe from ancient time
 
 *The John Madejski Garden. Photo: [Andy Li](https://commons.wikimedia.org/wiki/File:John_Madejski_Garden,_Victoria_and_Albert_Museum_2026-09-22.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-A courtyard in the middle of the building, open 10:00 to 17:00 daily, and closing from 16:40. Kim Wilkie designed the pool, lawns and planting. Memorial plaques to Jim, Henry Cole's dog, and Tycho, his son's dog, are to the left of the entrance to the Sculpture gallery, near where the dogs are buried. As of 15 November 2026 the pond is closed until further notice because of the Thames Water hosepipe ban.
+A courtyard in the middle of the building, open 10:00 to 17:00 daily, and closing from 16:40. Kim Wilkie designed the pool, lawns and planting. Memorial plaques to Jim, Henry Cole's dog, and Tycho, his son's dog, are to the left of the entrance to the Sculpture gallery, near where the dogs are buried. Paddling in the pond is allowed, fully dressed, and children need an adult with them in the water.
 
 ---
 
@@ -156,7 +156,7 @@ For a family day across the three museums, see our [London with Children guide](
 
 - **Main Café:** 10:00 to 17:00 and until 21:00 on Fridays, in the Gamble, Morris and Poynter rooms. Hot meals on Fridays stop at 15:00, except on Friday Late nights, when they are served 18:30 to 20:00.
 - **Patisserie:** at the Exhibition Road entrance, 10:00 to 17:00 and until 19:00 on Fridays, with pastries, salads and coffee.
-- **Garden Café:** closed for the winter season.
+- **Garden Café:** 11:00 to 15:30.
 - **Prices:** grab-and-go sandwiches from £6.75, a deli selection with two salads £17, hot drinks from £3.40.
 - **Picnics:** bottled water is welcome in the galleries. Packed lunches can be eaten in the John Madejski Garden, the Exhibition Road Courtyard and the Learning Centre Lunchrooms outside school visiting hours.
 - **Cloakrooms:** at both the Cromwell Road and Exhibition Road entrances. £3 for coats, small bags, umbrellas and child scooters; £5 for a cabin bag (56 × 45 × 21 cm); £7 for larger bags, folding bikes and adult scooters. Wheeled luggage and bags bigger than a cabin bag are not allowed in the galleries. E-bikes and e-scooters are not allowed anywhere on the premises.

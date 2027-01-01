@@ -3,8 +3,8 @@ title: "Blenheim Palace Day Trip from London: Train, Tickets and Tours"
 seoTitle: "Blenheim Palace Day Trip from London: Train, Tickets"
 description: "Blenheim Palace tickets are £41 online for the Palace, Park and Gardens, valid for 12 months. The quickest route from London is Chiltern to Oxford Parkway and the S7 bus, or a coach tour from £69. Opening times and January closure."
 publishedAt: 2026-11-28
-updatedAt: 2026-12-23
-reviewBy: 2027-03-20
+updatedAt: 2027-01-01
+reviewBy: 2027-01-08
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -20,7 +20,7 @@ faq:
   - q: "Is Blenheim Palace open in winter?"
     a: "Yes. The Park is open daily from 09:00 to 18:00 and the shop from 09:30 to 17:30. The Palace State Rooms are closed on Monday 4, Tuesday 5 and Wednesday 6 January 2027 and reopen on Thursday 7 January. On cold days some areas close for frost, snow or high winds."
   - q: "How much is the Blenheim Palace light trail?"
-    a: "The 2026 Illuminated Trail is £25 to £36 for an adult and £19 to £25 for a child aged 3 to 16, depending on the date, plus a £1 booking fee per ticket. Tickets bought on the day cost £2 more. It runs to Sunday 3 January 2027, closed on Christmas Day."
+    a: "The 2026 Illuminated Trail, which ends on Sunday 3 January 2027, cost £25 to £36 for an adult and £19 to £25 for a child aged 3 to 16, depending on the date, plus a £1 booking fee per ticket. Tickets bought on the day cost £2 more."
   - q: "Is there a discount for arriving by train?"
     a: "Yes, 20% off Palace, Park and Gardens tickets for visitors arriving by train, bus or bike. Use the code GREEN20 when booking online and show proof of travel on arrival."
   - q: "Is parking free at Blenheim Palace?"
@@ -116,25 +116,15 @@ Blenheim reserves the right to change hours or restrict access at any time, and 
 
 From mid-November to early January the State Rooms are dressed to tell a story, with a light trail through the grounds and a covered ice rink in the Great Court. Each has its own timed ticket, the 20% green-travel code does not apply, and the ordinary day tickets are not sold.
 
-**The Illuminated Trail runs every evening until Sunday 3 January 2027, except Christmas Day.** It has more than a million lights, takes an hour to an hour and a half to walk, and passes Father Christmas on the way round. Book a slot through [Blenheim's Christmas page](https://www.blenheimpalace.com/whats-on/events/christmas/). {until=2027-01-03}
+**The Illuminated Trail runs every evening until Sunday 3 January 2027.** It has more than a million lights, takes an hour to an hour and a half to walk, and passes Father Christmas on the way round. Book a slot through [Blenheim's Christmas page](https://www.blenheimpalace.com/whats-on/events/christmas/). {until=2027-01-03}
 
-| Date | Entry slots | Adult | Child 3 to 16 | Family of four |
-|---|---|---|---|---|
-| Wednesday 23 December | 4pm to 9pm | £36 | £25 | £116 {until=2026-12-23} |
-| Thursday 24 December | 4pm to 7.30pm | £36 | £25 | £116 {until=2026-12-24} |
-| Saturday 26 December | 4pm to 7.30pm | £36 | £25 | £116 {until=2026-12-26} |
-| Sunday 27 to Tuesday 29 December | 4pm to 8pm | £36 | £25 | £116 {until=2026-12-29} |
-| Wednesday 30 December | 4pm to 6.30pm | £36 | £25 | £116 {until=2026-12-30} |
-| Thursday 31 December | 4pm to 7pm | £36 | £25 | £116 {until=2026-12-31} |
-| Friday 1 and Saturday 2 January | 4pm to 7pm | £30 | £22 | £99 {until=2027-01-02} |
-| Sunday 3 January | 4pm to 7pm | £25 | £19 | £84 {until=2027-01-03} |
-
+- **Friday 1 and Saturday 2 January:** slots from 4pm to 7pm. Adult £30, child aged 3 to 16 £22, family of four £99. {until=2027-01-02}
+- **Sunday 3 January:** slots from 4pm to 7pm. Adult £25, child £19, family £84. {until=2027-01-03}
 - **On top of that:** £1 a ticket to book, and £2 more a person if you buy on the day. Under-threes pay £1. {until=2027-01-03}
 - **Parking** is £10 a car booked ahead or £12 on the day, for anyone arriving after 10am. {until=2027-01-03}
 - **Cinderella in the Palace** is the 2026 story in the State Rooms. A donated Palace ticket, or a donated combined Palace and trail ticket, turns into an Annual Pass at no extra cost; a trail-only ticket does not. {until=2027-01-03}
 - **Free part:** the Christmas market, if you do not need to park. {until=2027-01-03}
-- **Dogs** can walk the trail on 29 and 30 December only, at no charge. {until=2026-12-30}
-- **Coming from London:** the paths are uneven and the trail finishes after dark, so check the last bus and train back before you pick a slot. Almost no trains run on Boxing Day. {until=2027-01-03}
+- **Coming from London:** the paths are uneven and the trail finishes after dark, so check the last bus and train back before you pick a slot. {until=2027-01-03}
 
 ![A room painted with tall columns and figures, with a gilded table, red chairs and a marble doorway opening onto a further room](../../assets/articles/blenheim-palace-day-trip/saloon.jpg)
 *The Saloon at Blenheim Palace. Photo: [Char](https://commons.wikimedia.org/wiki/File:Interior_of_Blenheim_Palace-9322394811.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*

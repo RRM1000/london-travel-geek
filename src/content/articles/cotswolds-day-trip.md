@@ -4,7 +4,7 @@ seoTitle: "Cotswolds Day Trip from London: Trains and Buses"
 description: "The Cotswolds is not one place and it has almost no buses between villages. Paddington to Moreton-in-Marsh is £54 return and the 801 bus gets you to Stow and Bourton hourly, including Sundays. Bibury and Broadway have no Sunday service at all."
 publishedAt: 2026-09-15
 updatedAt: 2027-01-01
-reviewBy: 2027-01-04
+reviewBy: 2027-02-15
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -70,7 +70,7 @@ The northern Cotswolds — Moreton-in-Marsh, Stow, Bourton, Broadway, Chipping C
 
 **Avoid Bourton on a summer weekend.** Its parish council said in September 2025 that visitor numbers had *"placed significant pressure not only on the village centre but also on surrounding residential and commercial areas"*. If a weekend is your only option, start in Stow or Burford and leave Bourton until late afternoon.
 
-**Winter closes a specific list.** Sudeley Castle shuts entirely from 2 November to 13 March. Snowshill Manor closed for the winter on 29 November. The Model Village switches to 10:00–15:30 and shuts in snow. Hidcote, Birdland, the Motoring Museum and Broadway Tower stay open, at winter prices where there are any; from November to March the Broadway Tower museum opens 10:30–16:00 on weekdays and 10:00–16:30 at weekends.
+**Winter closes a specific list.** Sudeley Castle is shut until the weekend of 6 March 2027 and opens daily from 20 March. Snowshill Manor is closed for the winter. The Motoring Museum is closed from 4 to 29 January. The Model Village switches to 10:00–15:30 and shuts in snow. Hidcote, Birdland and Broadway Tower stay open, at winter prices where there are any; from November to March the Broadway Tower museum opens 10:30–16:00 on weekdays and 10:00–16:30 at weekends.
 
 ## By train
 
@@ -216,13 +216,13 @@ Castle Combe is the same story in Wiltshire: a pay-and-display car park up in Up
 | | Adult | Child | Notes |
 | --- | --- | --- | --- |
 | **The Model Village**, Bourton | **£4.95** | £4.00 (3–13) | 10:00–17:30 in summer, **10:00–15:30 in winter**. Card only, no booking, closes for snow |
-| **Birdland**, Bourton | £14.95 gate / **£13.95 online** | £11.50 / £10.50 (3–15) | 10:00–17:00, last entry 16:00. £1.50 booking fee online |
-| **Cotswold Motoring Museum**, Bourton | £9.95 | £6.95 (5–16) | 10:00–18:00, last admission 17:15. Family £27.00 |
+| **Birdland**, Bourton | £14.95 gate / **£13.95 online** | £11.50 / £10.50 (3–15) | 10:00–16:00 in winter, last entry 15:00. £1.50 booking fee online |
+| **Cotswold Motoring Museum**, Bourton | £9.95 | £6.95 (5–16) | **Closed 4 to 29 January 2027.** Otherwise 10:00–18:00, last admission 17:15. Family £27.00 |
 | **Broadway Tower** | **£14.00** | £6.00 (11–16), £3.00 (6–10) | Grounds only **£4.00**. Bunker tour £12.00, combined £20.00. **Parking £3/£6 extra** |
-| **Snowshill Manor** (NT) | **£13.00** | £6.50 (5–17) | £18.00 in the main season, which ended on 1 November. Manor last admission 13:30 from 7 to 29 November. Free parking 500 yards away |
-| **Hidcote** (NT) | **£12.00** | £6.00 (5–17) | £20.00 in the main season; £11.00 from 1 January. Garden 10:00–17:00 |
-| **Sudeley Castle**, Winchcombe | **£24.00** | £10.50 (3–15) | **Closed for the winter; reopens in March 2027.** Last admission 15:00 |
-| **Bibury Trout Farm** | £9.50 | £8.00 (3–15) | 09:00–17:30, last entry 16:45. **Car park £10** |
+| **Snowshill Manor** (NT) | **£13.00** | £6.50 (5–17) | £18.00 in the main season. **Closed for the winter.** Free parking 500 yards away |
+| **Hidcote** (NT) | **£11.00** | — | £20.00 in the main season |
+| **Sudeley Castle**, Winchcombe | **£25.00** | £11.00 (3–15) | **Closed for the winter.** Open 6, 7, 13 and 14 March 2027, then daily from 20 March to 31 October. Last admission 15:00 |
+| **Bibury Trout Farm** | £9.00 | £7.50 (3–15) | 09:00–16:00 in winter, last entry 15:15. **Car park £8** |
 | **Corinium Museum**, Cirencester | £8.70 | £4.00 (5–16) | Mon–Sat 10:00–16:00, **Sunday 14:00–16:00 only** |
 | **Batsford Arboretum** | £10.90 | £3.15 (4–16) | **1.9 miles, 44 minutes on foot from Moreton station** |
 

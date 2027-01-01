@@ -3,7 +3,7 @@ title: "Bridgerton in London: Everywhere a Fan Can Actually Go"
 seoTitle: "Bridgerton Filming Locations London: Prices & Tours"
 description: "Ranger's House is free to view, with its interior open on select dates in 2027. Castle Howard played the Duke of Hastings's estate. Bath's Assembly Rooms are closed until 2027. Locations, prices and the Bridgerton tours you can book."
 publishedAt: 2026-09-15
-updatedAt: 2026-12-04
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -23,7 +23,7 @@ faq:
   - q: "Where is the real Bridgerton family house?"
     a: "The exterior is Ranger's House in Greenwich Park, Chesterfield Walk, SE10 8QX. English Heritage describes it as the exterior of the Bridgerton home. The house interior opens on select dates in 2027; the exterior is free any day. For series four, Benedict Bridgerton's terrace scene and the house's below-stairs kitchen were filmed at Ham House in Richmond, a separate National Trust property that doubles as three different addresses in the show."
   - q: "Can you visit Castle Howard, the Duke of Hastings's estate?"
-    a: "Yes. Castle Howard's own website says it 'doubled as Clyvedon Castle, the Duke of Hastings' home' in series one, and its holiday cottages sit in Coneysthorpe, used as Clyvedon village. The House and Gardens season ended on 31 October and the house reopens on 12 November for its Christmas event, which runs to 3 January 2027; a self-guided visit takes 40 to 60 minutes. Allow at least two hours each way to York, plus a bus or taxi on to the house."
+    a: "Yes. Castle Howard's own website says it 'doubled as Clyvedon Castle, the Duke of Hastings' home' in series one, and its holiday cottages sit in Coneysthorpe, used as Clyvedon village. The house's Christmas event ends on 3 January 2027, so check its opening dates before you book a train. A self-guided visit takes 40 to 60 minutes. Allow at least two hours each way to York, plus a bus or taxi on to the house."
   - q: "Is there a Bridgerton walking tour in London?"
     a: "Yes. A 2½-hour Bridgerton walking tour of Greenwich costs £27 on GetYourGuide, taking in the Queen's House and the Royal Observatory, which has been closed to visitors since 2 November 2026. The best-reviewed Bridgerton tours are in Bath: two walking tours from £20, with 408 and 519 reviews."
   - q: "Can the public visit Lancaster House, used for St James's Palace?"
@@ -47,7 +47,7 @@ Option: On your own | Ranger's House, Greenwich | £0 outside | The Bridgertons'
 Note: Prices are for one adult in November 2026. Check whether the day trip option you pick includes entry to both palaces.
 ```
 
-> ⚠️ **Ranger's House opens its rooms on select dates only, in 2027.** The exterior and the rose garden are free any day, but going inside needs a ticket for one of English Heritage's open days.
+> ⚠️ **Ranger's House opens its rooms on select dates only, and not before mid-March 2027.** The exterior and the rose garden are free any day, but going inside needs a ticket for one of English Heritage's open days.
 
 ## What it all costs
 
@@ -66,7 +66,7 @@ Note: Prices are for one adult in November 2026. Check whether the day trip opti
 | Ham House, house and garden | £18.00 | National Trust |
 | Bridgerton walking tour, Greenwich | £27.00 | GetYourGuide |
 | Hampton Court Palace, off-peak | £30.00 | Historic Royal Palaces |
-| Blenheim Palace, Park and Gardens | £34.00 | Blenheim Palace |
+| Blenheim, Park and Gardens | £31.00 | Blenheim Palace |
 | Hampton Court and Windsor Castle day trip from London | From £113 | GetYourGuide |
 
 ## Tours
@@ -109,7 +109,7 @@ English Heritage describes Ranger's House as a Georgian villa now best known as 
 ![Ranger's House in Greenwich Park, a red-brick Georgian villa seen through its wrought-iron entrance gates](../../assets/articles/bridgerton-london/rangers-house-greenwich.jpg)
 *Ranger's House, Greenwich Park.*
 
-**Chesterfield Walk, Blackheath, London, SE10 8QX**, inside Greenwich Park. The exterior and the grounds cost nothing — the **rose garden behind the house**, part of Greenwich Park itself, is free and at its best in June. The house interior is different: English Heritage opens it on **select dates in 2027**, with the dates to be released. Members go free. Visitors with limited mobility have access to the ground floor only, as the interior chairlift is out of service.
+**Chesterfield Walk, Blackheath, London, SE10 8QX**, inside Greenwich Park. The exterior and the grounds cost nothing — the **rose garden behind the house**, part of Greenwich Park itself, is free and at its best in June. The house interior is different: English Heritage opens it on **select dates in 2027**, and it is closed until at least mid-March. Members go free. Visitors with limited mobility have access to the ground floor only, as the interior chairlift is out of service.
 
 <div data-stay-strip></div>
 
@@ -120,7 +120,7 @@ Ham House stood in for **Bridgerton House, Penwood House and Benedict Bridgerton
 ![Ham House in Richmond, a red-brick Jacobean mansion with tall chimneys, seen across the garden lawn and its reclining stone statue](../../assets/articles/bridgerton-london/ham-house-richmond.jpg)
 *Ham House, Richmond.*
 
-**Ham Street, Ham, Richmond, Surrey, TW10 7RS.** **Christmas at Ham House runs to 3 January 2027.** No pre-booking for the garden — go to Visitor Reception on arrival. **Adult £18.00 (£19.80 with Gift Aid), child (5–17) £9.00, family (2 adults + up to 3 children) £45.00.** National Trust members go free.
+**Ham Street, Ham, Richmond, Surrey, TW10 7RS.** No pre-booking for the garden — go to Visitor Reception on arrival. **Adult £18.00 (£19.80 with Gift Aid), child (5–17) £9.00, family (2 adults + up to 3 children) £45.00.** National Trust members go free.
 
 ### Osterley Park and House, Isleworth
 
@@ -147,7 +147,7 @@ Robert Adam's house played the **Full Moon Ball** in series three's second episo
 ![The Privy Garden at Hampton Court Palace, clipped yew obelisks radiating from a circular pond in front of a wrought-iron screen](../../assets/articles/bridgerton-london/hampton-court-privy-garden.jpg)
 *The Privy Garden, Hampton Court Palace.*
 
-From 28 November 2026 to 3 January 2027, with the Winter Palace walkthrough included: **adult £33.00 off-peak (weekdays) / £36.00 peak (weekends and bank holidays)**, child (5–17) £16.50/£18.00, under-5s free, senior and student £26.30/£28.80. Our [Hampton Court Palace guide](/articles/hampton-court-palace-guide/) has the full price list. **East Molesey, Surrey, KT8 9AU.**
+**Adult £30.00 off-peak (weekdays) / £33.00 peak (weekends and bank holidays)**, child (5–17) £15.00/£16.50, under-5s free, booked online. Our [Hampton Court Palace guide](/articles/hampton-court-palace-guide/) has the full price list. **East Molesey, Surrey, KT8 9AU.**
 
 ### Lancaster House and the Reform Club: real, but not open
 
@@ -179,10 +179,10 @@ Most of the grand interiors were filmed outside London. Each needs a full day.
 | Wilton House, near Salisbury, Wiltshire | Hyde Park, Hastings House interior, St James's throne room (S1) | Open summer months only; still a private family home |
 | Hatfield House, Hertfordshire | Featheringtons' interior (S1); Queen Charlotte | House and gardens closed for the season; park open weekends |
 | Painshill, Cobham, Surrey | Garden scenes (S1) | Open daily, 10am–4pm |
-| Castle Howard, North Yorkshire | Clyvedon Castle, the Duke of Hastings's estate (S1) | House and Gardens season ended 31 Oct; Christmas event from 12 Nov |
-| Blenheim Palace, Oxfordshire | Buckingham House (S3) | Park and Gardens from £34 adult |
+| Castle Howard, North Yorkshire | Clyvedon Castle, the Duke of Hastings's estate (S1) | Christmas event ends 3 January 2027; check opening dates |
+| Blenheim Palace, Oxfordshire | Buckingham House (S3) | Park and Gardens £31 adult online |
 | Basildon Park, Berkshire | Featherington garden (S2); Lady Tilley Arnold's home (S3) | £20 house and garden |
-| Claydon House, Buckinghamshire | The wedding breakfast (S3) | £12 house and garden; house open Fri–Mon only |
+| Claydon House, Buckinghamshire | The wedding breakfast (S3) | £12 house and garden; gardens closed until March 2027 |
 | Waddesdon Manor, Buckinghamshire | Queen Charlotte | Grounds £14, house and grounds £27 |
 | Belton House, Lincolnshire | King George's residence, Queen Charlotte | National Trust — see below |
 
@@ -217,11 +217,11 @@ A landscape garden of follies, a Gothic Temple and a Crystal Grotto, used for **
 
 Castle Howard's own website states that the house **"doubled as Clyvedon Castle, the Duke of Hastings' home that he shares with his new wife Daphne."** Its holiday cottages sit in the real village of **Coneysthorpe**, used on screen as Clyvedon village.
 
-**The House and Gardens season ended on 31 October**, and the house reopens on 12 November for its Christmas event, which runs to 3 January 2027. A self-guided visit takes 40 to 60 minutes. Budget at least two hours each way on the train to York, plus a bus or taxi on to the house, which makes it a very long single day and better as an overnight. Worth it only if you want to see Castle Howard itself.
+**The house's Christmas event ends on 3 January 2027**, so check its opening dates before you book a train. A self-guided visit takes 40 to 60 minutes. Budget at least two hours each way on the train to York, plus a bus or taxi on to the house, which makes it a very long single day and better as an overnight. Worth it only if you want to see Castle Howard itself.
 
 ### Blenheim Palace, Oxfordshire
 
-Blenheim, Churchill's birthplace, stood in for **Buckingham House** in series three. A **Park & Gardens ticket is £34 adult / £18 child online**, and the full **Palace, Park & Gardens Pass is £44 adult / £27 child**, open daily, **10am to 4.30pm** in winter. Oxford is under an hour from London Paddington; Blenheim is a short bus ride on from there.
+Blenheim, Churchill's birthplace, stood in for **Buckingham House** in series three. A **Park & Gardens ticket is £31 adult / £15 child online**, and the full **Palace, Park & Gardens Pass is £41 adult / £24 child online**. Day tickets start again on 4 January 2027, and the State Rooms reopen on 7 January. Oxford is under an hour from London Paddington; Blenheim is a short bus ride on from there.
 
 ![Blenheim Palace seen across its formal water garden, with clipped hedges and a fountain in front of the baroque facade](../../assets/articles/bridgerton-london/blenheim-palace-water-garden.jpg)
 *Blenheim Palace, Oxfordshire.*
@@ -232,7 +232,7 @@ Basildon's Georgian rooms and rose garden did double duty: the **Featherington f
 
 ### Claydon House, Buckinghamshire
 
-The **wedding breakfast** in series three's episode seven was filmed here, in a room dressed as the Featheringtons' dining room. **Adult £13.20 (£12.00 without Gift Aid), child £6.00, family £30.00.** The house is open for House of Bells on **Fridays to Mondays only**, so plan around that rather than around London train times. The gardens are closed until March 2027.
+The **wedding breakfast** in series three's episode seven was filmed here, in a room dressed as the Featheringtons' dining room. **Adult £13.20 (£12.00 without Gift Aid), child £6.00, family £30.00.** The gardens are closed until March 2027 and the house opens only on set days, so check the National Trust's page before you plan a train.
 
 ### Waddesdon Manor, Buckinghamshire
 

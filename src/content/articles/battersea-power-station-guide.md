@@ -1,9 +1,9 @@
 ---
 title: "Battersea Power Station: The Chimney Lift, Turbine Halls, Arches Lane and What's On"
 seoTitle: "Battersea Power Station: Chimney Lift, Shops & Food"
-description: "Battersea Power Station is free to enter: the Chimney Lift up the north-west chimney from £16, Turbine Halls A and B, Control Room B, Arches Lane, the riverside, Glide and Christmas events, and how to get there."
+description: "Battersea Power Station is free to enter: the Chimney Lift up the north-west chimney from £16, Turbine Halls A and B, Control Room B, Arches Lane, the riverside, the free winter Light Festival, and how to get there."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -89,8 +89,6 @@ The visit starts with an exhibition on the power station in Turbine Hall A, then
 Online prices change with the date and how far ahead you book. Entry with a drink starts at £21 online, and an Exhibition Pass without the ride costs £10. [The Chimney Lift's booking page](https://thechimneylift.co.uk/tickets/) has every ticket type.
 
 **Opening hours:** 10:00 to 18:00 Sunday to Wednesday and 10:00 to 20:00 Thursday to Saturday. The closing time is the last entry, and late arrivals are not admitted.
-
-To 30 December it opens 10:00 to 20:00 every day, and on 31 December it closes at 16:30. {until=2026-12-31}
 
 **Rules that catch people out:** under-16s must come with an adult aged 18 or over. Pushchairs, umbrellas and mobility scooters cannot go up; there is a buggy park in the shop. Dogs are not allowed, apart from assistance dogs.
 
@@ -181,7 +179,6 @@ The Power Station lists more than 50 places to eat and drink. These are the ones
 - **[Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/), until 3 January 2027:** three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Book <a href="https://www.getyourguide.com/activity/-t1570404?partner_id=WWP7I0R&amp;cmp=battersea-power-station-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Glide tickets on GetYourGuide</a>. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). {until=2027-01-03}
 - **Winter Warmers, until 3 January 2027:** food and drink huts in Malaysia Square. {until=2027-01-03}
 - **Horrible Histories Live at the Museum, until 3 January 2027:** at NEON, 2 Circus Road East. {until=2027-01-03}
-- **New Year's Eve, 31 December:** Control Room B's Silent Disco Ball and Joia's Cirque de JOIA party. {until=2026-12-31}
 - **[The Light Festival](https://batterseapowerstation.co.uk/events/the-light-festival/), 21 January to 21 February 2027:** six free light works in and around the building, including a ring of light over the water on the riverwalk and Aurora, a forest of glowing strands in Turbine Hall A. Performers walk the riverside on the first two weekends. {until=2027-02-21}
 
 ![A Christmas tree with red, gold and silver baubles at the foot of the Power Station's brick towers and two chimneys](../../assets/articles/battersea-power-station/christmas-tree.jpg)

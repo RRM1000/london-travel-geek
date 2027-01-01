@@ -281,7 +281,7 @@ Button: Visit the website | https://thephotographersgallery.org.uk/
 
 The first gallery in Britain devoted entirely to photography, founded in 1971, now in a converted warehouse on a Soho side street behind Oxford Street — five floors, a bookshop, and a print sales room where you can buy work.
 
-> 💡 **The first Fridays** are 4 December, 8 January and 5 February. Standard admission **includes a £2 optional donation**, and it is £11 for seniors, students, jobseekers and disabled visitors; 18s and under go free.
+> 💡 **The first Fridays** are 8 January and 5 February. Standard admission **includes a £2 optional donation**, and it is £11 for seniors, students, jobseekers and disabled visitors; 18s and under go free.
 
 Closed 24 December to 1 January.
 
