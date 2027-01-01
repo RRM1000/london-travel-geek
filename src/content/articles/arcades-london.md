@@ -16,7 +16,7 @@ faq:
   - q: "What is the best arcade in London?"
     a: "It depends on the night you want. Heart of Gaming in Croydon charges one entry fee for unlimited play, Four Quarters has restored cabinets and pinball in bars across central and south London, and Babylon Park in Camden suits young children."
   - q: "Where can I play pinball in London?"
-    a: "Four Quarters at Elephant Park has five tables. NQ64 in Soho and Shoreditch, the other Four Quarters bars, Loading Bar in Stoke Newington and BLOODsports in Covent Garden have pinball too."
+    a: "Pinball Republic in Croydon has more than 75 tables on free play, at £15 for three hours. In central London, Four Quarters at Elephant Park has five tables. NQ64 in Soho and Shoreditch, the other Four Quarters bars, Loading Bar in Stoke Newington and BLOODsports in Covent Garden have pinball too."
   - q: "Can children go to arcade bars in London?"
     a: "Sometimes. Four Quarters admits under-18s with an adult before 7pm, NQ64 only on Sundays from 11am to 3pm, and NQ JPN never. Heart of Gaming and Babylon Park are the daytime choices."
   - q: "How much does an arcade cost in London?"
@@ -26,8 +26,8 @@ faq:
 > 💡 **The Short Version.**
 > - **Retro arcade bar:** **[Four Quarters](#four-quarters)**, restored cabinets that run on US quarters.
 > - **Central London:** **[NQ64 Soho](#nq64-soho-and-shoreditch)**, two floors open until 3am.
-> - **Pinball:** five tables at **Four Quarters Elephant Park**.
-> - **Pay once, play all day:** **[Heart of Gaming](#heart-of-gaming-croydon)** in Croydon, £20 an adult.
+> - **Pinball:** **[Pinball Republic](#pinball-republic-croydon)** in Croydon, more than 75 tables for £15. Nearer the centre, five at **Four Quarters Elephant Park**.
+> - **Pay once, play all day:** **[Heart of Gaming](#heart-of-gaming-croydon)** in Croydon, £20 an adult, Friday to Sunday.
 > - **Young children:** **[Babylon Park](#babylon-park-camden)** in Camden, with no minimum age.
 > - **Something odd:** **[Novelty Automation](#novelty-automation-holborn)**, home-made machines in Holborn.
 
@@ -42,6 +42,8 @@ faq:
 | Venue | Area | How you pay | Under-18s | Best for |
 | --- | --- | --- | --- | --- |
 | [Heart of Gaming](#heart-of-gaming-croydon) | Croydon | All-day entry | Welcome | Unlimited play |
+| [Pinball Republic](#pinball-republic-croydon) | Croydon | £15 a session | Welcome | Pinball |
+| [Funland](#funland-bloomsbury) | Bloomsbury | Pay to play | Welcome | Central, no booking |
 | [NQ JPN](#nq-jpn-soho) | Soho | Consoles free | No, 18+ | Japanese cabinets |
 | [Lane7](#lane7-camden-and-victoria) | Camden, Victoria | Packages from £13 | Until 7pm | Bowling too |
 | [Gravity MAX](#gravity-max-wandsworth) | Wandsworth | £20 player card | Welcome | Karting too |
@@ -65,14 +67,29 @@ Dance and rhythm games, racing rigs, card-operated machines and ticket-style gam
 ```venue-card
 What it is: An arcade with one entry fee and unlimited play
 Price: Adults £20, under-16s £15, adult and child £25
-Opening times: 12pm to 7pm; every day over Christmas
+Opening times: Fri to Sun noon to 7pm; more days in school holidays
 Ages: All ages; adults supervise their children
 Where: 44–46 North End Road, CR0 1UG · East or West Croydon
-Booking: walk-in | Check the days before you travel outside the holidays
+Booking: walk-in
 Button: Visit the website | https://www.heartofgaming.co.uk/
 ```
 
 **One ticket covers about 100 machines.** Dancers get four maimai cabinets, In the Groove, Taiko no Tatsujin and Project DIVA. Drivers get eight-player Daytona USA, OutRun 2 and Mario Kart GP, and there are Time Crisis 2 and House of the Dead 1 to 4, Street Fighter and Tekken 3, consoles, air hockey and table tennis. Wear shoes, and expect to hand over a busy game after an hour. Bring ID to borrow a controller or an air hockey puck.
+
+### Funland, Bloomsbury
+
+*25–27 Brunswick Centre, WC1N 1AW · daily 10am to 10pm · Russell Square*
+
+```venue-card
+What it is: A walk-in amusement arcade with ticket prizes
+Opening times: Daily 10am to 10pm
+Ages: Under-16s need an adult
+Where: 25–27 Brunswick Centre, WC1N 1AW · Russell Square
+Booking: walk-in
+Button: Visit the website | https://www.funlandlondon.com/
+```
+
+Funland was the arcade in the Trocadero at Piccadilly Circus, and now has a smaller home in the Brunswick shopping centre. There are more than 60 games, including a handful of pinball tables and machines that pay out tickets for prizes. It opens earlier than any of the arcade bars, so it suits a morning with children before the [British Museum](/articles/british-museum-guide/), ten minutes' walk away.
 
 ### NQ JPN, Soho
 
@@ -205,6 +222,25 @@ The South Bank bar is a winter pop-up that closes on 23 January 2027. {until=202
 
 ## Pinball in London
 
+### Pinball Republic, Croydon
+
+*Unit 60, Lower Mall, Centrale Shopping Centre, CR0 1TY · £15 for three hours · West Croydon*
+
+```venue-card
+What it is: A volunteer-run pinball club, open to anyone
+Price: £15 for 3 hours or £25 all day at weekends; Thursday evening £15
+Opening times: Sat and Sun 10am to 5pm, Thu 6pm to 11pm
+Where: Centrale, CR0 1TY · 5 min from West Croydon, 12 from East Croydon
+Booking: walk-in
+Button: Visit the website | https://www.pinballrepublic.com/
+```
+
+**More than 75 pinball tables, all on free play once you have paid at the door.** The machines belong to the members, who run the place as a non-profit club and keep them working. You don't have to join. Thursday evenings include a friendly tournament for another £5. On a Thursday, leave by 10pm if you came on foot: after that the shopping centre is locked until 11pm.
+
+Heart of Gaming is in the same town centre, so a Saturday or Sunday can take in both.
+
+### Pinball tables in bars
+
 Tables move in and out, so ring ahead if you want one in particular.
 
 | Where | Pinball tables |
@@ -218,7 +254,7 @@ Tables move in and out, so ring ahead if you want one in particular.
 | **Loading Bar, Stoke Newington** | In the arcade den |
 | **BLOODsports, Covent Garden** | One machine |
 
-For the most tables in one room, go to Elephant Park. For pinball with live sport on 30 screens, [BLOODsports](https://bloodsports.co/) at 27–29 Endell Street is open daily from noon to 2am, with arcade games, pool and darts too. It is also in our [sports bars guide](/articles/best-sports-bars-london/).
+Of the bars, Elephant Park has the most tables in one room. For pinball with live sport on 30 screens, [BLOODsports](https://bloodsports.co/) at 27–29 Endell Street is open daily from noon to 2am, with arcade games, pool and darts too. It is also in our [sports bars guide](/articles/best-sports-bars-london/).
 
 ![The Bloodsports sign above its entrance on Endell Street](../../assets/articles/best-sports-bars-london/bloodsports-covent-garden.jpg)
 
@@ -260,6 +296,10 @@ Button: Visit the website | https://www.xptavern.com/
 ```
 
 Esports-ready PC rooms and console areas with food and drink brought to your seat. You can use your own game account.
+
+## A free-play arcade in north London
+
+**[FreeplayCity](https://freeplaycity.com/)** at 199 Eade Road, N4 1DN, near Manor House station, keeps its machines on free play. It opens on Thursday and Friday from 5pm to 11pm and at weekends from 1pm to 8pm.
 
 ## Home-made and odd machines
 
@@ -337,6 +377,7 @@ The cheap rainy afternoon: pay £1 to get in, then pay as you play.
 | How you pay | Where | Price |
 | --- | --- | --- |
 | All-day entry, free play | Heart of Gaming | £20 adult, £15 under-16 |
+| By the session, free play | Pinball Republic | £15 for 3 hours, £25 all day |
 | Tokens | NQ64 | £10.50 for 15; 1 or 2 a game |
 | US quarters | Four Quarters | £2.50 for 4; 1 or 2 a game |
 | Tokens | Novelty Automation | £6 for 5, £28 for 35 |
