@@ -1,7 +1,7 @@
 ---
 title: "Things to Do in London in December: Carols, Pantos, Winter Lights and the Christmas Day Shutdown"
 seoTitle: "Things to Do in London in December 2026"
-description: "The Trafalgar Square tree on 3 December, carols at the Royal Albert Hall and St Paul's, pantos and two Nutcrackers, the PDC darts at Alexandra Palace, Boxing Day football, the Bayeux Tapestry sold out to March 2027, and what shuts on Christmas Day."
+description: "The Trafalgar Square tree on 3 December, carols at the Royal Albert Hall and St Paul's, pantos and two Nutcrackers, the PDC darts at Alexandra Palace, Boxing Day football, and what shuts on Christmas Day."
 heroImage: "../../assets/articles/christmas-lights-walk-london/covent-garden-tree-west-piazza.jpg"
 heroImageAlt: "A tall Christmas tree covered in red and white lights on Covent Garden's West Piazza beside the portico of St Paul's Church, with a large crowd in front and lit building fronts on the right"
 heroImageCredit: "Matt Brown"
@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-12-25
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-09-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,13 +18,11 @@ tags: [things to do, London events, December, Christmas, seasonal, London experi
 draft: false
 faq:
   - q: "What is on in London in December 2026?"
-    a: "The Trafalgar Square Christmas tree has been lit since Thursday 3 December, the Royal Ballet's Nutcracker runs at Covent Garden to 13 January and the London Palladium's Cinderella panto to 10 January. The PDC World Darts Championship runs at Alexandra Palace from 11 December to 3 January, and Carols at the Royal Albert Hall run from 19 to 24 December. Christmas Day shuts most of the city, Boxing Day has Premier League football at Fulham and Spurs, and the Mayor's New Year's Eve fireworks are on Thursday 31 December."
-  - q: "Can you still get tickets for the Bayeux Tapestry in December 2026?"
-    a: "No. Every ticket from 10 September 2026 to 31 March 2027 has sold out, and the next release is in 2027. The British Museum is also closed on 24, 25 and 26 December."
+    a: "The Trafalgar Square Christmas tree was lit on Thursday 3 December, the Royal Ballet's Nutcracker runs at Covent Garden to 13 January and the London Palladium's Cinderella panto to 10 January. The PDC World Darts Championship runs at Alexandra Palace from 11 December to 3 January, and Carols at the Royal Albert Hall run from 19 to 24 December. Christmas Day shuts most of the city, Boxing Day has Premier League football at Fulham and Spurs, and the Mayor's New Year's Eve fireworks are on Thursday 31 December."
   - q: "When is the Trafalgar Square Christmas tree lit in 2026?"
     a: "Thursday 3 December. Carol groups sing beneath it on most evenings until Christmas, with no ticket."
   - q: "Are the Tube, buses and trains running on Christmas Day and Boxing Day in London?"
-    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 Great Western Railway trains cannot use London Paddington from 27 December until Monday 4 January. The RMT suspended its December and January Tube strike dates on 15 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
+    a: "TfL runs no service on most of its network on Christmas Day, and publishes its Christmas plan at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and major engineering work often fills the week after. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
   - q: "What is closed in London on Christmas Day 2026?"
     a: "The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December, and the National Gallery is also closed on 1 January. Hyde Park Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace shut on Christmas Day only. St Paul's holds a Choral Eucharist at 11am and a Festal Evensong at 3pm, both free, and six Vue cinemas, including Vue West End in Leicester Square, open from 2pm to 10pm."
   - q: "Which Premier League games are in London on Boxing Day 2026?"
@@ -35,9 +33,9 @@ faq:
     a: "Sunset is at 3.57pm on 1 December, 3.53pm from about the 10th to the 15th and 3.55pm on 21 December, the shortest day, with sunrise at 8.01am. Heathrow's 1991 to 2020 average for the month is a high of 8.8C, a low of 3.1C, 57.0mm of rain and 53 hours of sunshine, the least of any month."
 ---
 
-The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and carols fill the run to Christmas Eve. Christmas Day closes most of the city, and the football and the darts carry the days to New Year's Eve. The sun sets before 4pm all month.
+The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and carols fill the run to Christmas Eve. Christmas Day closes most of the city, and the football and the darts carry the days to New Year's Eve. The sun sets before 4pm all month. The dates below are December 2026's.
 
-> 💡 **The Short Version:** **The Trafalgar Square tree is lit**, with carols beneath it most evenings, and the Royal Ballet's sold-out **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace to **3 January**. **Christmas Day has no TfL service**, **Great Western trains cannot use London Paddington from 27 December to 3 January**, and the Elizabeth line and Heathrow Express to Heathrow are back on New Year's Eve, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the final batch of **New Year's Eve fireworks** tickets is on sale.
+> 💡 **The Short Version:** **The Trafalgar Square tree is lit from 3 December**, with carols beneath it most evenings, and the Royal Ballet's sold-out **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace to **3 January**. **Christmas Day has no TfL service**, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. **New Year's Eve fireworks** tickets go on sale in October and November and sell out.
 
 | Date | What | Cost |
 | --- | --- | --- |
@@ -49,14 +47,6 @@ The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and car
 | Thu 31 Dec | Mayor's New Year's Eve fireworks, 8pm to 12.30am | £20 to £55 |
 
 <div data-big-events="2026-12"></div>
-
-## The Bayeux Tapestry: sold out to March 2027
-
-*British Museum, Room 30 · to 11 July 2027*
-
-**You cannot buy a ticket for a December visit.** Every ticket from 10 September 2026 to 31 March 2027 is gone, and the next release is in 2027. Tickets are on the [British Museum's Bayeux Tapestry page](https://www.britishmuseum.org/exhibitions/bayeux-tapestry). The room is open Sunday to Wednesday 10am to 6pm and Thursday to Saturday 10am to 9pm.
-
-The museum is closed on 24, 25 and 26 December. Tickets, prices and the route through Room 30 are in our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/), and the rest of the museum is in our [British Museum guide](/articles/british-museum-guide/).
 
 ## The tree, the carols and the churches
 
@@ -92,7 +82,7 @@ The Abbey's services and times are on its [Advent and Christmas page](https://ww
 
 ### Winter Wonderland — every day except Christmas Day
 
-**Hyde Park Winter Wonderland runs to 3 January 2027 and is open every day except 25 December**, with the final day a Family Fun Day. Entry needs a timed ticket, and the gates open at 10am, or 11am from 28 December to 1 January. It closes at 10pm, including on New Year's Eve. The [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/) has the gates and prices.
+**Hyde Park Winter Wonderland is open every day in December except the 25th**, and ran to 3 January in 2026/27, with the final day a Family Fun Day. Entry needs a timed ticket, and the gates open at 10am, or 11am from 28 December to 1 January. It closes at 10pm, including on New Year's Eve. The [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/) has the gates and prices.
 
 ### Light trails
 
@@ -176,7 +166,7 @@ Chelsea play away at Coventry on the 27th, and Brentford are away at Ipswich on 
 
 ### PDC World Darts Championship — Alexandra Palace
 
-**The tournament runs from 11 December 2026 to 3 January 2027 and moves into the Great Hall for the first time, with a record 180,000 tickets.** They were allocated by ballot, which has closed, and the organiser says any resale must go through See Tickets' official Fan-to-Fan platform. Evening doors open at 7pm. Details are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/).
+**The 2026/27 tournament ran from 11 December to 3 January, in the Great Hall for the first time, with a record 180,000 tickets.** They were allocated by ballot, which has closed, and the organiser says any resale must go through See Tickets' official Fan-to-Fan platform. Evening doors open at 7pm. Details are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/).
 
 Without a ticket, Big Penny Social in Walthamstow and Brigadiers in the City head Time Out's list of pubs for watching the darts; both are in our [sports bars guide](/articles/best-sports-bars-london/).
 
@@ -195,14 +185,7 @@ The Serpentine Swimming Club's Christmas morning handicap is a 100-yard swim in 
 - **Boxing Day:** the Tube runs a reduced service, but the Elizabeth line and four Overground lines do not run at all, and there is no Night Tube. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/#getting-there-on-boxing-day) lists every closure that day.
 - **Black cabs** add £4 to every fare from 8pm on 24 December to 6am on 27 December, and again from 8pm on 31 December to 6am on 2 January.
 
-**National Rail runs almost nothing in England on Christmas Day and Boxing Day**, and Network Rail uses the days after for engineering:
-
-- **Great Western Railway cannot use London Paddington from Sunday 27 December to Sunday 3 January.** No Elizabeth line or Heathrow Express trains run to or from Heathrow from Christmas Day to Wednesday 30 December, and the Piccadilly line is the only rail link to the airport. Both resume on New Year's Eve, but Great Western Railway trains cannot use Paddington until Monday 4 January: long-distance services start and finish at Reading, and some divert to Euston.
-- **No Greater Anglia trains run between London Liverpool Street and Shenfield from Sunday 27 December to Sunday 3 January**, for track replacement at Forest Gate, and there are no Elizabeth line trains between Liverpool Street and Romford.
-- **The railway through Redhill is closed from 20 December** to the early hours of Monday 4 January, with buses between Reigate, Earlswood and Purley; Brighton and Gatwick Airport trains still run.
-- **London Waterloo runs a reduced and amended timetable on Sunday 27 and Monday 28 December**, and engineering work affects trains through **London Charing Cross** on 27 and 28 December and 1 to 3 January.
-
-National Rail's [Christmas page](https://www.nationalrail.co.uk/travel-information/christmas/) lists every route, its [Dolphin Junction page](https://www.nationalrail.co.uk/dolphinjunction/) has the Paddington dates, its [engineering works calendar](https://www.nationalrail.co.uk/engineering-works/) shows every date, and Network Rail's [announcement](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work) lists the major projects. Our [airport guides](/articles/heathrow-airport-to-london/) and [transport guide](/articles/getting-around-london-transport-guide/) cover the usual routes.
+**National Rail runs almost nothing in England on Christmas Day and Boxing Day**, and Network Rail uses the days after for engineering. In 2026 that kept Great Western trains out of London Paddington from 27 December to 3 January and shut the line from Liverpool Street to Shenfield, so check your route before you book. National Rail's [Christmas page](https://www.nationalrail.co.uk/travel-information/christmas/) lists every route, and its [engineering works calendar](https://www.nationalrail.co.uk/engineering-works/) shows every date. Our [airport guides](/articles/heathrow-airport-to-london/) and [transport guide](/articles/getting-around-london-transport-guide/) cover the usual routes.
 
 ### What closes
 
@@ -212,7 +195,7 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 
 ## New Year's Eve
 
-**The Mayor's fireworks on Thursday 31 December run 8pm to 12.30am, and the final batch of tickets is on sale through Ticketmaster** ([City Hall](https://www.london.gov.uk/events/london-new-years-eve-2026)); Ticketmaster's face-value resale opened on 7 December. Category A (Blue, Pink and White areas) is £55, or £35 with a London postcode; Category B (Red, Green and Orange) is £40, or £20. You can buy up to four tickets. Winter Wonderland is open on New Year's Eve until 10pm. Viewing areas, free viewpoints, getting home and the 1 January Parade are in our [New Year's Eve guide](/articles/new-years-eve-london/).
+**The Mayor's fireworks on 31 December run 8pm to 12.30am, and tickets are sold in advance through Ticketmaster** ([City Hall](https://www.london.gov.uk/events/london-new-years-eve-2026)), with a face-value resale from early December. Category A (Blue, Pink and White areas) is £55, or £35 with a London postcode; Category B (Red, Green and Orange) is £40, or £20. You can buy up to four tickets. Winter Wonderland is open on New Year's Eve until 10pm. Viewing areas, free viewpoints, getting home and the 1 January Parade are in our [New Year's Eve guide](/articles/new-years-eve-london/).
 
 ## Practical: December in London
 
@@ -221,8 +204,6 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 **Weather.** The Met Office's Heathrow average for the month (1991 to 2020) is a daily high of **8.8C** and a low of **3.1C**, with **57.0mm of rain**, **7.2 air-frost days** and **53 hours of sunshine**, the least of any month. December has more days of frost than any other month. Our [London in the rain guide](/articles/london-in-the-rain/) has the indoor fallbacks.
 
 **Daylight.** Sunset is **3.57pm on 1 December**, about **3.53pm from the 10th to the 15th**, **3.55pm on 21 December** and **4.02pm on the 31st**. Sunrise moves from 7.41am to 8.04am. **The shortest day is 21 December: sunrise at 8.01am, sunset at 3.55pm, 7 hours 54 minutes of daylight.**
-
-**Tube strikes.** None is left in December. The TSSA union's Piccadilly line strike for New Year's Eve was suspended on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). The RMT called Tube driver strikes for 17 and 19 December 2026 and 4 and 6 January 2027, then suspended all four on 15 December after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel; the February dates are in our [February guide](/articles/things-to-do-in-london-in-february/).
 
 **Working out which month suits you best?** [Best time to visit London](/articles/best-time-to-visit-london/) compares December against the rest of the year, and [November's guide](/articles/things-to-do-in-london-in-november/) covers the month before. With children, see [London with children](/articles/london-with-children/).
 

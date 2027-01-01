@@ -1,10 +1,10 @@
 ---
 title: "Christmas Lights Bus Tours in London Compared: Routemasters, Open-Top Buses, Tea Buses and Black Cabs"
 seoTitle: "Christmas Lights Bus Tour London: Every Tour Compared"
-description: "London's Christmas lights bus tours run until 30 December 2026, with none on Christmas Eve or Christmas Day on most. The vintage Routemaster from Trafalgar Square, the open-top tours from Green Park and the London Eye, Big Bus, the afternoon tea bus to 5 January and private black cabs, with prices, times and routes."
+description: "London's Christmas lights bus tours run from mid-November to 30 December, and most skip Christmas Day. The vintage Routemaster from Trafalgar Square, the open-top tours from Green Park and the London Eye, Big Bus, the afternoon tea bus and private black cabs, with prices, times and routes."
 publishedAt: 2026-12-21
-updatedAt: 2026-12-23
-reviewBy: 2027-01-06
+updatedAt: 2027-01-01
+reviewBy: 2027-09-15
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -12,7 +12,7 @@ tags: [Christmas, Christmas lights, bus tours, Routemaster, Oxford Street, Regen
 draft: false
 faq:
   - q: "When do the Christmas lights bus tours finish?"
-    a: "Most finish on 30 December 2026. The Christmas Bus Tour vintage Routemaster runs nightly from 16 November to 30 December, with no tours on 24 or 25 December, and Big Bus's Christmas Lights Night Tour runs to 30 December except Christmas Day. Brigit's Bakery runs two later ones, its Christmas lights afternoon tea bus and an open-top lights tour from Trafalgar Square, both to 5 January 2027."
+    a: "Most finish on 30 December. In 2026 the Christmas Bus Tour's vintage Routemaster ran nightly from 16 November to 30 December, with no tours on 24 or 25 December, and Big Bus's Christmas Lights Night Tour ran from 12 November to 30 December except Christmas Day. Brigit's Bakery had two later ones, its Christmas lights afternoon tea bus and an open-top lights tour from Trafalgar Square, both to 5 January 2027."
   - q: "How much is a Christmas lights bus tour in London?"
     a: "Between about £20 and £34 a head on GetYourGuide in December 2026. The Christmas Bus Tour's vintage Routemaster is £25 an adult and £17 for a child on its own site, Big Bus's is £29.99, Brigit's open-top tour with a glass of sparkling wine is from £25, and the afternoon tea bus is £59, or from £45 on Brigit's own site. A private black cab tour costs around £300 to £330 for a group of up to six."
   - q: "Which streets do the Christmas lights bus tours pass?"
@@ -29,10 +29,10 @@ heroImageLicense: "CC BY 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 ---
 
-**London's Christmas lights bus tours cost about £20 to £34 a head and run every evening until 30 December 2026, on a 75- to 90-minute loop past the Regent Street angels, Piccadilly Circus and the Trafalgar Square tree.** Most take a break on Christmas Day, and the vintage Routemaster is off on Christmas Eve too. Brigit's Bakery's tea bus and its open-top tour carry on to 5 January 2027.
+**London's Christmas lights bus tours cost about £20 to £34 a head and run every evening from mid-November to 30 December, on a 75- to 90-minute loop past the Regent Street angels, Piccadilly Circus and the Trafalgar Square tree.** Most take a break on Christmas Day, and the vintage Routemaster is off on Christmas Eve too. Brigit's Bakery's tea bus and its open-top tour carry on into January, to 5 January 2027 this season.
 
 > 💡 **The Short Version.**
-> - **Last night: 30 December 2026** on the Routemaster, Big Bus and the open-top tours. **No tours on Christmas Day**; the Routemaster also skips Christmas Eve.
+> - **Last night: 30 December** on the Routemaster, Big Bus and the open-top tours. **No tours on Christmas Day**; the Routemaster also skips Christmas Eve.
 > - **Book a tour:** the bus does the [lights walk](/articles/christmas-lights-walk-london/) in 75 to 90 minutes with a guide, no blisters and a seat on the top deck. It cannot go down Carnaby Street, Covent Garden or Seven Dials.
 > - **The vintage Routemaster** from Trafalgar Square, 75 minutes, **£25** an adult on its own site, from £22.40 on GetYourGuide. Pushchairs fold downstairs; no wheelchairs.
 > - **Open-top with a live guide:** from Green Park, Waterloo or the London Eye, **£24 to £34**, some wheelchair accessible.
@@ -100,7 +100,7 @@ A second vintage operator sells a <a href="https://www.getyourguide.com/activity
 
 **Big Bus** runs its [Christmas Lights Night Tour](https://www.bigbustours.com/en/london/london-christmas-lights-bus-tour) from **12 November to 30 December**, except Christmas Day: 75 minutes on an open-top bus with no stops, from three city-centre departure points, between **3.50pm and 9.30pm**. It passes Regent Street, Bond Street and the Trafalgar Square tree, with a live guide or recorded commentary depending on the departure. GetYourGuide sells Big Bus's <a href="https://www.getyourguide.com/activity/-t403165?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">panoramic night tour</a> at £29.99.
 
-**Brigit's Bakery** runs the [Sparkling Christmas Lights Open Top Bus Tour](https://b-bakery.com/london/bus-tours/open-top-bus-christmas-lights) from **8 Northumberland Avenue, by Trafalgar Square**, until **5 January 2027**, at 4pm, 6pm, 8pm and 10pm. It takes 60 minutes past the Regent Street angels, Bond Street, the Trafalgar Square tree and Big Ben, with an entertainer leading games and sing-alongs and a glass of English sparkling wine for each adult. Tickets start at **£25** and vary by date. Everyone sits on the open top deck, and under-5s are not allowed.
+**Brigit's Bakery** runs the [Sparkling Christmas Lights Open Top Bus Tour](https://b-bakery.com/london/bus-tours/open-top-bus-christmas-lights) from **8 Northumberland Avenue, by Trafalgar Square**, to **5 January 2027**, at 4pm, 6pm, 8pm and 10pm. It takes 60 minutes past the Regent Street angels, Bond Street, the Trafalgar Square tree and Big Ben, with an entertainer leading games and sing-alongs and a glass of English sparkling wine for each adult. Tickets start at **£25** and vary by date. Everyone sits on the open top deck, and under-5s are not allowed.
 
 Two more open-top tours sell on GetYourGuide without naming the operator: the <a href="https://www.getyourguide.com/activity/-t394549?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute tour from the London Eye</a>, £34, with a guaranteed top-deck seat and wheelchair access, rated 4.1 from 595 reviews; and the <a href="https://www.getyourguide.com/activity/-t388700?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute tour from Waterloo</a>, £27, rated 4.0 from 5,977 reviews.
 
@@ -110,7 +110,7 @@ Two more open-top tours sell on GetYourGuide without naming the operator: the <a
 
 **For a seat out of the cold,** a <a href="https://www.getyourguide.com/activity/-t180893?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute panoramic coach tour from Victoria</a> is £20 on GetYourGuide, with afternoon tea as an option.
 
-**Brigit's Bakery's Christmas lights afternoon tea** runs on a Routemaster from **Victoria Coach Station** until **5 January 2027**. Departures start at 12 noon; only those from 5pm on see the lights after dark, and the 5pm and 5.30pm buses go by Harrods and Belgravia. It is for ages 5 and over. [Brigit's own site](https://b-bakery.com/london/bus-tours/christmas-afternoon-tea) sells it from £45 an adult and £37 a child, at 2.30pm, 5pm and 7.30pm. GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t226702?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights afternoon tea bus</a> at £59, rated 4.2 from 463 reviews, and needs booking at least 22 hours ahead. The menu and the other tea buses are in our [afternoon tea bus tours guide](/articles/afternoon-tea-bus-tours-london/).
+**Brigit's Bakery's Christmas lights afternoon tea** runs on a Routemaster from **Victoria Coach Station** to **5 January 2027**. Departures start at 12 noon; only those from 5pm on see the lights after dark, and the 5pm and 5.30pm buses go by Harrods and Belgravia. It is for ages 5 and over. [Brigit's own site](https://b-bakery.com/london/bus-tours/christmas-afternoon-tea) sells it from £45 an adult and £37 a child, at 2.30pm, 5pm and 7.30pm. GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t226702?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights afternoon tea bus</a> at £59, rated 4.2 from 463 reviews, and needs booking at least 22 hours ahead. The menu and the other tea buses are in our [afternoon tea bus tours guide](/articles/afternoon-tea-bus-tours-london/).
 
 ## Private black cab tours
 

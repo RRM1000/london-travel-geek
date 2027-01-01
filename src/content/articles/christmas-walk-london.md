@@ -9,8 +9,8 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Southbank_Christmas_Mar
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/2.0/
 publishedAt: 2026-11-16
-updatedAt: 2026-12-19
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-09-01
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -20,13 +20,13 @@ faq:
   - q: "What is a good Christmas walk in London?"
     a: "London Bridge to Covent Garden along the river: Winter by the River at Hay's Galleria, Southwark Cathedral, Borough Market, the Globe, the Southbank Centre Winter Market, the Trafalgar Square tree, St Martin-in-the-Fields, Leicester Square's market and rink, and the Covent Garden tree, ending at Mr Fogg's Tavern on St Martin's Lane. It is about 5.5km and 75 minutes of walking; with stops it fills a day."
   - q: "When is the best time to do a Christmas walk in London?"
-    a: "Any day up to Wednesday 23 December. The Trafalgar Square tree has been lit since Thursday 3 December, every market on the route is open, Borough Market trades seven days a week, and St Martin-in-the-Fields has carol concerts every day from 19 to 23 December. Start at 11am on a weekday and you reach Trafalgar Square as it gets dark, just before 4pm."
+    a: "Any day from the first weekend of December to 23 December. The Trafalgar Square tree goes on in the first days of December (the 3rd in 2026), every market on the route is open, Borough Market trades seven days a week, and St Martin-in-the-Fields had a carol concert every day from 19 to 23 December in 2026. Start at 11am on a weekday and you reach Trafalgar Square as it gets dark, just before 4pm."
   - q: "How much does a Christmas walk in London cost?"
     a: "Nothing, if you only walk it. The markets, Southwark Cathedral, the trees and the lights are all free. The paid extras are a carol concert at St Martin-in-the-Fields (from £10), Pinocchio at the Globe (standing from £5, seats £29 to £89), and a skating session at Leicester Square (from £10)."
   - q: "Which London pubs are decorated for Christmas?"
     a: "On this walk, the Horniman at Hays, a Nicholson's pub inside Hay's Galleria at London Bridge, and Mr Fogg's Tavern on St Martin's Lane in Covent Garden, a Victorian-themed pub hung with memorabilia that adds wreaths and garlands in December. The best-known decorated pub front, the Churchill Arms, is in Kensington, off this route."
   - q: "Is the Southbank Centre Winter Market open on New Year's Day?"
-    a: "No. It is closed on Christmas Day, New Year's Eve and New Year's Day, and its last day is Saturday 2 January 2027. Stalls open 11am to 10pm and bars 11am to 11pm, and it takes no cash."
+    a: "No. It is closed on Christmas Day, New Year's Eve and New Year's Day. The 2026/27 market's last day was Saturday 2 January 2027. Stalls open 11am to 10pm and bars 11am to 11pm, and it takes no cash."
   - q: "Is Borough Market open on Mondays in December?"
     a: "Yes, it opens seven days a week through December. It is closed on 25, 26 and 27 December and New Year's Day, and shuts at 3pm on Christmas Eve and New Year's Eve."
 ---
@@ -77,7 +77,7 @@ It is **about 5.5km and 75 minutes of walking**. With lunch, the markets and a d
 
 From London Bridge station, walk down to the river through **Hay's Galleria**, the old Hay's Wharf dock, roofed over in glass and facing the Thames.
 
-**[Winter by the River](https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026)** sets out rows of market stalls along the London Bridge City riverside: crafts, gifts, food and "gifts for good" from social enterprises. It has been open since Tuesday 10 November and runs to **Sunday 3 January 2027**, **11am to 10pm** daily, closing at 5pm on Christmas Eve and 3 January and at 9pm on New Year's Eve, and is **closed on Christmas Day**. It is free to walk through. Two pop-up bars come with it: **The Clubhouse**, two storeys with a heated rooftop under a canopy and a balcony over the river, and a glass-walled curling venue on London Bridge City Pier, with six lanes round a central bar; the curling is paid.
+**[Winter by the River](https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026)** sets out rows of market stalls along the London Bridge City riverside: crafts, gifts, food and "gifts for good" from social enterprises. The 2026/27 market dates were 10 November 2026 to **3 January 2027**, **11am to 10pm** daily, closing at 5pm on Christmas Eve and 3 January and at 9pm on New Year's Eve, and is **closed on Christmas Day**. It is free to walk through. Two pop-up bars come with it: **The Clubhouse**, two storeys with a heated rooftop under a canopy and a balcony over the river, and a glass-walled curling venue on London Bridge City Pier, with six lanes round a central bar; the curling is paid.
 
 **[The Horniman at Hays](https://www.nicholsonspubs.co.uk/restaurants/london/thehornimanathayslondonbridge)** is the Nicholson's pub inside the Galleria, built on the site of a tea dealer's warehouse, with a central staircase, marble counters and an antique wall clock. It is hung with baubles, garlands and lights for December, and it opens at **9am every day**, two hours before the stalls: a breakfast stop if you arrive early. It takes [bookings](https://www.nicholsonspubs.co.uk/restaurants/london/thehornimanathayslondonbridge/bookings).
 
@@ -89,7 +89,7 @@ Walk west along the river path, under London Bridge, to the cathedral. About sev
 
 A thousand years of building beside the market, and **free to walk in**: Monday to Saturday 9am to 6pm, Sunday 8.30am to 5pm. Services restrict where you can go, so on Sundays come between 12.30pm and 3pm.
 
-**Its Christmas programme** is on the [cathedral's Advent and Christmas page](https://cathedral.southwark.anglican.org/visiting/advent-and-christmas/). The cathedral's own carol services on 20 and 21 December are sold out. The crib service on Christmas Eve at 4pm and the First Mass at Christmas at 10pm that night need no ticket, and nor do the Christmas Day services at 9am and 11am.
+**Its Christmas programme** is on the [cathedral's Advent and Christmas page](https://cathedral.southwark.anglican.org/visiting/advent-and-christmas/). The cathedral's own carol services sell out; the 2026 ones were on 20 and 21 December. The crib service on Christmas Eve at 4pm and the First Mass at Christmas at 10pm that night need no ticket, and nor do the Christmas Day services at 9am and 11am.
 
 Borough Market is across Cathedral Street.
 
@@ -106,7 +106,7 @@ Go north up Cathedral Street to the Golden Hinde, then west along Clink Street p
 
 ## 4. Bankside and Shakespeare's Globe
 
-About ten minutes from the market. **The Globe stages a Christmas show in its open-air theatre**: **[Pinocchio](https://www.shakespearesglobe.com/whats-on/pinocchio/)**, a musical by Charlie Josephine and Jim Fortune, returning from its 2025 premiere, runs **28 November 2026 to 3 January 2027** for ages five and up. It lasts 2 hours 10 minutes with an interval. **Seats in the galleries are £29 to £89**, including a £3 order fee and a £2 restoration levy; **standing in the yard is £10 or £5**, and under-16s get half-price seats. The theatre is open to the sky, so dress for the weather.
+About ten minutes from the market. **The Globe stages a Christmas show in its open-air theatre**: **[Pinocchio](https://www.shakespearesglobe.com/whats-on/pinocchio/)**, a musical by Charlie Josephine and Jim Fortune, back after its 2025 premiere, had a 2026/27 run of **28 November to 3 January**, for ages five and up. It lasts 2 hours 10 minutes with an interval. **Seats in the galleries are £29 to £89**, including a £3 order fee and a £2 restoration levy; **standing in the yard is £10 or £5**, and under-16s get half-price seats. The theatre is open to the sky, so dress for the weather.
 
 Tate Modern is next door and free. From here the river path runs west under Blackfriars and Waterloo bridges to the Southbank Centre, about 1.8km and 25 minutes, past the OXO Tower and the National Theatre.
 

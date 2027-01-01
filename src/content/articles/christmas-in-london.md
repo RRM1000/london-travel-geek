@@ -1,10 +1,10 @@
 ---
 title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
-description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
+description: "London's Christmas markets, the best streets for lights, the ice rinks and light trails, the shows, and what is open on Christmas Day, with the 2026/27 dates and prices."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-29
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-09-01
 sites:
   - london
 canonicalSite: london
@@ -20,9 +20,9 @@ faq:
   - q: "What is actually free at Christmas in London?"
     a: "Every street light display, every Christmas market to browse, the Trafalgar Square tree and St Pancras's charity tree are all free. What is not: ice rinks, ticketed light trails such as Christmas at Kew, grottos at the department stores, and Hyde Park Winter Wonderland, which needs a ticket even to walk in."
   - q: "When do London's Christmas lights switch on?"
-    a: "Every 2026 switch-on has happened: Leicester Square's lights went on Sunday 1 November 2026, St Martin's Lane's Tuesday 3 November, Carnaby Street's Wednesday 4 November, Regent Street's Thursday 5 November, Oxford Street's Monday 9 November, Old Spitalfields Market's and Marylebone Village's Wednesday 11 November, and Bond Street's and Covent Garden's Thursday 12 November. The Trafalgar Square tree was lit on Thursday 3 December 2026. Leicester Square and St Martin's Lane stay lit to 6 January 2027, and the rest come down around Twelfth Night."
-  - q: "Where can you still ice skate outdoors in London at Christmas 2026?"
-    a: "Somerset House, Hampton Court Palace, Glide at Battersea Power Station, the Queen's House in Greenwich and Hyde Park Winter Wonderland all have outdoor rinks in 2026-27, and Alexandra Palace has a year-round indoor one. The Natural History Museum's rink has closed for good, Canary Wharf's is taking a break for 2026, and there is no Tower of London rink."
+    a: "In the first two weeks of November. In 2026 Leicester Square's lights went on Sunday 1 November 2026, St Martin's Lane's Tuesday 3 November, Carnaby Street's Wednesday 4 November, Regent Street's Thursday 5 November, Oxford Street's Monday 9 November, Old Spitalfields Market's and Marylebone Village's Wednesday 11 November, and Bond Street's and Covent Garden's Thursday 12 November. The Trafalgar Square tree was lit on Thursday 3 December 2026. They come down around Twelfth Night, 6 January."
+  - q: "Where can you ice skate outdoors in London at Christmas?"
+    a: "Somerset House, Hampton Court Palace, Glide at Battersea Power Station, the Queen's House in Greenwich and Hyde Park Winter Wonderland all had outdoor rinks in 2026/27, and Alexandra Palace has a year-round indoor one. The Natural History Museum's rink has closed for good, Canary Wharf's took a break in 2026, and there is no Tower of London rink."
   - q: "What is open in London on Christmas Day 2026?"
     a: "No TfL service runs, and the markets, Winter Wonderland, Christmas at Kew and the outdoor ice rinks are all closed. Six Vue cinemas open from 2pm to 10pm: West End in Leicester Square, Westfield London, Westfield Stratford City, Finchley North, Croydon Purley Way and Romford. Hotel restaurants and some pubs serve a set Christmas lunch booked in advance, and St Paul's holds free services at 11am and 3pm."
 heroImage: "../../assets/articles/christmas-in-london/somerset-house-ice-rink.jpg"
@@ -31,7 +31,9 @@ heroImageAlt: "Skaters on the ice rink in the courtyard of Somerset House, with 
 
 **Christmas in London runs from mid-November to the first week of January.** The markets and the lights are free to look at; the rides and the skating are not. Hyde Park Winter Wonderland is not a free-to-wander street market: it needs a timed ticket to enter.
 
-> 💡 **The Short Version:** **Hyde Park Winter Wonderland** runs **19 November 2026 to 3 January 2027** and everyone needs a timed entry ticket: **£5.50 or £8.25** in December. The street markets are free to walk into: **Southbank Centre** to 2 January, **Leicester Square** to 3 January, the **King's Cross Winter Market** to 3 January. Every street's lights are on, and the **Trafalgar Square tree has been lit since 3 December**. **Christmas at Kew** runs to 3 January, from **£25.50**. Six outdoor rinks are open, **Somerset House** longest, to 10 January. The **Palladium panto** runs to 10 January, and both Nutcrackers, the **Royal Ballet's** and **English National Ballet's**, into January. **No TfL services run on Christmas Day**, and **Great Western trains cannot use London Paddington from 27 December to 3 January**; [six Vue cinemas](#whats-open-on-christmas-day) open that afternoon. The RMT has suspended its December and January Tube strikes.
+*Dates and prices are for the 2026/27 season.*
+
+> 💡 **The Short Version:** **Hyde Park Winter Wonderland** runs from **mid-November to early January** (19 November to 3 January in 2026/27) and everyone needs a timed entry ticket: **£5.50 or £8.25** in December. The street markets are free to walk into: **Southbank Centre** to 2 January, **Leicester Square** to 3 January, the **King's Cross Winter Market** to 3 January. The street lights go on in the first half of November, and the **Trafalgar Square tree** is lit in the first week of December. **Christmas at Kew** runs to 3 January, from **£25.50**. There are six outdoor rinks, with **Somerset House** open longest, to 10 January. The **Palladium panto** runs to 10 January, and both Nutcrackers, the **Royal Ballet's** and **English National Ballet's**, into January. **No TfL services run on Christmas Day**, and [six Vue cinemas](#whats-open-on-christmas-day) open that afternoon. The RMT has suspended its December and January Tube strikes.
 
 ---
 
@@ -71,7 +73,7 @@ The quietest and cheapest visit is a weekday daytime; the cheapest entry is **£
 
 ## Christmas lights: where to see them
 
-All the 2026 switch-ons have happened, so the lights are up. In order:
+The 2026 switch-ons, in order:
 
 - **Sunday 1 November:** [Leicester Square](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november), star-shaped lights to 6 January 2027.
 - **Tuesday 3 November:** St Martin's Lane, to 6 January 2027.
@@ -103,7 +105,7 @@ TfL periodically closes Oxford Circus station's entrances when crowds build on S
 
 These are paid, walk-through experiences.
 
-**Christmas at Kew** runs **13 November 2026 – 3 January 2027**: a 3km illuminated trail through Kew Gardens taking upwards of two hours. Tickets from **£25.50**; a Kew Gardens day visit is a separate ticket, an extra £12. Book through [kew.org](https://www.kew.org/kew-gardens/whats-on/christmas); last-entry times by gate and the trains are in our [Christmas at Kew guide](/articles/christmas-at-kew/).
+**Christmas at Kew** (13 November 2026 to 3 January 2027) is a 3km illuminated trail through Kew Gardens taking upwards of two hours. Tickets from **£25.50**; a Kew Gardens day visit is a separate ticket, an extra £12. Book through [kew.org](https://www.kew.org/kew-gardens/whats-on/christmas); last-entry times by gate and the trains are in our [Christmas at Kew guide](/articles/christmas-at-kew/).
 
 **[Hampton Court Palace](/articles/hampton-court-palace-guide/)** runs two separate things in 2026: **The Winter Palace**, a new indoor immersive walkthrough included in standard palace admission (£33–£36 adult), running **28 November 2026 – 3 January 2027**; and a **separate ice rink**, **20 November 2026 – 3 January 2027**, priced separately: £19.50 adult off-peak, £21.50 peak, family £59.50–£65.50 (see our [ice skating guide](/articles/ice-skating-london/)).
 
@@ -188,9 +190,9 @@ The second act takes the happy endings apart, so it suits adults and older child
 
 **A Christmas Carol as an immersive Victorian dinner.** The Lost Estate in West Kensington stages it around the moment Dickens first read the story aloud, with live music, theatre performed around the tables and a full feast.
 
-It runs from **6 November 2026 to 2 January 2027** at 7-9 Beaumont Avenue, W14 9LP, two minutes from West Kensington. Every ticket includes the three-course feast: **Classic Dining from £150**, **Private Dining from £195** and **VIP Dining from £235**, plus a £4.85 booking fee.
+Its 2026/27 run was **6 November to 2 January** at 7-9 Beaumont Avenue, W14 9LP, two minutes from West Kensington. Every ticket includes the three-course feast: **Classic Dining from £150**, **Private Dining from £195** and **VIP Dining from £235**, plus a £4.85 booking fee.
 
-> ⚠️ **The final 2026 ticket release is on sale** through the [Lost Estate's booking page](https://christmasfeast.thelostestate.com/).
+> 💡 **Tickets are released in batches** through the [Lost Estate's booking page](https://christmasfeast.thelostestate.com/).
 
 ### Cirque Alice, Royal Festival Hall
 

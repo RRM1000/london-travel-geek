@@ -3,8 +3,8 @@ title: "Hyde Park Winter Wonderland: Every Price, Ride and Show for 2026"
 seoTitle: "Winter Wonderland 2026: Entry from £5.50, Rides, Hours"
 description: "Hyde Park Winter Wonderland 2026-27: every attraction price, the £1 tickets, the new K-Pop circus, free live music, and the quietest times to go."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-19
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-08-01
 sites:
   - london
 canonicalSite: london
@@ -31,12 +31,12 @@ heroImage: "../../assets/articles/hyde-park-winter-wonderland/aerial-night.jpg"
 heroImageAlt: "An aerial night view over Hyde Park Winter Wonderland showing the illuminated fairground, the green ice rink, the big top and the Euro Coaster"
 ---
 
-**Hyde Park Winter Wonderland is open until Sunday 3 January 2027**, every day except Christmas Day. It opened on 19 November 2026. The operator counts **150-plus attractions, rides and shows** on site. Entry is £5.50 or £8.25 in advance in December. Almost everything inside costs extra.
+**Hyde Park Winter Wonderland runs from mid-November to early January**, every day except Christmas Day. The 2026/27 dates are 19 November 2026 to 3 January 2027. The operator counts **150-plus attractions, rides and shows** on site. Entry is £5.50 or £8.25 in advance in December. Almost everything inside costs extra.
 
 The £1 off-peak entry slots ran Monday to Thursday in November. The ice rink is £19.25 at peak, the circus £19.80, and a two-person ice-sculpting station £78.65. This guide lists every published price.
 
 > 💡 **The Short Version.**
-> - **Dates:** open until Sunday 3 January 2027. **Closed Christmas Day only.**
+> - **Dates:** mid-November to early January; 19 November 2026 to 3 January 2027 this season. **Closed Christmas Day only.**
 > - **Hours:** closes **10pm** every night, **last entry 21:30**. Opens 10am, except 28 December to 1 January, when it opens at 11am.
 > - **Entry:** everyone needs a timed ticket, under-2s included (free). **£5.50 / £8.25** in advance, booking fees included, on the [official tickets page](https://hydeparkwinterwonderland.com/tickets-guide/) and through [London Box Office](https://www.londonboxoffice.co.uk/hyde-park-winter-wonderland-tickets). More on the door, and no re-entry.
 > - **Booking:** everything is on sale, and advance prices stop at 23:59 the day before. On the day costs more: the adult ice rink is £14.65 off-peak and £21.25 peak at the door, against £12.65 and £19.25 in advance.

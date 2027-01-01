@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-light
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
 updatedAt: 2027-01-01
-reviewBy: 2027-02-01
+reviewBy: 2027-01-11
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -33,17 +33,18 @@ faq:
     a: "Sunset is at 4.01pm on 1 January, 4.20pm on the 15th and 4.47pm on the 31st, with sunrise moving from 8.05am to 7.40am. Heathrow's 1991 to 2020 average for the month is a high of 8.4C, a low of 2.7C, 58.8mm of rain and 59 hours of sunshine."
 ---
 
-New Year's Day opens with the Parade, and Winter Wonderland and the Christmas trails close on the 3rd. The darts finish, the snooker moves into Alexandra Palace, and the art fair and the first West End openings of the year follow. Sunset is before 4.50pm all month.
+The New Year's Day Parade opens the month, and Winter Wonderland and the Christmas trails close on the 3rd. The snooker moves into Alexandra Palace, and the art fair and the first West End openings of the year follow. Sunset is before 4.50pm all month.
 
-> 💡 **The Short Version:** **The London New Year's Day Parade is on Friday 1 January, 1pm to 4.30pm**, and it is free to watch standing. **Winter Wonderland, Christmas at Kew and the World Darts Championship all end on Sunday 3 January**, Somerset House's rink on **10 January**. **MimeLondon** (the successor to the London International Mime Festival) opens at the Barbican on **12 January**, the **Masters snooker** is at Alexandra Palace on **10 to 17 January**. **London Art Fair** is at the Business Design Centre on **19 to 24 January**, and two free light festivals open: **Winter Lights** at Canary Wharf from **19 to 30 January**, and **Battersea Power Station's Light Festival** from **21 January**. **Official London Theatre's New Year Sale launches on 5 January.** The **Bayeux Tapestry** is sold out to 31 March, and the **National Gallery is closed on 1 January**.
+> 💡 **The Short Version:** The last of Christmas closes on **Sunday 3 January**, and Somerset House's rink on **10 January**, the same day as the free **Twelfth Night** procession on Bankside. **MimeLondon** (the successor to the London International Mime Festival) opens at the Barbican on **12 January**, the **Masters snooker** is at Alexandra Palace on **10 to 17 January**. **London Art Fair** is at the Business Design Centre on **19 to 24 January**, and two free light festivals open: **Winter Lights** at Canary Wharf from **19 to 30 January**, and **Battersea Power Station's Light Festival** from **21 January**. **Official London Theatre's New Year Sale launches on 5 January.** The **Bayeux Tapestry** is sold out to 31 March, and the **National Gallery is closed on 1 January**.
 
 | Date | What | Cost |
 | --- | --- | --- |
-| Fri 1 Jan | London New Year's Day Parade, 1pm to 4.30pm; National Gallery closed | Free to stand |
-| Sat 2 Jan | Arsenal v Ipswich and Brentford v Crystal Palace, 3pm | Ticketed |
-| Sun 3 Jan | Last day of Winter Wonderland, Christmas at Kew, Hampton Court's rink and the PDC darts | Ticketed |
+| Fri 1 Jan | London New Year's Day Parade, 1pm to 4.30pm; National Gallery closed | Free to stand {until=2027-01-01} |
+| Sat 2 Jan | Arsenal v Ipswich and Brentford v Crystal Palace, 3pm | Ticketed {until=2027-01-02} |
+| Sun 3 Jan | Last day of Winter Wonderland, Christmas at Kew, Hampton Court's rink and the PDC darts | Ticketed {until=2027-01-03} |
 | Tue 5 Jan | Official London Theatre's New Year Sale launches | Offers vary |
 | Sat 9 Jan | FA Cup third round, including Chelsea v Man Utd, 8 to 11 January | Ticketed |
+| Sun 10 Jan | Twelfth Night procession on Bankside, from midday | Free |
 | Sun 10 Jan | Masters snooker begins; last day of Somerset House's rink | Ticketed |
 | Tue 12 Jan | MimeLondon opens at the Barbican | Ticketed |
 | Wed 13 Jan | Last night of the Royal Ballet's Nutcracker | Ticketed |
@@ -60,13 +61,7 @@ New Year's Day opens with the Parade, and Winter Wonderland and the Christmas tr
 
 ## New Year's Day
 
-### The London New Year's Day Parade — Friday 1 January
-
-**The Parade runs 1pm to 4.30pm along Piccadilly, Regent Street, St James's, Pall Mall, Trafalgar Square and Whitehall, and the general public watches free-standing.** The organiser expects more than 8,500 performers, from marching bands and cheerleaders to stunt riders and samba dancers, and 600,000 spectators along a 2.2-mile route. Ticket holders arrive from noon. Covered grandstand seats and VIP seats in the finale arena are sold through [Ticketmaster](https://www.ticketmaster.co.uk/london-parade-tickets/artist/2287579), and a new Fun Zone at Waterloo Place has first-come fold-out chairs, space for your own blanket and toilets. Route and timing are on the [London Parade site](https://londonparade.com/parade-location-timing/); the fireworks the night before are in our [New Year's Eve guide](/articles/new-years-eve-london/).
-
-> ⚠️ **The National Gallery is closed on 1 January**, and the King's Cross Winter Market is shut that day.
-
-Check your train before you travel: the Paddington, Liverpool Street and Charing Cross works below run through the first weekend.
+The month opens with the **London New Year's Day Parade**, free to watch from the pavement between Piccadilly and Parliament Square. The route, the best free spots and the ticketed seats are in our [New Year's Eve and New Year's Day guide](/articles/new-years-eve-london/#the-london-parade-on-new-years-day).
 
 ## The Bayeux Tapestry: sold out to March 2027
 
@@ -76,25 +71,29 @@ Check your train before you travel: the Paddington, Liverpool Street and Charing
 
 ## The last of Christmas
 
-Most of the festive attractions run to the first weekend, so plan them for 1 to 3 January. The winter sales run into January too: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the dates, including Bicester Village's sale to 17 January.
+Most of the festive attractions run to the first weekend, so plan them for 1 to 3 January. {until=2027-01-03}
 
-### Winter Wonderland — to Sunday 3 January
+The winter sales run into January too: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the dates, including Bicester Village's sale to 17 January.
 
-**Hyde Park Winter Wonderland closes on Sunday 3 January with a Family Fun Day.** It is open every day to then, with a timed ticket, and it closes at 10pm. On 28 December to 1 January the gates open at 11am; on the 2nd and 3rd they open at 10am. The [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/) has the gates and prices, and tickets are on the event's [See Tickets shop](https://winterwonderland.seetickets.com/winterwonderland/).
+### Twelfth Night on Bankside — Sunday 10 January
+
+**A free procession that sees Christmas out, starting at midday outside Shakespeare's Globe.** The Holly Man, a figure covered in winter greenery, arrives by the Thames to be met by the crowd, and the Lions part, the theatre company that has run it for 31 years, leads the wassail and the procession from the riverside. It goes ahead whatever the weather. Details are on [the Lions part's page](https://thelionspart.co.uk/twelfthnight/), and our [South Bank walk](/articles/south-bank-walk/) passes the Globe.
 
 ### Light trails, rinks and markets
 
 | Place | Last day | What it is |
 | --- | --- | --- |
-| Southbank Centre Winter Market | Sat 2 Jan | A free-entry chalet market on the Queen's Walk, [closed on 1 January](https://www.southbankcentre.co.uk/whats-on/winter-market). |
-| Christmas at Kew | Sun 3 Jan | A ticketed 3km trail through the gardens after dark, with last entry between 7pm and 8pm. Our [Christmas at Kew guide](/articles/christmas-at-kew/) has tickets and gates. |
-| Hampton Court Palace rink and Winter Palace | Sun 3 Jan | The rink has sessions from 10am to 8pm. The Winter Palace trail is included in palace admission with pre-booking. See our [Hampton Court guide](/articles/hampton-court-palace-guide/). |
-| Christmas at the Tower | Sun 3 Jan | A trail of Victorian Christmas scenes, included in Tower of London admission. See the [Tower of London guide](/articles/tower-of-london-guide/). |
-| Glide at Battersea Power Station | Sun 3 Jan | Three interconnecting rinks and a 200-metre skate trail beside the Thames. [Battersea Power Station's page](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/) has tickets. |
-| West End festive lights, Leicester Square and St Martin's Lane | Wed 6 Jan | The lights stay on to 6 January. [Leicester Square's page](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november) has the details. |
-| King's Cross Winter Market | Sun 3 Jan | A free-entry chalet market in Granary Square, [closed on 1 January](https://www.kingscross.co.uk/event/kings-cross-winter-market). |
-| Alexandra Palace Festive Skate | Mon 4 Jan | An indoor rink under a Christmas tree, on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/festive-skate/). |
-| Skate at Somerset House | Sun 10 Jan | The courtyard rink, with adults £13 to £28.50 and children £11 to £18.75 plus a £1.50 fee per ticket. [Somerset House](https://www.somersethouse.org.uk/whats-on/skate-somerset-house) sells the tickets. |
+| [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) | Sun 3 Jan | The last day is a Family Fun Day. Entry needs a timed ticket, and it is open 10am to 10pm. {until=2027-01-03} |
+| PDC World Darts Championship | Sun 3 Jan | The final, in Alexandra Palace's Great Hall. Sold out; [Alexandra Palace](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/) lists any late release. {until=2027-01-03} |
+| Southbank Centre Winter Market | Sat 2 Jan | A free-entry chalet market on the Queen's Walk, [closed on 1 January](https://www.southbankcentre.co.uk/whats-on/winter-market). {until=2027-01-02} |
+| Christmas at Kew | Sun 3 Jan | A ticketed 3km trail through the gardens after dark, with last entry between 7pm and 8pm. Our [Christmas at Kew guide](/articles/christmas-at-kew/) has tickets and gates. {until=2027-01-03} |
+| Hampton Court Palace rink and Winter Palace | Sun 3 Jan | The rink has sessions from 10am to 8pm. The Winter Palace trail is included in palace admission with pre-booking. See our [Hampton Court guide](/articles/hampton-court-palace-guide/). {until=2027-01-03} |
+| Christmas at the Tower | Sun 3 Jan | A trail of Victorian Christmas scenes, included in Tower of London admission. See the [Tower of London guide](/articles/tower-of-london-guide/). {until=2027-01-03} |
+| Glide at Battersea Power Station | Sun 3 Jan | Three interconnecting rinks and a 200-metre skate trail beside the Thames. [Battersea Power Station's page](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/) has tickets. {until=2027-01-03} |
+| West End festive lights, Leicester Square and St Martin's Lane | Wed 6 Jan | The lights stay on to 6 January. [Leicester Square's page](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november) has the details. {until=2027-01-06} |
+| King's Cross Winter Market | Sun 3 Jan | A free-entry chalet market in Granary Square, [closed on 1 January](https://www.kingscross.co.uk/event/kings-cross-winter-market). {until=2027-01-03} |
+| Alexandra Palace Festive Skate | Mon 4 Jan | An indoor rink under a Christmas tree, on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/festive-skate/). {until=2027-01-04} |
+| Skate at Somerset House | Sun 10 Jan | The courtyard rink, with adults £13 to £28.50 and children £11 to £18.75 plus a £1.50 fee per ticket. [Somerset House](https://www.somersethouse.org.uk/whats-on/skate-somerset-house) sells the tickets. {until=2027-01-10} |
 
 Dates and hours for the chalet markets are in our [Christmas markets guide](/articles/christmas-markets-london/). Every rink, price and children's rule is in our [ice skating guide](/articles/ice-skating-london/), and the rest of the Christmas run is in [Christmas in London](/articles/christmas-in-london/).
 
@@ -171,7 +170,7 @@ Each show is booked through its own venue, linked from the [MimeLondon site](htt
 
 **The Royal Ballet's Nutcracker ends at the Royal Opera House on Wednesday 13 January**, and **Matthew Bourne's Cinderella ends at Sadler's Wells on Sunday 17 January**. **English National Ballet's Nutcracker at the London Coliseum finishes on Sunday 10 January**, and **A Christmas Carol Goes Wrong at Wyndham's Theatre runs to 23 January**. **The London Palladium's Cinderella pantomime runs to 10 January**, and Cirque Alice at the Royal Festival Hall ends on 3 January. Dates, prices and age guidance for all of them are in our [Christmas shows guide](/articles/christmas-shows-london/).
 
-Other productions end in the first fortnight: **Into the Woods** at the Noël Coward Theatre and **Jesus Christ Superstar** at Theatre Royal Drury Lane both close on 9 January, and Beetlejuice at the Prince Edward Theatre closes on 2 January, with Dirty Dancing taking over the theatre.
+Other productions end in the first fortnight: **Into the Woods** at the Noël Coward Theatre and **Jesus Christ Superstar** at Theatre Royal Drury Lane both close on 9 January. {until=2027-01-09}
 
 For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms on the Strand between Covent Garden and the river, and [The Z Hotel Covent Garden](hotel:z-hotel-covent-garden) has small rooms on Orange Street; its cheapest have no window.
 
@@ -181,8 +180,8 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 
 ### Closing in the first half of January
 
-- **Frida: The Making of an Icon**, [Tate Modern](/articles/tate-modern-guide/), to **3 January**.
-- **Windrush Food Culture**, National Maritime Museum, free, to **3 January**.
+- **Frida: The Making of an Icon**, [Tate Modern](/articles/tate-modern-guide/), to **3 January**. {until=2027-01-03}
+- **Windrush Food Culture**, National Maritime Museum, free, to **3 January**. {until=2027-01-03}
 - **The Music is Black: A British Story**, V&A East Museum, to **10 January**, £22.50 on weekdays and £24.50 at weekends.
 - **Rising Voices: Contemporary Art from Asia, Australia and the Pacific**, V&A South Kensington, to **10 January**, £17.
 - **Justin Caguiat: Change Ringing**, Serpentine South, free, to **10 January**.
@@ -207,10 +206,6 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 **The whole site, Flamsteed House and the Meridian Courtyard included, is closed for the First Light refurbishment.** [Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation) says the Meridian Courtyard reopens in summer 2027, with tickets going on sale in January. The National Maritime Museum, the Cutty Sark and the view from the hill stay open; see our [Cutty Sark and National Maritime Museum guide](/articles/cutty-sark-national-maritime-museum-guide/) and [Greenwich guide](/articles/greenwich-area-guide/).
 
 ## Sport
-
-### PDC World Darts Championship — to Sunday 3 January
-
-**The Paddy Power World Darts Championship ends on 3 January 2027 at Alexandra Palace, in the Great Hall for the first time.** Tickets have sold out, though a small number may be released nearer the time. Details and the release alert are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/). {until=2027-01-03}
 
 ### Masters snooker — Alexandra Palace, 10 to 17 January
 
@@ -240,11 +235,9 @@ These are the home games of London's six Premier League clubs, with the kick-off
 
 The route to a ticket is in our [Premier League tickets guide](/articles/premier-league-tickets-london/).
 
-## The Tube and trains over the New Year
+## The Tube and trains in January
 
-**The Tube strikes called for New Year's Day, 4 January and 6 January are off.** The TSSA union suspended its Piccadilly line strike, due to run into 1 January, on 24 December ([ITV News](https://www.itv.com/news/2026-12-24/planned-strike-by-tube-workers-on-new-years-eve-called-off)). The RMT suspended its December and January Tube driver strikes on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel.
-
-**Network Rail's engineering runs through the first weekend of the year.**
+**The Tube strikes called for January are off.** The RMT suspended its December and January dates, including 4 and 6 January, on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel.
 
 - **London Paddington:** major work at Dolphin Junction near Slough changes services to Heathrow, the West of England, South Wales and the Thames Valley from 27 December to Sunday 3 January, and Great Western trains cannot use Paddington until Monday 4 January. From 31 December to 3 January the Elizabeth line runs to Heathrow again but not west of West Drayton.
 - **Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Liverpool Street and Romford, from 27 December to Sunday 3 January.

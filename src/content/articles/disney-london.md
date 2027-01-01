@@ -4,7 +4,7 @@ seoTitle: "Disney in London 2027: Shows, Shops and Experiences"
 description: "The Lion King from £38, or £29.50 on a Monday. Secret Cinema's Pirates of the Caribbean, Mundo Pixar at Wembley, Disney On Ice, two Disney Stores and the Greenwich college where Jack Sparrow was filmed."
 publishedAt: 2026-11-19
 updatedAt: 2027-01-01
-reviewBy: 2027-01-04
+reviewBy: 2027-02-16
 sites:
   - london
 canonicalSite: london
@@ -21,7 +21,7 @@ heroImage: "../../assets/articles/disney-london/lyceum-theatre-wellington-street
 heroImageAlt: "The colonnaded front of the Lyceum Theatre on Wellington Street, hung with yellow The Lion King banners, with a queue outside and a rank of hire bikes in front"
 faq:
   - q: "What Disney musicals are on in London?"
-    a: "The Lion King at the Lyceum Theatre, booking to 25 July 2027, and High School Musical at the Troubadour Wembley Park Theatre until 3 January 2027. Hercules closed at Theatre Royal Drury Lane on 5 September 2026."
+    a: "The Lion King at the Lyceum Theatre, booking to 25 July 2027. The Greatest Showman opens at Theatre Royal Drury Lane on 14 April 2027."
   - q: "How do you get cheap Lion King tickets?"
     a: "Magical Mondays. Every Monday at noon a set number of seats for that week's performances go on sale on Disney's own ticket site for £29.50, two per person per performance. You need a MyDisney account, you cannot choose your seat, and the tickets cannot be exchanged or refunded. Otherwise tickets start at £38, and off-peak dates are the cheapest."
   - q: "Can a toddler see The Lion King?"
@@ -34,7 +34,7 @@ faq:
     a: "No. Eurostar sells London to Disneyland Paris as one ticket via Lille, with a change at Lille Europe onto a TGV to Marne-la-Vallée Chessy, the station at the park gates."
 ---
 
-**The Lion King has played the Lyceum since 1999, and seats start at £38, or £29.50 if you book on a Monday for that week.** Around it, London has a Secret Cinema staging of *Pirates of the Caribbean*, a Pixar walk-through at Wembley, Disney On Ice twice in a season, two Disney Stores and a Greenwich college where Jack Sparrow was filmed.
+**The Lion King has played the Lyceum since 1999, and seats start at £38, or £29.50 if you book on a Monday for that week.** Around it, London has a Secret Cinema staging of *Pirates of the Caribbean*, a Pixar walk-through at Wembley, Disney On Ice in March, two Disney Stores and a Greenwich college where Jack Sparrow was filmed.
 
 > 💡 **The Short Version:** **The Lion King from £38, booking to 25 July 2027, no under-3s.** **Magical Mondays: £29.50 seats for the same week, released at noon every Monday.** **Secret Cinema's Pirates of the Caribbean runs 16 February to 6 June 2027, from £49, no under-7s.** **Mundo Pixar at Wembley Park is open until 11 April 2027.** **The Disney Store on Oxford Street is open until 10pm.** **The official Disney afternoon tea, on Park Lane, turns Frozen from 26 November.** **Hercules has closed.** The Old Royal Naval College grounds, where *On Stranger Tides* and *Cruella* were filmed, are free.
 
@@ -49,11 +49,9 @@ faq:
 | Peter Pan statue, Kensington Gardens | £0 | Story location |
 | Old Royal Naval College film tour | £25 | Filming location |
 | The Lion King, Magical Mondays | £29.50 | Official |
-| High School Musical, Wembley Park | from £35 | Official |
 | The Lion King, standard booking | from £38 | Official |
 | Mundo Pixar, Wembley Park | from about £26 | Licensed |
 | Secret Cinema: Pirates of the Caribbean | from £49 | Licensed |
-| Disney On Ice, The O2 | from £57 | Licensed |
 | Disney Princess Afternoon Tea, Park Lane | £70 (£45 child) | Official |
 
 ## The Lion King, Lyceum Theatre
@@ -75,12 +73,6 @@ Julie Taymor's staging opens with the animals coming down the aisles at head hei
 [Book The Lion King](https://www.disneytickets.co.uk/the-lion-king-musical-tickets).
 
 ## The other Disney stage shows
-
-### High School Musical, Troubadour Wembley Park Theatre
-
-*From £35 · about 2 hours · ages 6+ · until 3 January 2027 · 3 Fulton Road, HA9 0SP, Wembley Park*
-
-The Disney Channel film on stage, a short walk from Wembley Park station. Mid-range seats are £79 to £95.50 off-peak and £99.50 to £119.50 at peak; £35 standing tickets are the cheapest way in. It shares Fulton Road with Mundo Pixar, so the two make one Wembley afternoon and evening. [Book High School Musical](https://www.disneytickets.co.uk/high-school-musical-tickets).
 
 ### The Greatest Showman, Theatre Royal Drury Lane
 
@@ -121,12 +113,6 @@ Fourteen life-size sets from the Pixar films across 3,500 square metres, among t
 **Prices move with the date.** [Wembley Park](https://wembleypark.com/attractions/mundo-pixar-exhibition-london/) quotes £26 for an adult on a Monday, £31 on a Friday, £36 on a Sunday or in the school holidays and £38 on a Saturday. From 4 January it opens Friday to Monday, and daily in February half term and the Easter holidays. **Buggies cannot go in**, and bags bigger than A4 go in the cloakroom at £3 each. [Tickets](https://www.disneytickets.co.uk/mundo-pixar-experience-tickets).
 
 ## Disney On Ice
-
-### Discover the Magic, The O2
-
-*From £57 · 24 December 2026 – 3 January 2027 · about 2 hours with an interval · ages 2+ · North Greenwich*
-
-An ice show built around the search for Tinker Bell, with scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*. Under-14s must come with an adult. Shows start at 1pm and 4.30pm on Christmas Eve, and at 2.30pm and 6.30pm on most days after, with a 10.30am show on Sunday 27 December; doors open an hour before. Seats start at £57 on [London Theatre's listing](https://www.londontheatre.co.uk/show/48538-disney-on-ice-london). [The O2's event page](https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic).
 
 ### Road Trip Adventures, OVO Arena Wembley
 

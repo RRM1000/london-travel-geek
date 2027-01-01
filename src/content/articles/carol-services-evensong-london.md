@@ -138,8 +138,6 @@ Dates are on the [Temple Church services page](https://www.templechurch.com/even
 
 **The Catholic cathedral, a striped Byzantine-style building near Victoria, with its own choir.** Its Christmas timetable has First Vespers of Christmas with the choir at 4pm on Christmas Eve, the First Mass of Christmas with carols at 6pm and Midnight Mass with the choir at 11.45pm after Matins at 11.15pm. On Christmas Day there is a Mass with carols at 10am and a Mass with the choir at noon. {until=2026-12-25}
 
-The regular timetable resumes on Saturday 2 January 2027; until then the [Christmas timetable](https://westminstercathedral.org.uk/christmas-timetable-2026/) applies. {until=2027-01-01}
-
 **A Christmas Celebration**, with Westminster Cathedral Choir, Britten Sinfonia and celebrity readers, is its big paid concert in mid-December, sold through Ticketmaster and the Cathedral Gift Shop.
 
 ## More carols

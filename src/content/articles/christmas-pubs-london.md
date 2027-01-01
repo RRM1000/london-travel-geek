@@ -3,8 +3,8 @@ title: "Christmas Pubs in London: The Decorated Ones, the Fireside Ones and When
 seoTitle: "Christmas Pubs in London: Decorated & Fireside Pubs"
 description: "London's most Christmassy pubs, from the Churchill Arms and its tree-covered front to fireside pubs in Hampstead, Highgate, Richmond, Isleworth, Greenwich and Epping Forest, with Christmas Day prices and booking rules for 2026."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-19
-reviewBy: 2027-01-05
+updatedAt: 2027-01-01
+reviewBy: 2027-10-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -30,7 +30,7 @@ faq:
 ---
 
 > 💡 **The Short Version.**
-> - **Decorations:** [the Churchill Arms](#the-churchill-arms-kensington) in Kensington, its front covered in Christmas trees and lights since 12 November 2026. It takes no bookings over Christmas.
+> - **Decorations:** [the Churchill Arms](#the-churchill-arms-kensington) in Kensington, its front covered in Christmas trees and lights from mid-November. It takes no bookings over Christmas.
 > - **In the West End:** [the Salisbury](#the-salisbury-covent-garden) and [Mr Fogg's Tavern](#mr-foggs-tavern-covent-garden), both dressed for December.
 > - **A galleried yard:** [the George](#the-george-southwark) in Southwark puts a tree in London's last galleried coaching-inn yard.
 > - **A fire and an old room:** Hampstead and Highgate, at [the Holly Bush](#the-holly-bush), [the Spaniards Inn](#the-spaniards-inn), [the Flask](#the-flask) and [the Wrestlers](#the-wrestlers).

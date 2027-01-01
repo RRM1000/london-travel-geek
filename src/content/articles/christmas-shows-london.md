@@ -5,8 +5,8 @@ description: "Every Christmas show in London for 2026: the pantomimes from the P
 heroImage: "../../assets/articles/christmas-shows-london/old-vic-christmas-carol-lanterns.jpg"
 heroImageAlt: "Hundreds of lit lanterns hanging above the audience at the Old Vic, with musicians in top hats and long coats playing on a wooden stage between the seats"
 publishedAt: 2026-09-22
-updatedAt: 2026-12-29
-reviewBy: 2027-01-11
+updatedAt: 2027-01-01
+reviewBy: 2027-09-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -14,15 +14,15 @@ tags: [Christmas, pantomime, Nutcracker, A Christmas Carol, The Snowman, theatre
 draft: false
 faq:
   - q: "Which London panto is best for young children?"
-    a: "Stratford East's Robin Hood and the Merry Mandem is rated suitable for all ages, and has a relaxed performance on 2 January. The London Palladium's Cinderella is the one to think twice about with small children: the theatre says its humour includes innuendo and it isn't tailored for young children, and nobody under four is admitted."
+    a: "Stratford East's Robin Hood and the Merry Mandem is rated suitable for all ages, and offers a relaxed performance. The London Palladium's Cinderella is the one to think twice about with small children: the theatre says its humour includes innuendo and it isn't tailored for young children, and nobody under four is admitted."
   - q: "What's the cheapest Christmas show in London?"
     a: "Little Angel Theatre in Islington charges £8.50 for every seat at its 4.45pm Thursday shows of The Snowflake and its 4.45pm Wednesday shows of Scruff's Christmas Adventure. Among the pantos, the Lyric Hammersmith and the Hackney Empire both start at £10."
   - q: "Is there a Nutcracker in London at Christmas 2026?"
-    a: "The Royal Ballet's Nutcracker is at the Royal Opera House until 13 January 2027, and every performance is sold out, with returns only. English National Ballet's is at the London Coliseum until 10 January 2027, from £27.25 including fees, with 25% off for under-16s. Soho Theatre has a 70-minute Nutcracker for ages five and up from 22 December to 3 January, from £15."
+    a: "The Royal Ballet's Nutcracker is at the Royal Opera House to 13 January 2027, and every performance is sold out, with returns only. English National Ballet's is at the London Coliseum to 10 January 2027, from £27.25 including fees, with 25% off for under-16s. Soho Theatre has a 70-minute Nutcracker for ages five and up from 22 December to 3 January, from £15."
   - q: "Can under-fives go to the Nutcracker?"
     a: "At the Coliseum, only at the family-friendly matinee on Saturday 9 January 2027: English National Ballet's age guidance is five and over, and under-fives aren't admitted to other performances. The Snowman at the Peacock is suitable for all ages, and children aged two and over need a ticket."
   - q: "How long is The Snowman at the Peacock Theatre?"
-    a: "1 hour 40 minutes, including a 20-minute interval. The 2026 production is new, directed and choreographed by Will Tuckett, running until 3 January 2027, from £30 plus a £4 transaction fee."
+    a: "1 hour 40 minutes, including a 20-minute interval. The 2026 production is new, directed and choreographed by Will Tuckett, with dates to 3 January 2027, from £30 plus a £4 transaction fee."
 ---
 
 > 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £30**, 1 hour 40 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** at the Royal Opera House (to **13 January**) is sold out, with returns only; English National Ballet's is at the Coliseum to **10 January**. The Old Vic's **A Christmas Carol**, for **eight and over**, runs to **9 January**. Every Christmas show we list is at the bottom of the page.
@@ -45,7 +45,7 @@ faq:
 
 *Theatre Royal Stratford East.*
 
-**21 November 2026 – 2 January 2027.** Rated **suitable for all ages** and running about two hours plus an interval. Ticket prices rise as the theatre fills, so book early. **Relaxed** performance 2 January. [Dates and tickets](https://www.stratfordeast.com/whats-on/all-shows/robin-hood-and-the-merry-mandem).
+**21 November 2026 – 2 January 2027.** Rated **suitable for all ages** and running about two hours plus an interval. Ticket prices rise as the theatre fills, so book early. **Relaxed** performance 2 January. [Dates and tickets](https://www.stratfordeast.com/whats-on/all-shows/robin-hood-and-the-merry-mandem). {until=2027-01-02}
 
 ### Cinderella, Lyric Hammersmith
 

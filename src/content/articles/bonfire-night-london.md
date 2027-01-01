@@ -3,8 +3,8 @@ title: "Bonfire Night in London: Every Display, and Where to Watch for Free"
 seoTitle: "Bonfire Night London: Fireworks and Free Views"
 description: "Every London fireworks display for Bonfire Night with what the 2026 shows ran and cost, which famous ones no longer run, and the free viewpoints that are actually open after dark."
 publishedAt: 2026-06-29
-updatedAt: 2026-11-09
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-09-01
 sites:
   - london
 canonicalSite: london

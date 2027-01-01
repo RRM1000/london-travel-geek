@@ -5,8 +5,8 @@ description: "Every London Christmas market with its 2026 dates and opening hour
 heroImage: "../../assets/articles/christmas-markets-london/trafalgar-square-festive-bar.jpg"
 heroImageAlt: "The lit Festive Bar chalet and a crowd at the Trafalgar Square Christmas market at night, under strings of lights in front of the National Gallery's portico and dome"
 publishedAt: 2026-09-27
-updatedAt: 2026-12-19
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-09-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -24,25 +24,25 @@ faq:
   - q: "Are London's Christmas markets open on Christmas Day?"
     a: "No. Leicester Square, Winter by the River, Kingston, Greenwich Market, Winter Wonderland and Borough Market all close on 25 December, and Borough also shuts on 26 and 27 December and New Year's Day."
   - q: "Where is the Christmas market at Tottenham Court Road?"
-    a: "Tod's Festive Feast is at Outernet London on Charing Cross Road (WC2H 8LH), beside Tottenham Court Road station. It is a street-food market rather than a gift market, free to walk in, and open daily except Christmas Day until 3 January 2027."
+    a: "Tod's Festive Feast is at Outernet London on Charing Cross Road (WC2H 8LH), beside Tottenham Court Road station. It is a street-food market rather than a gift market, free to walk in, and its 2026/27 run was daily to 3 January 2027, except Christmas Day."
   - q: "What is the difference between a Christmas market and London's regular markets?"
     a: "A Christmas market is a seasonal set of wooden chalets that exists for about six weeks, such as Southbank, Trafalgar Square or Kingston. Borough, Greenwich, Spitalfields and Camden trade all year and simply dress up for December. For the year-round markets, see our guide to London's best markets."
 ---
 
 London's Christmas markets come in three kinds: the chalet markets that go up for six weeks in November, the year-round markets that dress up for December, and one-weekend maker fairs where the stallholders made what they sell. Most cost nothing to walk into.
 
-> 💡 **The Short Version:** **Go to the Southbank Centre Winter Market for food** (open since **2 November**, beside the river, **cash-free**), or **Leicester Square for chalets round an ice rink** (open since **31 October**). Southbank runs to 2 January and Leicester Square to 3 January. **Tod's Festive Feast** at Tottenham Court Road is for a meal rather than Christmas atmosphere: London restaurants and street-food traders, free to walk in, to 3 January. **For the biggest, Hyde Park Winter Wonderland** has been open since **19 November** and needs an entry ticket, **£5.50 or £8.25** in December. **Winter by the River** at London Bridge City has been open since **10 November**, and the new **King's Cross Winter Market** since **26 November**, both free. **Trafalgar Square's** chalets are open under the Norway spruce, lit since **3 December**. Outside the centre, **Kingston** runs **12 November to 3 January**. **Borough Market** is open seven days a week and shuts **25 to 27 December**. For handmade gifts, **Christmas Under the Canopy** at King's Cross runs to **23 December**.
+> 💡 **The Short Version:** **Go to the Southbank Centre Winter Market for food** (from **2 November** in 2026, beside the river, **cash-free**), or **Leicester Square for chalets round an ice rink** (from **31 October**). Southbank runs to 2 January and Leicester Square to 3 January. **Tod's Festive Feast** at Tottenham Court Road is for a meal rather than Christmas atmosphere: London restaurants and street-food traders, free to walk in, to 3 January. **For the biggest, Hyde Park Winter Wonderland** opened on **19 November** and needs an entry ticket, **£5.50 or £8.25** in December. **Winter by the River** at London Bridge City has been open since **10 November**, and the new **King's Cross Winter Market** since **26 November**, both free. **Trafalgar Square's** chalets are open under the Norway spruce, lit since **3 December**. Outside the centre, **Kingston** runs **12 November to 3 January**. **Borough Market** is open seven days a week and shuts **25 to 27 December**. For handmade gifts, **Christmas Under the Canopy** at King's Cross runs to **23 December**.
 
 > 🧭 **Plan the rest of it:** [Christmas in London](/articles/christmas-in-london/) · [Christmas lights walk](/articles/christmas-lights-walk-london/) · [Christmas walk: the markets on foot](/articles/christmas-walk-london/) · [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) · [Christmas shows and pantomimes](/articles/christmas-shows-london/) · [Ice skating](/articles/ice-skating-london/) · [Things to do in London in November](/articles/things-to-do-in-london-in-november/) · [Things to do in London in December](/articles/things-to-do-in-london-in-december/) · [Things to do in London in January](/articles/things-to-do-in-london-in-january/) · [Christmas Day restaurants](/articles/christmas-day-restaurants-london/) · [New Year's Eve](/articles/new-years-eve-london/)
 
-*Dates, hours and prices as at 19 December 2026.*
+*Dates, hours and prices are for the 2026/27 season.*
 
 ## The markets at a glance
 
 | Market | Where | 2026 dates | Price | Watch out for |
 | --- | --- | --- | --- | --- |
 | **Southbank Centre Winter Market** | Queen's Walk, SE1 | 2 Nov 2026 – 2 Jan 2027 | Free | Cash-free; closed 25 and 31 Dec and 1 Jan |
-| **Trafalgar Square** | North Terrace, WC2 | November to early January each year | Free | The tree has been lit since 3 December |
+| **Trafalgar Square** | North Terrace, WC2 | November to early January each year | Free | The tree was lit on 3 December |
 | **Leicester Square** | Leicester Square, WC2 | 31 Oct 2026 – 3 Jan 2027 | Free; the rink is ticketed | Enclosed, and crowded in the evenings |
 | **Covent Garden** | The Piazza and Market Building, WC2 | Lights on 12 Nov 2026 | Free | No chalet market: you get the decorations and the everyday market halls |
 | **Tod's Festive Feast** | Outernet, Charing Cross Road, WC2H 8LH (by Tottenham Court Road station) | Until 3 Jan 2027 | Free to walk in | A food market with few decorations and no gift chalets; closed 25 Dec |
@@ -170,7 +170,7 @@ Booking: free
 
 ```venue-card
 Best for: Street food, not gifts
-Dates: Until 3 January 2027
+Dates: To 3 January 2027
 Opening times: From 11am; to 9.30pm Mon–Tue, 10pm Wed–Sat, 9pm Sun
 Closed: Christmas Day
 Where: Outernet London, WC2H 8LH · Tottenham Court Road
@@ -371,7 +371,7 @@ Button: Visit the website | https://www.greenwichmarket.london/
 
 ```venue-card
 Best for: A riverside skate trail and a makers' market
-Dates: Skating and food huts until 3 January 2027
+Dates: Skating and food huts, 6 November 2026 to 3 January 2027
 Makers' market: 5 to 22 December 2026, to 8pm Mon–Sat, 6pm Sun
 Getting there: 3 min from Battersea Power Station
 Booking: free | Skating is ticketed
