@@ -7,7 +7,7 @@ heroImageAlt: "The glass front of BAM Karaoke Box on Victoria Street, with green
 heroImageCredit: "Ewan-M"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victoria,_SW1.jpg"
 publishedAt: 2026-10-08
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 lastFullCheck: 2026-12-01
 reviewBy: 2027-02-01
 sites: [london]
@@ -774,6 +774,7 @@ The Friday night is called **Sebright Karaoke**, and the pub has club nights too
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)** — darts, golf and the other games bars, several with karaoke
 - 👰 **[Hen Do in London](/articles/hen-do-london/)** — karaoke packages and the rest of the weekend
 - 🍻 **[Stag Do in London](/articles/stag-do-london/)**
+- 🎱 **[Where to play pool in London](/articles/pool-and-snooker-london/)**: tables for the same night out, with hourly prices
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)** — karaoke birthday packages, children's parties and other group ideas
 - 🇰🇷 **[The Best Korean Restaurants in London](/articles/best-korean-restaurants-london/)** — the grills around the noraebang rooms
 - 🌙 **[Late-Night Eating in London](/articles/late-night-eating-london/)** — for after the room time ends

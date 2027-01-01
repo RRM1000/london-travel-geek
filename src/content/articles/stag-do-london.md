@@ -236,6 +236,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**
 - 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎤 **[The Best Karaoke in London](/articles/best-karaoke-london/)** — private rooms, KTV and free pub nights
+- 🎱 **[Where to play pool in London](/articles/pool-and-snooker-london/)**: pool bars, American pool and snooker clubs for a group
 - 🎲 **[Casinos in London: Which Are Still Open](/articles/casinos-london/)**
 - ✨ **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — wrestling in Camden, cellar skittles and dinner in the dark

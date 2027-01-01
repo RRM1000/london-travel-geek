@@ -614,6 +614,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 - 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)** — karting, rafting, roof climbs and a bungee jump
 - 🏺 **[Pottery Classes in London](/articles/pottery-classes-london/)** — two-hour wheel tasters and painting nights for groups
+- 🎱 **[Where to play pool in London](/articles/pool-and-snooker-london/)**: pool halls, snooker clubs and pubs with pool tables
 - 🎵 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🎬 **[London's Best Independent Cinemas](/articles/best-cinemas-london/)**

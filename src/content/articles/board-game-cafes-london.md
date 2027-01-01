@@ -344,6 +344,7 @@ Food and drink are extra everywhere. The fee is charged per hour, per session or
 - 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)**: games, karaoke rooms and boats, with prices and group sizes
 - 👋 **[How to Meet People in London](/articles/meet-people-london/)**: run clubs, language nights and the Draughts board game meetup for people on their own
+- 🎱 **[Where to play pool in London](/articles/pool-and-snooker-london/)**: pool halls and pubs with pool tables, with hourly prices
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)**: prices, group sizes and ages for puzzle rooms
 - 🐈 **[Cat Cafes in London](/articles/cat-cafes-london/)**: entry fees, age limits and house rules
 - 💑 **[Date Ideas in London](/articles/date-ideas-london/)**

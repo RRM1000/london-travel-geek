@@ -544,6 +544,7 @@ You throw the cheese 21 feet through the air instead of rolling it. Three throws
 
 - 💡 **[Canary Wharf Winter Lights](/articles/canary-wharf-winter-lights/)**: a free light trail from 19 to 30 January 2027, with a map and route
 - 🔦 **[Unusual walking tours in London](/articles/unusual-walking-tours-london/)**: plague pits, spies, cemeteries and closed Tube stations
+- 🎱 **[Where to play pool in London](/articles/pool-and-snooker-london/)**: pool halls, snooker clubs and pubs with tables
 - 🎷 **[Dinner and a show in London](/articles/dinner-and-a-show-london/)**: jazz clubs, cabaret dinners and dining theatre
 - 🎬 **[Special film screenings in London](/articles/special-film-screenings-london/)**: sing-alongs, all-nighters and 70mm prints
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: boats, climbs and other things to book by day

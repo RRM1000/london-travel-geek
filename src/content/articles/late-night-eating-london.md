@@ -5,7 +5,7 @@ description: "A caff open 24 hours since 1953, Whitechapel lamb chops and a fry-
 heroImage: "../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg"
 heroImageAlt: "The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk"
 publishedAt: 2026-06-25
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
@@ -317,6 +317,7 @@ Dalston Junction is on the Overground, which runs through the night on Fridays a
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🛵 **[Food Delivery Apps in London](/articles/food-delivery-apps-london/)** — Deliveroo, Uber Eats and Just Eat, for when you would rather eat in
 - 🎤 **[The Best Karaoke in London](/articles/best-karaoke-london/)** — Jihwaja in Vauxhall serves Korean food and karaoke until 3am at weekends
+- 🎱 **[Where to play pool in London](/articles/pool-and-snooker-london/)**: N1 Bar and Mile End keep tables going until 3am
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)**
 - 🥟 **[The Best Dim Sum in London](/articles/best-dim-sum-london/)**
