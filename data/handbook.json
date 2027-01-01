@@ -4,12 +4,6 @@
   "updated": "2027-01-01",
   "inProgress": [],
   "nextUp": [
-    {
-      "what": "Before 31 December: the New Year's Eve boat party (1521257) only earns if the site is published by then. The Booking.com sale line removes itself after 6 January."
-    },
-    {
-      "what": "January date tidy: about 70 guides reach their review date by 31 December, and the Christmas lines lapse by 2 January."
-    },
     "London, 21 January 2027: Akoko moves to 14 Wells Street; update its database row and run the facts-line sync on the West African guide. Before then: Café Spice Namasté stays out until it reopens.",
     {
       "what": "Tour prices that may have moved, to check on GetYourGuide: activities 215430, 2257, 1309, 795342, 365450, 1301, 64192 and 1247476."
@@ -55,7 +49,8 @@
     }
   ],
   "waitingOnRob": [
-    "London push: VR guide, LUMINISCENCE, Winter Lights, the page-freeze fix, Glide links and the smaller newsletter box are ready. Say when to publish.",
+    "London push: three new guides (pool and snooker, arcades, modern art), the VR guide, LUMINISCENCE, Winter Lights, the January check of 94 pages, the page-1 improvements, seasonal guides that come off on their own date, and the page-freeze fix are ready. Say when to publish.",
+    "Harrods and Selfridges: say yes to search titles that start with \"Opening Times\".",
     "Supabase: over the free plan's 5 GB (8 GB by 29 December); restrictions from 25 January 2027. Cause found: Theatre Geek's local test copy. Fix is on branch supabase-usage (cbc0cfd); the backup part goes live with the next Theatre Geek push. Check usage after the reset around 11 January before paying for Pro (about $35 a month).",
     "Museum details whose sites we can't read: London Museum hours, bag rules and tickets after 31 December; Postal Museum prices and opening days; Wallace Collection hours and 2027 exhibition prices.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
@@ -119,6 +114,22 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2027-01-01",
+      "what": "Three new guides written and checked: pool and snooker, arcades and pinball, and modern art. Linked from the related guides. Not published yet."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Seasonal guides now leave the menu, home page and What's On on the day their season ends, without waiting for a rebuild. The dates are in data/seasonal-pages.json and the menu's are in src/sites/london.ts."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "GetYourGuide tickets for the Paradox Museum, Museum of Illusions, Moco, Alcotraz, Absurd City (Wake the Tiger) and the glow-in-the-dark painting added across the guides they suit."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Twelve guides near page 1 of Google reworked to answer the main search first. January check finished on 94 food, deals, attraction, area and day-trip pages."
+    },
     {
       "date": "2027-01-01",
       "what": "Best VR experiences guide written: Titanic, Everest and Colosseum at Eclipso, Starstruck, Sandbox VR, Omescape, Hologate, Chelsea and Babylon Park, plus augmented reality and simulators. Linked from 16 guides. Not published yet."
