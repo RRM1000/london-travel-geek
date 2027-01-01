@@ -9,9 +9,6 @@
       "what": "Tour prices that may have moved, to check on GetYourGuide: activities 215430, 2257, 1309, 795342, 365450, 1301, 64192 and 1247476."
     },
     {
-      "what": "After the redesign is live: load attractions to the database, and add Trooping the Colour and the July 2027 military concerts to its events."
-    },
-    {
       "what": "Places rows the full checks found missing are being added (Taquiza, the Dark Horse, a dozen rooftop bars and about 30 more)."
     },
     {
@@ -46,11 +43,12 @@
     "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why.",
     {
       "what": "Craft workshops guide: 24 more GetYourGuide classes from the September list are left out until we can confirm who runs them and that they still run."
+    },
+    {
+      "what": "After mid-February 2027: compare Search Console clicks for the 12 guides reworked on 1 January, and the new Harrods and Selfridges titles. Leave those two titles alone until then."
     }
   ],
   "waitingOnRob": [
-    "London push: three new guides (pool and snooker, arcades, modern art), the VR guide, LUMINISCENCE, Winter Lights, the January check of 94 pages, the page-1 improvements, seasonal guides that come off on their own date, and the page-freeze fix are ready. Say when to publish.",
-    "Harrods and Selfridges: say yes to search titles that start with \"Opening Times\".",
     "Supabase: over the free plan's 5 GB (8 GB by 29 December); restrictions from 25 January 2027. Cause found: Theatre Geek's local test copy. Fix is on branch supabase-usage (cbc0cfd); the backup part goes live with the next Theatre Geek push. Check usage after the reset around 11 January before paying for Pro (about $35 a month).",
     "Museum details whose sites we can't read: London Museum hours, bag rules and tickets after 31 December; Postal Museum prices and opening days; Wallace Collection hours and 2027 exhibition prices.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
@@ -116,7 +114,11 @@
   "recentlyDone": [
     {
       "date": "2027-01-01",
-      "what": "Three new guides written and checked: pool and snooker, arcades and pinball, and modern art. Linked from the related guides. Not published yet."
+      "what": "London pushed live (commit 1fd66691): pool, arcades, modern art, VR and Winter Lights guides, the January check, seasonal guides that come off by date, the page-freeze fix, and search titles for Harrods and Selfridges that start with opening times. Attractions loaded to the database."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Three new guides written and checked: pool and snooker, arcades and pinball, and modern art. Linked from the related guides."
     },
     {
       "date": "2027-01-01",
@@ -132,7 +134,7 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Best VR experiences guide written: Titanic, Everest and Colosseum at Eclipso, Starstruck, Sandbox VR, Omescape, Hologate, Chelsea and Babylon Park, plus augmented reality and simulators. Linked from 16 guides. Not published yet."
+      "what": "Best VR experiences guide written: Titanic, Everest and Colosseum at Eclipso, Starstruck, Sandbox VR, Omescape, Hologate, Chelsea and Babylon Park, plus augmented reality and simulators. Linked from 16 guides."
     },
     {
       "date": "2027-01-01",
