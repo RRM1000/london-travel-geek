@@ -5,7 +5,7 @@ description: "A numbered route past eleven original Banksys still standing in Lo
 heroImage: "../../assets/articles/banksy-walk-london/blind-patriotism-waterloo-place.jpg"
 heroImageAlt: "Banksy's Blind Patriotism statue on its plinth on Waterloo Place, a flag blowing across the figure's face, with a crowd photographing it from behind green barriers"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-03-21
 sites: [london]
 canonicalSite: london
@@ -295,6 +295,7 @@ Only the two museum detours and the places to eat have opening hours.
 ## What to do with the rest of the day
 
 - **[Banksy and London street art](/articles/london-street-art/)** — every surviving Banksy in London, the 2024 animals and the indoor collections.
+- **[Moco Museum](/articles/london-street-art/#moco-museum-london-marble-arch)** — Banksy canvases indoors at Marble Arch, with Basquiat and Warhol, from £16.90 (<a href="https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&amp;cmp=banksy-walk-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>). Allow up to two hours.
 - **[Michael Caine's London](/articles/michael-caine-london/)** — the story behind stop 1, with his birthplace plaque in Rotherhithe, Langan's Brasserie and the *Alfie* and *Ipcress File* locations.
 - **[The Shoreditch area guide](/articles/shoreditch-area-guide/)** — the murals on Rivington, Redchurch and Hanbury Streets, which change month to month.
 - **[Free things to do in London](/articles/free-things-to-do-london/)** — every Banksy on this route costs nothing.

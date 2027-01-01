@@ -5,7 +5,7 @@ description: "Through a fridge, behind a bookcase, past a detective's desk or do
 heroImage: "../../assets/articles/best-cocktail-bars-london/discount-suit-company-bar-room.jpg"
 heroImageAlt: "A long wooden bar with drawer fronts and iron hooks, bentwood stools, bare brick walls and old ceiling joists, with leather armchairs at the back of the room"
 publishedAt: 2026-10-08
-updatedAt: 2026-12-01
+updatedAt: 2027-01-01
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -470,6 +470,10 @@ These are named by the same lists, often near the top, but each has its name ove
 
 * **SOMA Soho** — until 3am on Friday and Saturday. Cited by 4 sources.
 * **Barts**, Chelsea — until 2.30am Friday and Saturday. Cited by 8 sources.
+
+## A bar with actors in it
+
+**[Alcotraz](/articles/immersive-experiences-london/#alcotraz-shoreditch-and-moonshine-saloon-aldgate)** in Shoreditch is a ticketed show as much as a bar: an hour and three quarters in an orange jumpsuit, with four cocktails made from the spirits you smuggle in. From £51 (<a href="https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&amp;cmp=best-speakeasy-bars-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
 
 ## Also in our cocktail bars guide
 

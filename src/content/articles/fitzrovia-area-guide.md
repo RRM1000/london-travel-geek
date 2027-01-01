@@ -3,7 +3,7 @@ title: "Fitzrovia Area Guide: Charlotte Street, the BT Tower and the Restaurants
 seoTitle: "Fitzrovia Guide: Charlotte Street, Restaurants & Sights"
 description: "A complete Fitzrovia guide: Charlotte Street and Goodge Street, the Georgian squares, the pubs Orwell and Dylan Thomas drank in, and where to eat."
 publishedAt: 2026-08-19
-updatedAt: 2026-11-28
+updatedAt: 2027-01-01
 reviewBy: 2027-02-01
 sites:
   - london
@@ -107,6 +107,7 @@ Fitzrovia has its own share of the commemorative plaques marking where notable p
 6. **All Saints, Margaret Street** — A Victorian Gothic church by William Butterfield with a heavily decorated interior. Small, free, and easy to walk straight past.
 7. **Goodge Street** — The other eating street, and the more casual of the two.
 8. **The Wellcome Collection** — On Euston Road at the Bloomsbury edge. Free, and a ten-minute walk.
+9. **The Museum of Illusions** — On Tottenham Court Road: more than 70 illusions and odd rooms, made for photographs. From £29, children £24; <a href="https://www.getyourguide.com/activity/-t1314890?partner_id=WWP7I0R&amp;cmp=fitzrovia-area-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>.
 
 ## Key streets and micro-districts
 

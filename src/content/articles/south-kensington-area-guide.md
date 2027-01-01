@@ -3,7 +3,7 @@ title: "South Kensington Area Guide: The Museum Quarter and Exhibition Road"
 seoTitle: "South Kensington Guide: Free Museums & Best Times"
 description: "A complete South Kensington guide: the three free museums, the tunnel from the station, when to book timed entry, and how to avoid museum fatigue."
 publishedAt: 2026-08-12
-updatedAt: 2026-10-26
+updatedAt: 2027-01-01
 reviewBy: 2027-01-26
 sites:
   - london
@@ -154,6 +154,8 @@ There are French bakeries, cafés and a bookshop; Bute Street is a short pedestr
 North-east along the Brompton Road towards **Harrods and Harvey Nichols** — about ten minutes on foot from the museums. The **Brompton Oratory** stands on the way, next to the V&A: a vast Italianate Catholic church, free to enter.
 
 Harrods is free to walk into; the food halls are the draw. Our [Harrods guide](/articles/harrods-guide/) has the opening times and the afternoon tea.
+
+Opposite Harrods, the **[Paradox Museum](/articles/immersive-experiences-london/#paradox-museum-knightsbridge)** is a set of illusion rooms made for photographs, and takes about 90 minutes (<a href="https://www.getyourguide.com/activity/-t746331?partner_id=WWP7I0R&amp;cmp=south-kensington-area-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
 
 **Ten minutes on foot.** The 14 and 74 buses run the same route.
 

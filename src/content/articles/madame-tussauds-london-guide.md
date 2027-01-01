@@ -33,7 +33,7 @@ faq:
   - q: "Can you take a suitcase or pushchair into Madame Tussauds?"
     a: "No. Suitcases and large hand luggage are refused at security and the cloakroom will not take them. Pushchairs are not allowed inside either, but the cloakroom stores them free; bags cost £5 to leave."
   - q: "Is there a combined ticket for Madame Tussauds and the London Eye?"
-    a: "Yes. Madame Tussauds plus the London Eye is from £49 online. The five-attraction ticket (Tussauds, the Eye, SEA LIFE, the London Dungeon and Shrek's Adventure) is from £59. You visit Tussauds on the slot you book and have seven days for the rest. The London Eye is closed for maintenance from 11 to 23 January 2027."
+    a: "Yes. Madame Tussauds plus the London Eye is from £49 online. The five-attraction ticket (Tussauds, the Eye, SEA LIFE, the London Dungeon and Shrek's Adventure) is from £59. You visit Tussauds on the slot you book and have seven days for the rest. The London Eye is closed for maintenance from 11 to 24 January 2027."
   - q: "Is Madame Tussauds 2FOR1 with National Rail?"
     a: "No. It is one third off with a valid train ticket, through the National Rail Days Out Guide, the same as the other Merlin attractions in London. It is not two-for-one."
 ---
@@ -42,7 +42,7 @@ Madame Tussauds London is the original of the waxworks chain, on Marylebone Road
 
 > 💡 **The Short Version:**
 > - **The price:** An adult ticket is **from £27 online** and **£39 at the door**; a child aged 2 to 15 is **from £24 online** and **£35 at the door**; under-2s go free (23 December 2026). Online prices rise with demand.
-> - **January closures:** the London Eye is shut from **11 to 23 January 2027**, so a combination ticket that includes it is no use that fortnight. The Spirit of London ride is shut from **4 to 15 January**. {until=2027-01-23}
+> - **January closures:** the London Eye is shut from **11 to 24 January 2027**, so a combination ticket that includes it is no use that fortnight. The Spirit of London ride is shut from **4 to 15 January**. {until=2027-01-24}
 > - **Combos:** Tussauds plus the London Eye is **from £49**; all five Merlin London attractions (Tussauds, the Eye, SEA LIFE, the London Dungeon and Shrek's Adventure) are **from £59**. You get seven days to use the rest.
 > - **Queues:** weekends and school holidays are busiest. Flexi Fast Track (**from £37 online**) has its own entrance; otherwise book an early-morning or late-afternoon slot.
 > - **Allow two hours.** Last entry is two hours before closing.
@@ -110,7 +110,7 @@ Bought on [Madame Tussauds' multi-attraction page](https://www.madametussauds.co
 
 *Prices from Madame Tussauds' multi-attraction page, December 2026.*
 
-The London Eye is closed for annual maintenance from 11 to 23 January 2027. If your seven days fall inside that, buy the SEA LIFE pair instead. {until=2027-01-23}
+The London Eye is closed for annual maintenance from 11 to 24 January 2027. If your seven days fall inside that, buy the SEA LIFE pair instead. {until=2027-01-24}
 
 Merlin's "separately" column uses door prices. Against the cheapest advance prices the five come to £132, so the five-attraction ticket still wins from the third attraction you would actually visit. The London Dungeon admits no under-5s, and anyone 15 or under needs an adult of 18 or over.
 

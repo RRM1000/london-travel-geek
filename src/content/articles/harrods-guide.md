@@ -210,6 +210,8 @@ For a wider list, with Fortnum's, Liberty and the smaller shops, see our [gifts 
 
 **Harvey Nichols** is five minutes east at the Sloane Street corner, with its own food market and restaurant on the fifth floor; our [department stores compared](/articles/london-department-stores-compared/) sets the two side by side, with Fortnum & Mason, Selfridges, Liberty and John Lewis. The **V&A** and the **Natural History Museum** are ten minutes' walk west along Brompton Road; see our [South Kensington guide](/articles/south-kensington-area-guide/). **Hyde Park** is two minutes north.
 
+**The [Paradox Museum](/articles/immersive-experiences-london/#paradox-museum-knightsbridge)** is opposite the store at 90 Brompton Road: rooms of optical illusions that take about 90 minutes, with under-4s free (<a href="https://www.getyourguide.com/activity/-t746331?partner_id=WWP7I0R&amp;cmp=harrods-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
+
 For a hotel within walking distance, see [where to stay in South Kensington](/articles/where-to-stay-south-kensington/) and [where to stay in Chelsea and Knightsbridge](/articles/where-to-stay-chelsea/).
 
 ---

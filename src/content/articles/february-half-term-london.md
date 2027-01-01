@@ -5,7 +5,7 @@ description: "London's February half term is 15 to 19 February 2027 for most sta
 heroImage: "../../assets/articles/best-museums-london/science-museum-ground-floor-gallery.jpg"
 heroImageAlt: "A black Victorian steam locomotive in the foreground with vintage cars and a biplane suspended overhead in the Science Museum's main hall, and a family looking at a display case"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
@@ -118,6 +118,8 @@ Children's theatre, comedy and one-off shows from 13 to 21 February.
 The free museums are the default, which is why they queue. Other indoor options:
 
 - **Babylon Park** in Camden: three indoor levels with a rollercoaster in the basement, which needs a height of 105cm.
+- **[Absurd City](/articles/immersive-experiences-london/#absurd-city-westfield-london)** at Westfield London: two floors of installations that take three hours or more, from £21 plus booking fee (<a href="https://www.getyourguide.com/activity/-t1428803?partner_id=WWP7I0R&amp;cmp=february-half-term-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
+- **Illusion museums**: [Museum of Illusions](/articles/immersive-experiences-london/#museum-of-illusions-tottenham-court-road) on Tottenham Court Road, from £29 and children £24 (<a href="https://www.getyourguide.com/activity/-t1314890?partner_id=WWP7I0R&amp;cmp=february-half-term-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>), or the [Paradox Museum](/articles/immersive-experiences-london/#paradox-museum-knightsbridge) in Knightsbridge (<a href="https://www.getyourguide.com/activity/-t746331?partner_id=WWP7I0R&amp;cmp=february-half-term-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
 - **Indoor ice rinks**: the outdoor Christmas rinks have closed, but Alexandra Palace's rink is open all year at £11.75 off-peak with skates, and under-8s must be accompanied on the ice. Queens in Bayswater and Lee Valley Ice Centre are the others; see the [ice skating guide](/articles/ice-skating-london/).
 - **Covered neighbourhoods**: [Battersea Power Station](/articles/battersea-power-station-guide/), the Barbican and King's Cross let you move between places without going outside.
 

@@ -510,19 +510,21 @@ A rat dangling from a clock face, painted in October 2019 on the door of a Trans
 
 ### Moco Museum London, Marble Arch
 
-*From £17.90 · Marble Arch 1-4, W1H 7EJ · daily 10am–7pm*
+*From £16.90 · 1 Marble Arch, W1H 7EJ · open daily from 10am*
 
 ```venue-card
 Don't miss: Banksy, Basquiat and Warhol
-Price: From £17.90 online, under-4s free
-Opening times: Daily 10am–7pm
+Price: From £16.90 online, under-7s free
+Opening times: Daily from 10am; closing varies, 5pm to 8pm
 Takes: 90 to 120 minutes
-Where: Marble Arch 1-4, W1H 7EJ
+Where: 1 Marble Arch, W1H 7EJ
+Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&cmp=london-street-art
 ```
 
 Moco is a private modern-art museum with sister sites in Amsterdam and Barcelona, and its London building sits beside Marble Arch. **Banksy is the anchor but not the whole show**: Basquiat, Warhol and a rotating contemporary programme share the floors.
 
-Flexible tickets are £26.90 and VIP £33.90; prices vary by day.
+Flex tickets, from £23.90, let you arrive at any time in opening hours and include the audio tour. VIP, from £28.90, adds a poster. Under-16s need an adult, and tickets are not refunded. [Moco's own page](https://www.mocomuseum.com/london/visit-tickets-london/) has the closing time for each date.
 
 Marble Arch is the nearest station.
 
@@ -582,7 +584,7 @@ Banksy has not sold new work through a London gallery since Pictures on Walls wo
 * **Walk it yourself.** Shoreditch, Hackney Wick, Camden, Brixton, Croydon and Penge all reward an aimless hour.
 * **Guided tours** run roughly £15–£30. The free walking tours are tip-based. Our [walking tours guide](/articles/best-walking-tours-london/#street-art) covers Alternative London's two, with and without a spray-painting workshop. To paint a piece yourself, compare the sessions in our [craft workshops guide](/articles/craft-workshops-london/#painting-and-graffiti).
 * **Leake Street tunnel** under Waterloo is legal, free, open all hours, and repainted constantly.
-* **The indoor Banksys are mostly the exception.** Moco Museum is from £17.90 and runs year-round; the London Transport Museum's rat needs a £27 annual pass. The piranhas at the London Museum are free.
+* **The indoor Banksys are mostly the exception.** Moco Museum is from £16.90 and runs year-round; the London Transport Museum's rat needs a £27 annual pass. The piranhas at the London Museum are free.
 * **Buying it.** A print by a working street artist from a Shoreditch gallery runs from the low tens to a few hundred pounds. A resale Banksy starts around £2,450 for a Di-Faced Tenner. See **Where to buy it** above.
 
 ---

@@ -399,6 +399,21 @@ Where: TKTS online, or the Leicester Square booth
 
 A play or musical gives a date a fixed start and something to talk about over dinner afterwards. Think about where the two of you sit as well as when you go: our [London theatre guide](/articles/london-theatre-guide/) covers that, and TKTS. London Theatre Geek's [date night shows](https://londontheatregeek.co.uk/features/date-night-shows-in-london) sorts the running shows into funny, romantic, short enough for dinner after and small theatres, with where to sit as a pair and the best current deal for two.
 
+### Alcotraz, Shoreditch
+
+*From £51 · 18+ with ID · Tuesday to Sunday*
+
+```venue-card
+What it is: A cocktail bar staged as a prison
+Price: From £51, with four cocktails
+How long: 1 hour 45
+Where: 127 Hackney Road
+Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&cmp=date-ideas-london
+```
+
+You both wear orange jumpsuits and smuggle in a bottle for the cast to mix. The actors talk to you throughout, so it suits a couple who like joining in better than a first date.
+
 ### Ronnie Scott's, Soho
 
 *47 Frith Street, W1D 4HT · main shows £40 to £65 · Late Late Show £12*
