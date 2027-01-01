@@ -514,7 +514,7 @@ A rat dangling from a clock face, painted in October 2019 on the door of a Trans
 
 ```venue-card
 Don't miss: Banksy, Basquiat and Warhol
-Price: From £16.90 online, under-7s free
+Price: From £16.90 online, under-4s free
 Opening times: Daily from 10am; closing varies, 5pm to 8pm
 Takes: 90 to 120 minutes
 Where: 1 Marble Arch, W1H 7EJ

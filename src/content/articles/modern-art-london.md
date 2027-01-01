@@ -327,7 +327,7 @@ Four of them make a walk of under half an hour from Green Park station:
 
 1. **Thaddaeus Ropac**, Ely House, 37 Dover Street, W1S 4NJ. An international dealer a few minutes from the station. Tuesday to Saturday, 10am to 6pm.
 2. **Alison Jacques**, 22 Cork Street, W1S 3NG. On the street of galleries behind the Royal Academy. Tuesday to Saturday, 11am to 6pm; Mondays by appointment.
-3. **Sadie Coles HQ**, 17 Savile Row, W1S 3PN. A London contemporary gallery since 1997, which also has rooms on Kingly Street and Bury Street. Nabuqi's *Hidden Breeze* runs to 27 February 2027; check which address it is at before you go.
+3. **Sadie Coles HQ**, 17 Savile Row, W1S 3PN. A London contemporary gallery since 1997, which also has rooms on Kingly Street and Bury Street. Nabuqi's *Hidden Breeze* runs to 27 February 2027.
 4. **Pilar Corrias**, 51 Conduit Street, W1S 2YT. Step-free with a lift. Tuesday to Friday 10am to 6pm, Saturday 11am to 6pm; Mondays by appointment.
 
 Gagosian and Hauser & Wirth are also free to walk into. White Cube's smaller space at Mason's Yard, SW1Y 6BU, is across Piccadilly in St James's. Lunch and shopping nearby are in our [Mayfair area guide](/articles/mayfair-area-guide/).
@@ -398,24 +398,24 @@ The Royal Academy is also open to 9pm on Saturdays until 31 January 2027. {until
 
 ## Modern art exhibitions on now and coming in 2027
 
-The museum-scale openings of the year, modern and older, are in [London Exhibitions 2027](/articles/london-exhibitions-2027/). These are the modern ones, by closing or opening date.
+The museum-scale openings of the year, modern and older, are in [London Exhibitions 2027](/articles/london-exhibitions-2027/). These are the modern ones: first those already open, by closing date, then those to come.
 
 | Dates | Exhibition | Where | Price |
 | --- | --- | --- | --- |
 | To 17 Jan 2027 | Ana Mendieta | Tate Modern | £18 {until=2027-01-17} |
 | To 17 Jan 2027 | Liz Larner: A hard line to bend | Camden Art Centre | Free {until=2027-01-17} |
-| 15 Jan to 28 Mar 2027 | CURRENTS | ICA | £7.50 {until=2027-03-28} |
 | To 14 Feb 2027 | Cecilia Vicuña: Living Threads | Whitechapel Gallery | Ticketed {until=2027-02-14} |
+| To 14 Mar 2027 | Nan Goldin: You Never Did Anything Wrong | Hayward Gallery | £19 {until=2027-03-14} |
+| To 14 Mar 2027 | Peggy Guggenheim in London | Royal Academy | £17 {until=2027-03-14} |
+| To 3 May 2027 | Julio Le Parc | Tate Modern | £15 {until=2027-05-03} |
+| 15 Jan to 28 Mar 2027 | CURRENTS | ICA | £7.50 {until=2027-03-28} |
 | 11 Feb to 23 May 2027 | Peter Blake: Pop Art Life | [National Portrait Gallery](/articles/national-portrait-gallery-guide/) | From £19 {until=2027-05-23} |
 | 11 Feb to 18 Apr 2027 | Pierre Alechinsky: In Paperland | Serpentine South | Free {until=2027-04-18} |
 | 25 Feb to 27 Jun 2027 | Monet: Painting Time | Tate Modern | £26 {until=2027-06-27} |
-| To 14 Mar 2027 | Nan Goldin: You Never Did Anything Wrong | Hayward Gallery | £19 {until=2027-03-14} |
-| To 14 Mar 2027 | Peggy Guggenheim in London | Royal Academy | £17 {until=2027-03-14} |
 | 16 Mar to 22 Aug 2027 | Matt Copson | Serpentine North | Free {until=2027-08-22} |
 | 17 Mar to 5 Sep 2027 | Through Holes in the Clouds | Whitechapel Gallery | Ticketed {until=2027-09-05} |
 | 18 Mar to 1 Aug 2027 | German Expressionism | [National Gallery](/articles/national-gallery-guide/) | Not yet published {until=2027-08-01} |
 | 26 Mar to 22 Aug 2027 | Sonia Boyce | Tate Britain | £18 {until=2027-08-22} |
-| To 3 May 2027 | Julio Le Parc | Tate Modern | £15 {until=2027-05-03} |
 | 26 May to 5 Sep 2027 | Adrian Piper: Selected Works | Serpentine South | Free {until=2027-09-05} |
 | 18 Sep to 12 Dec 2027 | Simone Leigh | Royal Academy | Not yet on sale |
 | From 7 Oct 2027 | David Hockney | Tate Britain | On sale in spring 2027 |
