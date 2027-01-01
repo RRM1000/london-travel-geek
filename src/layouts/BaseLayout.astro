@@ -234,15 +234,28 @@ const jsonLd = JSON.stringify(
     <script is:inline>
       (function () {
         var REL = "sponsored nofollow noopener";
+        // A browser extension may keep its own idea of rel (noreferrer on every
+        // outside link, say). Putting ours back at once, every time, made the
+        // two undo each other for ever and froze the tab. So: wait a moment,
+        // insist three times, then only add what is missing, then stop.
+        var tries = new WeakMap(), timer = 0;
         function enforce() {
+          timer = 0;
           document.querySelectorAll("a[data-affiliate]").forEach(function (a) {
-            if (a.getAttribute("rel") !== REL) a.setAttribute("rel", REL);
+            var n = tries.get(a) || 0, rel = a.getAttribute("rel") || "", want = REL;
+            if (n >= 3) want = REL.split(" ").reduce(function (r, t) {
+              return (" " + r + " ").indexOf(" " + t + " ") < 0 ? (r + " " + t).trim() : r;
+            }, rel);
+            if (rel === want || n >= 8) return;
+            tries.set(a, n + 1);
+            a.setAttribute("rel", want);
           });
         }
+        function soon() { if (!timer) timer = setTimeout(enforce, 250); }
         enforce();
         document.addEventListener("DOMContentLoaded", enforce);
         window.addEventListener("load", enforce);
-        new MutationObserver(enforce).observe(document.documentElement, {
+        new MutationObserver(soon).observe(document.documentElement, {
           subtree: true, childList: true, attributes: true,
           attributeFilter: ["rel"],
         });

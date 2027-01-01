@@ -664,6 +664,7 @@ const heroSlides = [
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let current = 0;
   let timer: number | undefined;
+  let inView = true;
 
   function show(n: number) {
     const prev = slides[current];
@@ -690,7 +691,7 @@ const heroSlides = [
 
   function schedule() {
     clearTimeout(timer);
-    if (still || slides.length < 2) return;
+    if (still || !inView || slides.length < 2) return;
     timer = window.setTimeout(() => (document.hidden ? schedule() : show(current + 1)), SHOW_MS);
   }
 
@@ -698,6 +699,14 @@ const heroSlides = [
     document.documentElement.style.setProperty("--hero-show", `${SHOW_MS}ms`);
     steps.forEach((step) => step.addEventListener("click", () => show(Number(step.dataset.step))));
     schedule();
+    // Once the hero has scrolled away, stop it: a slow computer was redrawing it unseen.
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting === inView) return;
+      inView = entry.isIntersecting;
+      hero?.classList.toggle("is-resting", !inView);
+      if (inView) show(current);
+      else clearTimeout(timer);
+    }).observe(hero!);
   }
 </script>
 
@@ -769,6 +778,10 @@ const heroSlides = [
   .hero__slide.is-active :global(img),
   .hero__slide.was-active :global(img) {
     animation: hero-zoom calc(var(--hero-show, 7000ms) + 1500ms) linear forwards;
+  }
+
+  .hero.is-resting * {
+    animation-play-state: paused !important;
   }
 
   @keyframes hero-zoom {
