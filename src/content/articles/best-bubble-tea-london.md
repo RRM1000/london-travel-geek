@@ -241,7 +241,7 @@ An **oolong** specialist. Wrap Your Lips Around This picks its roasted oolong as
 What to order: Mango iced tea with passion fruit boba
 Price: Around £6 to £7.50 a cup
 Ealing: Mon–Sat to 7:30pm, Sun to 6pm
-Selfridges: Fourth floor, to 10pm Mon–Fri
+Selfridges: Fourth floor, to 9pm Mon–Sat
 Where: Ealing Broadway Shopping Centre, W5 5JY, 3 min from Ealing Broadway
 Booking: nobookings
 Button: Visit the website | https://bubblemagik.com/

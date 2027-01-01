@@ -1,5 +1,5 @@
 ---
-title: "London Transport Museum: the Annual Pass, What's Inside, Hours and Christmas"
+title: "London Transport Museum: the Annual Pass, What's Inside and Opening Hours"
 seoTitle: "London Transport Museum: Tickets, Annual Pass, Hours"
 description: "London Transport Museum entry is a £27 annual pass, and under-18s go free. How the pass and the free timed ticket work, the galleries in order, the quiet times, the Christmas closure on 24 to 26 December, access and getting there."
 publishedAt: 2026-12-07
