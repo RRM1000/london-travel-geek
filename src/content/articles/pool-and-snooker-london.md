@@ -18,7 +18,7 @@ heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 faq:
   - q: "Where can I play pool in London?"
-    a: "Hurricane Room in King's Cross and Colindale, Rileys in Victoria, Shades in Deptford, Spots & Stripes in Southwark, the Mile End and Upton Park snooker centres, 1920 Bar in Clerkenwell and N1 Bar by London Bridge all hire tables. The Moretown Belle by St Katharine Docks has three and The Graduate in Greenwich two."
+    a: "Hurricane Room in King's Cross and Colindale, Rileys in Victoria, Shades in Deptford, Spots & Stripes in Southwark, the Mile End and Upton Park snooker centres, Poolhouse at Liverpool Street, 1920 Bar in Clerkenwell and N1 Bar by London Bridge all hire tables. The Moretown Belle by St Katharine Docks has three and The Graduate in Greenwich two."
   - q: "Do you need to be a member to play at a snooker club in London?"
     a: "It depends on the club. Hurricane Room, Shades and Spots & Stripes let non-members pay to play. Rileys Victoria asks you to join, which is free. The Mile End and Upton Park centres are members only, although a member can bring guests."
   - q: "How much does it cost to play snooker in London?"
@@ -26,7 +26,7 @@ faq:
   - q: "What is the difference between American and English pool?"
     a: "American pool is played on a larger table with bigger balls and pockets. English pool tables are smaller, which makes it the easier place to start."
   - q: "Can children play pool in London?"
-    a: "Yes, at some clubs and bars. Hurricane Room takes under-18s with an adult until 7pm. Boom Battle Bar and Lane7 are over-18s after 7pm, and Rileys Victoria and 1920 Bar are over-18s at all times."
+    a: "Yes, at some clubs and bars. Hurricane Room takes under-18s with an adult until 7pm, and Poolhouse takes ages 10 and over until 5pm on weekdays and 1pm at weekends. Boom Battle Bar and Lane7 are over-18s after 7pm, and Rileys Victoria and 1920 Bar are over-18s at all times."
 ---
 
 **To play pool in London, book a table at a snooker club or pool bar: guest rates start around £13 to £17 an hour for the whole table.** Full-size snooker is played mainly in the clubs. Several let you walk in and pay without joining.
@@ -35,6 +35,7 @@ faq:
 > - **Central, for a serious game:** [Hurricane Room King's Cross](#hurricane-room-kings-cross), with 10 snooker, 9 American and 6 English tables, open until 2am.
 > - **Full-size snooker:** [Upton Park](#upton-park-snooker-centre) has 15 full-size tables, and [Hurricane Room Colindale](#hurricane-room-colindale) has 14.
 > - **No membership:** [N1 Bar](#n1-bar-london-bridge) by London Bridge, £15 an hour a table, until 3am.
+> - **A night out with cocktails:** [Poolhouse](#poolhouse-liverpool-street) at Liverpool Street, 20 tables with games projected on to the cloth, from £15 a person an hour.
 > - **A club at a lower rate:** [Shades](#shades-deptford) in Deptford, £13 to £14 an hour for a guest, plus £3.50 each to get in.
 > - **A pub:** [the Moretown Belle](#the-moretown-belle-st-katharine-docks) by St Katharine Docks, three pool tables and 12 dartboards.
 > - **With children:** [Hurricane Room](#hurricane-room-kings-cross) before 7pm, with a grown-up.
@@ -58,6 +59,7 @@ For the rest of the night out, these three are pub games and pub crawls you can 
 | [Shades](#shades-deptford) | Deptford | 8 snooker, 8 American, 3 English | Guests £13 to £14, plus £3.50 each | Optional, £25 a year |
 | [Mile End centre](#mile-end-american-pool--snooker-centre) | Stepney Green | 3 snooker, 6 American | Ask the club | Members and their guests |
 | [Upton Park centre](#upton-park-snooker-centre) | Upton Park | 15 snooker and one ¾, 9 American | Ask the club | Members and their guests |
+| [Poolhouse](#poolhouse-liverpool-street) | Liverpool Street | 20 interactive pool | From £15 a person | None |
 | [1920 Bar](#1920-bar-clerkenwell) | Clerkenwell | 7 American | Shown when you book | None |
 | [N1 Bar](#n1-bar-london-bridge) | London Bridge | 5 American, 2 English | £15 | None |
 | [Rowans](#rowans-finsbury-park) | Finsbury Park | 14 electronic pool | Ask at the venue | None |
@@ -80,6 +82,9 @@ American pool has larger balls and pockets, and a game takes about 10 minutes. E
 
 ![The balls set out for the start of a frame on a snooker table, with the cue ball nearest the camera](../../assets/articles/pool-and-snooker-london/snooker-table.jpg)
 *The opening position on a snooker table. Photo: barfisch, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)*
+
+![Players at English pool tables in a busy pool hall, one lining up a shot](../../assets/articles/pool-and-snooker-london/english-pool-hall.jpg)
+*English pool, played with red and yellow balls. Photo: SMcCandlish, public domain.*
 
 ## Snooker clubs and pool halls
 
@@ -173,9 +178,6 @@ Button: The club's site | http://www.mileendsnooker.co.uk/
 
 A nine-ball and snooker room 150 metres from Stepney Green station, with seating round the tables and a kitchen serving halal burgers and chips. A table takes four people at most, and memberships are limited: call 020 7265 8506 for rates and to check one is free.
 
-![Players at English pool tables in a busy pool hall, one lining up a shot](../../assets/articles/pool-and-snooker-london/english-pool-hall.jpg)
-*English pool, played with red and yellow balls. Photo: SMcCandlish, public domain.*
-
 ### Upton Park Snooker Centre
 
 ```venue-card
@@ -191,6 +193,21 @@ Button: The club's site | http://www.uptonparksnooker.co.uk/
 The biggest snooker room on this page, with a bar, a lounge, hot food at any hour and waitress service to the tables. Juniors can join, and juniors and students pay reduced rates. Call 020 8471 3638 for current prices before you travel.
 
 ## Pool bars
+
+### Poolhouse, Liverpool Street
+
+```venue-card
+What it is: A two-floor pool bar with games projected on the tables
+Tables: 20 interactive pool tables
+Price: Off-peak from £15 a person for an hour; 40 minutes from £12.50 for 2 or 3 people
+Opening times: Mon and Tue noon to 11pm, Wed to midnight, Thu and Fri to 1am, Sat 11am to 1am, Sun 11am to 11pm
+Ages: 10 and over until 5pm weekdays and 1pm weekends, then 18+
+Where: 100 Liverpool Street, EC2M 2AT
+Booking: easy | Online for 2 to 12; walk-ins possible
+Button: The venue's site | https://www.pool.house/
+```
+
+The table tracks each shot, keeps the score and adjusts to how well you play, so a beginner can beat a regular. You pay per person here, not per table, which makes it dearer than a club for four players and easier on a mixed group. At peak times tables are meant for six or more, in sessions of 90 minutes or two hours. There are two bars and sharing plates, it doesn't take cash, and it adds 12.5% service to the bill.
 
 ### 1920 Bar, Clerkenwell
 
@@ -275,11 +292,8 @@ Pool as one part of a cheap, noisy night a few minutes from Finsbury Park statio
 - **Beginners:** English pool at Spots & Stripes, or a pub table.
 - **A cheap afternoon:** Hurricane Room Colindale before 6pm, especially with a student card.
 - **Families:** Hurricane Room before 7pm. Rileys and 1920 Bar are adults only.
-- **Groups:** 1920 Bar and N1 Bar, or Rowans if not everyone wants to play.
-- **Central London:** Rileys Victoria, Hurricane Room King's Cross, Spots & Stripes, Boom Battle Bar.
-
-![A break shot scattering the balls across the blue cloth of a pool table](../../assets/articles/pool-and-snooker-london/pool-break-shot.jpg)
-*The break. Photo: Kucharek, public domain.*
+- **Groups:** Poolhouse, 1920 Bar and N1 Bar, or Rowans if not everyone wants to play.
+- **Central London:** Poolhouse, Rileys Victoria, Hurricane Room King's Cross, Spots & Stripes, Boom Battle Bar.
 
 ## Watching snooker in London
 

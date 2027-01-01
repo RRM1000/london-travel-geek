@@ -44,7 +44,7 @@ faq:
 
 | If you are near… | What to play |
 | --- | --- |
-| **The City & Liverpool Street** | Fairgame City, Moonshine Saloon, Boom Battle Bar, Race Across The World |
+| **The City & Liverpool Street** | Poolhouse, Fairgame City, Moonshine Saloon, Boom Battle Bar, Race Across The World |
 | **Covent Garden & Leicester Square** | Bunga 90, Bat & Ball, Rocket Room |
 | **Canary Wharf** | THE CUBE, Fairgame |
 | **King's Cross & Bloomsbury** | Electric Shuffle, Flight Club, Bloomsbury Lanes, free table tennis |
@@ -337,6 +337,22 @@ Booking: ahead
 The brunch is endless pizza with Prosecco or beer and a live DJ. Group packages including activity, food and drink start at **£20 a head, off-peak, for two or more**.
 
 Battersea Power Station is on the Northern line extension.
+
+### Poolhouse, Liverpool Street
+
+*100 Liverpool Street, EC2M 2AT · interactive pool · from £15 a head*
+
+```venue-card
+What it is: Pool with games projected on to the table
+Price: From £15 a head an hour off-peak
+Group size: 2 to 12 online; tables meant for 6 or more at peak times
+Ages: 10 and over until 5pm weekdays and 1pm weekends, then 18+
+Where: 100 Liverpool Street, EC2M 2AT
+Booking: easy | Walk-ins possible
+Button: The venue's site | https://www.pool.house/
+```
+
+Twenty tables on two floors track every shot, keep the score and adjust to how well each person plays, so the one who plays every week doesn't win every game. There are two bars and sharing plates, and you can book a table just to eat and drink. Our [pool and snooker guide](/articles/pool-and-snooker-london/) has the cheaper halls, where you pay by the table.
 
 ### Fairgame, Canary Wharf and the City
 

@@ -315,7 +315,7 @@ Booking: ticket
 Button: Birthdays at Alcotraz | https://alcotraz.co.uk/locations/london/birthday-party/
 ```
 
-You bring a bottle, hide it from the warden or the sheriff, and the cast mix it into cocktails. At Alcotraz you can pay £11 for the birthday person to play a named character in the story.
+You bring a bottle, hide it from the warden or the sheriff, and the cast mix it into cocktails. At Alcotraz you can pay £11 for the birthday person to play a named character in the story. GetYourGuide also sells <a href="https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&amp;cmp=birthday-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Alcotraz</a> and <a href="https://www.getyourguide.com/activity/-t635288?partner_id=WWP7I0R&amp;cmp=birthday-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Moonshine Saloon</a>.
 
 ## Shows, cabaret and comedy
 
@@ -692,6 +692,8 @@ There are no scares, and teams of up to seven race each other through the same m
 
 - **A karaoke room:** Lucky Voice sells two-hour parties for ages 6 and over at £25, £30 with half a pizza each, or £35 with mocktails and a cake. They run on Sundays in Soho and Liverpool Street and Saturdays in Holborn, with 72 hours' notice.
 - **Virtual reality, ages 8 and over:** walk the Titanic in Camden for £19 (ages 8 to 15), or fight zombies as a team. Prices, ages and group sizes are in the [best VR experiences in London](/articles/best-vr-experiences-london/).
+- **Somewhere strange to explore:** [Absurd City](/articles/immersive-experiences-london/#absurd-city-westfield-london) at Westfield London is two floors of installations, from £21 plus booking fee, and under-13s need an adult (<a href="https://www.getyourguide.com/activity/-t1428803?partner_id=WWP7I0R&amp;cmp=birthday-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
+- **Photographs that look impossible:** the illusion rooms at the [Museum of Illusions](/articles/immersive-experiences-london/#museum-of-illusions-tottenham-court-road), from £29 and children £24 (<a href="https://www.getyourguide.com/activity/-t1314890?partner_id=WWP7I0R&amp;cmp=birthday-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>), or the [Paradox Museum](/articles/immersive-experiences-london/#paradox-museum-knightsbridge) in Knightsbridge (<a href="https://www.getyourguide.com/activity/-t746331?partner_id=WWP7I0R&amp;cmp=birthday-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
 - **Archery, ages 10 and over:** Junior Archery near London Bridge is £30 a head for an hour and a half, with a minimum charge of £360, which is twelve people.
 - **THE CUBE, ages 9 and over:** the television challenges, played in fours, from £34.06 for ages 9 to 17.
 - **Treetop ropes:** Go Ape in Battersea Park, from £28.95, with height limits of 1.2m and 1.4m for the two courses.

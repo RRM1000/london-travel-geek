@@ -101,6 +101,8 @@ For faster karts, a bungee jump or indoor skydiving, our guide to [adrenaline ac
 
 <div data-stay-strip></div>
 
+**Poolhouse at Liverpool Street is from £15 a head an hour off-peak** for pool with the games projected on to the table. At peak times the tables are meant for six or more, and the website takes groups of up to 12. Ordinary pool halls charge by the table, which is cheaper for a crowd: our [pool and snooker guide](/articles/pool-and-snooker-london/) has both.
+
 ### Bowling, cheaply
 
 **Bloomsbury Lanes charges by the lane, not the head: £45 an hour off-peak Sunday to Tuesday, £55 after 5pm on those days, £65 Wednesday to Saturday.** A lane takes six, so twelve people on two off-peak lanes is **£7.50 each**. The darts oche is £30 an hour on a real board.
@@ -116,6 +118,8 @@ For faster karts, a bungee jump or indoor skydiving, our guide to [adrenaline ac
 **Race Across The World: The Experience is £35 an adult with no booking fee**, teams of two to eight playing privately across the Square Mile over WhatsApp — three checkpoints, a virtual budget, **no public transport allowed**, five kilometres on foot.
 
 **The Crystal Maze LIVE Experience at Piccadilly Circus is from £47** for about 75 minutes on your feet, in teams of up to eight, so twelve splits into two teams.
+
+**[Alcotraz](/articles/immersive-experiences-london/#alcotraz-shoreditch-and-moonshine-saloon-aldgate) in Shoreditch is from £51**: a cocktail bar staged as a prison, where you hide your own spirits from the Warden and the cast mix them into four cocktails. It takes an hour and three quarters, runs Tuesday to Sunday, and is 18 and over with ID (<a href="https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&amp;cmp=stag-do-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
 
 **Monopoly Lifesized at 213–215 Tottenham Court Road is from £54 and closes in January 2027.** Teams cap at six, and it has a no-latecomers rule, which is a real risk with twelve people and one taxi running late.
 

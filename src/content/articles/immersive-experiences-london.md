@@ -74,6 +74,7 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **COME ALIVE!** | Earls Court | £58 | **In the pre-show, yes** |
 | **Twist Museum** | Oxford Circus | £24.50 + £2.50 fee | **Yes — all 80+ exhibits** |
 | **[Museum of Illusions](#museum-of-illusions-tottenham-court-road)** | Tottenham Court Rd | £29 | Yes, 70+ exhibits |
+| **[Paradox Museum](#paradox-museum-knightsbridge)** | Knightsbridge | £24 to £29 | Yes, you are in the pictures |
 | **Arcade Arena** | Lambeth | £30 | **Yes — three games** |
 | **Immersive Gamebox** | Several sites | £37 | Yes |
 | **[The Magician's Table](https://www.magicianstablelive.com/)** | Waterloo | £69 | Close-up magic at your table |
@@ -464,6 +465,23 @@ Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t13
 
 The exhibits are made for photographs, and one is a kaleidoscope you walk into. It is the London branch of an international chain and does much the same job as Twist Museum, one Tube stop away at Oxford Circus. Twist costs less for an adult, so pick one rather than both.
 
+### Paradox Museum, Knightsbridge
+
+*About 90 minutes · all ages, under-14s with an adult · opposite Harrods*
+
+```venue-card
+What it is: Illusion rooms, and an upside-down Tube carriage
+Price: About £24 to £29 by date; under-4s free
+How long: About 90 minutes
+Ages: All; under-14s with a paying adult
+Joining in: Yes, you are in the pictures
+Where: 90 Brompton Road, SW3 · Knightsbridge station
+Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t746331?partner_id=WWP7I0R&cmp=immersive-experiences-london
+```
+
+You stand, sit or hang in each room while somebody else takes the picture, so go with at least one other person. Most of it is wheelchair accessible, but the Zero Gravity Room is not. It is the third illusion museum in central London: choose this one if you are in Knightsbridge or South Kensington, and Twist or the Museum of Illusions if you are near Oxford Street.
+
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="immersive-experiences-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
@@ -577,7 +595,7 @@ Opening times: Daily 11am–8pm
 Ages: All; under-13s with an adult
 Where: Westfield London · White City
 Booking: ticket | Up to 40% off for booking early
-Button: Book tickets | https://london.wakethetiger.com/tickets
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1428803?partner_id=WWP7I0R&cmp=immersive-experiences-london
 ```
 
 The city is called Meridia, and a digital mascot named REX runs it. You wander two floors of installations and hidden rooms, 80,000 sq ft in all, or follow the story of an underground resistance. It is self-guided and non-linear. It opened on 15 October 2026.
@@ -586,7 +604,7 @@ The city is called Meridia, and a digital mascot named REX runs it. You wander t
 
 *Inside Absurd City.*
 
-The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours evenings need a separate ticket: arrive between 7pm and 9pm, with last drinks at 11pm. The venue is cashless.
+The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours evenings need a separate ticket: arrive between 7pm and 9pm, with last drinks at 11pm. The venue is cashless. [Wake The Tiger](https://london.wakethetiger.com/tickets), which runs it, sells the tickets and the After Hours evenings on its own site too.
 
 ![The Absurd City entrance inside Westfield London, a painted rainbow wall and a neon OPEN arrow above a corridor marked Department Store, Under New Management, beside a concrete facade with pipes and the Wake The Tiger sign](../../assets/articles/immersive-experiences-london/absurd-city-entrance.jpg)
 

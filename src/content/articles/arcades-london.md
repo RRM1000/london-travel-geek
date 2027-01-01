@@ -352,7 +352,7 @@ Hundreds of games on three floors, with a rollercoaster, drop tower, bumper cars
 *10 Stroud Green Road, N4 2DF · £1 entry before 7pm · Finsbury Park*
 
 ```venue-card
-What it is: Bowling alley with amusement arcades and 13 pool tables
+What it is: Bowling alley with amusement arcades and 14 pool tables
 Price: Entry £1; £5 after 7pm Friday and Saturday
 Opening times: Sun to Thu 10.30am to 12.30am, Fri and Sat to 2.30am
 Ages: Under-12s need an adult; under-18s leave by 10pm, or 7.30pm Fri and Sat; over-21s only after 7pm Fri and Sat

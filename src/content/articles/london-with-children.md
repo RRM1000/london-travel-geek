@@ -264,6 +264,34 @@ An indoor amusement park a minute from Camden Lock, on three levels: reception a
 
 *Babylon Park, Camden.*
 
+### Absurd City, Westfield London
+
+*From £21 plus booking fee · 3+ hours · White City*
+
+```venue-card
+Don't miss: Five districts of rooms to climb into and explore
+Price: From £21 plus booking fee
+Opening times: Daily 11am–8pm
+Good to know: Under-13s need an adult
+Where: Westfield London · White City
+Booking: ticket
+Button: Check dates on GetYourGuide | https://www.getyourguide.com/activity/-t1428803?partner_id=WWP7I0R&cmp=london-with-children
+```
+
+Two indoor floors of installations and hidden rooms by Wake The Tiger, whose first park is in Bristol. There is a story to follow or ignore, and no start time. Children with the energy for it can use the whole three hours; the [immersive experiences guide](/articles/immersive-experiences-london/#absurd-city-westfield-london) has the detail.
+
+![A giant banana-skin arch, a candy-striped tower and a ceiling of hanging kites inside Absurd City](../../assets/articles/immersive-experiences-london/absurd-city.jpg)
+
+*Inside Absurd City.*
+
+### The illusion museums, Oxford Street and Knightsbridge
+
+Three museums of optical illusions do much the same job, so pick the nearest:
+
+- **Twist Museum**, Oxford Circus: from £24.50, children £20, plus a £2.50 fee each (<a href="https://www.getyourguide.com/activity/-t901656?partner_id=WWP7I0R&amp;cmp=london-with-children" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
+- **Museum of Illusions**, Tottenham Court Road: from £29, children £24, family ticket £96.30 (<a href="https://www.getyourguide.com/activity/-t1314890?partner_id=WWP7I0R&amp;cmp=london-with-children" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
+- **Paradox Museum**, opposite Harrods: under-4s free, and under-14s need an adult (<a href="https://www.getyourguide.com/activity/-t746331?partner_id=WWP7I0R&amp;cmp=london-with-children" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
+
 ### Granary Square Fountains, King's Cross
 
 *Free · daylight hours, every day · King's Cross St Pancras*
