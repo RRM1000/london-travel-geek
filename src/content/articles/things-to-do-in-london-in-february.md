@@ -182,7 +182,7 @@ The dispute is with London Underground's drivers, over a four-day week and new w
 
 ## What's on in February 2027
 
-One evening pick a day, each at a different venue.
+One evening pick a day, each at a different venue. The arena gigs, Charli xcx and Kacey Musgraves among them, are in [London concerts 2027](/articles/london-concerts-2027/).
 
 <div data-listings-match="." data-exclude="open mic|weekly|insights|recital" data-cat="music,comedy,theatre,classical,dance" data-evening data-from="2027-02-01" data-to="2027-02-28" data-per-venue="1" data-per-day="1" data-limit="20" data-flat></div>
 

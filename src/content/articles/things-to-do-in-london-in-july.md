@@ -83,7 +83,7 @@ The first tour here pairs the Guard with entry to the State Rooms; the other two
 
 ## Hyde Park and the parks
 
-**BST Hyde Park has seven July nights.** The Strokes play on **2 July**, Billie Eilish on the **3rd**, Céline Dion on the **4th, 8th and 9th**, and Raye on the **10th and 11th**. Dion and the first Raye date are sold out, with waiting lists.
+**BST Hyde Park has seven July nights.** The Strokes play on **2 July**, Billie Eilish on the **3rd**, Céline Dion on the **4th, 8th and 9th**, and Raye on the **10th and 11th**. Dion and the first Raye date are sold out, with waiting lists. The stadium and O2 dates are in [London concerts 2027](/articles/london-concerts-2027/).
 
 ![A crowd in front of the BST Hyde Park stage, which is dressed as giant trees, with a singer on the big screen](../../assets/articles/london-music-festivals-2027/bst-hyde-park-crowd-tree-stage.jpg)
 

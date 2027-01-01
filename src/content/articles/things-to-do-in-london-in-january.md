@@ -199,7 +199,7 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 
 ### Still running
 
-**Van Eyck: The Portraits** at the National Gallery runs to 11 April, and **Julio Le Parc: Light. Colour. Action.** at Tate Modern to 3 May. **Yinka Shonibare and Thomas Gainsborough: A Conversation**, free at the National Gallery, runs to 7 February. The [best museums guide](/articles/best-museums-london/) lists the free ones, and [exhibitions and conventions](/articles/exhibitions-conventions-london/) has the trade shows at ExCeL and Olympia.
+**Van Eyck: The Portraits** at the National Gallery runs to 11 April, and **Julio Le Parc: Light. Colour. Action.** at Tate Modern to 3 May. **Yinka Shonibare and Thomas Gainsborough: A Conversation**, free at the National Gallery, runs to 7 February. What opens next, from Monet to Hockney, is in [London exhibitions 2027](/articles/london-exhibitions-2027/). The [best museums guide](/articles/best-museums-london/) lists the free ones, and [exhibitions and conventions](/articles/exhibitions-conventions-london/) has the trade shows at ExCeL and Olympia.
 
 ### The Royal Observatory, Greenwich
 
@@ -266,7 +266,7 @@ National Rail's [Christmas and New Year page](https://www.nationalrail.co.uk/tra
 
 ## What's on in January 2027
 
-One evening pick a day, each at a different venue.
+One evening pick a day, each at a different venue. The arena dates, and every stadium gig announced for the summer, are in [London concerts 2027](/articles/london-concerts-2027/).
 
 <div data-listings-match="." data-exclude="open mic|weekly|insights|recital" data-cat="music,comedy,theatre,classical,dance" data-evening data-from="2027-01-01" data-to="2027-01-31" data-per-venue="1" data-per-day="1" data-limit="20" data-flat></div>
 

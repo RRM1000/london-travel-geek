@@ -27,7 +27,15 @@ heroImage: "../../assets/articles/wembley-stadium-arena-guide/olympic-steps.jpg"
 heroImageAlt: "Wembley Stadium's glass front and arch seen from the foot of the Olympic Steps under a blue sky, with zone signs on the plaza"
 ---
 
-> 💡 **The Short Version:** London's biggest 2027 gigs so far are **Harry Styles** at Wembley (25, 27 and 28 August), **U2** at Tottenham Hotspur Stadium (18, 19, 22 and 25 June, the tour's only UK venue), **Sam Fender** at Wembley (18 and 20 June and 2 September), **Noah Kahan** at Wembley (23 to 25 July), **Foo Fighters** at Wembley (9 and 11 September), **Slipknot** at Wembley (3 July, the band's only UK and European show of the tour) and **Fontaines D.C.** at London Stadium (9 July). Tottenham also has **Fall Out Boy** (5 June), **Karol G** (6 July) and **Stray Kids** (13 July). In the parks, BST Hyde Park has **Bon Jovi**, **Muse**, **The Strokes**, **Billie Eilish** (sold out bar a few Roof Garden tickets), **Céline Dion** (three nights, all sold out) and **Raye** (sold out, plus an extra date), **Dermot Kennedy** plays Crystal Palace Park, and All Points East has **The Chemical Brothers** and **Phoebe Bridgers**. Indoors, **Olivia Rodrigo** plays eleven nights at The O2 between 5 April and 10 May. **Tickets go to presales first**, usually two to four days before general sale, so sign up with the artist and the venue as soon as a tour is announced.
+> 💡 **The Short Version:** The biggest London concerts announced for 2027:
+> - **Wembley Stadium:** Sam Fender (18 and 20 June, 2 September), Slipknot (3 July), Noah Kahan (23 to 25 July), **Harry Styles** (25, 27 and 28 August) and Foo Fighters (9 and 11 September).
+> - **Tottenham Hotspur Stadium:** Fall Out Boy (5 June), **U2** (18, 19, 22 and 25 June, the tour's only UK venue), Karol G (6 July) and Stray Kids (13 July).
+> - **London Stadium:** Fontaines D.C. (9 July).
+> - **Parks:** BST Hyde Park has Bon Jovi, Muse, The Strokes, Billie Eilish, Céline Dion and Raye between 24 June and 11 July. Billie Eilish, Céline Dion and Raye's first night are sold out, bar a few Roof Garden tickets for Billie Eilish. Crystal Palace Park has Dermot Kennedy (2 July), and All Points East has The Chemical Brothers (20 August) and Phoebe Bridgers (27 August).
+> - **The O2:** **Olivia Rodrigo** plays eleven nights between 5 April and 10 May, and the Backstreet Boys twenty in June and August.
+> - **Tickets go to presales first**, usually two to four days before general sale, so sign up with the artist and the venue as soon as a tour is announced.
+
+**Jump to:** [stadiums and parks](#stadium-and-park-gigs) · [January](#january) · [February](#february) · [March](#march) · [April](#april) · [May](#may) · [June](#june) · [July](#july) · [August and September](#august-and-september) · [October and November](#october-and-november) · [December](#december) · [tickets](#getting-tickets) · [getting home](#getting-there-and-home)
 
 ## Stadium and park gigs
 
@@ -63,7 +71,7 @@ heroImageAlt: "Wembley Stadium's glass front and arch seen from the foot of the 
 
 BST and All Points East will add more headliners through the winter. Their age rules, bag limits and the rest of London's festival summer are in our [London music festivals 2027 guide](/articles/london-music-festivals-2027/).
 
-## Arena and concert hall gigs by month
+## Upcoming concerts in London's arenas, month by month
 
 The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below goes to the venue's own page for the show, which hands over to the ticket seller. The O2 turns 20 in 2027, and Maisie Peters, David Guetta, the Backstreet Boys, SOMBR, Santana, Kings of Leon, Jack Johnson, Pet Shop Boys, alt-J, Jamiroquai, Jorja Smith and Jennifer Lopez are among the acts in its birthday series. The Teenage Cancer Trust's week of shows at the Royal Albert Hall, curated in 2027 by Garbage's Shirley Manson, runs from 15 to 21 March.
 

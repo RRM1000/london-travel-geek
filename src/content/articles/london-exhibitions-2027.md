@@ -9,7 +9,7 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Central_Hall,_National_
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/2.0/
 publishedAt: 2026-11-16
-updatedAt: 2026-12-15
+updatedAt: 2027-01-01
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -29,14 +29,27 @@ faq:
     a: "7 October 2027 to 20 February 2028. Tate says tickets go on sale in spring 2027; the price has not been announced."
 ---
 
-> 💡 **The Short Version:** The year's biggest ticketed shows are **Monet: Painting Time** at Tate Modern (**25 February to 27 June**, £26), **German Expressionism** at the National Gallery (**18 March to 1 August**), **Mary Cassatt** at the National Portrait Gallery (**11 March to 13 June**), **Rembrandt** at the Royal Academy (**9 April to 19 September**, £17), **Thomas Gainsborough** at Tate Britain for his 300th anniversary (**20 May to 10 October**), and **David Hockney** at Tate Britain from **7 October**. The **Bayeux Tapestry** stays at the British Museum until **11 July**, sold out to 31 March. **Most shows from May onwards have no price yet.** The **National Gallery's Catharina van Hemessen**, **Frankenthaler and Bassano** and **every Serpentine show** are free.
+> 💡 **The Short Version:** The biggest London exhibitions of 2027, in the order they open:
+> - **Monet: Painting Time**, Tate Modern, **25 February to 27 June**, £26.
+> - **Mary Cassatt**, National Portrait Gallery, **11 March to 13 June**.
+> - **German Expressionism**, National Gallery, **18 March to 1 August**.
+> - **Rembrandt**, Royal Academy, **9 April to 19 September**, £17.
+> - **Thomas Gainsborough**, Tate Britain, **20 May to 10 October**, for his 300th anniversary.
+> - **David Hockney**, Tate Britain, from **7 October**.
+> - **Already open:** the **Bayeux Tapestry** stays at the British Museum until **11 July**, sold out to 31 March.
+> - **Free:** Catharina van Hemessen, and Frankenthaler and Bassano, both at the National Gallery, and every Serpentine show.
 
-## Already open and running into 2027
+**Jump to:** [January](#exhibitions-in-london-in-january-2027) · [February](#february) · [March](#march) · [April](#april) · [May](#may) · [June and July](#june-and-july) · [September and October](#september-and-october) · [November](#november) · [by museum](#2027-exhibitions-by-museum) · [tickets](#how-tickets-work)
+
+## Exhibitions in London in January 2027
+
+**These shows were all open at the start of January 2027, listed by the day they close.** Renoir and Love at the National Gallery, Painting the French Riviera at the Royal Academy and Korea at the British Museum all finish on **31 January**.
 
 | Until | Exhibition | Venue | Tickets |
 |---|---|---|---|
-| 3 Jan | **Frida: The Making of an Icon** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon): £25, concessions available; open to 9pm on 27, 28, 29 and 31 December and 3 January {until=2027-01-03} |
-| 10 Jan | **The Music is Black: A British Story** | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story): £22.50 weekdays, £24.50 weekends {until=2027-01-10} |
+| 3 Jan | **Frida: The Making of an Icon** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon): £25, concessions available; open to 9pm on 3 January {until=2027-01-03} |
+| 10 Jan | **The Music is Black: A British Story** | [V&A East Museum](/articles/v-and-a-east-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story): £22.50 weekdays, £24.50 weekends {until=2027-01-10} |
+| 10 Jan | **Rising Voices: Contemporary Art from Asia, Australia and the Pacific** | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific): £17 {until=2027-01-10} |
 | 17 Jan | **Ana Mendieta** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta): £18 {until=2027-01-17} |
 | 17 Jan | **Winston Taylor Photo Portrait Prize 2026** | [National Portrait Gallery](/articles/national-portrait-gallery-guide/) | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): £10 Monday to Thursday, £12 Friday to Sunday {until=2027-01-17} |
 | 31 Jan | **Painting the French Riviera**, from Monet and Matisse to Picasso and Klein | [Royal Academy](/articles/royal-academy-of-arts-guide/) | [Royal Academy](https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera): £24 to £26; Friends of the RA go free {until=2027-01-31} |
@@ -137,7 +150,37 @@ faq:
 | 11 Nov 2027 to 16 Apr 2028 | **Edvard Munch**, his "soul paintings", organised with the MUNCH museum | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/edvard-munch) |
 | 18 Nov 2027 to 23 Apr 2028 | **The Tudors**, Tate's first show of Tudor art in 30 years | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-tudors) |
 
-Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)). The **London Museum** opened its new home in Smithfield on **28 November 2026**, with free entry and booking recommended for the first weeks ([London Museum](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/)). Its underground Vaults open in spring 2027 with a free exhibition, *Londinium: The Making of a Roman City*; our [London Museum guide](/articles/london-museum-guide/) has the details.
+Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)).
+
+## 2027 exhibitions by museum
+
+### British Museum exhibitions 2027
+
+The **Bayeux Tapestry** is the British Museum's big exhibition of 2027, in Room 30 until **11 July**. Adults pay £33 and under-16s go free with an adult. Tickets to 31 March are sold out, and those for April to July go on sale in early 2027. **Korea** (£20, or £18 off-peak) closes on **31 January**, and **Multiplied Wonders: Italian Renaissance Woodcuts** is free until **21 March**. The [British Museum guide](/articles/british-museum-guide/) has the free galleries and the room closures.
+
+### National Gallery exhibitions 2027
+
+| Dates | Exhibition | Price |
+|---|---|---|
+| To 31 Jan | **Renoir and Love** | £20 to £25 |
+| To 7 Feb | **Yinka Shonibare and Thomas Gainsborough** | Free |
+| To 11 Apr | **Van Eyck: The Portraits** | £18 |
+| 4 Mar to 30 May | **Catharina van Hemessen** | Free |
+| 18 Mar to 1 Aug | **German Expressionism** | Not yet published |
+| 22 May to 5 Sept | **Collected** | Pay what you wish |
+| 17 June to 5 Sept | **Frankenthaler and Bassano** | Free |
+| 2 Oct 2027 to 30 Jan 2028 | **Piero della Francesca** | Not yet published |
+
+Under-18s go free to Renoir and Van Eyck. Hours and entrances are in the [National Gallery guide](/articles/national-gallery-guide/).
+
+### The other big museums
+
+- **[Tate Modern](/articles/tate-modern-guide/):** Julio Le Parc (to 3 May), Monet (from 25 February), Ink (from 22 April), Baya (from 10 June), Nalini Malani (from 1 July), Lynda Benglis (from 30 September) and Edvard Munch (from 11 November).
+- **[Tate Britain](/articles/tate-britain-guide/):** Vanessa Bell and Duncan Grant (to 11 April), Sonia Boyce (from 26 March), Gainsborough (from 20 May), Hockney (from 7 October) and The Tudors (from 18 November).
+- **[V&A](/articles/v-and-a-guide/):** Constantinople to Istanbul (to 9 May), Punk to Pop (from 13 March), Sculpture in Clay (from 29 May) and Chintz (from 18 September). South Asia Now is at [V&A East Museum](/articles/v-and-a-east-guide/) from 24 April.
+- **[Royal Academy](/articles/royal-academy-of-arts-guide/):** Peggy Guggenheim (to 14 March), Rembrandt (from 9 April) and Simone Leigh (from 18 September).
+- **[National Portrait Gallery](/articles/national-portrait-gallery-guide/):** Peter Blake (from 11 February), Mary Cassatt (from 11 March), the Portrait Award (from 24 June), Writers (from 15 July) and Frank Auerbach (from 14 October).
+- **[London Museum](/articles/london-museum-guide/):** the new home in Smithfield opened on 28 November 2026, with free entry. Its underground Vaults open in spring 2027 with a free exhibition, *Londinium: The Making of a Roman City*.
 
 <div data-stay-strip></div>
 
@@ -160,4 +203,4 @@ Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, 
 - 🏟️ **[London Sporting Events 2027](/articles/london-sporting-events-2027/)** and 🎤 **[London Concerts 2027](/articles/london-concerts-2027/)**: the rest of the year's big dates
 - 📅 **[Major Events Calendar](/whats-on/big-events/)**: the big gigs, sport and shows by month
 
-*Dates and prices as published by each museum and gallery on 15 December 2026.*
+*Dates and prices as published by each museum and gallery on 15 December 2026, and by the V&A on 1 January 2027.*
