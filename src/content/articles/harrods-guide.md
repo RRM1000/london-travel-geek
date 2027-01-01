@@ -1,7 +1,7 @@
 ---
 title: "Harrods: Opening Hours, the Food Halls, Afternoon Tea, Dress Code and Tax-Free Shipping"
 seoTitle: "Harrods London: Hours, Food Halls, Dress Code & Tips"
-description: "Harrods is open 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday. The Food Halls, afternoon tea at The Georgian (£87), the restaurants, the dress code, Christmas, the sales and tax-free shipping."
+description: "Harrods is open 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday. The Food Halls, afternoon tea at The Georgian (£87), the restaurants, the dress code, the sales and tax-free shipping."
 publishedAt: 2026-12-07
 updatedAt: 2027-01-01
 reviewBy: 2027-03-28
@@ -122,7 +122,7 @@ The **Toys** department has Harrods' own bears, LEGO and Jellycat, and Jellycat 
 *Prices from The Georgian's menus, as linked from its page on 27 November 2026.*
 
 - **Hours:** 11.30am–9pm Monday to Saturday, 12pm–8pm on Sunday. **Final afternoon tea seating 7pm**, or **6pm on Sunday**.
-- **Book:** [The Georgian on SevenRooms](https://www.sevenrooms.com/reservations/thegeorgianuk). Harrods lists it as taking walk-ins too, but December weekends fill.
+- **Book:** [The Georgian on SevenRooms](https://www.sevenrooms.com/reservations/thegeorgianuk). Harrods lists it as taking walk-ins too, but weekends before Christmas fill.
 - **Cheaper:** a **cream tea** at The Georgian or at Harrods Café.
 
 For how it compares with the Ritz, Fortnum's and the hotel teas, see our [afternoon tea guide](/articles/best-afternoon-tea-london/).
@@ -163,7 +163,7 @@ Pay by card: the card reader shows the exchange rate, and Harrods' Bureau de Cha
 
 **Santa:** Harrods no longer runs its Christmas grotto.
 
-**The sales:** Harrods' online "Seasonal Reductions" were at up to 30% off on 25 November 2026, and its 2025 winter sale took up to 60% off selected lines. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has what is on sale across London and until when.
+**The sales:** Harrods' 2025 winter sale took up to 60% off selected lines. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has what is on sale across London and until when.
 
 ---
 

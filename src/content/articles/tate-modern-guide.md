@@ -3,7 +3,7 @@ title: "Tate Modern: Free Entry, Exhibitions, Opening Hours and the Level 10 Vie
 seoTitle: "Tate Modern London: Exhibitions, Hours & What to See"
 description: "How to visit Tate Modern: free entry, 2026–2027 exhibition dates and prices, the Tarek Atoui Turbine Hall commission, late opening on Fridays and Saturdays, the free displays by level and the Level 10 view."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-04
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -27,7 +27,7 @@ faq:
   - q: "Is the Level 10 viewing level at Tate Modern free?"
     a: "Level 10 is the top floor of the Blavatnik Building, a café with views across the Thames to St Paul's Cathedral, and Tate lists the view among its free things to do. It is reached by lift from Levels 0 to 4. It is open Sunday to Thursday 10:00 to 17:00 and Friday and Saturday 10:00 to 21:00."
   - q: "How much are Tate Modern exhibition tickets?"
-    a: "Adult tickets are £25 for Frida: The Making of an Icon, £20 for Light and Magic, £18 for Ana Mendieta and £15 for Julio Le Parc. Monet: Painting Time, from 25 February 2027, is £26. People aged 16 to 25 can join Tate Collective for £5 tickets."
+    a: "Adult tickets are £20 for Light and Magic, £18 for Ana Mendieta, which ends on 17 January 2027, and £15 for Julio Le Parc. Monet: Painting Time, from 25 February 2027, is £26. People aged 16 to 25 can join Tate Collective for £5 tickets."
   - q: "Can you take a suitcase or large bag into Tate Modern?"
     a: "No. Bags larger than 55 x 40 x 20 cm are not allowed in the building, and the Natalie Bell Building cloakroom has closed. Lockers on Level 0 of the Blavatnik Building cost £4, £6 or £8 and do not take cash."
   - q: "How do you get to Tate Modern from St Paul's?"
@@ -36,7 +36,7 @@ faq:
 
 > 💡 **The Short Version:**
 > - **Entry is free, with no booking for the collection.** Open Sunday to Thursday 10:00 to 18:00 and **Friday and Saturday 10:00 to 21:00**; last entry is 30 minutes before closing. Closed 24 to 26 December.
-> - **Paid exhibitions:** **Frida: The Making of an Icon** to 3 January 2027 (£25), **Ana Mendieta** to 17 January (£18), **Light and Magic** to 21 February (£20) and **Julio Le Parc** to 3 May 2027 (£15). **Monet: Painting Time** follows from 25 February (£26). Members go free; 16 to 25s pay £5 with Tate Collective; up to four children aged 11 and under go free per adult.
+> - **Paid exhibitions:** **Ana Mendieta** to 17 January 2027 (£18), **Light and Magic** to 21 February (£20) and **Julio Le Parc** to 3 May 2027 (£15). **Monet: Painting Time** follows from 25 February (£26). **Frida** ends on 3 January. Members go free; 16 to 25s pay £5 with Tate Collective; up to four children aged 11 and under go free per adult.
 > - **The Turbine Hall** holds the free Hyundai Commission, **Tarek Atoui: Hold**, to 11 April 2027.
 > - **Level 10** at the top of the Blavatnik Building looks across the Thames to St Paul's. Take the lift from Levels 0 to 4; it is open until 17:00 Sunday to Thursday and 21:00 Friday and Saturday.
 > - **Allow two to three hours** for the free displays and the Turbine Hall, and add an hour for each exhibition.
@@ -69,7 +69,7 @@ You can also walk in through the Corner café on the north riverside side from 1
 
 The Hyundai Commission is **Tarek Atoui: Hold**, free and open to **11 April 2027**. Atoui, a sound artist and composer, has filled the hall with instruments played by wind and machine: bamboo pipes channelling air through Chinese and Southeast Asian shengs, Korean drums struck by mechanised mallets, Uzbek karnai horns, and textiles up to 30 metres long that move with the air currents. Microphones sample the sound and software replays it, so it changes through the day. You can sit or lie on stones along the floor and feel them vibrate.
 
-Musicians play the installation in a series of live sessions, free with a ticket. The next are on 11 December and 15 January; the [live programme page](https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui) lists the line-ups and booking links.
+Musicians play the installation in a series of live sessions, free with a ticket. The next is on 15 January 2027; the [live programme page](https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui) lists the line-ups and booking links.
 
 ---
 
@@ -79,8 +79,8 @@ A ticket gives you the exhibition only; the collection stays free. Prices are th
 
 | Exhibition | Dates | Adult | Concession | What it covers |
 | --- | --- | ---: | ---: | --- |
-| **[Frida: The Making of an Icon](https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon)** | to 3 Jan 2027 | £25 | Available | Over 30 works by Frida Kahlo, with more than 200 works by artists she influenced, and a closing section on "Fridamania" with over 200 commercial objects. Level 3, Natalie Bell Building. |
-| **[Ana Mendieta](https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta)** | to 17 Jan 2027 | £18 | £17 | The first in-depth UK show of her work in over ten years, built around the Silueta Series, in which she recorded the body's presence and absence in fire, water and flowers. Level 2, Blavatnik Building. |
+| **[Frida: The Making of an Icon](https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon)** | to 3 Jan 2027 | £25 | Available | Over 30 works by Frida Kahlo, with more than 200 works by artists she influenced, and a closing section on "Fridamania" with over 200 commercial objects. Level 3, Natalie Bell Building. {until=2027-01-03} |
+| **[Ana Mendieta](https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta)** | to 17 Jan 2027 | £18 | £17 | The first in-depth UK show of her work in over ten years, built around the Silueta Series, in which she recorded the body's presence and absence in fire, water and flowers. Level 2, Blavatnik Building. {until=2027-01-17} |
 | **[Light and Magic: The Birth of Art Photography](https://www.tate.org.uk/whats-on/tate-modern/light-and-magic)** | to 21 Feb 2027 | £20 | £19 | Over 200 prints by more than 80 artists, from Seoul to Sydney, on pictorialism as a global movement. |
 | **[Julio Le Parc: Light. Colour. Action.](https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc)** | to 3 May 2027 | £15 | £13 | Seven decades of work by the Argentinian-born artist, including interactive installations and shimmering light sculptures. |
 | **[Monet: Painting Time](https://www.tate.org.uk/whats-on/tate-modern/monet)** | 25 Feb – 27 Jun 2027 | £26 | £25 | Opens after Light and Magic closes. |
@@ -94,9 +94,9 @@ Tate's discounts for these tickets:
 - **Universal Credit and Pension Credit** recipients pay £5 for each exhibition.
 - **Art Pass** holders get 50% off.
 
-**Relaxed Hours**, a quieter session, run from 10:00 to 11:00 on the third Tuesday of each month, starting 17 November, for Frida, Light and Magic, Le Parc and (to 15 December) Mendieta.
+**Relaxed Hours**, a quieter session, run from 10:00 to 11:00 on the third Tuesday of each month for Light and Magic and Le Parc.
 
-If you want lunch with the exhibition, Frida has a **£64 ticket** that includes two courses in the Level 6 Restaurant (exhibition entry at 10:45, 11:15, 12:45 or 13:15), and a **£39 ticket with a cocktail** on Friday and Saturday evenings (entry at 18:00 or 18:30).
+If you want lunch with the exhibition, Frida has a **£64 ticket** that includes two courses in the Level 6 Restaurant (exhibition entry at 10:45, 11:15, 12:45 or 13:15), and a **£39 ticket with a cocktail** on Friday and Saturday evenings (entry at 18:00 or 18:30). {until=2027-01-03}
 
 ---
 
@@ -140,7 +140,7 @@ For other views without a ticket, see our [best views in London](/articles/best-
 
 ## Late openings and events
 
-Tate Modern stays open until 21:00 on Fridays and Saturdays, and the galleries are quieter in the evening. The **Corner** bar and café on Level 1 of the Natalie Bell Building stays open until 23:00 Tuesday to Saturday and runs music nights. Natural Jazz with Voices Radio is free on the first Friday of the month (next on 4 December). Check the [Corner page](https://www.tate.org.uk/visit/tate-modern/corner) for new dates.
+Tate Modern stays open until 21:00 on Fridays and Saturdays, and the galleries are quieter in the evening. The **Corner** bar and café on Level 1 of the Natalie Bell Building stays open until 23:00 Tuesday to Saturday and runs music nights. Natural Jazz with Voices Radio is free on the first Friday of the month. Check the [Corner page](https://www.tate.org.uk/visit/tate-modern/corner) for new dates.
 
 ---
 

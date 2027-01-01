@@ -3,8 +3,8 @@ title: "King's Cross Area Guide: Coal Drops Yard, the British Library and the Ca
 seoTitle: "King's Cross Guide: Coal Drops Yard, Platform 9¾, Canal"
 description: "Coal Drops Yard, Granary Square, the British Library's free Treasures Gallery, Platform 9¾ and the 30-minute canal walk to Camden, plus the two stations."
 publishedAt: 2026-08-16
-updatedAt: 2026-12-27
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-02-09
 sites:
   - london
 canonicalSite: london
@@ -129,7 +129,9 @@ The centre of the redevelopment. **Granary Square has more than a thousand chore
 
 *Coal Drops Yard's upper level.*
 
-The King's Cross Winter Market fills Granary Square to 3 January 2027; details are in our [London Christmas markets guide](/articles/christmas-markets-london/). {until=2027-01-03}
+From 18 January to 14 March 2027 the estate runs its **[Season of Wellbeing](https://www.kingscross.co.uk/event/kings-cross-season-of-wellbeing)**, with saunas, snow, art, yoga and breathwork. The Great British Sauna Festival is in Lewis Cubitt Square from 22 January to 8 February. {until=2027-03-14}
+
+**[Intelligences at the AI.Exchange](https://www.kingscross.co.uk/event/ai-exchange)** is a free interactive gallery about artificial intelligence in Google's Platform 37 building, open until 31 August 2027. {until=2027-08-31}
 
 ### The two stations
 
@@ -272,7 +274,7 @@ Rack after rack of hand-picked vintage clothing from around the world. Bring you
 
 *Lewis Cubitt Square, a short walk north · [Lightroom](https://lightroom.uk/)*
 
-A four-storey room of floor-to-ceiling projection and sound, designed by Haworth Tompkins as a sister venue to the Bridge Theatre. **David Bowie: You're Not Alone** runs to 10 April 2027, the Aardman show **Larger Than Life** to 21 February, and a Henri Matisse show opens on 27 January. The foyer café-bar is run with St. John. Our [immersive experiences guide](/articles/immersive-experiences-london/) has the ticket prices.
+A four-storey room of floor-to-ceiling projection and sound, designed by Haworth Tompkins as a sister venue to the Bridge Theatre. **David Bowie: You're Not Alone** runs to 10 April 2027, the Aardman show **Larger Than Life** to 21 February, and the Henri Matisse show **Joy** from 27 January to 8 May. The foyer café-bar is run with St. John. Our [immersive experiences guide](/articles/immersive-experiences-london/) has the ticket prices.
 
 ## Where to eat and drink
 

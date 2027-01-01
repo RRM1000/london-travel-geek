@@ -1,10 +1,10 @@
 ---
 title: "The London Cable Car (IFS Cloud Cable Car): Tickets, the Glass Floor, Night Rides and Hours"
 seoTitle: "London Cable Car (IFS Cloud): Tickets, Prices, Hours"
-description: "The London Cable Car crosses the Thames from the O2 to the Royal Docks in up to 10 minutes, 90 metres up. A round trip is from £13.50 online, one way £7. The glass floor, Fast Track, night rides to 11pm on Saturdays, and Christmas hours."
+description: "The London Cable Car crosses the Thames from the O2 to the Royal Docks in up to 10 minutes, 90 metres up. A round trip is from £13.50 online, one way £7. The glass floor, Fast Track, night rides to 11pm on Saturdays, and opening hours."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london
@@ -33,7 +33,7 @@ faq:
   - q: "How long is the cable car ride?"
     a: "Up to 10 minutes each way, depending on how busy it is and the weather. A round trip, staying in the cabin, is about 20 minutes. Cars arrive every 30 seconds."
   - q: "What are the London Cable Car opening hours?"
-    a: "08:00 to 21:00 Monday to Thursday, 09:00 to 22:00 on Friday, 09:00 to 23:00 on Saturday and 09:00 to 21:00 on Sundays and bank holidays. At Christmas 2026 it runs 09:00 to 21:00 on 21 to 23 and 26 to 30 December and on 1 January, 10:00 to 18:00 on 24 December and 09:00 to 22:30 on 31 December, and is closed on 25 December."
+    a: "08:00 to 21:00 Monday to Thursday, 09:00 to 22:00 on Friday, 09:00 to 23:00 on Saturday and 09:00 to 21:00 on Sundays and bank holidays. It is closed on 25 December."
   - q: "Can you get off at the other side and come back?"
     a: "Yes, on a round-trip ticket. You can stay in the cabin and ride straight back, or get off at the far terminal and return any time the same day. The Glass Floor Experience is the exception: it is a continuous round trip."
   - q: "Is the London Cable Car wheelchair accessible?"
@@ -42,7 +42,7 @@ faq:
     a: "No. Pay-as-you-go journeys on the cable car do not count towards TfL's daily or weekly caps, and you cannot top up an Oyster card at the terminals."
 ---
 
-> 💡 **The Short Version:** the London Cable Car (the IFS Cloud Cable Car until 2026) is a TfL gondola across the Thames between **Greenwich Peninsula, five minutes from the O2**, and the **Royal Docks**, by ExCeL. It rises to **90 metres** and takes **up to 10 minutes** each way. A round trip is **from £13.50 online** (child from £6.75) and one way is **£7** (7 December 2026); <a href="https://www.getyourguide.com/activity/-t786079?partner_id=WWP7I0R&amp;cmp=ifs-cloud-cable-car-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">book the London Cable Car on GetYourGuide</a> or on TfL's own ticket site. What decides a visit is the hour: it **runs until 23:00 on Saturdays** and 22:00 on Fridays, so in December you can ride over the lit-up city after dark.
+> 💡 **The Short Version:** the London Cable Car (the IFS Cloud Cable Car until 2026) is a TfL gondola across the Thames between **Greenwich Peninsula, five minutes from the O2**, and the **Royal Docks**, by ExCeL. It rises to **90 metres** and takes **up to 10 minutes** each way. A round trip is **from £13.50 online** (child from £6.75) and one way is **£7** (7 December 2026); <a href="https://www.getyourguide.com/activity/-t786079?partner_id=WWP7I0R&amp;cmp=ifs-cloud-cable-car-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">book the London Cable Car on GetYourGuide</a> or on TfL's own ticket site. What decides a visit is the hour: it **runs until 23:00 on Saturdays** and 22:00 on Fridays, so in winter you can ride over the lit-up city after dark.
 
 Dates and prices through GetYourGuide:
 
@@ -99,7 +99,7 @@ The cabins climb to **90 metres** over the river. TfL lists **St Paul's, the Ghe
 
 ### At night
 
-TfL keeps the cable car open later than most London attractions: **until 22:00 on Fridays and 23:00 on Saturdays**, and 21:00 on other days. In December it is dark well before the last cars, so every evening ride is a night ride over the lit-up Docklands, the O2 and the river. TfL allows picnics and non-alcoholic drinks in the cabins.
+TfL keeps the cable car open later than most London attractions: **until 22:00 on Fridays and 23:00 on Saturdays**, and 21:00 on other days. In winter it is dark well before the last cars, so every evening ride is a night ride over the lit-up Docklands, the O2 and the river. TfL allows picnics and non-alcoholic drinks in the cabins.
 
 ### The Glass Floor Experience
 
@@ -119,7 +119,7 @@ Next to the Greenwich Peninsula terminal, the London Cable Car Experience is a f
 
 - **For the price:** an off-peak round trip booked a week ahead gets the largest online discount, up to 30%.
 - **For the queue:** Fast Track skips it. At busy times you will share a car unless you pay for one.
-- **For the view:** after dark, which in December is every ride from late afternoon to closing time. Saturday's 23:00 close gives the longest evening.
+- **For the view:** after dark, which in December and January is every ride from late afternoon to closing time. Saturday's 23:00 close gives the longest evening.
 - **The weather:** TfL may stop the cable car in very strong winds, lightning nearby or extreme heat. Check [TfL's status page](https://tfl.gov.uk/cable-car/status/) before you set out.
 
 ---
@@ -133,18 +133,7 @@ Next to the Greenwich Peninsula terminal, the London Cable Car Experience is a f
 | Saturday | 09:00–23:00 |
 | Sunday and bank holidays | 09:00–21:00 |
 
-**Christmas and New Year 2026/27:**
-
-| Date | Hours |
-| :--- | :--- |
-| 21 to 23 December | 09:00–21:00 |
-| 24 December | 10:00–18:00 |
-| 25 December | Closed |
-| 26 to 30 December | 09:00–21:00 |
-| 31 December | 09:00–22:30 |
-| 1 January 2027 | 09:00–21:00 |
-
-From 2 January 2027 the usual hours apply. *Hours from [TfL's London Cable Car opening hours page](https://tfl.gov.uk/help-with-travel/ways-to-travel/cable-car-location-opening-hours).*
+It is closed on 25 December. *Hours from [TfL's London Cable Car opening hours page](https://tfl.gov.uk/help-with-travel/ways-to-travel/cable-car-location-opening-hours).*
 
 > ⚠️ **It closes before most O2 shows end.** The cable car is a way to arrive for a concert, not to get home: on most nights it shuts at 21:00. Our [O2 travel guide](/articles/the-o2-travel-guide/) has the routes back.
 

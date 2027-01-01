@@ -5,7 +5,7 @@ description: "A numbered riverside route from the London Eye to Tower Bridge, ta
 heroImage: "../../assets/articles/south-bank-walk/tower-bridge-from-the-wharf.jpg"
 heroImageAlt: "Tower Bridge seen along the Thames, both towers and the high walkway in full, under a bright sky"
 publishedAt: 2026-07-17
-updatedAt: 2026-11-09
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -79,6 +79,8 @@ For the theatres, where to stay and the bits inland, see the [South Bank area gu
 **Start on the north bank and cross.** Westminster Bridge is a better opening than coming out at Waterloo: you walk towards the Eye with the river opening up on both sides, and it costs nothing.
 
 The **[London Eye](/articles/london-eye-guide/)** is 135 metres tall, a full rotation takes half an hour, and slots book ahead and queue anyway. The free options later on this walk are better value. If you plan to ride, our [London Eye guide](/articles/london-eye-guide/) has ticket hacks, Fast Track advice and sunset timing.
+
+The Eye is closed for maintenance from 11 to 24 January 2027. {until=2027-01-24}
 
 ## 2. County Hall
 

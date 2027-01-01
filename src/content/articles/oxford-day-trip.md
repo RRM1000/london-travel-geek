@@ -3,8 +3,8 @@ title: "Oxford from London: The Day Trip, Priced and Timed"
 seoTitle: "Oxford Day Trip from London: Trains, Colleges, Costs"
 description: "An Off-Peak return to Oxford is £37.70 and the coach is £28 and runs all night. Which colleges charge, when they shut their halls, and what the free museums cost you — nothing."
 publishedAt: 2026-09-21
-updatedAt: 2026-12-27
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -46,7 +46,7 @@ Option: Cheapest | Oxford Tube, then a guided walk | £28 plus £27 | Return coa
 Note: Prices are for one adult. The train is £37.70 return off-peak and takes 55 minutes from Paddington.
 ```
 
-> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Diverted Bristol and South Wales trains run to and from Euston and cannot be used at Oxford, Didcot Parkway or Reading. Details on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/) and [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
+> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Diverted Bristol and South Wales trains run to and from Euston and cannot be used at Oxford, Didcot Parkway or Reading. Details on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/) and [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work). {until=2027-01-03}
 
 **Most coach days pair Oxford with places that have no station.** The Cotswolds is the clearest case: there is no railway between the villages and the buses largely stop on Sundays. [The Cotswolds from London](/articles/cotswolds-day-trip/) sets out which villages you can reach yourself, and one starts at this end: the X52 runs from Oxford through Witney to Burford and on to Cheltenham. [Cambridge](/articles/cambridge-day-trip/) needs no coach: an Off-Peak return from King's Cross is £32.40 and the fast train takes 49 minutes, so give it a day of its own.
 
@@ -174,8 +174,7 @@ Two patterns catch people out: **halls close over lunch**, and **free colleges o
 
 | Christ Church, on the day | Weekday | Weekend |
 | --- | --- | --- |
-| Adult, Christmas vacation (13–31 Dec 2026) | £24.95 | £26.95 {until=2026-12-31} |
-| Adult, 1–9 January 2027 | £25.95 | £27.95 |
+| Adult, 1–9 January 2027 | £25.95 | £27.95 {until=2027-01-09} |
 | **Adult, Hilary term** (10 Jan–20 Mar 2027) | **£23.95** | £25.95 |
 | Senior or student, Hilary term | £21.50 | £23.50 |
 | Child 5–17, Hilary term | £17.95 | £19.95 |
@@ -184,7 +183,7 @@ Two patterns catch people out: **halls close over lunch**, and **free colleges o
 
 **Tickets are released each Friday at about 10am for the following week**. They are non-refundable, but you can reschedule free online up to two hours before if you made an account, or for £2 a ticket if you did not.
 
-> ⚠️ **The Great Hall closes 12:00–14:00 Monday to Friday** and **10:30–14:00 on Saturdays in term**. On Sundays the Hall opens at 14:00. On Saturdays the Cathedral shuts at 16:45 for choir practice. Christ Church publishes a known-closures page and the booking system labels slots where the Hall or Cathedral is shut — which also cost less.
+> ⚠️ **The Great Hall closes 12:00–14:00 Monday to Friday** and **10:30–14:00 on Saturdays in term**. On Sundays the Hall opens at 14:00. **In January 2027 the Hall is closed all day on Thursday 14 and Friday 15, and the whole site shuts at 12:30 on Saturday 30.** On Saturdays the Cathedral shuts at 16:45 for choir practice. Christ Church publishes a known-closures page and the booking system labels slots where the Hall or Cathedral is shut — which also cost less.
 
 ### The Harry Potter bit
 
@@ -196,11 +195,11 @@ The other genuine location is the Bodleian's **Divinity School**, which the libr
 
 **Magdalen** is £10, with deer, a riverside walk and its tower over Magdalen Bridge. A **joint ticket with the Botanic Garden is £17** and stays valid for one entry at each within 12 months. It closes at 18:30 in July, August and September and at dusk otherwise, and the Hall may shut over lunch. It is closed 22–31 December.
 
-**New College** is £12 for the cloisters and medieval hall. **The Hall is closed daily 11:45–14:00.** From 1 November to 8 March the college is closed on Mondays, open 11:00–15:00 Tuesday to Friday and Sunday (last entry 14:30), and 10:00–16:30 on Saturday. It is closed all day on Saturday 12 December and from 23 December to 4 January.
+**New College** is £12 for the cloisters and medieval hall. **The Hall is closed daily 11:45–14:00.** From 1 November to 8 March the college is closed on Mondays, open 11:00–15:00 Tuesday to Friday and Sunday (last entry 14:30), and 10:00–16:30 on Saturday. It is closed until 4 January, and on Saturdays 20 March, 8 May, 22 May and 26 June 2027. The grass in the Cloisters is fenced off until spring 2027.
 
 **Trinity** is £7 and splits its day around lunch — 10:00–12:00 then 14:00–17:00 in term, 13:00 in vacation. Its hours move for private events and it asks you to ring the lodge first.
 
-**Merton** is £5 and keeps its Hall, Fellows' Garden and residential areas closed to everyone, alumni included, so you are paying for four quads and the chapel.
+**Merton** is £5 and keeps its Hall, Fellows' Garden and residential areas closed to everyone, alumni included, so you are paying for four quads and the chapel. It is closed from 22 December to 7 January.
 
 **Balliol** is £6, or £3 concession, and free if you are a prospective applicant. In term — weeks 0 to 9 — and through exams and the admissions period, **groups are capped at eight people including the guide**.
 

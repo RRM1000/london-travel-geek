@@ -3,7 +3,7 @@ title: "Southend Airport to London: Every Transport Option Compared"
 seoTitle: "Southend Airport to London: Liverpool St in 53 Minutes"
 description: "Greater Anglia runs every 20 minutes to Stratford in 46 minutes and Liverpool Street in 53, and takes contactless. The fares, the buses, what a taxi costs, and which part of London each route suits."
 publishedAt: 2026-07-31
-updatedAt: 2026-10-26
+updatedAt: 2027-01-01
 reviewBy: 2027-01-05
 sites:
   - london
@@ -25,12 +25,12 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 
 **Greater Anglia runs from the terminal to Liverpool Street in 53 minutes, from £13.40**, or Stratford in 46 for the Elizabeth line. A taxi is £100 or more. Southend is 40 miles (64 km) east of London, in Essex, and its single terminal is a two-minute covered walk from **Southend Airport railway station**.
 
-> 💡 **Quick Verdict: Southend to London (2026).**
+> 💡 **Quick Verdict: Southend to London (2027).**
 > - **Best option:** **Greater Anglia Rail**. Direct trains run every 20 minutes to **Stratford** (46 mins) and **London Liverpool Street** (53 mins).  
 > - **Contactless vs. Oyster:** Contactless bank cards and Apple/Google Pay are accepted at Southend Airport station, but **Oyster cards are not valid**.  
 > - **Smart Interchange Tip:** Change at **Stratford** for the Elizabeth line to reach Paddington, Farringdon or Canary Wharf faster than staying on the train to Liverpool Street.
 
-> ⚠️ **The Great Eastern Main Line is closed for 10 days from Christmas Day 2026** for track renewal at Forest Gate, so no Greater Anglia or Elizabeth line trains run through the area until the early hours of Monday 4 January ([Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)). Southend Airport's Greater Anglia trains to Liverpool Street use that line, so check Greater Anglia's journey planner for those dates.
+> ⚠️ **The Great Eastern Main Line is closed for 10 days from Christmas Day 2026** for track renewal at Forest Gate, so no Greater Anglia or Elizabeth line trains run through the area until the early hours of Monday 4 January ([Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)). Southend Airport's Greater Anglia trains to Liverpool Street use that line, so check Greater Anglia's journey planner for those dates. {until=2027-01-04}
 
 > 🛂 **Flying in from abroad?** Unless you're British or Irish, a visa-free visit to the UK now needs an [ETA](/articles/uk-eta-guide/) approved before you travel: £20 on GOV.UK or the official UK ETA app, and you can't get one at the airport.
 
