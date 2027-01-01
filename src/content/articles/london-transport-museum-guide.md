@@ -3,7 +3,7 @@ title: "London Transport Museum: the Annual Pass, What's Inside, Hours and Chris
 seoTitle: "London Transport Museum: Tickets, Annual Pass, Hours"
 description: "London Transport Museum entry is a £27 annual pass, and under-18s go free. How the pass and the free timed ticket work, the galleries in order, the quiet times, the Christmas closure on 24 to 26 December, access and getting there."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -32,7 +32,7 @@ faq:
   - q: "Is the London Transport Museum free for children?"
     a: "Yes. Under-18s go free, but each child needs a free timed ticket booked with the adult's. Children aged 12 and over can visit on their own; under-12s must be with an adult."
   - q: "Is the London Transport Museum open at Christmas?"
-    a: "It is closed on 24, 25 and 26 December 2026 and open every other day, 10am to 6pm with last entry at 5.15pm. Costumed characters are in the galleries daily from 21 December to 3 January."
+    a: "It is closed on 24, 25 and 26 December and open every other day of the year, 10am to 6pm with last entry at 5.15pm."
   - q: "When is the London Transport Museum quietest?"
     a: "The Museum recommends the afternoon, and says weekday afternoons in term time are usually the quietest. Levels 1 and 2 and the Global Poster Gallery are the quietest parts of the building."
   - q: "Is the London Transport Museum on the London Pass?"
@@ -137,8 +137,6 @@ Some vehicles can be boarded and some can be sat in; those that cannot are barri
 | **Tuk Tuk café** | Daily 10:30–16:30 |
 
 *Hours from [the Museum's opening times page](https://www.ltmuseum.co.uk/visit/opening-times). It is open 362 days a year, closing only on 24, 25 and 26 December.*
-
-> ⚠️ **Closed 24 to 26 December 2026.** It reopens on 27 December.
 
 - **The Museum recommends the afternoon** for a quieter visit, and says **weekday afternoons in term time** are usually the quietest. The entrance, café and shop can still be noisy then.
 - **Levels 1 and 2 and the Global Poster Gallery** are the quietest parts of the building.

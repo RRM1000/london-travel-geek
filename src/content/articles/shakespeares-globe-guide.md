@@ -1,9 +1,9 @@
 ---
 title: "Shakespeare's Globe: the Theatre Tour, £5 Standing Tickets and What's On"
 seoTitle: "Shakespeare's Globe: Tour, £5 Standing Tickets, Hours"
-description: "The Globe Theatre tour is £28 plus a £3 booking fee and takes 90 minutes. How the £5 groundling tickets work, the candlelit Sam Wanamaker Playhouse, the plays in December 2026 and January 2027, tour times and access."
+description: "The Globe Theatre tour is £28 plus a £3 booking fee and takes 90 minutes. How the £5 groundling tickets work, the candlelit Sam Wanamaker Playhouse, the plays in early 2027, tour times and access."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -30,11 +30,11 @@ faq:
   - q: "Can you go inside Shakespeare's Globe without a ticket?"
     a: "No. The Globe Theatre and the Sam Wanamaker Playhouse open only for tours and performances, and you need a ticket for either. The shop on New Globe Walk and the Swan bar and restaurant are open to anyone."
   - q: "Are £5 groundling tickets still available at the Globe?"
-    a: "Yes. Standing tickets in the Yard are £5 and £10 for Globe Theatre performances, including Pinocchio in winter 2026 and Mother Courage and Her Children in summer 2027. In the summer season a £5 Rush releases more £5 standing tickets online every Friday at 11am for the following Monday to Sunday, even for sold-out shows; it resumes in spring 2027."
+    a: "Yes. Standing tickets in the Yard are £5 and £10 for Globe Theatre performances, including Mother Courage and Her Children in summer 2027. In the summer season a £5 Rush releases more £5 standing tickets online every Friday at 11am for the following Monday to Sunday, even for sold-out shows; it resumes in spring 2027."
   - q: "How long does the Globe tour take?"
     a: "About an hour and a half: 50 minutes with a guide in the theatre plus self-guided time in the exhibition. Add about 30 minutes for the Golden Hinde if you book the combined ticket."
   - q: "Is the Globe open in winter?"
-    a: "Yes. Tours run daily to 31 January 2027 except 25 and 26 December. The open-air Globe Theatre has the musical Pinocchio until 3 January 2027, and the indoor, candlelit Sam Wanamaker Playhouse has Julius Caesar, The Animals Come to the Table and, from 15 January, The Seagull."
+    a: "Yes. Tours run daily to 31 January 2027 except 25 and 26 December. The indoor, candlelit Sam Wanamaker Playhouse has Julius Caesar, The Animals Come to the Table and, from 15 January, The Seagull."
   - q: "What happens at the Globe if it rains?"
     a: "Tours and performances go ahead in all weather because the Globe Theatre has no roof over the yard. Umbrellas are not allowed inside; rain ponchos are sold outside the entrances and blankets and cushions can be hired. The Sam Wanamaker Playhouse is indoors."
 ---
@@ -43,7 +43,7 @@ faq:
 > - **What it is:** a reconstruction of Shakespeare's 1599 open-air playhouse, opened on Bankside in 1997, 1,570 capacity with 700 standing in the yard. The site also has the Sam Wanamaker Playhouse, an indoor theatre lit by candles.
 > - **The tour:** **£28 for an adult and £14 for under-16s, plus £3 per order**. [Book the Globe Theatre Guided Tour on the Globe's site](https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/).
 > - **Allow 90 minutes:** 50 minutes with a guide inside the theatre, then the exhibition at your own pace.
-> - **A play:** standing in the yard is **£5 or £10**; gallery seats run from £29 to about £90. In winter 2026–27 the Globe Theatre has the musical *Pinocchio* until 3 January 2027, and the Playhouse has *Julius Caesar* and two new productions.
+> - **A play:** standing in the yard is **£5 or £10**; gallery seats run from £29 to about £90. In January 2027 the Playhouse has *Julius Caesar*, *The Animals Come to the Table* and, from 15 January, *The Seagull*.
 > - **What decides a visit:** you cannot walk in. The theatres open only for tours and performances, so book a slot. On days with a matinee, tours stop around lunchtime.
 
 ---
@@ -75,7 +75,7 @@ The Golden Hinde is open daily 10am to 5pm and takes about 30 minutes; you can s
 
 ### Other tours
 
-The Globe runs themed tours alongside the standard one through the winter: a **Festive Family Tour** (12 December 2026 to 3 January 2027), a **Pride Guided Tour** (14 December to 25 January), a **Ghosts and Ghouls Family Tour** (19 December to 30 January) and a **Shakespeare's True Crimes Walking Tour** of Bankside's streets (12 December to 9 January). The **Heaven to Hell** backstage tour, up to the thatch and under the stage, is for Members only, from 14 February to 10 April 2027; membership starts at £5 a month. All are listed on the [Globe's what's on page](https://www.shakespearesglobe.com/whats-on/).
+The Globe runs themed tours alongside the standard one through the winter: a **Pride Guided Tour** (to 25 January 2027), a **Ghosts and Ghouls Family Tour** (to 30 January) and a **Shakespeare's True Crimes Walking Tour** of Bankside's streets (to 9 January). The **Heaven to Hell** backstage tour, up to the thatch and under the stage, is for Members only, from 14 February to 10 April 2027; membership starts at £5 a month. All are listed on the [Globe's what's on page](https://www.shakespearesglobe.com/whats-on/).
 
 ---
 
@@ -102,13 +102,13 @@ Gallery seats in both theatres run from **£29 to £90** for the winter 2026–2
 
 *The Sam Wanamaker Playhouse. Photo: [Paul Hudson](https://commons.wikimedia.org/wiki/File:Sam_Wanamaker_Theatre_at_the_Globe_(28093918283).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-### What's on, December 2026 to spring 2027
+### What's on, January to July 2027
 
 | Dates | Show | Theatre | Details |
 | :--- | :--- | :--- | :--- |
-| 28 Nov 2026 – 3 Jan 2027 | **Pinocchio** | Globe Theatre | A family musical by Charlie Josephine and Jim Fortune, for ages 5 and up. 2 hours 10 minutes with an interval. Half-price seats for under-16s. |
-| 6 Nov 2026 – 14 Feb 2027 | **Julius Caesar** | Sam Wanamaker Playhouse | Directed by Joe Hill-Gibbins. 90 minutes, no interval, mostly in low light with loud drumming. |
-| 11 Dec 2026 – 24 Jan 2027 | **The Animals Come to the Table** | Sam Wanamaker Playhouse | A new play by Timberlake Wertenbaker, its world premiere. |
+| 28 Nov 2026 – 3 Jan 2027 | **Pinocchio** | Globe Theatre | A family musical by Charlie Josephine and Jim Fortune, for ages 5 and up. 2 hours 10 minutes with an interval. Half-price seats for under-16s. {until=2027-01-03} |
+| 6 Nov 2026 – 14 Feb 2027 | **Julius Caesar** | Sam Wanamaker Playhouse | Directed by Joe Hill-Gibbins. 90 minutes, no interval, mostly in low light with loud drumming. {until=2027-02-14} |
+| 11 Dec 2026 – 24 Jan 2027 | **The Animals Come to the Table** | Sam Wanamaker Playhouse | A new play by Timberlake Wertenbaker, its world premiere. {until=2027-01-24} |
 | 15 Jan – 10 Apr 2027 | **The Seagull** | Sam Wanamaker Playhouse | Chekhov, translated by Rory Mullarkey and directed by Caroline Steinbeis; the first time it has been staged at the Globe. |
 | 20 Feb – 11 Apr 2027 | **King John** | Sam Wanamaker Playhouse | Directed by Jaz Woodcock-Stewart. |
 | 4 Mar – 11 Apr 2027 | **A Midsummer Night's Dream** | Globe Theatre | A 90-minute version made for young people (Playing Shakespeare with Deutsche Bank). |
@@ -125,7 +125,7 @@ Every production has captioned, audio-described, BSL-interpreted or relaxed perf
 Your booked time is when the guided part starts. Tours are in English, with information sheets in other languages, and are suitable for all ages.
 
 1. **The theatre, with a guide (about 50 minutes).** The tour can take you up into the galleries by the external stair tower, four or eight flights, to look down on the stage and the yard. The guide covers the 1599 Globe, the fire of 1613, the closure of the theatres in 1642 and the 1990s rebuilding. The painted canopy over the stage, which the Globe calls "the Heavens", carries the twelve signs of the zodiac.
-2. **The exhibition, at your own pace.** A walk-through of displays from past productions, changed with the seasons, with costumes and props to try on. Face painting was running in December 2026.
+2. **The exhibition, at your own pace.** A walk-through of displays from past productions, changed with the seasons, with costumes and props to try on.
 
 ![A tour group standing in the open yard of the Globe Theatre, looking up at the stage with its red marbled pillars and a set piece of a giant gold foot](../../assets/articles/shakespeares-globe-guide/globe-tour-group-in-the-yard.jpg)
 
@@ -141,16 +141,16 @@ The theatres open only at tour and performance times. The rest of the site keeps
 
 | What | Open |
 | :--- | :--- |
-| **Guided tours** | Daily to 31 January 2027, except 25 and 26 December |
+| **Guided tours** | Daily to 31 January 2027 |
 | **Box office** | Monday to Friday 11am–6pm, Saturday 10am–6pm, Sunday 10am–5pm |
 | **Shop** (New Globe Walk) | Daily 10am–5pm |
 | **Swan bar and restaurant** | Monday to Saturday 12pm–8.45pm, Sunday 11.30am–8.45pm |
 
 *Hours from [the Globe's opening hours page](https://www.shakespearesglobe.com/visit/opening-hours/) and tour calendar.*
 
-> ⚠️ **On matinee days, tours stop at lunchtime.** On Saturday 12 December 2026, with a *Pinocchio* matinee, tour slots ran from 10am to 12.30pm. On a weekday in January with no matinee, such as 12 January 2027, they ran every half hour from 9.30am to 4.30pm. Check the date on the tour page before you plan the day around it.
+> ⚠️ **On matinee days, tours stop at lunchtime.** With a Saturday matinee, tour slots run from 10am to 12.30pm. On a January weekday without one, such as 12 January 2027, they run every half hour from 9.30am to 4.30pm. Check the date on the tour page before you plan the day around it.
 
-- **For a full choice of slots,** go on a January weekday after *Pinocchio* closes on 3 January.
+- **For a full choice of slots,** go on a January weekday after 3 January.
 - **For the stage itself,** book the Premium tour between 9 and 31 January 2027.
 - **For a play in the open air,** dress for the weather; performances do not stop for rain.
 

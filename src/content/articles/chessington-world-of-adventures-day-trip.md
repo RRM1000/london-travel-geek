@@ -3,8 +3,8 @@ title: "Chessington World of Adventures from London: Tickets, Trains and Rides"
 seoTitle: "Chessington World of Adventures: Tickets and Trains"
 description: "Chessington tickets are from £32 online and £68 at the gate, with the zoo and SEA LIFE included and under-90cm children free. It is in Zone 6, 36 minutes from Waterloo on Oyster. Every ride's height limit, Fastrack prices, and the days it is shut."
 publishedAt: 2026-10-03
-updatedAt: 2026-12-27
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -24,7 +24,7 @@ faq:
   - q: "Is Chessington in London?"
     a: "Yes. It is in Greater London, and Chessington South station is in Zone 6 of the London fare zones. Every entrance to the resort is also inside the ULEZ."
   - q: "Is Chessington open in winter?"
-    a: "Only on set dates. It opens with selected rides from 27 December 2026 to 3 January 2027. Christmas at Chessington ran on selected days from 21 November to 24 December 2026."
+    a: "Only on set dates. It opens with selected rides to 3 January 2027, and again for February half-term, 12 to 21 February, from £24 online. The main season runs from March to October."
   - q: "What age is Chessington best for?"
     a: "Roughly 3 to 12. Most rides need 0.9m to 1.2m, the zoo and aquarium are included, and only one ride, Rattlesnake, needs 1.4m. Teenagers after big coasters will get more from Thorpe Park."
   - q: "Can you take a picnic into Chessington?"
@@ -35,7 +35,7 @@ faq:
 
 It is a park for families with children of about 3 to 12. Only one ride needs 1.4m, and there are four rides from 0.9m in the World of PAW Patrol land that opened in 2026.
 
-> 💡 **The Short Version:** **Best for children of about 3 to 12.** **Book online**: from **£32**, against **£68** at the gate, with the **zoo and SEA LIFE included** and **under-90cm free**. **Waterloo to Chessington South, 36 minutes, every half hour, £5.20 off-peak on Oyster or contactless**, then a **10-minute walk**. Driving, park for **£13** booked ahead, and check the ULEZ. **Open only on set dates in winter**, with selected rides to 3 January 2027. **Or book through GetYourGuide**: the <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">official day ticket</a> can be **cancelled free up to 24 hours before**.
+> 💡 **The Short Version:** **Best for children of about 3 to 12.** **Book online**: from **£32**, against **£68** at the gate, with the **zoo and SEA LIFE included** and **under-90cm free**. **Waterloo to Chessington South, 36 minutes, every half hour, £5.20 off-peak on Oyster or contactless**, then a **10-minute walk**. Driving, park for **£13** booked ahead, and check the ULEZ. **Open only on set dates in winter**: February half-term is 12 to 21 February 2027, with selected rides, from £24 online. **Or book through GetYourGuide**: the <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">official day ticket</a> can be **cancelled free up to 24 hours before**.
 
 ```book-box
 Title: Ways to book Chessington
@@ -63,7 +63,7 @@ Note: Day tickets are from £32 online and £68 at the gate. Under-90cm children
 - **Book online, for a weekday in term time.**
 - **Travelling by train as a group?** The [Days Out Guide](https://www.daysoutguide.co.uk/chessington-world-of-adventures-resort) takes **a third off the online advance price for up to six people** with one National Rail ticket, from £23 a head. Oyster and contactless do not count, so this only pays if you buy a rail ticket. It is valid in the main season only, and the terms exclude the Zoo Days and the winter event. Rules in our [National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/) guide.
 - **Already have a London Pass?** Chessington is one of the out-of-town attractions on it, and it has to be reserved in advance; our [London Pass guide](/articles/london-pass-guide/) says whether the pass pays for itself. If you decide it does, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
-- **Going twice, or to Thorpe Park as well?** The Chessington Annual Pass is from £64. The **Merlin Essential Pass, £139**, covers both parks, [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/) and the London Eye, but is barred on busy days, including 26 and 27 December 2026; the £239 Gold Pass adds free parking.
+- **Going twice, or to Thorpe Park as well?** The Chessington Annual Pass is from £64. The **Merlin Essential Pass, £139**, covers both parks, [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/) and the London Eye, but is barred on busy dates; the £239 Gold Pass adds free parking.
 
 ## Booking through GetYourGuide
 
@@ -102,7 +102,7 @@ The postcode is **KT9 2NE**, on the A243 Leatherhead Road, two miles from the M2
 
 **The park opens at 10:00** and closes between 16:00 and 19:00 depending on the date.
 
-> ⚠️ **Chessington opens only on set dates in winter**, with selected rides to 3 January 2027. Check the [opening calendar](https://www.chessington.com/plan-your-visit/before-you-visit/opening-hours/) before you book.
+> ⚠️ **Chessington opens only on set dates in winter.** The main season runs from March to October. Check the [opening calendar](https://www.chessington.com/plan-your-visit/before-you-visit/opening-hours/) before you book.
 
 ### Howl'o'ween
 
@@ -112,11 +112,13 @@ Howl'o'ween 2026 ran on 3–4 and 10–11 October, then every day from 17 Octobe
 
 Christmas at Chessington ran on selected days from 21 November to 24 December 2026. The Christmas Village, with a visit to Father Christmas's grotto and a toy workshop, came with park entry from £32; park entry on its own was from £24. Entry included a panto (Cinderella in 2026) and carollers, and only selected rides opened.
 
-The park opens with selected rides from 27 December 2026 to 3 January 2027, from £20. Tiger Rock, Vampire, River Rafts, Zufari, Barrel Bail Out!, Croc Drop and Seastorm are closed for maintenance. {until=2027-01-03}
+### February half-term 2027
+
+The park opens with selected rides, the zoo and SEA LIFE from **12 to 21 February 2027**, from £24 online. Tomb Blaster, Dragon's Fury and the Adventure Tree Carousel are among the rides it names. {until=2027-02-21}
 
 ### Coming in 2027: Minecraft World
 
-**Minecraft World**, a land based on the video game, opens at Chessington in 2027, with **Escape the Nether**, which the resort calls the world's first Minecraft rollercoaster, and a Minecraft World Hotel.
+**Minecraft World**, a land based on the video game, opens at Chessington in 2027; the resort has not announced the date. It has **Escape the Nether**, which the resort calls the world's first Minecraft rollercoaster, and a Minecraft World Hotel.
 
 ## The rides, and the height you need
 
@@ -169,11 +171,11 @@ Most of Chessington's rides take children from 0.9m or 1.1m, and several have no
 
 **Weekdays in term time are the quietest days**; school holidays and event days are the busiest. Chessington advises you to **arrive early and leave the most popular rides until last**. Use the Chessington app for live queue times.
 
-| Fastrack | From | What it covers |
+| Fastrack, winter prices | From | What it covers |
 | --- | --- | --- |
 | Bronze | £15 | Three skips, on your choice of rides |
-| **Silver** | **£29** | **Six skips** |
-| Gold | £75 | All day on the Fastrack rides |
+| **Silver** | **£30** | **Six skips** |
+| Gold | £60 | All day on the Fastrack rides |
 | World of PAW Patrol | £20 | One ride on each of the four PAW Patrol rides, in a two-hour slot |
 
 **PAW Patrol is not covered by Bronze, Silver or Gold**; it has its own Fastrack. Every Fastrack is for one person, scans once every three minutes and does not include park entry. Numbers are limited, so book it ahead.
@@ -188,7 +190,7 @@ Most of Chessington's rides take children from 0.9m or 1.1m, and several have no
 
 ## Staying over
 
-The resort has two hotels next to the park, the **[Safari Resort Hotel and the Azteca Resort Hotel](https://www.chessington.com/short-breaks/accommodation/azteca-safari-resort-hotels/)**, with themed rooms (Gruffalo, Room on the Broom, PAW Patrol and others); some rooms look out over the giraffes on the Wanyama Reserve. They are sold as short breaks **from £73 a person**, for two adults and two children sharing a standard room on selected dates, including **a day's entry, breakfast, Early Ride Time, the Savannah Splash Pool and free parking**. Christmas breaks start at £62 a person.
+The resort has two hotels next to the park, the **[Safari Resort Hotel and the Azteca Resort Hotel](https://www.chessington.com/short-breaks/accommodation/azteca-safari-resort-hotels/)**, with themed rooms (Gruffalo, Room on the Broom, PAW Patrol and others); some rooms look out over the giraffes on the Wanyama Reserve. They are sold as short breaks **from £73 a person**, for two adults and two children sharing a standard room on selected dates, including **a day's entry, breakfast, Early Ride Time, the Savannah Splash Pool and free parking**. Off-peak breaks from January to March 2027 start at £78.50 a person.
 
 ## Continue planning your London trip
 

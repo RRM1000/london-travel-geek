@@ -3,7 +3,7 @@ title: "Kew Gardens: Tickets, Hours and Which Gate to Use"
 seoTitle: "Kew Gardens 2027: Tickets, Route & Best Glasshouses"
 description: "Kew Gardens adult tickets are £25 online in peak season and £17 off-peak; children are £2 online from September 2026. Hours drop to 10am–4pm in late October and 10am–3.15pm from 12 November, and Lion Gate is weekends only that winter."
 publishedAt: 2026-09-19
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -24,7 +24,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Kew_Gardens_-
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
-  - q: "How much are tickets to Kew Gardens in 2026?"
+  - q: "How much are tickets to Kew Gardens?"
     a: "Adult admission is £25 online or £28 at the gate in peak season, 2 September to 31 October, dropping to £17 online or £20 at the gate off-peak from 1 November to 31 January. Children aged 4 to 15 are £2 online or £4 at the gate, and under-4s are free. Disabled visitors and over-65s get a concession rate: £23 online at peak, £15 off-peak."
   - q: "Is there a cheaper way to visit Kew Gardens?"
     a: "Yes. Universal Credit and Pension Credit claimants pay £1 for themselves, plus one adult guest and up to four children at the same price, and young adults aged 16 to 29 or students pay £10 online in peak season and £7 off-peak."
@@ -34,8 +34,8 @@ faq:
     a: "Budget at least four hours. Kew covers around 320 acres, and the glasshouses, the Treetop Walkway and the grounds take more than three hours without rushing."
   - q: "Which entrance gate is best for Kew Gardens?"
     a: "Victoria Gate is best for public transport: it's 500 metres from Kew Gardens station, on the District line and the Mildmay line (London Overground). Elizabeth Gate suits South Western Railway arrivals at Kew Bridge station, 800 metres away. Lion Gate, nearest Richmond, is open weekends only from 2 November 2026 to 29 January 2027."
-  - q: "What are the opening hours for Kew Gardens in autumn and winter 2026?"
-    a: "10am to 3.15pm (last entry 2.30pm) to 3 January 2027. The glasshouses close at 3pm."
+  - q: "What are the opening hours for Kew Gardens in winter?"
+    a: "The gardens open at 10am. They close at 3.15pm, with last entry at 2.30pm, to 3 January 2027, then at 4pm in January, 5pm in February and 6pm in March."
 ---
 
 Kew Gardens is a 320-acre UNESCO World Heritage Site on the Thames in southwest London, with more than 50,000 living plants, three major glasshouse complexes, an 18-metre treetop walkway and an 18th-century Chinese pagoda.
@@ -43,22 +43,20 @@ Kew Gardens is a 320-acre UNESCO World Heritage Site on the Thames in southwest 
 > 💡 **The Short Version:**
 > - **Time needed:** Allow at least **4 hours**; Kew covers **320 acres**.
 > - **Which gate:** **Victoria Gate** for the Tube (District line) or the Mildmay line (London Overground) into **Kew Gardens station**, 500m away. **Elizabeth Gate** for South Western Railway into **Kew Bridge station**, 800m away. From **2 November 2026 to 29 January 2027**, **Lion Gate is open weekends only**.
-> - **2026 tickets:** Adult is **£25 online / £28 at the gate** in peak season (**2 September–31 October**), dropping to **£17 / £20** off-peak. Children (4–15) are **£2 online / £4 at the gate**; concessions for disabled visitors and over-65s are **£23 online peak / £15 off-peak**. Book direct or through <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>.
-> - **£10 Tuesdays:** Every **Tuesday from 8 September to 29 December 2026**, adult entry drops to **£10 online**. {until=2026-12-29}
+> - **Tickets:** an adult pays **£17 online / £20 at the gate** off-peak, to 31 January 2027. The peak price in autumn 2026 was **£25 / £28**. Children (4–15) are **£2 online / £4 at the gate**; concessions for disabled visitors and over-65s are **£23 online peak / £15 off-peak**. Book direct or through <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>.
 > - **Palm House closing:** The **Palm House shuts in February 2027**, opens empty for part of the summer, then closes for a renovation of several years.
-> - **Winter warning:** From **12 November 2026**, last entry is **2.30pm** and the gates shut at **3.15pm**.
+> - **Winter warning:** To 3 January 2027 last entry is **2.30pm** and the gates shut at **3.15pm**. They shut at **4pm** for the rest of January.
 
 ```book-box
 Title: Ways to book Kew
-Option: Day ticket | Entry to the Gardens | £17 online | The off-peak adult price to 31 January, £3 less than at the gate. | See the prices | #2026-ticket-prices-and-booking
+Option: Day ticket | Entry to the Gardens | £17 online | The off-peak adult price to 31 January, £3 less than at the gate. | See the prices | #ticket-prices-and-booking
 Option: Guided day out | Kew, Richmond and Ted Lasso tour | From £440 | Eight hours from central London. Check how many people the price covers. | Check dates | 1298285
-Option: After dark | Christmas at Kew | From £25.50 | The evening light trail, on selected dates until 3 January 2027. Not included in a day ticket. | Read the guide | /articles/christmas-at-kew/
-Note: Children aged 4 to 15 are £2.00 online for a day ticket. In winter, last entry is 2.30pm.
+Note: Children aged 4 to 15 are £2.00 online for a day ticket. The gates close at 4pm in January.
 ```
 
 ---
 
-## 2026 ticket prices and booking
+## Ticket prices and booking
 
 Kew runs seasonal pricing: peak from 2 September to 31 October, off-peak from 1 November to 31 January. Buying online saves £3 per adult against the gate price, in both seasons, and avoids the ticket queue on sunny weekends.
 
@@ -70,8 +68,6 @@ Kew runs seasonal pricing: peak from 2 September to 31 October, off-peak from 1 
 | Young adult (16–29) / student | £10.00 | £12.00 | £7.00 | £10.00 | Proof of age, or an NUS or university card |
 | Universal Credit / Pension Credit | £1.00 | £1.00 | £1.00 | £1.00 | One per claimant, plus one adult guest and up to 4 children at £1 each |
 | Local resident | £23.00 | £26.00 | £15.00 | £18.00 | Richmond, Kingston, Hammersmith, Fulham, Wandsworth and Hounslow; proof of address checked at the gate |
-
-Every **Tuesday from 8 September to 29 December 2026**, £10 Tuesdays brings adult entry down to £10 online (£11 with the optional donation). {until=2026-12-29}
 
 *Prices above exclude the optional Gift Aid donation at checkout. Add at least 10% and, if you're a UK taxpayer, Kew can reclaim tax on the whole amount you pay.*
 
@@ -109,7 +105,9 @@ Kew has four public gates, and the wrong one adds about 20 minutes of roadside w
 - **Nearest station:** **Richmond** (District line, Overground and SWR fast trains) — 15 minutes' walk, or the **65 bus** towards Ealing Broadway.
 - **Why choose it:** The closest gate to **The Great Pagoda** and the **Temperate House**.
 
-> ⚠️ **Lion Gate is weekends only from 2 November 2026 to 29 January 2027.** It's closed Monday to Friday over that stretch. Victoria, Elizabeth and Brentford Gates stay open daily throughout.
+> ⚠️ **Lion Gate is weekends only until 29 January 2027.** It's closed Monday to Friday. Victoria, Elizabeth and Brentford Gates stay open daily throughout.
+
+**No trains on two January weekends:** there are no District line or Overground trains to Kew Gardens or Richmond on 16–17 and 23–24 January 2027. Replacement buses run from Turnham Green, or take South Western Railway to Kew Bridge. {until=2027-01-24}
 
 ### 4. Brentford Gate (west entrance, for driving)
 - **Access:** Ferry Lane, off the A307 Kew Road.
@@ -220,15 +218,18 @@ Accessibility differs between them: the Temperate House and Alpine House take wh
 
 ## Seasonal hours and daily timing
 
-| Dates | Gates open | Last entry | Gates close |
-| :--- | :--- | :--- | :--- |
-| **To 3 January 2027** | 10am | **2.30pm** | 3.15pm |
+| Dates | Gates open | Gates close |
+| :--- | :--- | :--- |
+| **To 3 January 2027** | 10am | 3.15pm, last entry 2.30pm {until=2027-01-03} |
+| **January, from the 4th** | 10am | 4pm |
+| **February** | 10am | 5pm |
+| **March** | 10am | 6pm |
 
-The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027, and then holds the orchid festival from 6 February to 14 March. The festival comes with a Gardens ticket, but needs a time slot booked.
+The glasshouses and the Treetop Walkway close before the gates, at 3pm until 3 January. The Princess of Wales Conservatory is closed from 4 January to 4 February 2027, and then holds the orchid festival from 6 February to 14 March. The festival comes with a Gardens ticket, but needs a time slot booked.
 
 Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13 November 2026 to 3 January 2027, 4.20pm to 10pm, with tickets from £25.50 sold separately from daytime admission; our [Christmas at Kew guide](/articles/christmas-at-kew/) has the last-entry times by gate and the transport. {until=2027-01-03}
 
-> ⚠️ **Winter hours are short.** To 3 January 2027, last entry is 2.30pm and the gates close at 3.15pm. Lion Gate is also weekends-only throughout.
+> ⚠️ **Winter hours are short.** The gates close at 4pm in January, and last entry is earlier. Lion Gate is weekends only until 29 January.
 
 ---
 
@@ -250,7 +251,7 @@ Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13
 
 ### What people get wrong
 1. **Underestimating the walk between gates.** The four gates sit far apart, so wear comfortable shoes if you enter at one and leave by another.
-2. **Missing the winter cutoff.** Arriving at 2pm from 12 November leaves barely an hour.
+2. **Missing the winter cutoff.** Arriving at 2pm in January leaves two hours at most.
 3. **Relying on the car park.** Ferry Lane fills on busy days; the Herbarium car park only opens as overflow on selected peak-season weekends.
 4. **Paying full price at the gate.** Online is £3 cheaper per adult in both seasons.
 
@@ -274,4 +275,4 @@ Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13
 
 ---
 
-*Prices and opening hours are Kew's own for 2026.*
+*Prices and opening hours are Kew's own for winter 2026–27.*

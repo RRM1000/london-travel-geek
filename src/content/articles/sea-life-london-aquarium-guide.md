@@ -4,7 +4,7 @@ seoTitle: "SEA LIFE London Aquarium Tickets: Prices, Times, Tips"
 description: "SEA LIFE London Aquarium tickets are from £28 online and £39 at the door. Combos with the London Eye, the zones from the shark tank to the penguins, hours and the quiet times."
 publishedAt: 2026-11-16
 updatedAt: 2027-01-01
-reviewBy: 2027-01-24
+reviewBy: 2027-01-25
 sites:
   - london
 canonicalSite: london
@@ -25,11 +25,11 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are SEA LIFE London Aquarium tickets?"
-    a: "From £28 for an adult and £25 for a child aged 2 to 15 booked online, against £39 and £35 on the day (23 December 2026). Under-2s go free. Online prices rise on busy dates, and there is no booking fee."
+    a: "From £28 for an adult and £25 for a child aged 2 to 15 booked online, against £39 and £35 on the day (1 January 2027). Under-2s go free. Online prices rise on busy dates, and there is no booking fee."
   - q: "How long does SEA LIFE London take?"
     a: "SEA LIFE puts it at one to one and a half hours on average, and 90 to 120 minutes in its access guide. Allow longer if you want to catch a talk or a feeding."
   - q: "Is there a combined ticket for SEA LIFE and the London Eye?"
-    a: "Yes. SEA LIFE plus the London Eye is from £49 online. Adding Madame Tussauds makes it from £54, and all five Merlin London attractions (SEA LIFE, the Eye, Tussauds, the London Dungeon and Shrek's Adventure) are from £59. You visit SEA LIFE on the slot you book and have seven days for the rest. The London Eye is closed for maintenance from 11 to 23 January 2027."
+    a: "Yes. SEA LIFE plus the London Eye is from £49 online. Adding Madame Tussauds makes it from £54, and all five Merlin London attractions (SEA LIFE, the Eye, Tussauds, the London Dungeon and Shrek's Adventure) are from £59. You visit SEA LIFE on the slot you book and have seven days for the rest. The London Eye is closed for maintenance from 11 to 24 January 2027."
   - q: "Can you take a suitcase or pushchair into SEA LIFE London?"
     a: "No suitcases, and no backpacks over 30 litres. There is no cloakroom, so they have to go to left luggage at the London Eye ticket office or Waterloo station. Pushchairs are welcome, with lifts throughout, and there is a free buggy bay at weekends and on peak dates."
   - q: "Can you see the penguins in winter?"
@@ -39,9 +39,9 @@ faq:
 ---
 
 > 💡 **The Short Version:**
-> - **The price:** An adult ticket is **from £28 online** and **£39 at the door**; a child aged 2 to 15 is **from £25 online** and **£35 at the door**; under-2s go free (23 December 2026). Online prices rise with demand.
+> - **The price:** An adult ticket is **from £28 online** and **£39 at the door**; a child aged 2 to 15 is **from £25 online** and **£35 at the door**; under-2s go free (1 January 2027). Online prices rise with demand.
 > - **Combos:** SEA LIFE plus the London Eye is **from £49**; all five Merlin London attractions (SEA LIFE, the Eye, Madame Tussauds, the London Dungeon and Shrek's Adventure) are **from £59**. You get seven days to use the rest.
-> - **The London Eye is shut from 11 to 23 January 2027**, so don't buy a combination that includes it for that fortnight. {until=2027-01-23}
+> - **The London Eye is shut from 11 to 24 January 2027**, so don't buy a combination that includes it for that fortnight. {until=2027-01-24}
 > - **Allow one to two hours.** Last entry is an hour before closing.
 > - **Penguins in winter:** their lights follow the southern-hemisphere day, so they go to sleep early. Book a morning slot if you want to see them awake.
 > - **Quietest:** weekdays in term time, especially afternoons. Weekends and school holidays are busiest.
@@ -67,7 +67,7 @@ SEA LIFE is run by **Merlin Entertainments**, which also runs the London Eye, th
 | **Student** | From £16 | — | Online, for students registered with Student Beans. |
 | **Carer** | Free | — | Booked with at least one full-price ticket; bring proof of eligibility. |
 
-*Prices from [SEA LIFE London's tickets page](https://www.visitsealife.com/london/tickets-prices/), 23 December 2026.*
+*Prices from [SEA LIFE London's tickets page](https://www.visitsealife.com/london/tickets-prices/), 1 January 2027.*
 
 [Book a standard ticket](https://ticketing.visitsealife.com/en/london/tickets/standard-sea-life-aquarium-tickets) on SEA LIFE's own booking page. There is no booking fee, and you show the QR code on your phone at the door.
 
@@ -96,9 +96,9 @@ Bought on [SEA LIFE's multi-attraction page](https://www.visitsealife.com/london
 | SEA LIFE + London Eye + Madame Tussauds | £54 | £117 |
 | All five: SEA LIFE, the Eye, Tussauds, the London Dungeon, Shrek's Adventure | £59 | £184 |
 
-*Prices from SEA LIFE London's multi-attraction page, 23 December 2026.*
+*Prices from SEA LIFE London's multi-attraction page, 1 January 2027.*
 
-The London Eye is closed for annual maintenance from 11 to 23 January 2027. {until=2027-01-23}
+The London Eye is closed for annual maintenance from 11 to 24 January 2027. {until=2027-01-24}
 
 Merlin's "separately" column uses door prices. Against the cheapest advance prices, SEA LIFE and the Eye come to £57, so even the two-attraction combo saves £8. The **London Dungeon** is not suitable for under-5s and recommends 12 and over, so check it fits your family before counting it.
 
@@ -124,7 +124,7 @@ Travel to London on a National Rail ticket and SEA LIFE is **one third off** thr
 
 SEA LIFE opens at 10:00 on most days. Closing time moves with the season, and last entry is an hour before it. It is closed on Christmas Day. The [opening hours page](https://www.visitsealife.com/london/plan-your-visit/before-you-visit/opening-hours/) has your date.
 
-**Christmas 2026:** 10:00 to 16:00 on 24 December; closed on 25 December; 11:00 to 18:00 on 26 December; 10:00 to 19:00 from 27 to 30 December; 10:00 to 16:00 on 31 December. {until=2026-12-31}
+**January 2027:** 10:00 to 17:00 on weekdays, but 10:00 to 16:00 from 11 to 22 January; 10:00 to 19:00 on Saturdays; 10:00 to 18:00 on Sundays, with a 9:30 start on 10 January. {until=2027-01-31}
 
 SEA LIFE's own advice on crowds:
 
@@ -132,7 +132,7 @@ SEA LIFE's own advice on crowds:
 - **Quietest:** weekdays in term time, especially in the afternoon.
 - **The tunnel** can have a short wait at peak times.
 
-The afternoon advice has one catch in winter. The penguin enclosure follows the southern-hemisphere day to keep the gentoos' moulting and breeding on schedule, so from late autumn the lights go down early and the birds go to sleep. SEA LIFE warns they may not be visible in late-afternoon sessions. If the penguins are the reason for the visit, book the morning.
+In winter the penguins are the exception. The penguin enclosure follows the southern-hemisphere day to keep the gentoos' moulting and breeding on schedule, so from late autumn the lights go down early and the birds go to sleep. SEA LIFE warns they may not be visible in late-afternoon sessions. If the penguins are the reason for the visit, book the morning.
 
 ---
 
@@ -207,9 +207,7 @@ Rangers give short talks at Ray Lagoon, the shark tank, Rainforest Adventure and
 | **Snorkel with Sharks** | £170 a person | 60 minutes, including 15 in a clear cage in the shark tank. Everyone must be at least 1.3m tall; under-18s snorkel with a parent. |
 | **SEA LIFE Lates** | From £29 | Monthly after-hours evenings for over-18s, with a drink on arrival. |
 
-*Prices from [SEA LIFE London's experiences page](https://www.visitsealife.com/london/tickets-prices/ways-to-visit/vip-experiences/) and the [Lates page](https://www.visitsealife.com/london/explore/events/sea-life-lates/), December 2026.*
-
-**Christmas:** until 24 December 2026 the Elf on the Shelf trail is included with entry: children pick up an activity sheet at the start and solve challenges round the aquarium, earning a piece of the star for the undersea Christmas tree at each one. {until=2026-12-24}
+*Prices from [SEA LIFE London's experiences page](https://www.visitsealife.com/london/tickets-prices/ways-to-visit/vip-experiences/) and the [Lates page](https://www.visitsealife.com/london/explore/events/sea-life-lates/), January 2027.*
 
 ---
 
@@ -259,7 +257,7 @@ The aquarium is the start of the South Bank. The [London Eye](/articles/london-e
 
 Our [South Bank walk](/articles/south-bank-walk/) starts at Westminster Bridge and follows the river past the Southbank Centre and Tate Modern to Tower Bridge. The [South Bank area guide](/articles/south-bank-area-guide/) has the food, theatres and streets behind the river, and [where to stay on the South Bank](/articles/where-to-stay-south-bank/) the hotels.
 
-*Prices and hours as listed by SEA LIFE London Aquarium, 23 December 2026.*
+*Prices and hours as listed by SEA LIFE London Aquarium, 1 January 2027.*
 
 ---
 

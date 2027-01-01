@@ -3,7 +3,7 @@ title: "London Zoo: Tickets, Discounts, Hours and What to See"
 seoTitle: "London Zoo Tickets 2027: Prices, Discounts, What to See"
 description: "London Zoo tickets run from £27.70 to £34.50 for an adult online before 10am on the day, more at the gate. Which discounts apply, the winter 4pm closing, the daily talks and the habitats worth the walk."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites:
   - london
@@ -54,7 +54,7 @@ London Zoo opened in Regent's Park in 1828 as the Zoological Society of London's
 
 ---
 
-## 2026 ticket prices
+## Ticket prices
 
 Prices vary by date across four bands. The cheapest way in is online, before 10am on the day of your visit: from 10am, online tickets cost the same as the gate.
 

@@ -3,8 +3,8 @@ title: "Warwick Castle Day Trip from London: Train, Tickets and Tours"
 seoTitle: "Warwick Castle Day Trip from London: Train, Tickets"
 description: "Warwick Castle tickets are from £22 booked in advance and £39 on the day. Chiltern runs direct trains from Marylebone to Warwick, a 15-minute walk from the gate, or a coach tour from Victoria takes in Oxford and Stratford from £71.10."
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -12,15 +12,15 @@ tags: [day trips, Warwick Castle, Warwickshire, castles, trains, coach tours, th
 draft: false
 faq:
   - q: "How much does Warwick Castle cost?"
-    a: "One-day entry is from £22 booked in advance and £39 on the day (November 2026). A family ticket for four is from £86 online, with a maximum of two adults. Under-2s are free, and a Parent and Toddler ticket from £22 runs on selected dates. The Castle Dungeon is an extra charge."
+    a: "One-day entry is from £22 booked in advance and £39 on the day (January 2027). A family ticket for four is from £86 online, with a maximum of two adults. Under-2s are free, and a Parent and Toddler ticket from £22 runs on selected dates. The Castle Dungeon is an extra charge."
   - q: "How do you get to Warwick Castle from London by train?"
     a: "Chiltern Railways runs direct trains from London Marylebone to Warwick, and Warwick Castle puts the journey at 1 hour 45 minutes. Warwick station is about a mile from the castle, a 15-minute walk. Chiltern says Advance fares from Marylebone start at £6.40 one way."
   - q: "Can you do Warwick Castle on a day tour from London?"
     a: "Yes, but not on its own. Coach tours that also take in Oxford, Stratford and the Cotswolds are about 10 hours, from £71.10. Golden Tours' leaves Victoria at 08:30. Evan Evans sells a Warwick Castle by rail day tour from London, which Warwick Castle names as a partner."
   - q: "Is Warwick Castle open every day?"
-    a: "It is open every day except Christmas Day and a short closure in January, according to Warwick Castle. Daytime Christmas entry to 3 January 2027 is 10am to 4pm with last entry at 3pm, and the Great Hall and State Rooms close early on some dates for weddings."
+    a: "It is closed from 4 to 15 January 2027 and on Christmas Day, and open every day otherwise. From 16 January to 25 March 2027 it opens 10am to 4pm, then 10am to 5pm from 26 March. The Great Hall and State Rooms close early on some dates for weddings."
   - q: "How long do you need at Warwick Castle?"
-    a: "A full day on a summer visit, with live shows through the day. In winter, with entry from 10am and last entry at 3pm, plan on the castle, the State Rooms and the grounds, plus an evening event if you buy a Light Trail ticket."
+    a: "A full day on a summer visit, with live shows through the day. In winter the castle is open 10am to 4pm, so plan on the castle, the State Rooms and the grounds."
   - q: "Is there parking at Warwick Castle?"
     a: "Yes. All-day parking in the Stratford Road car park is £8.50. The Stables car park next to the entrance is £10 up to four hours and £15 all day. The main car parks are on an incline, so allow 10 to 20 minutes to walk to the entrance."
 heroImage: "../../assets/articles/warwick-castle-day-trip/warwick-castle-from-castle-bridge.jpg"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 **Warwick Castle is in Warwickshire, and one-day entry is from £22 booked in advance, £39 on the day.** Chiltern Railways runs direct trains from London Marylebone to Warwick station, a 15-minute walk from the castle gate.
 
-> 💡 **The Short Version:** **Book a tour** if you also want Oxford, Stratford-upon-Avon and the Cotswolds: coach tours take **about 10 hours, from £71.10**, and one saves the train fare and the changes between towns, at the price of a short time at each stop. **On your own,** take **Chiltern from Marylebone to Warwick**, which Warwick Castle puts at **1 hour 45 minutes**, with Advance fares from **£6.40 one way**, then walk 15 minutes. **Tickets are from £22 in advance** and £39 at the gate. **The castle is open every day** except Christmas Day and a short closure in January, with **10am to 4pm daytime entry, last entry 3pm,** to 3 January 2027.
+> 💡 **The Short Version:** **Book a tour** if you also want Oxford, Stratford-upon-Avon and the Cotswolds: coach tours take **about 10 hours, from £71.10**, and one saves the train fare and the changes between towns, at the price of a short time at each stop. **On your own,** take **Chiltern from Marylebone to Warwick**, which Warwick Castle puts at **1 hour 45 minutes**, with Advance fares from **£6.40 one way**, then walk 15 minutes. **Tickets are from £22 in advance** and £39 at the gate. **The castle is closed from 4 to 15 January 2027.** From 16 January to 25 March it opens 10am to 4pm.
 
 ```book-box
 Title: Ways to book Warwick Castle
@@ -43,20 +43,19 @@ Option: More castle time | Train and an advance ticket | £22 plus the train | D
 Note: Prices are for one adult. Check that the tour option you pick includes castle entry.
 ```
 
-> ⚠️ **The Great Hall and State Rooms close early on some dates for weddings,** at 3pm on 9 December, and the castle shuts on Christmas Day and for a short closure in January. Check the attraction closures page before you book, and buy tickets in advance: they are £17 cheaper than at the gate.
+> ⚠️ **Closed 4 to 15 January 2027.** The castle reopens on Saturday 16 January. The Great Hall and State Rooms also close early on some dates for weddings, so check the attraction closures page before you book. Buy tickets in advance: they are £17 cheaper than at the gate.
 
 ## Tickets and prices
 
-| Ticket | Price (November 2026) |
+| Ticket | Price (January 2027) |
 |---|---|
 | **One-day entry, booked in advance** | **from £22** |
 | One-day entry on the day | £39 |
 | Family one-day entry, 3 to 5 people with up to 2 adults | from £86 for a family of four |
 | Parent and Toddler, selected dates | from £22 |
-| Castle entry, Christmas daytime | from £18 |
 | Under 2 | Free |
 
-**The ticket includes the live shows and the Rainy Day Promise:** if you booked in advance and it rains persistently for more than one hour, you could return free within 60 days. The Castle Dungeon, a live horror show for ages 10 and over, is extra. Daytime Christmas entry runs 10am to 4pm with last entry at 3pm, and the ice rink, Stories with Santa and the evening Light Trail are sold as add-ons from 21 November 2026 to 3 January 2027.
+**The ticket includes the live shows and the Rainy Day Promise:** if you booked in advance and it rains persistently for more than one hour, you could return free within 60 days. The Castle Dungeon, a live horror show for ages 10 and over, is extra.
 
 ![Stone ramparts and a turret above clipped shrubs and flowering rhododendrons on the castle mound](../../assets/articles/warwick-castle-day-trip/the-mound.jpg)
 *The mound at Warwick Castle. Photo: [DeFacto](https://commons.wikimedia.org/wiki/File:Warwick_Castle_-_The_Mound.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
@@ -99,7 +98,9 @@ There is also a Winter Birds of Prey show. **The Castle Dungeon** is the extra-c
 ![A wooden trebuchet with its arm raised on a lawn among trees, with red banners and timber huts beside it](../../assets/articles/warwick-castle-day-trip/trebuchet.jpg)
 *The trebuchet in the grounds of Warwick Castle. Photo: [Peter K Burian](https://commons.wikimedia.org/wiki/File:Warwick_Castle_trebuchet.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-## Christmas at the Castle
+## Events in 2027
+
+February half-term events run from **13 to 21 February 2027**, and concerts are held on selected dates in July. {until=2027-02-21}
 
 From **21 November 2026 to 3 January 2027** the castle runs an ice rink (from £8), the evening Light Trail (from £17, over half a million lights across the grounds) and Stories with Santa (castle entry with Santa from £29). A Castle and Ice Skating or Castle and Light Trail upgrade is from £10 a person. {until=2027-01-03}
 

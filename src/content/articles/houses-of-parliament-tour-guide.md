@@ -3,8 +3,8 @@ title: "Houses of Parliament Tours and Big Ben: Tickets, Dates and Free Ways In"
 seoTitle: "Houses of Parliament Tours 2027: Tickets, Big Ben, Tips"
 description: "Houses of Parliament tour prices from 1 September 2026, when guided and audio tours run (Saturdays and recess), the £55 Big Ben climb, free debates and PMQs, and the UK residents' free tour."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-27
-reviewBy: 2027-01-06
+updatedAt: 2027-01-01
+reviewBy: 2027-01-14
 sites:
   - london
 canonicalSite: london
@@ -28,16 +28,16 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "Can tourists visit the Houses of Parliament?"
     a: "Yes. Visitors from any country can buy a guided tour (£40 adult) or a self-guided audio tour (£31 adult), which run on Saturdays all year and Monday to Saturday during parliamentary recess. Watching debates and committees from the public galleries is free for UK and overseas visitors whenever the Houses are sitting. The free guided tour through an MP is for UK residents only."
-  - q: "How much do Houses of Parliament tours cost in 2026?"
-    a: "For tickets bought from 1 September 2026: guided tour £40 adult, £30 aged 16 to 24, £20 child (5 to 15); audio tour £31 adult, £24 aged 16 to 24, with one child (5 to 15) free per full-paying adult; Big Ben tour £55 adult and £35 for ages 11 to 17. On-the-day prices are £3 higher on guided and audio tours."
+  - q: "How much do Houses of Parliament tours cost?"
+    a: "The guided tour is £40 adult, £30 aged 16 to 24, £20 child (5 to 15); the audio tour is £31 adult, £24 aged 16 to 24, with one child (5 to 15) free per full-paying adult; the Big Ben tour is £55 adult and £35 for ages 11 to 17. On-the-day prices are £3 higher on guided and audio tours."
   - q: "When do Big Ben tour tickets go on sale?"
     a: "Tickets are released three months ahead, on the second Wednesday of every month at 10:00: 13 January and 10 February 2027 are the next two. Each person can book a maximum of eight tickets, and tickets are sold online only, through Parliament's own ticket site."
   - q: "How many steps are there on the Big Ben tour, and is there an age limit?"
     a: "334 steps up a spiral stone staircase to the belfry, with no lift on the standard tour. Visitors must be aged 11 or over; 11 to 17 year olds need adult supervision. Walking aids are not allowed, and assistance dogs cannot go up the tower. An accessible tour can be requested through Parliament's online form."
   - q: "Can overseas visitors watch Prime Minister's Questions?"
     a: "Free PMQs tickets (Wednesdays at 12 noon) are for UK residents, who request them through their MP. Overseas visitors and anyone without a ticket can queue at Cromwell Green and are admitted if there is space in the gallery, with no guarantee of entry."
-  - q: "Do tours run over Christmas and February half-term?"
-    a: "Yes, because both fall in recess. The Commons Christmas recess runs to 5 January 2027, with guided and audio tours on Saturday 2 January. The February recess is 11 to 22 February 2027, with tours on 12 February and 15 to 20 February."
+  - q: "Do tours run in February half-term?"
+    a: "Yes, because it falls in recess. The February recess is 11 to 22 February 2027, with tours on 12 February and 15 to 20 February."
   - q: "Can you take photos inside the Houses of Parliament?"
     a: "Only in Westminster Hall, St Stephen's Hall and the visitor area of New Palace Yard, for personal use. Cameras and phones are not allowed in the rest of the tour route or the public galleries, and no photography at all is allowed inside the Elizabeth Tower. Tripods are never allowed."
   - q: "What can't you take into the Houses of Parliament?"
@@ -47,11 +47,12 @@ faq:
 ---
 
 > 💡 **The Short Version:**
-> - **Paid tours run on Saturdays all year, and Monday to Saturday when Parliament is in recess.** The guided tour is **£40** adult and the self-guided audio tour **£31**, both about 90 minutes and open to everyone. The Commons recesses are **17 December to 5 January** and **11 to 22 February**.
+> - **Paid tours run on Saturdays all year, and Monday to Saturday when Parliament is in recess.** The guided tour is **£40** adult and the self-guided audio tour **£31**, both about 90 minutes and open to everyone. The next Commons recesses are **11 to 22 February** and **25 March to 12 April 2027**.
 > - **The Big Ben tour is £55** (£35 aged 11 to 17), **334 steps** up the Elizabeth Tower, and tickets are released **three months ahead on the second Wednesday of each month at 10:00**: next on **13 January 2027**, then **10 February 2027**.
 > - **Watching debates and committees is free for everyone**, UK or overseas, from the public galleries (Monday to Thursday and some Fridays). Queue at **Cromwell Green**. **Prime Minister's Questions** (Wednesday, 12 noon) needs a ticket from an MP, which only UK residents can get; others queue and are admitted if there is space.
 > - **UK residents can take a free 75-minute tour** by asking their MP.
 > - **Allow for security.** Airport-style screening takes up to 30 minutes on average and 45 on Monday to Wednesday afternoons. Bags must be no bigger than **60cm x 40cm**, and there is no cloakroom.
+> - **Bring photo ID.** From January 2027 Parliament asks every visitor to carry a valid form of it, and you may be asked to show it when you arrive.
 > - **Book direct on [Parliament's ticket site](https://tickets.parliament.uk/content/ticket-options)**, or check a <a href="https://www.getyourguide.com/activity/-t1044178?partner_id=WWP7I0R&amp;cmp=houses-of-parliament-tour-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Houses of Parliament ticket on GetYourGuide</a>.
 
 > ⚠️ **Outside recess, guided and audio tours run on Saturdays only.** On a Tuesday in a sitting week you can watch a debate for free, or climb Big Ben if you hold a ticket, but there is no paid tour of the chambers. Big Ben tickets are released one month at a time on a fixed date, so plan around that date rather than the week before.
@@ -85,9 +86,9 @@ Parliament sells guided and audio tours on Saturdays throughout the year and Mon
 **Winter 2026 to 2027, as listed on 4 December 2026:**
 
 - **Saturdays:** 2, 9, 16, 23 and 30 January; 27 February; 6, 13, 20 and 27 March; 3 April.
-- **Christmas recess (Commons: 17 December to 5 January):** guided and audio tours on Tuesday 29 and Wednesday 30 December, and Saturday 2 January. Nothing is on sale for 31 December or 1 January. {until=2027-01-05}
+- **Christmas recess (Commons: to 5 January):** the last guided and audio tours are on Saturday 2 January. {until=2027-01-02}
 - **February half-term (Commons recess: 11 to 22 February):** Friday 12 and Monday 15 to Saturday 20 February (the guided tour skips Thursday 18).
-- **Big Ben:** Monday to Saturday on most dates to 31 March 2027, with no tours from 24 December to 3 January. Every day from Monday 15 to Saturday 20 February is on sale.
+- **Big Ben:** Monday to Saturday on most dates to 31 March 2027, starting again on 4 January. Every day from Monday 15 to Saturday 20 February is on sale.
 - **Family Day:** Saturday 13 February 2027, 09:30 to 18:00, with a relaxed start from 09:30 to 10:30. Adults £31, concessions £24, children up to 15 free, with a family audio guide, a trail and craft activities.
 
 Parliament says the pattern of recesses can change and is slightly different for the two Houses, so check the [Commons recess dates](https://www.parliament.uk/about/faqs/house-of-commons-faqs/business-faq-page/recess-dates/) as well. The other Commons recesses this session are Easter (25 March to 12 April 2027) and May (29 April to 4 May).
@@ -197,6 +198,7 @@ Use [Parliament's MP search](https://members.parliament.uk/members/commons) to f
 
 All visitors go through airport-style screening, which can include a hand search and removing a belt or coat. The queue starts outside, so dress for the weather. Parliament gives the average wait as **up to 30 minutes**, and **45 on Monday, Tuesday and Wednesday afternoons**. Protests in Westminster can lengthen it.
 
+- **Photo ID:** from January 2027, bring a valid form of photo ID. You may be asked to show it when you arrive, whichever tour you have booked.
 - **Bags:** luggage larger than 60cm x 40cm is not allowed, and there is no cloakroom or locker for ordinary visitors. Keep everything with you.
 - **Hand in at the entrance, collect on leaving:** knives (Swiss army knives included), scissors and cutlery, screwdrivers and tools, padlocks, chains and climbing gear, whistles and noisemakers, banners, placards and flags, political or offensive slogan items including clothing, and open liquids or semi-liquid foods other than water, baby milk or baby food.
 - **Illegal to carry in the UK:** guns, knives with a blade over 7.7cm, flick knives, butterfly knives and personal defence sprays. You will be arrested if you carry them.

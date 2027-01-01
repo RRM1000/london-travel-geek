@@ -3,7 +3,7 @@ title: "Leeds Castle Day Trip from London: Tickets, Opening Hours, Train and Tou
 seoTitle: "Leeds Castle Day Trip from London: Tickets and Tours"
 description: "Leeds Castle tickets are £34.50 online for an adult and valid for a year. The train from Victoria to Bearsted takes 70 to 75 minutes, then a 5-minute taxi, or book a coach tour with Canterbury and Dover from £105. Hours, closures and Christmas dates."
 publishedAt: 2026-11-09
-updatedAt: 2026-11-10
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -20,7 +20,7 @@ faq:
   - q: "Is there a shuttle bus from Bearsted station to Leeds Castle?"
     a: "Leeds Castle's own site lists no shuttle from the station. It gives a taxi or a walk. The 510 bus, run by Stagecoach, enters the grounds on Saturdays only; on other days it stops outside the Mercure Maidstone Great Danes Hotel, about a 12-minute walk from the Visitor Centre."
   - q: "What time does Leeds Castle close?"
-    a: "From 1 October to 19 November 2026 the grounds close at 5pm, with the Castle open from 10:30am to 3:30pm and last entry at 3pm. From 20 November 2026 to 3 January 2027 the grounds close at 3:30pm, the Castle at 3pm and last entry is 2:30pm. From 4 January to 11 February 2027 Leeds Castle opens at weekends only."
+    a: "From 4 January to 11 February 2027 Leeds Castle opens at weekends only: the grounds close at 5pm and the Castle is open from 10:30am to 3:30pm. From 12 February to 21 March it opens daily at the same hours, with last entry at 3pm. To 3 January the grounds close at 3:30pm and the Castle at 3pm."
   - q: "Can you do Leeds Castle, Canterbury and Dover in one day?"
     a: "Only on a coach tour. From London: Leeds Castle, Canterbury Cathedral & Dover costs £105 for 10 hours and is rated 4.4 from 814 reviews on GetYourGuide. The Leeds Castle, Canterbury, Dover and Greenwich tour is £105, rated 4.7 from 125 reviews, and adds a Thames cruise on the way back."
 heroImage: "../../assets/articles/leeds-castle-day-trip/leeds-castle-moat.jpg"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 **Leeds Castle is in Kent, seven miles east of Maidstone, and an adult ticket is £34.50 booked online.** It has no railway station, so the choices are a coach tour from London, or the train to Bearsted or Hollingbourne and a short taxi.
 
-> 💡 **The Short Version:** **Book a tour** if you also want Canterbury and Dover: **From London: Leeds Castle, Canterbury Cathedral & Dover** is **£105** for 10 hours (4.4 from 814 reviews), and the **Leeds Castle, Canterbury, Dover and Greenwich** tour is **£105** (4.7 from 125 reviews). A tour saves the train and the taxi, but leaves an hour or two at each stop. **On your own**, take the **train from Victoria to Bearsted (70 to 75 minutes)**, a **taxi of 5 minutes** and an **Explorer ticket at £34.50**, which is valid for a year. **Winter hours are short:** the Castle closes at 15:30 until 19 November and 15:00 after that.
+> 💡 **The Short Version:** **Book a tour** if you also want Canterbury and Dover: **From London: Leeds Castle, Canterbury Cathedral & Dover** is **£105** for 10 hours (4.4 from 814 reviews), and the **Leeds Castle, Canterbury, Dover and Greenwich** tour is **£105** (4.7 from 125 reviews). A tour saves the train and the taxi, but leaves an hour or two at each stop. **On your own**, take the **train from Victoria to Bearsted (70 to 75 minutes)**, a **taxi of 5 minutes** and an **Explorer ticket at £34.50**, which is valid for a year. **Weekends only from 4 January to 11 February 2027**, and the Castle closes at 15:30.
 
 ```book-box
 Title: Ways to book Leeds Castle
@@ -44,14 +44,13 @@ Option: More time there | Train, taxi and castle ticket | £34.50 plus travel | 
 Note: Prices are for one adult. The castle and grounds open at weekends only from 4 January to 11 February 2027.
 ```
 
-> ⚠️ **Leeds Castle's winter closures catch people out.** The Castle is closed from 6 to 11 November 2026 and on 4 and 5 January 2027. From Monday 4 January to Thursday 11 February 2027 the castle and grounds open at weekends only, and everything is shut on Christmas Day.
+> ⚠️ **Leeds Castle's winter closures catch people out.** From Monday 4 January to Thursday 11 February 2027 the castle and grounds open at weekends only, and everything is shut on Christmas Day.
 
 ## Opening hours
 
 | Dates | Grounds | The Castle |
 |---|---|---|
-| 1 October to 19 November 2026 | 10:00 to 17:00, last entry 15:00 | 10:30 to 15:30, last entry 15:00 |
-| 20 November 2026 to 3 January 2027 | 10:00 to 15:30, last entry 14:30 | 10:30 to 15:00, last entry 14:30 |
+| To 3 January 2027 | 10:00 to 15:30, last entry 14:30 | 10:30 to 15:00, last entry 14:30 {until=2027-01-03} |
 | 4 January to 11 February 2027 | Weekends only, 10:00 to 17:00 | Weekends only, 10:30 to 15:30 |
 | 12 February to 21 March 2027 | 10:00 to 17:00, last entry 15:00 | 10:30 to 15:30, last entry 15:00 |
 
@@ -101,15 +100,15 @@ Leeds Castle names Evan Evans, Golden Tours and Premium Tours as coach operators
 - **Book a taxi for the return,** or plan the 30 to 40 minute walk back.
 - **The 510 bus**, run by Stagecoach, reaches the Leeds Castle stop inside the grounds on Saturdays only. On other days it stops by the Mercure Maidstone Great Danes Hotel, about 12 minutes' walk from the Visitor Centre.
 - **By car** it is 7 miles east of Maidstone at junction 8 of the M20, about an hour from London, with the postcode ME17 1RG. Follow the brown signs, as sat nav may send you to a private entrance.
-- **Inside the grounds** a mobility bus and Elsie the Castle Train run from 10:00 to 16:30 until 19 November, and to 15:30 from 20 November.
+- **Inside the grounds** a mobility bus and Elsie the Castle Train run from 10:00.
 
 ## What's inside
 
 Admission covers the Castle, the gardens and about 500 acres of grounds. Inside, the rooms are staged as a 1930s house party hosted by Lady Baillie, the Anglo-American heiress who restored the Castle. The multimedia guide, included with Explorer and Ultimate Explorer tickets, covers its 900 years, from six medieval queens to Lady Baillie. The Black Swan Ferry runs on weekends and school holidays, but is not in operation from November until 11 February 2027.
 
-- **The Castle** opens 10:30 to 15:30 until 19 November. Multimedia guides are not available from 20 November to 3 January.
-- **The maze and grotto**, the playgrounds and the beach close at 16:00 until 19 November, and at 15:00 after.
-- **Birds of prey** have a centre and displays; the centre closes at 16:00 until 19 November and at 15:00 after.
+- **The Castle** opens 10:30 to 15:30 from 4 January 2027.
+- **The maze and grotto**, the playgrounds and the beach close earlier than the grounds, at 15:00 in midwinter.
+- **Birds of prey** have a centre and displays; the centre closes at 15:00 in midwinter.
 - **The Dog Collar Museum** shows a selection of the Castle's historic collars, included with admission.
 - **The gardens** include the Culpeper Garden, the Lady Baillie Mediterranean Garden Terraces and the Princess Alexandra Gardens.
 

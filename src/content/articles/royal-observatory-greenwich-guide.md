@@ -3,7 +3,7 @@ title: "Royal Observatory Greenwich: Closed Until Summer 2027, the Meridian Line
 seoTitle: "Royal Observatory Greenwich: Closed Until Summer 2027"
 description: "The Royal Observatory Greenwich has been closed since 2 November 2026 for its First Light refurbishment. The Meridian Courtyard reopens in summer 2027, with tickets on sale in January. What is there, the prices, and the planetarium shows and free view you can still have."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites:
   - london
@@ -43,7 +43,7 @@ faq:
 
 > 💡 **The Short Version:** the Royal Observatory, the home of Greenwich Mean Time and the Prime Meridian at the top of Greenwich Park, has been **closed since 2 November 2026** for a refurbishment called First Light. Royal Museums Greenwich says the **Meridian Courtyard reopens in summer 2027**, with **tickets on sale in January 2027**, and the whole project is finished by **spring 2028**. Until then there is no way onto the meridian line or into Flamsteed House or the planetarium. Its astronomers have moved down the hill to **Astronomers Take Over** at the National Maritime Museum (**£18 adult, £16 child** with a planetarium show), and the view from the top of the hill is free. GetYourGuide sells no Observatory ticket while it is shut.
 
-*Dates and prices are from Royal Museums Greenwich, 7 December 2026.*
+*Dates and prices are from Royal Museums Greenwich, 1 January 2027.*
 
 ---
 
@@ -68,7 +68,7 @@ The project adds a new entrance pavilion, an Astronomers' Court for live session
 
 ## Tickets and prices
 
-There is nothing to buy until January 2027. For reference:
+Tickets for the Meridian Courtyard go on sale in January 2027. For reference:
 
 - **RMG's last published prices:** adult **£24**, student **£18**, child aged 4 to 15 **£12**, under-4s free. Prices for the reopened courtyard come with the January release.
 - **The Royal Museums Greenwich Day Pass** paired the Observatory with Cutty Sark (adult £38, child £19). With the Observatory shut, buy [Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/) on its own: £22 for an adult, £11 for a child.
@@ -120,7 +120,7 @@ The planetarium is closed for refurbishment with the rest of the site. RMG runs 
 | **The Night Sky** | Over 7s | The sky on the day of your visit, and what is coming up |
 | **Cosmic Journey** | Over 11s | Nebulae, star clusters and exoplanets in the Milky Way |
 
-*Shows from [RMG's Astronomers Take Over page](https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over), 7 December 2026.*
+*Shows from [RMG's Astronomers Take Over page](https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over), 1 January 2027.*
 
 ---
 
@@ -141,9 +141,8 @@ Dates and times vary, between 10am and 5pm; book through [RMG's Astronomers Take
 Also at the National Maritime Museum, from RMG's listings:
 
 - **ZWO Astronomy Photographer of the Year:** 100 images on lightboxes, daily 10am to 5pm; adult £12, child £6, student £9.
-- **Unboxing the Universe:** a live science show for ages 7 and up, £8, on 12 and 13 December 2026, 16 and 17 January, 17 and 18 February and 27 and 28 March 2027. A relaxed performance on 30 December 2026 is £5.
-- **Winter Solstice Family Festival:** free, Saturday 19 December 2026, 10.30am to 5pm.
-- **Astronomy LEGO brick club:** free, on Fridays (except 18 December 2026).
+- **Unboxing the Universe:** a live science show for ages 7 and up, £8, on 16 and 17 January, 17 and 18 February and 27 and 28 March 2027.
+- **Astronomy LEGO brick club:** free, on Fridays.
 
 Our [Cutty Sark and National Maritime Museum guide](/articles/cutty-sark-national-maritime-museum-guide/) covers the museum's free galleries, the Queen's House and the cafés.
 
@@ -169,7 +168,7 @@ In winter 2026/27 there is no Observatory queue to plan around. For the reopenin
 
 ---
 
-## Opening hours, December 2026 and January 2027
+## Opening hours
 
 | What | Hours |
 | :--- | :--- |

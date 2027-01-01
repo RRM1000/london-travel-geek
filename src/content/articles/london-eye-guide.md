@@ -3,8 +3,8 @@ title: "London Eye Ticket Prices, Fast Track and Sunset Timing"
 seoTitle: "London Eye Price: From £29 Online, £39 at the Gate"
 description: "London Eye price: adult from £29 online, £39 at the gate; child from £26. Closed 11 to 24 January 2027. Fast Track, the sunset slot and the bundles."
 publishedAt: 2026-09-19
-updatedAt: 2026-12-19
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-25
 sites:
   - london
 canonicalSite: london
@@ -34,8 +34,8 @@ faq:
     a: "The operator's guidance is 20 to 30 minutes for Standard and 5 to 10 minutes for Fast Track on a quiet day, rising to an hour or more at peak times. The time on your ticket is when you join the queue, not when you board. You can't join before it, and there is a 15-minute grace period if you're late."
   - q: "What is the best time of day to book the London Eye?"
     a: "For the view, book a slot 30 minutes before sunset: you board in daylight, reach the 135-metre top in the golden hour and come down as the bridges light up. For the shortest queue, book the first slot of the day."
-  - q: "Is the London Eye open at Christmas and in January?"
-    a: "It is closed on Christmas Day and from 11 to 24 January 2027 for annual maintenance, reopening on 25 January. It opens 10am to 5:30pm on Christmas Eve, 9:30am to 9pm from 27 to 30 December, and 9:30am to 3pm on New Year's Eve."
+  - q: "Is the London Eye open in January?"
+    a: "It is closed on Christmas Day and from 11 to 24 January 2027 for annual maintenance, reopening on 25 January. From 4 to 10 January and from 25 January to 12 February it opens 11am to 6pm. It is also closed on Christmas Day."
   - q: "What can you see from the top of the London Eye?"
     a: "Up to 40 kilometres (25 miles) on a clear day, according to the operator. The Houses of Parliament and Westminster Abbey are to the south, Buckingham Palace, Wembley Stadium and, on a clear day, Windsor Castle to the west, St Paul's, the BT Tower and the Olympic Park to the north, and the Shard, Tower Bridge, Canary Wharf and the O2 to the east."
   - q: "How many people are in a London Eye capsule?"
@@ -69,7 +69,7 @@ Option: Just the Eye | London Eye timed ticket | From £29 | A 30-minute ride. T
 Option: Add a boat | London Eye and river cruise | From £49 | A 40-minute circular cruise from the pier at the foot of the wheel. Book your Eye slot separately, within 7 days. | Check dates | 193403
 Option: Add a bus | Eye, Big Bus and a river cruise | From £60 | A 24- or 48-hour hop-on hop-off ticket and a one-way boat. 4.4 from 6,698 reviews. | Check dates | 292175
 Option: Several sights | Five Merlin attractions | From £59 | The Eye, Madame Tussauds, SEA LIFE, the London Dungeon and Shrek's Adventure, within 7 days. | See what it saves | #1-merlin-multi-attraction-combination-tickets
-Note: Adult prices, December 2026. The Eye is £39 at the gate, and closed from 11 to 24 January 2027.
+Note: Adult prices, January 2027. The Eye is £39 at the gate, and closed from 11 to 24 January 2027.
 ```
 
 ## Check London Eye availability
@@ -88,7 +88,7 @@ Tickets bought online are cheaper than at the gate, and the operator does not gu
 
 ## Ticket prices and booking options
 
-The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing: tickets cost more at weekends, in school holidays and on peak summer dates. These are the prices on the [operator's tickets page](https://www.londoneye.com/tickets-and-prices/) on 19 December 2026.
+The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing: tickets cost more at weekends, in school holidays and on peak summer dates. These are the prices on the [operator's tickets page](https://www.londoneye.com/tickets-and-prices/) on 1 January 2027.
 
 | Ticket Type | Adult (16+) | Child (2–15) | Under 2 | Key Details |
 | :--- | :--- | :--- | :--- | :--- |
@@ -110,21 +110,17 @@ Online tickets need a timed entry slot. The time is when you join the queue: you
 
 > ⚠️ **Closed 11 to 24 January 2027.** The wheel shuts for its annual maintenance and reopens on Monday 25 January. It is also closed on Christmas Day.
 
-The wheel generally opens **10am to 8:30pm** at weekends, in school and bank holidays and from May to September, and **11am to 6pm** on quieter weekdays. Entry stops 30 to 45 minutes before closing.
+The wheel generally opens **10am to 8:30pm** at weekends, in school and bank holidays and from May to September, and **11am to 6pm** on quieter weekdays. Entry stops 30 to 45 minutes before closing. The river cruise sold with the combo ticket does not sail from 5 to 29 January 2027.
 
 | Dates | Hours |
 | :--- | :--- |
-| 7 to 23 December 2026 | 10am to 8:30pm, except 11am to 6pm on 8, 9, 15 and 16 December |
-| 24 December | 10am to 5:30pm |
-| **25 December** | **Closed** |
-| 26 December | 10am to 8:30pm |
-| 27 to 30 December | 9:30am to 9pm |
-| 31 December | 9:30am to 3pm |
-| 1 to 3 January 2027 | 10am to 8:30pm |
-| 4 to 10 January | 11am to 6pm |
+| 1 to 3 January 2027 | 10am to 8:30pm {until=2027-01-03} |
+| 4 to 10 January 2027 | 11am to 6pm {until=2027-01-10} |
 | **11 to 24 January** | **Closed for annual maintenance** |
 | 25 January to 12 February | 11am to 6pm |
 | 13 to 21 February (half term) | 10am to 8:30pm |
+| 22 February to 25 March | 11am to 6pm on weekdays, 10am to 8:30pm at weekends and on 25 March |
+| 26 to 29 March (Easter) | 9:30am to 9pm |
 
 Hours for any other date are on the operator's [opening hours page](https://www.londoneye.com/plan-your-visit/before-you-visit/opening-hours/).
 
@@ -251,10 +247,6 @@ Look up the sunset time for your date and book a slot **30 minutes before it**.
 | **April** | 19:40 – 20:20 | **19:15 – 19:30** | British Summer Time begins; clear spring sunsets. |
 | **July** | 21:00 – 21:20 | **20:30 – 20:45** | Long summer twilight; check late attraction closing hours. |
 | **October** | 16:40 – 18:35 | **16:10 – 18:05** | Clocks go back on the last Sunday, which moves sunset about an hour earlier overnight. |
-
-### Christmas at the Eye, 14 November 2026 to 3 January 2027
-
-Every London Eye ticket for these dates includes the **Festive Flights**: decorated capsules with a narrator telling stories of Christmas in London. **Santa in the Sky** costs from **£78 for an adult and a child** on selected dates from 21 November to 24 December, with crafts and games in a Christmas room before a flight on which the family meets Santa. After dark the wheel itself is lit in a **free Christmas light show every night**, which needs no ticket to watch from the riverside. Dates and booking are on the [Eye's Christmas page](https://www.londoneye.com/whats-on/seasonal-holidays/christmas/).
 
 ---
 

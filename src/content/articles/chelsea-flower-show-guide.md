@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Scenery_-_Chelsea_Flow
 heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 publishedAt: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2027-01-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -148,4 +148,4 @@ Three that suit the same trip: Hampton Court Palace and its gardens, Blenheim Pa
 - 🗓️ **[Things to do in London in May](/articles/things-to-do-in-london-in-may/)**: the bank holidays, the cup finals and what else is on in show week.
 - 🎺 **[Trooping the Colour 2027](/articles/trooping-the-colour-london/)**: the first rehearsal is a week after the show, on Saturday 29 May.
 
-*Dates and prices from the RHS, as at 24 December 2026.*
+*Dates and prices from the RHS, as at 1 January 2027.*

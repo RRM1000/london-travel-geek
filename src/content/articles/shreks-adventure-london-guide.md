@@ -1,10 +1,10 @@
 ---
 title: "Shrek's Adventure! London: Tickets, the Shows in Order, Ages and Hours"
 seoTitle: "Shrek's Adventure London: Tickets, Prices, Tips"
-description: "Shrek's Adventure! London tickets are from £21 online and £32 at the door. The nine shows in order, the 4D bus, the age guidance, combos with the London Eye, queues and the Christmas and January hours."
+description: "Shrek's Adventure! London tickets are from £21 online and £32 at the door. The nine shows in order, the 4D bus, the age guidance, combos with the London Eye, queues and the winter hours."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-19
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-02-04
 sites:
   - london
 canonicalSite: london
@@ -25,33 +25,33 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 faq:
   - q: "How much are Shrek's Adventure London tickets?"
-    a: "From £21 for an adult and £16 for a child aged 2 to 15 booked online, against £32 and £26 on the day (7 December 2026). Under-2s go free. Online prices rise on busy dates, and there is no booking fee."
+    a: "From £21 for an adult and £16 for a child aged 2 to 15 booked online, against £32 and £26 on the day (1 January 2027). Under-2s go free. Online prices rise on busy dates, and there is no booking fee."
   - q: "What age is Shrek's Adventure for?"
     a: "Shrek's Adventure recommends it for children aged 6 to 12, though there is no age limit and under-2s go free. Witches appear on screen and in person, which some younger children find scary. Under-16s must be with someone aged 18 or over."
   - q: "How long does Shrek's Adventure take?"
     a: "The tour is about an hour to 70 minutes, after a queue that the attraction puts at 10 to 30 minutes, and up to an hour when busy. The DreamWorks play area at the end has no time limit. Allow about two hours."
   - q: "Is Shrek's Adventure open in January?"
-    a: "Yes, but from 5 January 2027 it is closed on Tuesdays and Wednesdays for the rest of the month. It opens 10:00 to 15:00 on other weekdays and Sundays, and 10:00 to 16:00 on Saturdays."
+    a: "Yes, but from 5 January to 3 February 2027 it is closed on Tuesdays and Wednesdays. It opens 10:00 to 15:00 on other weekdays and Sundays, and 10:00 to 16:00 on Saturdays."
   - q: "Can you take a pushchair into Shrek's Adventure?"
     a: "Not on the tour. Buggies are left free in the buggy bay, with one bag stored free alongside. Suitcases and large bags are refused; the nearest left luggage is at the London Eye ticket office or Waterloo station."
   - q: "Is there a combined ticket for Shrek's Adventure and the London Eye?"
-    a: "Yes. Shrek's Adventure plus the London Eye, or plus SEA LIFE, is from £49 online; with both it is from £54, and all five Merlin London attractions are from £59. You visit Shrek's Adventure on the slot you book and have seven days for the rest. The Eye is closed for maintenance from 11 to 23 January 2027."
+    a: "Yes. Shrek's Adventure plus the London Eye, or plus SEA LIFE, is from £49 online; with both it is from £54, and all five Merlin London attractions are from £59. You visit Shrek's Adventure on the slot you book and have seven days for the rest. The Eye is closed for maintenance from 11 to 24 January 2027."
 ---
 
 > 💡 **The Short Version:**
 > - **What it is:** an hour-long walk through Far Far Away with live actors in nine scenes, starting with a 4D flying bus driven by Donkey and ending with Shrek himself. It is in County Hall, next to the London Eye.
-> - **The price:** an adult ticket is **from £21 online** and **£32 at the door**; a child aged 2 to 15 is **from £16 online** and **£26 at the door**; under-2s go free (7 December 2026). <a href="https://www.getyourguide.com/activity/-t174660?partner_id=WWP7I0R&amp;cmp=shreks-adventure-london-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book Shrek's Adventure on GetYourGuide</a> or direct.
+> - **The price:** an adult ticket is **from £21 online** and **£32 at the door**; a child aged 2 to 15 is **from £16 online** and **£26 at the door**; under-2s go free (1 January 2027). <a href="https://www.getyourguide.com/activity/-t174660?partner_id=WWP7I0R&amp;cmp=shreks-adventure-london-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book Shrek's Adventure on GetYourGuide</a> or direct.
 > - **Allow two hours:** about 60 to 70 minutes for the tour, a queue of 10 to 30 minutes (up to an hour when busy), and the DreamWorks play area at the end.
 > - **Age:** recommended for **6 to 12**. Witches appear on screen and in person, which some younger children find scary.
 > - **Combos:** with the London Eye or SEA LIFE **from £49**; all five Merlin London attractions **from £59**.
-> - **What decides a visit:** it shuts at 15:00 on most weekdays, and from 5 January 2027 it is **closed on Tuesdays and Wednesdays** for the rest of January.
+> - **What decides a visit:** it shuts at 15:00 on most weekdays, and it is **closed on Tuesdays and Wednesdays** from 5 January to 3 February 2027, and on most Wednesdays in March.
 
 ```book-box
 Title: Ways to book Shrek's Adventure
 Option: Just Shrek | Standard timed ticket | From £21 | About an hour with live actors, then the play area. A child is from £16. | Check dates | 174660
 Option: Two sights | Shrek with the London Eye or SEA LIFE | From £49 | Both are beside it at County Hall. All five Merlin attractions are from £59, but the Dungeon takes no under-5s. | See the combinations | #merlins-combination-tickets
 Option: By train | Days Out Guide offer | A third off | For visitors who travel to London on a National Rail ticket. | See the rules | #tickets-and-prices
-Note: Prices are the cheapest online adult dates, December 2026. At the door it is £32 an adult and £26 a child.
+Note: Prices are the cheapest online adult dates, January 2027. At the door it is £32 an adult and £26 a child.
 ```
 
 Dates, slots and prices through GetYourGuide:
@@ -77,7 +77,7 @@ Shrek's Adventure is run by **Merlin Entertainments**, which also runs the Londo
 | **Groups of 10+** | — | — | Booked in advance online. |
 | **Carer** | Free | — | Booked with at least one full-price ticket; bring proof of eligibility. |
 
-*Prices from [Shrek's Adventure's general admission page](https://www.shreksadventure.com/tickets-prices/ways-to-visit/general-tickets/), 7 December 2026.*
+*Prices from [Shrek's Adventure's general admission page](https://www.shreksadventure.com/tickets-prices/ways-to-visit/general-tickets/), 1 January 2027.*
 
 [Book a standard ticket](https://ticketing.shreksadventure.com/en/london/tickets/shreks-adventure-admission-ticket) on the attraction's own booking page. There is no booking fee and no student ticket.
 
@@ -104,7 +104,7 @@ Bought on [Shrek's Adventure's multi-attraction page](https://www.shreksadventur
 | All five: Shrek's Adventure, the Eye, Tussauds, SEA LIFE and the London Dungeon | £59 |
 | Shrek's Adventure, the Eye, Tussauds, SEA LIFE and a one-day Big Bus tour | £69 |
 
-*Prices from Shrek's Adventure's multi-attraction page, 7 December 2026.*
+*Prices from Shrek's Adventure's multi-attraction page, 1 January 2027.*
 
 Merlin puts the five at up to £184 bought separately at the door. Two of the five may not suit the family: the **London Dungeon does not admit under-5s** and recommends 12 and over. The **London Eye is closed for maintenance from 11 to 24 January 2027**, so a combo used then has to fit the Eye in before or after.
 
@@ -140,17 +140,13 @@ You enter at your ticket time and join the queue; the tour takes about an hour, 
 8. **The Prison.** Rumpelstiltskin traps you; Princess Fiona helps the group smash its way out.
 9. **Meet Shrek.** A photograph with Shrek.
 
-*Shows from [Shrek's Adventure's show pages](https://www.shreksadventure.com/whats-inside/about-the-adventure/), 7 December 2026.*
+*Shows from [Shrek's Adventure's show pages](https://www.shreksadventure.com/whats-inside/about-the-adventure/), 1 January 2027.*
 
 After the tour, the **DreamWorks play area** has Marty from Madagascar, a Kung Fu Panda screen where children copy Po's moves, and a cave with the Light Fury and Toothless from How to Train Your Dragon. You can stay as long as you like before taking the lift down. The gift shop at the end also opens onto the Queen's Walk.
 
 ![County Hall seen across the Thames, with Shrek's Adventure's sign along the river wall below the colonnade](../../assets/articles/shreks-adventure-london-guide/county-hall-from-the-thames.jpg)
 
 *County Hall from the river, with the Shrek's Adventure sign below the colonnade. Photo: [DiscoA340](https://commons.wikimedia.org/wiki/File:County_Hall,_London_%28August_2023%29_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
-
-### Christmas: Shrek the Halls
-
-From **5 December 2026 to 3 January 2027** the swamp is decorated for Christmas and Shrek appears as Shrek Santa for photographs, included in every ticket.
 
 ---
 
@@ -171,19 +167,15 @@ Teenagers and adults who want to be scared have the [London Dungeon](/articles/l
 
 | Dates | Open |
 | :--- | :--- |
-| 19 to 23 December 2026 | 10:00–16:00 |
-| 24 December | 10:00–15:00 |
-| 25 December | Closed |
-| 26 December | 11:00–16:00 |
-| 27 to 30 December | 10:00–16:00 |
-| 31 December | 10:00–15:00 |
-| 1 January 2027 | 11:00–16:00 |
-| 2 and 3 January | 10:00–16:00 |
-| From 4 January: Mondays, Thursdays, Fridays and Sundays | 10:00–15:00 |
-| From 4 January: Saturdays | 10:00–16:00 |
-| Tuesdays and Wednesdays, 5 to 27 January | Closed |
+| 1 January 2027 | 11:00–16:00 {until=2027-01-01} |
+| 2 and 3 January | 10:00–16:00 {until=2027-01-03} |
+| 4 January to 12 February: Mondays, Thursdays, Fridays and Sundays | 10:00–15:00 |
+| 4 January to 12 February: Saturdays | 10:00–16:00 |
+| Tuesdays and Wednesdays, 5 January to 3 February | Closed |
+| 13 to 20 February (half term) | 10:00–17:00 |
+| Wednesdays 3, 10, 17 and 24 March | Closed |
 
-*Hours from [Shrek's Adventure's opening hours page](https://www.shreksadventure.com/plan-your-visit/before-you-visit/opening-hours/). It has your date.*
+*Hours from [Shrek's Adventure's opening hours page](https://www.shreksadventure.com/plan-your-visit/before-you-visit/opening-hours/). It has your date. The attraction is closed on Christmas Day.*
 
 Your ticket time is when you may enter and join the queue, not when the tour starts. If you miss the 15-minute window, entry depends on space that day.
 
@@ -233,7 +225,7 @@ Two more Merlin attractions are in the same building: [SEA LIFE London Aquarium]
 
 Our [South Bank walk](/articles/south-bank-walk/) starts at Westminster Bridge and follows the river to Tower Bridge. For other walk-through shows for children, such as the Paddington Bear Experience round the corner, see [immersive experiences in London](/articles/immersive-experiences-london/).
 
-*Prices and hours as listed by Shrek's Adventure! London, 7 December 2026.*
+*Prices and hours as listed by Shrek's Adventure! London, 1 January 2027.*
 
 ---
 

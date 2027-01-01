@@ -5,7 +5,7 @@ description: "New museums, galleries, rides and shows opening in London in 2027,
 heroImage: "../../assets/articles/best-museums-london/horniman-museum-walrus.jpg"
 heroImageAlt: "The Horniman's stuffed walrus, overstuffed and smooth-skinned, in the middle of a balconied Victorian gallery"
 publishedAt: 2026-12-24
-updatedAt: 2026-12-24
+updatedAt: 2027-01-01
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -113,7 +113,7 @@ Booking: ticket
 Button: Book tickets | https://www.qbcentre.org.uk/ticket-hub
 ```
 
-Quentin Blake drew the pictures for Roald Dahl's books, and his archive is shown here alongside other illustrators. **Tove Jansson and her Families**, on the creator of the Moomins, runs to 9 May 2027. From 2 January 2027 Angel station is exit only at weekends and on bank holidays, so walk to King's Cross or Farringdon to go home.
+Quentin Blake drew the pictures for Roald Dahl's books, and his archive is shown here alongside other illustrators. **Tove Jansson and her Families**, on the creator of the Moomins, runs to 9 May 2027. Angel station is exit only at weekends and on bank holidays from 2 January 2027, so walk to King's Cross or Farringdon to go home.
 
 ### Oxford Street without traffic
 

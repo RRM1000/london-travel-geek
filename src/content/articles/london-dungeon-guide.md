@@ -1,10 +1,10 @@
 ---
 title: "The London Dungeon: Tickets, the Shows in Order, How Scary It Is and Hours"
 seoTitle: "London Dungeon Tickets: Prices, Shows, Age Guide"
-description: "London Dungeon tickets are from £27 online and £35 at the door. The 15 scenes in order with the Dungeon's own scary scores, the age rules, combos with the London Eye, queues and Christmas hours."
+description: "London Dungeon tickets are from £27 online and £35 at the door. The 15 scenes in order with the Dungeon's own scary scores, the age rules, combos with the London Eye, queues and opening hours."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-25
 sites:
   - london
 canonicalSite: london
@@ -25,7 +25,7 @@ heroImageLicense: "CC BY 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 faq:
   - q: "How much are London Dungeon tickets?"
-    a: "From £27 for an adult and £22 for a child aged 5 to 15 booked online, against £35 and £29 on the day (7 December 2026). Online prices rise on busy dates, and there is no booking fee."
+    a: "From £27 for an adult and £22 for a child aged 5 to 15 booked online, against £35 and £29 on the day (1 January 2027). Online prices rise on busy dates, and there is no booking fee."
   - q: "Is the London Dungeon scary?"
     a: "In places. It is live actors telling London's grisly history for laughs, with jump scares, darkness, loud bangs, strong smells, one strobe and a drop ride. The Dungeon scores its own shows from 2 out of 5 (Guy Fawkes, Mrs Lovett) to 5 out of 5 (the witch, Sweeney Todd, Jack the Ripper and the drop ride). Actors will not touch or chase you, and you can leave at any point."
   - q: "What age is the London Dungeon suitable for?"
@@ -33,14 +33,14 @@ faq:
   - q: "How long does the London Dungeon take?"
     a: "About 75 minutes for the tour, plus a queue after your entry time that the Dungeon puts at 10 to 30 minutes, and up to 60 minutes when busy. Allow two hours."
   - q: "Is there a combined ticket for the London Dungeon and the London Eye?"
-    a: "Yes. The Dungeon plus the London Eye is from £49 online; adding Madame Tussauds makes it from £54, and all five Merlin London attractions (the Dungeon, the Eye, Tussauds, SEA LIFE and Shrek's Adventure) are from £59. You visit the Dungeon on the slot you book and have seven days for the rest. The Eye is closed for maintenance from 11 to 23 January 2027."
+    a: "Yes. The Dungeon plus the London Eye is from £49 online; adding Madame Tussauds makes it from £54, and all five Merlin London attractions (the Dungeon, the Eye, Tussauds, SEA LIFE and Shrek's Adventure) are from £59. You visit the Dungeon on the slot you book and have seven days for the rest. The Eye is closed for maintenance from 11 to 24 January 2027."
   - q: "Can you take a suitcase into the London Dungeon?"
     a: "No. Suitcases and large hand luggage are refused and there is no cloakroom; bags and backpacks up to 30 litres are allowed. The nearest left luggage is at the London Eye ticket office or Waterloo station."
 ---
 
 > 💡 **The Short Version:**
 > - **What it is:** a 75-minute walk through 1,000 years of London's grim history, told by live actors across 15 scenes, from Guy Fawkes to Sweeney Todd and Jack the Ripper, ending with a drop ride and a Victorian pub. It is in County Hall, next to the London Eye.
-> - **The price:** an adult ticket is **from £27 online** and **£35 at the door**; a child aged 5 to 15 is **from £22 online** and **£29 at the door** (7 December 2026). <a href="https://www.getyourguide.com/activity/-t174546?partner_id=WWP7I0R&amp;cmp=london-dungeon-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book the London Dungeon on GetYourGuide</a> or direct.
+> - **The price:** an adult ticket is **from £27 online** and **£35 at the door**; a child aged 5 to 15 is **from £22 online** and **£29 at the door** (1 January 2027). <a href="https://www.getyourguide.com/activity/-t174546?partner_id=WWP7I0R&amp;cmp=london-dungeon-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book the London Dungeon on GetYourGuide</a> or direct.
 > - **Allow two hours:** the tour is about 75 minutes, after a queue of 10 to 30 minutes that can reach an hour at weekends and in school holidays.
 > - **Age:** the Dungeon recommends it for **12 and over**. **Under-5s are not admitted**, and the drop ride needs a height of 1.4 metres.
 > - **Combos:** the Dungeon plus the London Eye is **from £49**; all five Merlin London attractions are **from £59**, with seven days to use the rest.
@@ -51,7 +51,7 @@ Title: Ways to book the London Dungeon
 Option: Just the Dungeon | Standard timed ticket | From £27 | The 75-minute tour and the drop ride. It is £35 at the door. | Check dates | 174546
 Option: Several sights | Five Merlin attractions | From £59 | Adds the London Eye, Madame Tussauds, SEA LIFE and Shrek's Adventure, within seven days. With the Eye alone it is from £49. | See the combinations | #merlins-combination-tickets
 Option: For a group | Guy Fawkes escape room | £120 a room | 60 minutes for 2 to 6 players, booked 48 hours ahead. The Dungeon tour is not included. | See the details | #the-escape-room
-Note: Prices are the cheapest online adult dates, December 2026. Under-5s are not admitted.
+Note: Prices are the cheapest online adult dates, January 2027. Under-5s are not admitted.
 ```
 
 Dates, slots and prices through GetYourGuide:
@@ -80,7 +80,7 @@ The Dungeon is run by **Merlin Entertainments**, which also runs the London Eye,
 | **Groups of 10+** | From £25 a head | — | Booked in advance. |
 | **Carer** | Free | — | Booked with at least one full-price ticket; bring proof of eligibility. |
 
-*Prices from [the London Dungeon's general admission page](https://www.thedungeons.com/london/tickets-prices/ways-to-visit/general-tickets/) and [offers page](https://www.thedungeons.com/london/ticket-deals/discount-offers/), 7 December 2026.*
+*Prices from [the London Dungeon's general admission page](https://www.thedungeons.com/london/tickets-prices/ways-to-visit/general-tickets/) and [offers page](https://www.thedungeons.com/london/ticket-deals/discount-offers/), 1 January 2027.*
 
 [Book a standard ticket](https://ticketing.thedungeons.com/en/london/tickets/london-dungeon-admission-ticket) on the Dungeon's own booking page. There is no booking fee, and the e-ticket shows on your phone.
 
@@ -110,7 +110,7 @@ Bought on [the Dungeon's multi-attraction page](https://www.thedungeons.com/lond
 | Dungeon + London Eye + Madame Tussauds | £54 |
 | All five: the Dungeon, the Eye, Tussauds, SEA LIFE and Shrek's Adventure | £59 |
 
-*Prices from the London Dungeon's multi-attraction page, 7 December 2026.*
+*Prices from the London Dungeon's multi-attraction page, 1 January 2027.*
 
 Merlin puts the five at up to £184 bought separately at the door. Every combination that includes the Dungeon carries its rules: no under-5s, and under-16s with an adult. The **London Eye is closed for maintenance from 11 to 24 January 2027**, so a combo used then has to fit the Eye in before or after.
 
@@ -160,7 +160,7 @@ The scary scores out of 5 are the Dungeon's own, where it publishes one.
 | 14 | **Drop Dead: Drop Ride** | 1783 | 5 | A seated vertical drop at the Newgate gallows. Optional, minimum height 1.4m. |
 | 15 | **The Tavern** | 1896 | — | A Victorian pub with themed cocktails and mocktails, and the gift shop. |
 
-*Scenes and scores from [the London Dungeon's show pages](https://www.thedungeons.com/london/whats-inside/what-is-the-dungeon/), 7 December 2026.*
+*Scenes and scores from [the London Dungeon's show pages](https://www.thedungeons.com/london/whats-inside/what-is-the-dungeon/), 1 January 2027.*
 
 ### How scary it is
 
@@ -188,21 +188,16 @@ The tour is only in English, with no audio guides; much of the show is in the jo
 
 | Dates | Open |
 | :--- | :--- |
-| Weekdays and Sunday 13 December, 7 to 18 December 2026 | 11:00–16:00 |
-| Saturday 12 December, and 19 to 23 December | 10:00–17:00 |
-| 24 December | 10:00–15:00 |
-| 25 December | Closed |
-| 26 December | 11:00–17:00 |
-| 27 to 30 December | 10:00–17:00 |
-| 31 December | 10:00–15:00 |
-| 1 January 2027 | 11:00–17:00 |
-| 2 January | 10:00–17:00 |
-| 3 January | 10:00–16:00 |
-| 4 to 31 January, Sundays to Fridays | 11:00–16:00 |
+| 1 January 2027 | 11:00–17:00 {until=2027-01-01} |
+| 2 January | 10:00–17:00 {until=2027-01-02} |
+| 3 January | 10:00–16:00 {until=2027-01-03} |
+| 4 January to 12 February 2027, Sundays to Fridays | 11:00–16:00 |
 | Saturdays 9, 16 and 23 January | 10:00–16:00 |
-| Saturday 30 January | 10:00–17:00 |
+| Saturdays 30 January and 6 February | 10:00–17:00 |
+| 13 to 20 February (half term) | 10:00–18:00 |
+| 21 February | 10:00–16:00 |
 
-*Hours from [the London Dungeon's opening hours page](https://www.thedungeons.com/london/plan-your-visit/before-you-visit/opening-hours/). It has your date.*
+*Hours from [the London Dungeon's opening hours page](https://www.thedungeons.com/london/plan-your-visit/before-you-visit/opening-hours/). It has your date. The Dungeon is closed on Christmas Day.*
 
 The Dungeon admits no one after its published closing time. Your ticket time is when you may enter the building and join the queue for a tour, not when the tour starts, and you will not be let in before it. If you miss the 15-minute window, staff will try to fit you in, but on busy days they may not manage it.
 
@@ -255,7 +250,7 @@ Two more Merlin attractions are in the same building: [SEA LIFE London Aquarium]
 
 Our [South Bank walk](/articles/south-bank-walk/) starts at Westminster Bridge and follows the river to Tower Bridge. For more shows where the actors involve the audience, see [immersive experiences in London](/articles/immersive-experiences-london/); for the real Whitechapel, our [Jack the Ripper and ghost tours guide](/articles/jack-the-ripper-ghost-tours-london/).
 
-*Prices and hours as listed by the London Dungeon, 7 December 2026.*
+*Prices and hours as listed by the London Dungeon, 1 January 2027.*
 
 ---
 

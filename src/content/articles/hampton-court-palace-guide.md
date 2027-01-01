@@ -3,7 +3,7 @@ title: "Hampton Court Palace: Tickets, Prices and How to Get There"
 seoTitle: "Hampton Court Palace 2027: Tickets, Prices & Hours"
 description: "Hampton Court Palace tickets from £30 an adult, half price 6–24 January 2027 with code HCP50. Waterloo trains take 35 minutes; closed Mon–Tue in term time."
 publishedAt: 2026-06-21
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-25
 sites:
   - london
@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are tickets to Hampton Court Palace?"
-    a: "From 28 November 2026 to 3 January 2027 Winter Palace tickets apply: an adult ticket is £33.00 online off-peak or £36.00 peak, with off-peak only on 2–3, 9–10 and 16–17 December. Outside the Winter Palace period, standard pricing is £30.00 off-peak (weekdays) or £33.00 peak (weekends and bank holidays). Children aged 5–17 are £15.00–£16.50 on standard pricing and £16.50–£18.00 in the Winter Palace period, and under-5s are free. Senior, student and disabled-concession tickets are £24.30–£26.30. An optional 10% donation is added at checkout. For visits from 6 to 24 January 2027, tickets booked online at least a day ahead are half price with the code HCP50: £15 for an adult on a weekday, £16.50 at weekends."
+    a: "An adult ticket is £30.00 online off-peak (weekdays) or £33.00 peak (weekends and bank holidays). Children aged 5–17 are £15.00–£16.50, and under-5s are free. During the Winter Palace, which ends on 3 January 2027, an adult pays £33.00 or £36.00. Senior, student and disabled-concession tickets are £24.30–£26.30. An optional 10% donation is added at checkout. For visits from 6 to 24 January 2027, tickets booked online at least a day ahead are half price with the code HCP50: £15 for an adult on a weekday, £16.50 at weekends."
   - q: "How long do you need at Hampton Court Palace?"
     a: "Historic Royal Palaces recommends at least three hours to see the state rooms and gardens, and four hours or more if you want the maze, the Great Vine and a proper walk through the grounds. The palace suggests a two-hour, three-hour and full-day route."
   - q: "How do you get to Hampton Court Palace from London?"
@@ -36,7 +36,7 @@ faq:
   - q: "When can you buy grapes from the Great Vine?"
     a: "The Great Vine is harvested in September, and the grapes are sold in the palace's Garden Shop and Barrack Block shop while stocks last. It's a Black Hamburg, planted in 1768."
   - q: "Is there an ice rink at Hampton Court Palace at Christmas?"
-    a: "Yes, from 20 November 2026 to 3 January 2027 (closed Christmas Day), on the palace's East Front lawn, with sessions from 10am to 8pm. It's ticketed separately from palace admission: an adult skating ticket is £19.50 off-peak or £21.50 peak. Book both if you want to do both."
+    a: "Yes. The 2026–27 rink opened on 20 November 2026 on the palace's East Front lawn and closes on 3 January 2027. It's ticketed separately from palace admission: an adult skating ticket is £19.50 off-peak or £21.50 peak. Book both if you want to do both."
   - q: "Can you combine Hampton Court Palace with Richmond or Kew?"
     a: "Yes. The R68 bus runs directly between Richmond and Hampton Court, and in summer Turks Launches' river cruise covers the same route in around 1 hour 45 minutes. Westminster Passenger Services' longer boat route also calls at Kew Pier and Richmond on its way to Hampton Court."
 ---
@@ -46,11 +46,11 @@ Hampton Court Palace is two palaces at one address on the Thames in East Molesey
 Allow longer than you think. The Tudor Kitchens cover half an acre, the gardens run to 60 acres, and the hedge maze has been catching visitors out since the 1690s. As a two-hour add-on to a day in London you will rush past most of it.
 
 > 💡 **The Short Version:**
-> - **Price:** Adult £33.00 online off-peak / £36.00 peak to 3 January 2027, when the Winter Palace is included; £30.00 / £33.00 on standard pricing outside that period. Children (5–17) £16.50–£18.00, or £15.00–£16.50 on standard pricing; under-5s free. An optional 10% donation is added at checkout. Book direct through [Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/) or buy it with an audio guide through <a href="https://www.getyourguide.com/london-l57/hampton-court-palace-entry-ticket-with-audio-guide-t1498698/?partner_id=WWP7I0R&cmp=hampton-court-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court Palace Entry Ticket with Audio Guide on GetYourGuide</a>, from £30pp.
+> - **Price:** Adult £30.00 online off-peak (weekdays) / £33.00 peak (weekends and bank holidays). Children (5–17) £15.00–£16.50; under-5s free. An optional 10% donation is added at checkout. Book direct through [Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/) or buy it with an audio guide through <a href="https://www.getyourguide.com/london-l57/hampton-court-palace-entry-ticket-with-audio-guide-t1498698/?partner_id=WWP7I0R&cmp=hampton-court-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court Palace Entry Ticket with Audio Guide on GetYourGuide</a>, from £30pp.
 > - **Getting there:** South Western Railway direct from **London Waterloo**, **35 minutes**, **Zone 6**, two trains an hour. In summer, a **riverboat from Westminster or Richmond** takes far longer but is part of the day out.
 > - **Opening days:** **closed Monday and Tuesday in school term time**; open daily in the Easter, summer, Christmas and half-term holidays. 10am–4pm, last entry 3pm.
 > - **Time needed:** **at least three hours**, four or more with the gardens and maze.
-> - **What's included:** The maze, the Tudor Kitchens, the Privy Garden and the Magic Garden come with standard admission. The Great Vine and Sunken Garden are closed 26 October–23 November.
+> - **What's included:** The maze, the Tudor Kitchens, the Privy Garden and the Magic Garden come with standard admission.
 > - **Christmas:** The **Winter Palace** walkthrough (28 November 2026 – 3 January 2027) is included in admission, at a higher price (adult £33.00 / £36.00); the **ice rink** (from 20 November) is a separate ticket. {until=2027-01-03}
 > - **January:** **Half price for visits from 6 to 24 January 2027** with the code **HCP50**, booked online at least a day ahead: £15 for an adult on a weekday, £16.50 at weekends.
 
@@ -58,7 +58,7 @@ Allow longer than you think. The Tudor Kitchens cover half an acre, the gardens 
 
 ## Tickets and prices
 
-Historic Royal Palaces splits the year into Winter Palace pricing (28 November 2026 – 3 January 2027, when the Christmas walkthrough is included) and standard pricing the rest of the year. Within each, peak (weekends and bank holidays) costs more than off-peak (weekdays).
+Historic Royal Palaces charges standard prices for most of the year, with peak (weekends and bank holidays) dearer than off-peak (weekdays). Prices rise while the Winter Palace, the Christmas walkthrough, is on: it ends on 3 January 2027.
 
 | Ticket | Off-peak (weekday) | Peak (weekend/bank holiday) | Notes |
 | :--- | ---: | ---: | :--- |
@@ -69,7 +69,7 @@ Historic Royal Palaces splits the year into Winter Palace pricing (28 November 2
 | £1 tickets | £1.00 | £1.10 | See below |
 | Members | Free | Free | |
 
-Winter Palace tickets (28 November 2026 – 3 January 2027) cost more because the Christmas walkthrough is included: **adult £33.00 off-peak / £36.00 peak**, child £16.50/£18.00, concession £26.30/£28.80. Off-peak applies only on 2–3, 9–10 and 16–17 December; every other date is peak.
+Winter Palace tickets (to 3 January 2027) cost more because the Christmas walkthrough is included: **adult £33.00 off-peak / £36.00 peak**, child £16.50/£18.00, concession £26.30/£28.80. The last dates are all peak. {until=2027-01-03}
 
 > 🏷️ **Half price from 6 to 24 January 2027.** Choose a date in that window on the [Historic Royal Palaces booking site](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/) at least a day ahead and enter **HCP50** in the promo code box beside the payment button. An adult pays **£15 on a weekday and £16.50 at weekends**, a child £7.50 or £8.25, a concession £12.15 or £13.15. Same-day tickets and tickets bought at the palace are full price, and parts of the gardens, courtyards and the maze may be shut.
 
@@ -79,7 +79,7 @@ Entry to Hampton Court Palace is included in the London Pass, which pays off onl
 
 Book direct through [Historic Royal Palaces' ticket page](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/), or buy it with an audio guide through the <a href="https://www.getyourguide.com/london-l57/hampton-court-palace-entry-ticket-with-audio-guide-t1498698/?partner_id=WWP7I0R&cmp=hampton-court-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court Palace Entry Ticket with Audio Guide</a>.
 
-**Opening hours:** 10am–4pm, last entry 3pm. In school term time the palace opens Wednesday to Sunday only, closed Monday and Tuesday; in Easter, summer, Christmas and half-term school holidays it opens daily. Winter Palace hours (28 November–3 January) are 10am–4.30pm, last entry 2.30pm, extended to 7.30pm (last entry 5.30pm) on 9–11, 16–17 and 19–30 December.
+**Opening hours:** 10am–4pm, last entry 3pm. In school term time the palace opens Wednesday to Sunday only, closed Monday and Tuesday; in Easter, summer, Christmas and half-term school holidays it opens daily. To 3 January 2027, Winter Palace hours are 10am–4.30pm, last entry 2.30pm.
 
 ---
 
@@ -147,7 +147,7 @@ The wider gardens run to 60 acres, Grade I listed on the Register of Historic Pa
 
 ### The Great Vine
 
-In a glasshouse near the Thames-facing side of the palace stands the **Great Vine**, planted in **1768** by Lancelot "Capability" Brown from a cutting. It's a Black Hamburg dessert grape, with a trunk over two metres around and a canopy stretching some 30 metres. **The Great Vine and the Sunken Garden are closed 26 October–23 November 2026.**
+In a glasshouse near the Thames-facing side of the palace stands the **Great Vine**, planted in **1768** by Lancelot "Capability" Brown from a cutting. It's a Black Hamburg dessert grape, with a trunk over two metres around and a canopy stretching some 30 metres.
 
 ![The white-framed glasshouse built around the Great Vine at Hampton Court Palace, seen from the garden path](../../assets/articles/hampton-court-palace-guide/hampton-court-great-vine.jpg)
 
@@ -159,7 +159,7 @@ The vine is harvested every **September**, and the grapes (an average crop of ar
 
 ## Christmas at Hampton Court
 
-**The Winter Palace**, an immersive Christmas walkthrough themed around mythical creatures, runs **28 November 2026 – 3 January 2027** and is included in admission at the Winter Palace prices above. Historic Royal Palaces members get in free with pre-booking. On 9–11, 16–17 and 19–30 December the palace stays open until 7.30pm for it. {until=2027-01-03}
+**The Winter Palace**, an immersive Christmas walkthrough themed around mythical creatures, runs **28 November 2026 – 3 January 2027** and is included in admission at the Winter Palace prices above. Historic Royal Palaces members get in free with pre-booking. {until=2027-01-03}
 
 > ⚠️ **The ice rink is a separate ticket from palace admission.** It runs on the East Front lawn from **20 November 2026 to 3 January 2027** (closed Christmas Day), 10am to 8pm daily in 45-minute sessions. Adult tickets are **£19.50 off-peak / £21.50 peak**, child (3–12) £14.50/£16.00, and a family ticket for four is £59.50/£65.50. Book through the [rink's own site](https://hamptoncourtpalaceicerink.co.uk/); a palace ticket does not include skating, and a rink ticket does not include the palace. {until=2027-01-03}
 
@@ -171,7 +171,7 @@ Hampton Court hosts two big annual events on the grounds, run by outside organis
 
 The **Hampton Court Palace Food Festival** usually runs over the August bank holiday weekend; festival tickets include free entry to the palace and gardens on the day.
 
-The **RHS Hampton Court Palace Garden Festival** last ran at the palace **1–6 July 2025**. There is no Hampton Court edition in 2026.
+The **RHS Hampton Court Palace Garden Festival** last ran at the palace **1–6 July 2025**.
 
 ---
 
