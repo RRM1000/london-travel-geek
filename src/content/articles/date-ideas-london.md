@@ -597,6 +597,7 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 
 - 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — two seats side by side at a counter, from a £51.80 lunch
 - 🎭 **[Dinner and a show](/articles/dinner-and-a-show-london/)** — jazz suppers, cabaret dinners and restaurants with live music
+- 🎨 **[Modern art in London](/articles/modern-art-london/)** — late openings for an evening looking at pictures
 - 🏨 **[The best areas to stay in London](/articles/best-areas-to-stay-in-london/)** — for a weekend away
 - 🍸 **[The best cocktail bars](/articles/best-cocktail-bars-london/)** and **[speakeasy bars](/articles/best-speakeasy-bars-london/)** — for the drink before or after
 - 🌧️ **[London in the rain](/articles/london-in-the-rain/)** — indoor plans when the weather turns

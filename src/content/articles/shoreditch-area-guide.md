@@ -90,7 +90,7 @@ Shoreditch has its own share of the commemorative plaques marking where notable 
 
 ## Top sights and activities
 
-1. **The street art** — Hanbury Street, Chance Street, Redchurch Street, Grimsby Street and the Truman Brewery walls. It is repainted constantly, so treat it as a walk, not a checklist.
+1. **The street art** — Hanbury Street, Chance Street, Redchurch Street, Grimsby Street and the Truman Brewery walls. It is repainted constantly, so treat it as a walk, not a checklist. Galleries and other public art are in [modern art in London](/articles/modern-art-london/).
 2. **Old Spitalfields Market** — A covered Victorian market hall trading daily, with different themes by day: antiques on Thursday (the hall opens early, at 08:00), records on the **first and third Friday of the month**, makers on Wednesday, and general and vintage at the weekend.
 3. **Brick Lane** — Bangladeshi restaurants at the south end, vintage and street food around the Truman Brewery, and two rival bagel bakeries at the north, one of which never closes.
 4. **Columbia Road Flower Market** — Sundays only, 08:00 to 15:00, fifteen minutes north-east.

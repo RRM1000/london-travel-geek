@@ -185,6 +185,7 @@ London's two Westfield centres are fully roofed malls.
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for and the best day to go
 - 🥽 **[The Best VR Experiences in London](/articles/best-vr-experiences-london/)** — the Titanic, space and zombies, all indoors
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
+- 🎨 **[Modern Art in London](/articles/modern-art-london/)** — indoor galleries, and the Leake Street tunnel
 - 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)** — small ones to fill a wet hour, by area
 - 🎭 **[London Theatre: How to Choose a Show and Pay Less](/articles/london-theatre-guide/)**
 - 🎢 **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**

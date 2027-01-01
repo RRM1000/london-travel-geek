@@ -3,7 +3,7 @@ title: "Royal Academy of Arts: Exhibitions, Tickets, Opening Hours and the Free 
 seoTitle: "Royal Academy of Arts London: Exhibitions, Hours, Tips"
 description: "How to visit the Royal Academy on Piccadilly: Painting the French Riviera, Peggy Guggenheim and Rembrandt dates and prices, the free Fine Rooms, Friday and Saturday lates, and the bag rule."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-01-31
 sites:
   - london
@@ -170,6 +170,7 @@ Fifteen minutes' walk east, the [National Gallery](/articles/national-gallery-gu
 
 - 🖼️ **[Best Galleries in London](/articles/best-galleries-london/)** — the RA alongside the Tates, the National Gallery and the Wallace Collection.
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)** — Peggy Guggenheim, Rembrandt and the year's other big shows, month by month.
+- 🎨 **[Modern Art in London](/articles/modern-art-london/)** — the other places for twentieth-century and new work.
 - 🎨 **[National Gallery Guide](/articles/national-gallery-guide/)** — free, with Renoir and Van Eyck on until spring 2027.
 - 👑 **[National Portrait Gallery Guide](/articles/national-portrait-gallery-guide/)** — free, next to the National Gallery.
 - 🏛️ **[Tate Britain Guide](/articles/tate-britain-guide/)** — British art from 1500, free, on Millbank.

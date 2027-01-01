@@ -3,7 +3,7 @@ title: "Mayfair Area Guide: The Arcades, Bond Street and the Royal Academy"
 seoTitle: "Mayfair Guide: Bond Street, Arcades & Free Galleries"
 description: "A complete Mayfair guide: the Victorian shopping arcades, the Royal Academy, Handel and Hendrix next door to each other, and the free things worth doing."
 publishedAt: 2026-08-20
-updatedAt: 2026-11-01
+updatedAt: 2027-01-01
 sites:
   - london
 canonicalSite: london
@@ -127,7 +127,7 @@ Four covered Victorian shopping arcades within a few hundred metres — **Burlin
 
 Two parallel streets, both free to walk down.
 
-**Cork Street is commercial art galleries**, one after another, with no admission charge and no crowd. **You are allowed to walk in.** The price list is on the desk and looking without buying is normal. White Cube in Bermondsey works the same way, a few miles east.
+**Cork Street is commercial art galleries**, one after another, with no admission charge and no crowd. **You are allowed to walk in.** The price list is on the desk and looking without buying is normal. White Cube in Bermondsey works the same way, a few miles east. A short gallery walk is in [modern art in London](/articles/modern-art-london/).
 
 **Savile Row is bespoke tailoring.** Huntsman is at number 11 and **Gieves & Hawkes** at number 1, where it has been since 1912.
 

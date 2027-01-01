@@ -170,6 +170,7 @@ A modern square at the southern end of Bermondsey Street, built on the site of B
 ## Go deeper
 
 - **[The best galleries in London](/articles/best-galleries-london/)** — White Cube Bermondsey, free.
+- **[Modern art in London](/articles/modern-art-london/)**: White Cube with a half-day route from Tate Modern.
 - **[HMS Belfast](/articles/hms-belfast-guide/)** — the Second World War cruiser moored off Tooley Street, ten minutes from Bermondsey Street.
 - **[The best Spanish restaurants in London](/articles/best-spanish-restaurants-london/)** — the tapas bars of Bermondsey Street.
 - **[Saunas and cold plunges in London](/articles/saunas-cold-plunge-london/)** — the Finnish Church sauna in Rotherhithe, £12 an hour.

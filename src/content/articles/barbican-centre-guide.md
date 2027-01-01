@@ -3,7 +3,7 @@ title: "What's On at the Barbican: Concerts, Theatre, Film and How to Visit"
 seoTitle: "What's On at the Barbican: Tickets, Food, Getting There"
 description: "Every upcoming concert, play, film event and talk at the Barbican, updated daily, plus the £4 booking fee you avoid by buying at the desk, the £6 tickets for 16 to 29s, the bag rule, and where to eat before a show."
 publishedAt: 2026-06-10
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 heroImage: "../../assets/articles/barbican-centre-guide/barbican-lakeside-terrace.jpg"
 heroImageAlt: "The Barbican Centre's Lakeside Terrace on a sunny day, with people at benches and tables beside the fountains and the long balconied block of Barbican flats behind"
@@ -145,6 +145,7 @@ The Barbican runs **captioned**, **BSL-interpreted**, **audio-described** and **
 - 🎬 **[Best Cinemas in London](/articles/best-cinemas-london/)**
 - 🌙 **[Outdoor Cinema in London](/articles/outdoor-cinema-london/)**: the Barbican's August screenings in the Sculpture Court, and the other open-air screens
 - 🖼️ **[Best Galleries in London](/articles/best-galleries-london/)**
+- 🎨 **[Modern Art in London](/articles/modern-art-london/)**
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the British Library and other places to go on your own
 - ☔ **[London in the Rain](/articles/london-in-the-rain/)**
 - 💻 **[Laptop-Friendly Cafés in London](/articles/laptop-friendly-cafes-london/)**: where to work, with hours and laptop rules, and the free alternatives

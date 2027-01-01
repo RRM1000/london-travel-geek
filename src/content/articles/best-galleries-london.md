@@ -569,6 +569,7 @@ The same venue also runs *<a href="https://www.getyourguide.com/activity/-t10415
 
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
+- 🎨 **[Modern Art in London](/articles/modern-art-london/)**: only art from about 1900 to now, with Moco, the Mayfair dealers and street art
 - 🔬 **[Unusual Museums in London](/articles/unusual-museums-london/)**
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the Friday lates and the quiet rooms for one
 - 👑 **[National Portrait Gallery Guide](/articles/national-portrait-gallery-guide/)**: Tim Walker, Peter Blake and the Tudor rooms, free to enter

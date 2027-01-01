@@ -3,7 +3,7 @@ title: "Tate Britain: Free Entry, Exhibitions, Opening Hours and Where the Turne
 seoTitle: "Tate Britain London: Exhibitions, Hours & What to See"
 description: "How to visit Tate Britain: free entry with no booking, the Manton Entrance on Atterbury Street, The 90s and Bell and Grant exhibition prices, Sonia Boyce and Gainsborough in 2027, and the rooms for Ophelia and the Turners."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-09
+updatedAt: 2027-01-01
 reviewBy: 2027-01-17
 sites:
   - london
@@ -215,6 +215,7 @@ Tate Britain is on **Millbank, London SW1P 4RG**, on the river south of the Hous
 - 🖼️ **[The Best Galleries in London](/articles/best-galleries-london/)**: how Tate Britain compares with the National Gallery, the Wallace Collection and the rest.
 - 🆓 **[Free Things to Do in London](/articles/free-things-to-do-london/)**: the other free national museums, with hours.
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: Sonia Boyce, Gainsborough and Hockney here, and the year's shows elsewhere.
+- 🎨 **[Modern Art in London](/articles/modern-art-london/)**: Tate Britain's modern rooms beside the other places to see new work
 - 🏭 **[Tate Modern Guide](/articles/tate-modern-guide/)**: the other end of the Tate to Tate boat.
 - 🎨 **[National Gallery Guide](/articles/national-gallery-guide/)**: Turner's *Fighting Temeraire* and Constable's *Hay Wain* on Trafalgar Square.
 - 👑 **[National Portrait Gallery Guide](/articles/national-portrait-gallery-guide/)**: free, next to the National Gallery.

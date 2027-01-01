@@ -159,7 +159,7 @@ Button: Visit the website | https://www.soane.org/your-visit
 
 **The architect's own house, packed floor to ceiling with antiquities, casts and paintings exactly as he left it in 1837.** The rooms are small and the museum lets in only as many people as fit, which suits one person better than a group. At 2pm the Picture Room's hinged panels open to show Hogarth's *A Rake's Progress*. Free 30-minute tours of the private apartments run on Wednesdays, Fridays and Sundays at 2pm, first come first served, for eight people.
 
-More free places to go are in our [galleries guide](/articles/best-galleries-london/) and [museums guide](/articles/best-museums-london/).
+More free places to go are in our [galleries guide](/articles/best-galleries-london/) and [museums guide](/articles/best-museums-london/). [Modern art in London](/articles/modern-art-london/) has the late openings and the free dealers' galleries.
 
 ---
 

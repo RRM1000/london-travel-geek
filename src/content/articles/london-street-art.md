@@ -626,6 +626,7 @@ Banksy has not sold new work through a London gallery since Pictures on Walls wo
 
 - 🎬 **[London Filming Locations](/articles/london-filming-locations/)**
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
+- 🖼️ **[Modern Art in London](/articles/modern-art-london/)**: the galleries and public art trails beyond the street walls
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**

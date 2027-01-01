@@ -3,7 +3,7 @@ title: "Free Things to Do in London: Museums, Views, Ceremonies and Courtrooms"
 seoTitle: "Free Things to Do in London: Museums, Views & Shows"
 description: "What costs nothing in London and is worth your time: the national museums, the highest free viewing floor, ceremonies, courtrooms, lunchtime concerts, parks and winter events, with the one rule that decides each visit."
 publishedAt: 2026-12-05
-updatedAt: 2026-12-29
+updatedAt: 2027-01-01
 reviewBy: 2027-01-13
 sites: [london]
 canonicalSite: london
@@ -210,7 +210,7 @@ Booking: free | Ticket recommended in the opening weeks
 - **Hunterian Museum, Holborn:** free, Tuesday to Saturday 10:00 to 17:00, booking recommended. Anatomical specimens at the Royal College of Surgeons, across the square from the Soane. It reopens on 6 January 2027 after Christmas. Our [unusual museums guide](/articles/unusual-museums-london/) has more small free ones.
 - **[The Barbican](/articles/barbican-centre-guide/):** the Conservatory is free but ticketed, with day tickets released from 9.30am on each open day to 3 January 2027.
 
-For the full ranking, see [the best museums in London](/articles/best-museums-london/) and [the best galleries](/articles/best-galleries-london/).
+For the full ranking, see [the best museums in London](/articles/best-museums-london/) and [the best galleries](/articles/best-galleries-london/). For new work only, see [modern art in London](/articles/modern-art-london/).
 
 ---
 

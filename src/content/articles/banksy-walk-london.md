@@ -295,6 +295,7 @@ Only the two museum detours and the places to eat have opening hours.
 ## What to do with the rest of the day
 
 - **[Banksy and London street art](/articles/london-street-art/)** — every surviving Banksy in London, the 2024 animals and the indoor collections.
+- **[Modern art in London](/articles/modern-art-london/)**: Moco, Tate Modern, the free dealers' galleries and The Line.
 - **[Moco Museum](/articles/london-street-art/#moco-museum-london-marble-arch)** — Banksy canvases indoors at Marble Arch, with Basquiat and Warhol, from £16.90 (<a href="https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&amp;cmp=banksy-walk-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>). Allow up to two hours.
 - **[Michael Caine's London](/articles/michael-caine-london/)** — the story behind stop 1, with his birthplace plaque in Rotherhithe, Langan's Brasserie and the *Alfie* and *Ipcress File* locations.
 - **[The Shoreditch area guide](/articles/shoreditch-area-guide/)** — the murals on Rivington, Redchurch and Hanbury Streets, which change month to month.
