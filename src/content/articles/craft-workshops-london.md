@@ -71,6 +71,7 @@ faq:
 | [Alternative London](#alternative-london-whitechapel) | A stencil and spray piece | From £40 | 2 to 4 hours | 10+ or 12+, up to 20 |
 | [Leake Street](#leake-street-graffiti-session-waterloo) | A piece on the tunnel wall | From £55 | 90 minutes | Beginners |
 | [Brush and Bubbles](#brush-and-bubbles-covent-garden) | A canvas | £49 | About 2 hours | Under-18s with an adult |
+| [Rembrandt van Wine](#rembrandt-van-wine-angel) | A glow-in-the-dark canvas | £42 | 2 hours | Private groups of 6 to 40 |
 | [PopUp Painting](#popup-painting-holborn) | A canvas, a hoop or a stamp | £30 to £49.99 | 2½ hours | Mostly 18+ |
 | [Hiver](#hiver-bermondsey) | A jar of honey, or cider | £35 or £68 | 1½ or 2½ hours | 14+ or 18+ |
 
@@ -436,7 +437,20 @@ Each date has a set picture, and an artist takes you through it step by step, so
 
 **January offer.** Tickets are half price, £24.50, for classes from 2 to 17 January 2027. {until=2027-01-17}
 
-**With the lights off.** Rembrandt van Wine teaches with [neon paint in the dark](/articles/unusual-nights-out-london/#neon-painting-in-the-dark-angel) in Angel, £42 with drinks included.
+### Rembrandt van Wine, Angel
+
+```venue-card
+What it is: Glow-in-the-dark sip and paint
+Price: £42, with all drinks and materials
+You take home: Your canvas
+How long: 2 hours
+Group size: Private sessions for 6 to 40
+Where: 4th floor, 6 Aztec Row, 1 Berners Road, N1 0PW
+Booking: ahead | Weekend sessions sell out a few days before
+Button: See the dates | https://www.rembrandtvanwine.co.uk/event-calendar/angel/
+```
+
+You paint under black lights and disco balls with the music up, using ordinary acrylics first and neon on top, so the canvas still works in daylight. An instructor leads a set picture, such as a jellyfish or a sunset, and the wine is topped up as you go. Tickets are also <a href="https://www.getyourguide.com/activity/-t849341?partner_id=WWP7I0R&amp;cmp=craft-workshops-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">on GetYourGuide</a>.
 
 ### PopUp Painting, Holborn
 
@@ -479,10 +493,10 @@ These have guides of their own: [pottery classes](/articles/pottery-classes-lond
 - **For a couple:** Stööki, where you can carve each other's rings, or Carréducker for a quiet two hours at £79 each. London Glassblowing takes two people and nobody else, for £1,000.
 - **For a hen do:** Tea and Crafting's private parties take a £100 deposit and want final numbers four weeks before. PopUp Painting starts at 10 guests, and a rug or candle class in Nine Elms takes 20.
 - **For a stag do:** a day forging knives at Stepney City Farm, or the Leake Street graffiti session if you only have 90 minutes.
-- **For a birthday:** Brush and Bubbles, for the free bottle at six people or more.
+- **For a birthday:** Brush and Bubbles, for the free bottle at six people or more, or Rembrandt van Wine, where the drinks are in the price.
 - **For a child:** Blackhorse from 7, spray painting or a rug from 10, screen printing or sewing from 12. In Covent Garden, Sunny Art Centre teaches art to ages 7 to 15 in two-hour Sunday classes of up to ten; a single one is on <a href="https://www.getyourguide.com/activity/-t1078176?partner_id=WWP7I0R&amp;cmp=craft-workshops-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide</a>.
 - **For a present:** New North Press, Tea and Crafting and PopUp Painting all sell vouchers.
-- **For under £50:** embroidery at £30, honey at £35, lino stamps at £40, whittling, sashiko, candles or wax carving at £45, welding at £48 and crochet or a canvas at £49.
+- **For under £50:** embroidery at £30, honey at £35, lino stamps at £40, neon painting at £42, whittling, sashiko, candles or wax carving at £45, welding at £48 and crochet or a canvas at £49.
 - **On your own:** any of the group classes. Avoid the Red Glasses soap class, which needs two people, and Carréducker, which costs £50 more for one.
 
 ## How far ahead to book

@@ -168,7 +168,7 @@ Sasa on St John Street and Sushi Show on Camden Passage are in our [sushi restau
 | --- | --- |
 | **Two hours** | Camden Passage and the southern end of Upper Street |
 | **Half a day** | Add Chapel Market and the Barnsbury garden squares |
-| **An evening** | Dinner on Upper Street and a show at the Almeida or Union Chapel |
+| **An evening** | Dinner on Upper Street and a show at the Almeida or Union Chapel, or [neon painting in the dark](/articles/unusual-nights-out-london/#neon-painting-in-the-dark-angel) near Angel station |
 
 **Best time:** Wednesday or Saturday for the Camden Passage antique market, then stay for the evening.
 

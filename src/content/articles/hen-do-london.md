@@ -54,6 +54,7 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 | Activity | Price pp | Duration | Group size | Book ahead by |
 | --- | --- | --- | --- | --- |
 | Life drawing, Butlers in the Buff | From £13 | 90 mins | Up to 20 | 3 weeks |
+| Neon sip and paint, Rembrandt van Wine | From £42, drinks included | 2 hours | 6 to 40 | 4 weeks |
 | Mini golf, Puttshack Bank | £9.50 off-peak, £14 peak | 30 mins | Max 12 online | 3 weeks |
 | Crazy golf, Swingers West End | £12 to 5pm, £16 after | 40 mins | Max 24 online | 8 weeks |
 | Darts, Flight Club | From £9 | 60 or 90 mins | **Min 6** after 4pm Wed–Sat | 4 weeks |
@@ -87,6 +88,8 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 ### Making something to take home
 
 **A craft class suits a mixed group, because nobody has to drink.** Tea and Crafting in Covent Garden takes a £100 deposit for a private hen party, and rug or candle classes in Nine Elms take up to 20. Prices are in our [craft workshops guide](/articles/craft-workshops-london/).
+
+**For one with wine, Rembrandt van Wine in Angel paints in the dark.** Two hours with neon paint, disco balls and unlimited wine or soft drinks start at £42 a head, for private groups of 6 to 40. You pick the picture and the music, and everyone takes a canvas home. Ask for a quote on [its hen do page](https://www.rembrandtvanwine.co.uk/private-paint-and-sip-events/hen-do/). A small group can just buy seats at [a public session](/articles/unusual-nights-out-london/#neon-painting-in-the-dark-angel).
 
 ### Ball pits, ping pong and mini golf
 

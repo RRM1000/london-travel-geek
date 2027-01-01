@@ -42,6 +42,7 @@ faq:
 | **Something to talk about** | National Gallery Friday Lates | Free; open until 9pm on Fridays |
 | **A game to play** | Swingers West End crazy golf | Over-18s only from 6pm |
 | **Something different** | An adults-only evening with cats at Cat-titude, Clapham Junction | £20, 5:30 to 7pm; [more cat cafes](/articles/cat-cafes-london/) |
+| **Something to make together** | [Neon painting in the dark](/articles/unusual-nights-out-london/#neon-painting-in-the-dark-angel), Angel | £42 each with drinks; two hours, and you keep the canvas |
 | **Dinner somewhere candlelit** | Bouchon Racine, Andrew Edmunds, Noble Rot | Bouchon Racine is closed on Sundays and Mondays |
 | **A view** | Sky Garden, Horizon 22, the London Eye at dusk | Sky Garden tickets come out on Mondays |
 | **Music** | Ronnie Scott's, Ain't Nothin' But | Ain't Nothin' But takes no bookings |

@@ -65,6 +65,7 @@ faq:
 | [Dinner cruise on the Thames](#thames-dinner-cruise-westminster-pier) | £79 | Two and up | Couples and families over 13 |
 | [Spa day, Pan Pacific](#a-spa-day-at-pan-pacific-london) | £120 | 1 to 6 | A quiet one |
 | [Dinner in a Tube carriage](#dinner-in-a-1967-tube-carriage-walthamstow) | £73 | Up to 35 in the carriage | Anyone who likes trains or good food |
+| [Painting in the dark](#glow-in-the-dark-painting-angel) | £42 | 6 to 40 in private | A group who want drinks in the price |
 | [Sit in a Spitfire](#sit-in-a-spitfire-biggin-hill) | £99 | Groups of 6 | 60ths and over |
 
 Children's parties have [their own table](#childrens-birthday-parties-in-london).
@@ -479,6 +480,20 @@ Button: Visit the website | https://london.danslenoir.com/en_GB/
 ```
 
 Your guide is blind or partially sighted, the menu is a surprise, and you find out what you ate when you come out. You spend an hour and a half to two hours in the dark. **Tables are shared**, so a couple sits beside strangers.
+
+### Glow-in-the-dark painting, Angel
+
+```venue-card
+What it is: Two hours of neon painting under disco balls
+Price: From £42, with drinks and materials included
+Group size: 6 to 40 in private; single seats at public sessions
+Ages: No set limit; children's parties on request, with lemonade
+Where: Rembrandt van Wine, 6 Aztec Row, 1 Berners Road, N1 0PW
+Booking: ahead | Ask for a quote for a private party
+Button: Birthday parties | https://www.rembrandtvanwine.co.uk/private-paint-and-sip-events/birthday/
+```
+
+An instructor leads the picture while the host keeps the wine and soft drinks topped up, and everyone goes home with a canvas. The price of a private party depends on the day, the time and the size of the group. For a few friends, tickets for a public session are simpler, from the studio or <a href="https://www.getyourguide.com/activity/-t849341?partner_id=WWP7I0R&amp;cmp=birthday-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">on GetYourGuide</a>.
 
 ### Real tennis at Hampton Court
 

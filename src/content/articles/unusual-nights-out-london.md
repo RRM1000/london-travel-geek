@@ -72,7 +72,7 @@ faq:
 | [Cockney singalong](#cockney-singalong-at-mr-foggs-tavern-covent-garden) | Walk in | Wednesdays | Covent Garden | Music hall songs at the piano |
 | [Chopin and champagne](#chopin-and-champagne-by-candlelight-waterloo) | £45 | One Friday a month | Waterloo | A piano recital in a small house |
 | [Sacred Harp](#sacred-harp-singing) | £4 to £6 | Most weeks | Covent Garden, Southwark, Hampstead | Loud four-part folk hymns |
-| [Neon painting](#neon-painting-in-the-dark-angel) | £42 | Most Fridays to Sundays | Angel | Glowing paint, drinks included |
+| [Neon painting](#neon-painting-in-the-dark-angel) | £42 | Most Thursdays to Sundays | Angel | Glowing paint, drinks included |
 | [Samba school](#london-school-of-samba-waterloo) | See booking page | Sundays | Waterloo | Carnival dancing and drumming |
 | [Morris dancing](#morris-dancing-for-beginners-camden) | £10.50 | Tuesdays | Camden | Sticks, hankies and live music |
 | [City Hash](#city-hash-house-harriers) | First run free | Tuesdays, 7pm | Zones 1 and 2 | A trail run that ends in a pub |
@@ -440,14 +440,14 @@ For pottery, printing and jewellery, see [craft workshops](/articles/craft-works
 ```venue-card
 What it is: A two-hour painting class with glowing paint, disco balls and a playlist
 Price: £42, with drinks and materials included
-When: Most Fridays and Saturdays at 8pm, Saturdays at 5pm and Sundays at 2pm
-Good to know: Over-18s; bring photo ID
+When: Most Thursdays to Saturdays at 8pm, Saturdays at 5pm and Sundays at 2pm; extra dates on some weeknights
+Ages: No set limit; parents decide, as wine is served
 Where: Rembrandt van Wine, 4th floor, 6 Aztec Row, 1 Berners Road, N1 0PW
-Booking: ahead | Weekend sessions sell out
+Booking: ahead | Weekend sessions sell out a few days before
 Button: Visit the website | https://www.rembrandtvanwine.co.uk/sip-and-paint-angel/
 ```
 
-Each session has a set picture, such as a jellyfish or an elephant, and an instructor who takes the room through it. Wine and soft drinks are topped up as you paint, and you take the canvas home. You don't need to be able to draw.
+Each session has a set picture, such as a jellyfish or an elephant, and an instructor who takes the room through it. Wine and soft drinks are topped up as you paint, and you take the canvas home. You don't need to be able to draw, and you can ignore the set picture and paint your own. If you are coming alone, the studio keeps a few tickets back for solo painters, even on dates that show as sold out, so send them a message. Groups of 6 to 40 can book a private session.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="849341" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
