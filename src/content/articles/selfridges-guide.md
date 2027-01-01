@@ -3,8 +3,8 @@ title: "Selfridges London: Opening Hours, the Foodhall, Christmas Windows, Resta
 seoTitle: "Selfridges London: Hours, Foodhall, Windows & Tips"
 description: "Selfridges on Oxford Street floor by floor: the Foodhall, the Wonder Room, the Corner Shop and the rooftop restaurant, opening hours, the sale, where to eat, and how Tax-Free Shipping works."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-23
-reviewBy: 2027-01-27
+updatedAt: 2027-01-01
+reviewBy: 2027-01-07
 sites:
   - london
 canonicalSite: london
@@ -25,9 +25,13 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 faq:
   - q: "What time does Selfridges open?"
-    a: "10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday. In December it opens an hour earlier, at 9am, Monday to Saturday. It is closed on Christmas Day."
+    a: "10am Monday to Saturday and 11.30am on Sunday. In December it opens an hour earlier, at 9am, Monday to Saturday."
+  - q: "What time does Selfridges close?"
+    a: "9pm Monday to Saturday and 6pm on Sunday, on its January 2027 hours. In December 2026 it stayed open to 10pm Monday to Saturday."
+  - q: "Is Selfridges open on Christmas Day?"
+    a: "No. Christmas Day is one of two days a year it closes; the other is Easter Sunday, when large shops in England must stay shut."
   - q: "Is Selfridges open on Boxing Day?"
-    a: "Yes. Its hours for Boxing Day 2026 are 9am to 10pm, an ordinary December day. The one day it closes is Christmas Day."
+    a: "Yes. On Boxing Day 2026 it was open from 9am to 10pm."
   - q: "Is Selfridges open on New Year's Day?"
     a: "Yes. Its hours for Friday 1 January 2027 are 10am to 9pm."
   - q: "Can tourists shop tax-free at Selfridges?"
@@ -41,37 +45,41 @@ faq:
 ---
 
 > 💡 **The Short Version:**
+> - **Opening times:** Selfridges opens at **10am and closes at 9pm Monday to Saturday**. On **Sunday** it opens at **11.30am and closes at 6pm**.
 > - **What it is:** Selfridges' flagship at 400 Oxford Street, open since March 1909. Six floors of fashion, beauty and home, a ground-floor **Foodhall**, a **rooftop restaurant** and about twenty places to eat and drink.
-> - **Hours:** **10am to 10pm Monday to Saturday**, **11.30am to 6pm on Sunday**.
-> - **Christmas and New Year:** 9am to 10pm, except Christmas Eve (9am to 5.30pm), **Christmas Day (closed)**, Sunday 27 December (11.30am to 6pm), New Year's Eve (9am to 8pm) and New Year's Day (10am to 9pm). {until=2027-01-01}
 > - **Getting there:** **Bond Street station** (Elizabeth, Central and Jubilee lines) is about three minutes east, and step-free. Oxford Street outside has been closed to traffic since 26 October 2026.
-> - **What decides a visit:** it is open to 10pm six nights a week, so come in the evening. On Sunday it shuts at 6pm. The rooftop restaurant, **Alto**, does not guarantee walk-ins, so book.
-> - **The sale** is on, with up to 50% off. {until=2027-01-10}
+> - **Book ahead** for the rooftop restaurant, **Alto**, which does not guarantee walk-ins.
+> - **The sale** is on, with up to 60% off. {until=2027-01-10}
 > - **Shopping from abroad:** you cannot reclaim VAT on what you carry home, but **Tax-Free Shipping** takes the 20% off at the till if Selfridges sends it to you, for £15 to the EU or £25 elsewhere.
+
+---
+
+## Selfridges opening times: what time does it open and close?
+
+**Selfridges on Oxford Street is open from 10am to 9pm Monday to Saturday, and from 11.30am to 6pm on Sunday.**
+
+| Day | Opens | Closes |
+| :--- | :--- | :--- |
+| Monday to Saturday | 10am | 9pm |
+| Sunday | 11.30am | 6pm |
+| Easter Sunday (28 March 2027) | Closed | Closed |
+| Christmas Day | Closed | Closed |
+
+*Hours from [Selfridges' London store page](https://www.selfridges.com/GB/en/stores/london/), 1 January 2027.*
+
+### Christmas opening hours
+
+**Selfridges is closed on Christmas Day.** In December 2026 it opened from 9am to 10pm Monday to Saturday, 9am to 5.30pm on Christmas Eve, 9am to 10pm on Boxing Day and 9am to 8pm on New Year's Eve. The hours for Christmas 2027 will be on [its Christmas hours page](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/).
+
+### Quiet Hour
+
+Every **Wednesday from 10am to 11am** the music is turned down or off and screens are switched off where possible, for shoppers with autism, sensory sensitivities or anxiety.
 
 ---
 
 Harry Gordon Selfridge opened the store in March 1909, and the store has entrances on Oxford Street, Duke Street, Orchard Street and Edward Mews. The Oxford Street front is a row of giant stone columns, with the bronze and blue Queen of Time clock over the main door. Inside, the Foodhall, the Wonder Room for watches and jewellery, and the Corner Shop for brand takeovers are all on the ground floor; the rooftop is a restaurant.
 
 For the street itself, the traffic-free stretch and the other big shops, see our [Oxford Street guide](/articles/oxford-street-guide/). The other department stores are compared in [London's department stores compared](/articles/london-department-stores-compared/).
-
----
-
-## Opening hours
-
-| Day | Hours |
-| :--- | :--- |
-| Monday to Saturday | 10am–10pm |
-| Sunday | 11.30am–6pm |
-| Monday to Saturday to 30 December 2026 | 9am–10pm {until=2026-12-30} |
-| Thursday 24 December 2026 | 9am–5.30pm {until=2026-12-24} |
-| Friday 25 December 2026 | Closed {until=2026-12-25} |
-| Thursday 31 December 2026 | 9am–8pm {until=2026-12-31} |
-| Friday 1 January 2027 | 10am–9pm {until=2027-01-01} |
-
-*Christmas hours from [Selfridges' Christmas opening hours page](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) and, for New Year's Day, [Oxford Street's festive hours list](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/).* {until=2027-01-01}
-
-Selfridges runs a **Quiet Hour every Wednesday from 10am to 11am**, with the music turned down or off and screens switched off where possible, for shoppers with autism, sensory sensitivities or anxiety.
 
 ---
 
@@ -204,7 +212,7 @@ The Christmas Shop has decorations, crackers, cards and wrap, advent calendars a
 
 ## The sales
 
-Selfridges does not run a sale under the Black Friday name; its brands cut prices one by one in late November. The winter sale was running before Christmas 2026 with up to 50% off, and the reductions are listed on its [sale page](https://www.selfridges.com/GB/en/cat/sale/). Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the other shops, and our [Black Friday guide](/articles/black-friday-london/) covers the November offers.
+Selfridges does not run a sale under the Black Friday name; its brands cut prices one by one in late November. The winter sale started before Christmas 2026 and was up to 60% off on 1 January 2027; the reductions are listed on its [sale page](https://www.selfridges.com/GB/en/cat/sale/). Our [Boxing Day and January sales guide](/articles/boxing-day-sales-london/) has the other shops, and our [Black Friday guide](/articles/black-friday-london/) covers the November offers.
 
 ---
 

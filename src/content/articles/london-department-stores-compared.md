@@ -3,7 +3,7 @@ title: "London's Department Stores Compared: Harrods, Fortnum & Mason, Selfridge
 seoTitle: "London Department Stores Compared: Which to Visit"
 description: "Which London department store to visit: Harrods for the Food Halls, Fortnum & Mason for edible gifts and afternoon tea, Selfridges for late opening, Liberty for the building. Hours, food halls, teas, stations and how to do two in a day."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-02-28
 sites:
   - london
@@ -26,20 +26,20 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 faq:
   - q: "Which London department store should I visit?"
-    a: "For one visit, Harrods for the Food Halls and the building, or Fortnum & Mason for edible gifts and afternoon tea. Selfridges opens latest, to 10pm Monday to Saturday, and has the widest fashion. Liberty is the one to see for the building and its fabrics."
+    a: "For one visit, Harrods for the Food Halls and the building, or Fortnum & Mason for edible gifts and afternoon tea. Selfridges has the widest fashion and opens to 9pm Monday to Saturday. Liberty is the one to see for the building and its fabrics."
   - q: "Is Harrods or Selfridges better?"
-    a: "Harrods for food, the Food Halls and the sense of occasion; Selfridges for fashion and beauty, and for late shopping, as it stays open to 10pm Monday to Saturday against Harrods' 9pm. Harrods is in Knightsbridge, Selfridges on Oxford Street, about 20 minutes apart by Tube."
+    a: "Harrods for food, the Food Halls and the sense of occasion; Selfridges for fashion and beauty. Both are open to 9pm Monday to Saturday. Harrods is in Knightsbridge, Selfridges on Oxford Street, about 20 minutes apart by Tube."
   - q: "Can you visit Harrods and Fortnum & Mason on the same day?"
     a: "Yes. Knightsbridge to Green Park is two stops on the Piccadilly line, and Fortnum's is a short walk from Green Park. Do Harrods in the morning and take afternoon tea at Fortnum's."
   - q: "Which London department stores have food halls?"
     a: "Harrods (the Food Halls, ground floor), Fortnum & Mason (lower ground floor), Selfridges (the Foodhall), John Lewis on Oxford Street (a Waitrose Foodhall in the basement) and Harvey Nichols (on its fifth floor). Liberty sells food gifts but has no food hall."
   - q: "Which department store is open latest?"
-    a: "Selfridges, to 10pm Monday to Saturday. Harrods closes at 9pm, John Lewis at 8pm (9pm on Thursday), and Fortnum & Mason, Liberty and Harvey Nichols at 8pm. All six open for six hours at most on a Sunday."
+    a: "Harrods and Selfridges, both to 9pm Monday to Saturday. John Lewis closes at 8pm (9pm on Thursday), and Fortnum & Mason, Liberty and Harvey Nichols at 8pm. All six open for six hours at most on a Sunday."
 ---
 
 > 💡 **The Short Version:**
 > - **One store only:** **[Harrods](/articles/harrods-guide/)** for the Food Halls and the building, or **[Fortnum & Mason](/articles/fortnum-and-mason-guide/)** if you want gifts to take home and an afternoon tea.
-> - **Fashion and late shopping:** **[Selfridges](/articles/selfridges-guide/)**, open to **10pm** Monday to Saturday.
+> - **Fashion and late shopping:** **[Selfridges](/articles/selfridges-guide/)**, open to **9pm** Monday to Saturday.
 > - **The building and the fabrics:** **[Liberty](/articles/liberty-london-guide/)**, the Tudor-revival store off Regent Street.
 > - **Two in a day:** Harrods and Harvey Nichols are five minutes apart in Knightsbridge; Fortnum's, Liberty, John Lewis and Selfridges run in a line from Piccadilly up Regent Street to Oxford Street.
 > - **Watch out for:** Sunday. Every big store can trade for only six hours, with tills open from about noon to 6pm.
@@ -53,7 +53,7 @@ faq:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Harrods](/articles/harrods-guide/)**, Knightsbridge | £££–££££ | 9pm Mon–Sat | Knightsbridge | Yes, the Food Halls, ground floor | The Georgian, £87 | The Food Halls, the building, Harrods-branded gifts and designer fashion. |
 | **[Fortnum & Mason](/articles/fortnum-and-mason-guide/)**, Piccadilly | ££–£££ | 8pm Mon–Sat | Green Park, Piccadilly Circus | Yes, lower ground floor | Diamond Jubilee Tea Salon, £88 | Tea, biscuits, hampers and food gifts, and afternoon tea in the same building. |
-| **[Selfridges](/articles/selfridges-guide/)**, Oxford Street | ££–££££ | 10pm Mon–Sat | Bond Street, Marble Arch | Yes, the Foodhall | Restaurants and bars, including Harry Gordon's and The Fount Bar | Fashion and beauty at every price, and the latest opening of the six. |
+| **[Selfridges](/articles/selfridges-guide/)**, Oxford Street | ££–££££ | 9pm Mon–Sat | Bond Street, Marble Arch | Yes, the Foodhall | Restaurants and bars, including Harry Gordon's and The Fount Bar | Fashion and beauty at every price. |
 | **[Liberty](/articles/liberty-london-guide/)**, Great Marlborough Street | £££ | 8pm Mon–Sat | Oxford Circus | No; food gifts only | Seventy Five, second floor, from 2.30pm; 1pm on Sunday | The 1924 Tudor-revival building, Liberty print fabrics and scarves. |
 | **Harvey Nichols**, Knightsbridge | £££–££££ | 8pm Mon–Sat | Knightsbridge | Yes, on the fifth floor | Fifth Floor restaurant | Designer fashion and beauty, with fewer crowds than Harrods. |
 | **John Lewis**, Oxford Street | ££ | 8pm Mon–Sat; 9pm Thursday | Oxford Circus, Bond Street | Waitrose Foodhall, basement | Cafés and the 1864 rooftop bar | Homeware, electricals and things meant to last, with price matching. |
@@ -95,7 +95,7 @@ Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the f
 
 ```venue-card
 Good for: Late shopping, the longest hours of the six
-Opening times: Mon–Sat 10am to 10pm, Sunday 11.30am to 6pm
+Opening times: Mon–Sat 10am to 9pm, Sunday 11.30am to 6pm
 Where: Oxford Street · Bond Street
 ```
 
@@ -150,7 +150,7 @@ John Lewis sells fashion as well, and price-matches other retailers on the same 
 | If you want | Go to | Why |
 | :--- | :--- | :--- |
 | **Food gifts to take home** | Fortnum & Mason | Tea, biscuits and preserves on the ground floor, hampers from £40 and gift wrapping at £5 an item. Harrods' Food Halls come second, with gift boxes from £40. |
-| **Fashion** | Selfridges | Fashion and beauty from mid-price to designer, and open to 10pm. Harvey Nichols is the calmer designer alternative in Knightsbridge. |
+| **Fashion** | Selfridges | Fashion and beauty from mid-price to designer. Harvey Nichols is the calmer designer alternative in Knightsbridge. |
 | **Toys** | Harrods | A Toys department with Harrods' own bears, LEGO and Jellycat, and the Jellycat Brunch café. Hamleys on Regent Street is the specialist; see [Christmas in London](/articles/christmas-in-london/) for its grotto. |
 | **The building itself** | Liberty, then Harrods | Liberty's timbered galleries round a central atrium; Harrods' tiled Food Halls and its lit-up front after dark. |
 | **Afternoon tea** | Fortnum & Mason or Harrods | The Diamond Jubilee Tea Salon at £88 and The Georgian at £87 both have live piano. Our [afternoon tea guide](/articles/best-afternoon-tea-london/) sets them against the hotels. |
@@ -199,7 +199,7 @@ The stores sit in two clusters.
 
 - 🛍️ **[Harrods guide](/articles/harrods-guide/)**: hours, the Food Halls, The Georgian and tax-free shipping.
 - 🫖 **[Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)**: afternoon tea, the hampers and the Christmas hours.
-- 🏙️ **[Selfridges guide](/articles/selfridges-guide/)**: the Oxford Street store, open to 10pm.
+- 🏙️ **[Selfridges guide](/articles/selfridges-guide/)**: the Oxford Street store: opening times, the Foodhall and the restaurants.
 - 🌸 **[Liberty London guide](/articles/liberty-london-guide/)**: the Tudor-revival store and its fabrics.
 - 🛒 **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy.
 - 🧾 **[Tax-free shopping in London](/articles/tax-free-shopping-london/)**: how shipping abroad takes the VAT off.

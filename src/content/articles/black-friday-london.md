@@ -26,7 +26,7 @@ faq:
   - q: "Which London shops open late on Black Friday?"
     a: "In 2026 Selfridges on Oxford Street was open until 10pm on its usual hours, Westfield London and Westfield Stratford City until 9pm, and London Designer Outlet until 9pm on the Friday and Saturday. John Lewis on Oxford Street closes at 8pm on Fridays and Saturdays."
   - q: "Does Selfridges have a Black Friday sale?"
-    a: "Not under that name. Selfridges runs its own seasonal sale over the same weeks, which the Evening Standard reports took up to 40% off in 2025. The Oxford Street store is open 10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday."
+    a: "Not under that name. Selfridges runs its own seasonal sale over the same weeks, which the Evening Standard reports took up to 40% off in 2025. In November 2026 the Oxford Street store was open 10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday."
   - q: "Can I get VAT back on Black Friday purchases in London?"
     a: "No. The VAT refund for visitors ended in Great Britain on 1 January 2021. The one tax-free route is a shop shipping your purchase to an address outside the UK, which Selfridges, Harrods and fourteen Bicester Village boutiques do."
 heroImage: "../../assets/articles/black-friday-london/black-friday-sale-window.jpg"
@@ -57,7 +57,7 @@ heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offerin
 
 **Selfridges does not run a sale called Black Friday.** Our [Selfridges guide](/articles/selfridges-guide/) covers the store itself. It runs its own seasonal sale over the same weeks instead, which the [Evening Standard](https://www.standard.co.uk/shopping/esbest/fashion/black-friday-luxury-fashion-deals-b1301473.html) reports took up to 40% off in 2025. In 2026 its [Designer Sale page](https://www.selfridges.com/GB/en/cat/on_sale/) was listing offers brand by brand more than a week before the Friday, and each brand sets its own.
 
-The store is on the north side of Oxford Street, about three minutes' walk west of Bond Street station (Central, Jubilee and Elizabeth lines). It is open **10am to 10pm Monday to Saturday** and **11.30am to 6pm on Sunday**, according to its [Oxford Street store page](https://www.selfridges.com/GB/en/features/info/stores/london/), which makes it the latest-opening big shop on this page. Visitors from abroad pay no VAT if Selfridges ships the purchase to an address outside the UK; [Tax-free shopping](#tax-free-shopping) below explains why that is the only route.
+The store is on the north side of Oxford Street, about three minutes' walk west of Bond Street station (Central, Jubilee and Elizabeth lines). In November 2026 it was open **10am to 10pm Monday to Saturday** and **11.30am to 6pm on Sunday**, the latest of the big shops on this page. Visitors from abroad pay no VAT if Selfridges ships the purchase to an address outside the UK; [Tax-free shopping](#tax-free-shopping) below explains why that is the only route.
 
 ### Regent Street and Covent Garden
 

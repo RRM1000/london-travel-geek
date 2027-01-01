@@ -189,7 +189,7 @@ Fortnum's fills its Piccadilly windows with scenes each Christmas.
 - 🏬 **[London department stores compared](/articles/london-department-stores-compared/)**: Fortnum's, Harrods, Selfridges, Liberty, Harvey Nichols and John Lewis side by side.
 - 🛍️ **[Harrods guide](/articles/harrods-guide/)**: the Food Halls, The Georgian's afternoon tea and the dress code.
 - 🌸 **[Liberty London guide](/articles/liberty-london-guide/)**: the Tudor-revival store off Regent Street.
-- 🏙️ **[Selfridges guide](/articles/selfridges-guide/)**: Oxford Street, open to 10pm.
+- 🏙️ **[Selfridges guide](/articles/selfridges-guide/)**: Oxford Street, with its own Foodhall.
 - 🍰 **[The best afternoon tea in London](/articles/best-afternoon-tea-london/)**: Fortnum's against the Ritz and the hotels.
 - 🎁 **[Gifts and souvenirs from London](/articles/london-gifts-souvenirs/)**: what to bring home, by budget.
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)**: lights, markets, shows and what opens on the day.

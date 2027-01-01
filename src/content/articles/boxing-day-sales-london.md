@@ -42,7 +42,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** The Boxing Day sales run on into January. **Selfridges** has up to 50% off, **Liberty** up to 40%, and **[Bicester Village's Extraordinary Sale](#what-is-on-sale-and-until-when)** has up to 70% off until **17 January 2027**. At **London Designer Outlet** in Wembley, BOSS and Clarks go up to 70% off, also to 17 January.
+> 💡 **The Short Version:** The Boxing Day sales run on into January. **Selfridges** has up to 60% off, **Liberty** up to 40%, and **[Bicester Village's Extraordinary Sale](#what-is-on-sale-and-until-when)** has up to 70% off until **17 January 2027**. At **London Designer Outlet** in Wembley, BOSS and Clarks go up to 70% off, also to 17 January.
 >
 > - **New Year's Day:** Selfridges opens at 10am, Liberty at 11am and both Westfields at noon. **[John Lewis on Oxford Street is closed](#opening-hours-on-new-years-day-and-in-january)**. {until=2027-01-01}
 > - **Trains until 3 January:** [none between Liverpool Street and Shenfield](#trains-and-tube-until-3-january), and fewer from Paddington. {until=2027-01-03}
@@ -55,7 +55,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 **Most London stores do not publish an end date**, and sizes go first. These sales are on:
 
-- **[Selfridges](https://www.selfridges.com/GB/en/cat/sale/)**: up to 50% off, including shoes and sunglasses.
+- **[Selfridges](https://www.selfridges.com/GB/en/cat/sale/)**: up to 60% off, including shoes and sunglasses.
 - **[Liberty](https://www.libertylondon.com/)**: up to 40% off.
 - **[Harvey Nichols](https://www.harveynichols.com/sale/)**: up to 50% off online, since before Christmas.
 - **[Bicester Village's Extraordinary Sale](https://www.thebicestercollection.com/bicester-village/en/offers/the-extraordinary-sale/)**: **10 December 2026 to 17 January 2027**, with up to 60% off the original retail price on selected lines in the boutiques taking part. **The top cut rose to 70% on 28 December.** Members scan their membership code at the till.
@@ -77,7 +77,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 | Shop or centre | Fri 1 Jan | Usual hours in January |
 |---|---|---|
-| [Selfridges](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) | 10am–9pm | 10am–10pm; Sun 11.30am–6pm |
+| [Selfridges](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) | 10am–9pm | 10am–9pm; Sun 11.30am–6pm |
 | [John Lewis, Oxford Street](https://www.johnlewis.com/our-shops/oxford-street) | **Closed** | 10am–8pm, Thu to 9pm; Sun 11.30am–6pm |
 | [Liberty](https://www.libertylondon.com/uk/information-hub) | 11am–8pm | 10am–8pm; Sun 11.30am–6pm |
 | [Westfield London](https://www.westfield.com/en/united-kingdom/london/news/christmas-and-new-year-opening-hours/139594) and [Stratford City](https://www.westfield.com/en/united-kingdom/stratfordcity/news/christmas-and-new-year-opening-hours/139595) | 12pm–9pm | Typically 10am–9pm; Sun 12pm–6pm |
@@ -99,7 +99,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 *Oxford Street at Christmas. Photo: [Anthony O'Neil](https://commons.wikimedia.org/wiki/File:Christmas_Decorations_-_geograph.org.uk_-_4780275.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**The traffic-free stretch between Orchard Street and Great Portland Street** puts Selfridges, Primark Marble Arch and most of the big flagships on one walk. **Selfridges stays open to 10pm** Monday to Saturday, the latest of the department stores in the table above; our [Selfridges guide](/articles/selfridges-guide/) has its floors and restaurants. John Lewis is at the Oxford Circus end. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the stretch, the department stores and the streets off it.
+**The traffic-free stretch between Orchard Street and Great Portland Street** puts Selfridges, Primark Marble Arch and most of the big flagships on one walk. **Selfridges stays open to 9pm** Monday to Saturday; our [Selfridges guide](/articles/selfridges-guide/) has its floors and restaurants. John Lewis is at the Oxford Circus end. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the stretch, the department stores and the streets off it.
 
 ### Regent Street, Liberty and Covent Garden
 

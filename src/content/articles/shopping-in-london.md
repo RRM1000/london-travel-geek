@@ -139,7 +139,7 @@ The arcades are the part people miss:
 | **John Lewis**, Oxford Street | Where Londoners buy things to keep | ££ |
 | **Peter Jones**, Sloane Square | John Lewis, in Sloane Square | ££ |
 
-**On Harrods:** it is enormous and crowded, and the fashion floors are priced for a different customer. **Go for the food halls.** Harrods says sportswear, trainers included, is allowed in its restaurants; our [Harrods guide](/articles/harrods-guide/) has the hours, The Georgian's afternoon tea and the bag rules.
+**On Harrods:** it is enormous and crowded, and the fashion floors are priced for a different customer. **Go for the food halls.** Harrods says sportswear, trainers included, is allowed in its restaurants; our [Harrods guide](/articles/harrods-guide/) has Harrods' opening times, The Georgian's afternoon tea and the bag rules.
 
 **Save [Fortnum & Mason](/articles/fortnum-and-mason-guide/) for last**, because it solves presents for everybody in one building.
 

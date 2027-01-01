@@ -3,8 +3,8 @@ title: "Harrods: Opening Hours, the Food Halls, Afternoon Tea, Dress Code and Ta
 seoTitle: "Harrods London: Hours, Food Halls, Dress Code & Tips"
 description: "Harrods is open 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday. The Food Halls, afternoon tea at The Georgian (£87), the restaurants, the dress code, Christmas, the sales and tax-free shipping."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-27
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-03-28
 sites:
   - london
 canonicalSite: london
@@ -25,7 +25,11 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What time does Harrods open?"
-    a: "10am to 9pm Monday to Saturday, and 11.30am to 6pm on Sunday, when the first half hour is for browsing only and the tills open at noon. Check the same page for Christmas and New Year hours."
+    a: "10am Monday to Saturday and 11.30am on Sunday, when you can only browse until the tills open at noon."
+  - q: "What time does Harrods close?"
+    a: "9pm Monday to Saturday and 6pm on Sunday. The Food Halls close at the same times."
+  - q: "Is Harrods open on Sunday?"
+    a: "Yes, 11.30am to 6pm, with nothing on sale until noon. The exception is Easter Sunday, when it is closed, as all large shops in England must be."
   - q: "Does Harrods have a dress code?"
     a: "Harrods says it has no specific dress code for any of its restaurants, and that sportswear, including trainers, shorts and tracksuits, is allowed. It keeps the right to refuse entry to anyone it does not consider appropriately dressed."
   - q: "How much is afternoon tea at Harrods?"
@@ -39,30 +43,31 @@ faq:
 ---
 
 > 💡 **The Short Version:**
-> - **What it is for:** the **Food Halls** on the ground floor, the building, and gifts with the Harrods name on them. The fashion floors are designer labels.
-> - **Hours:** **10am to 9pm Monday to Saturday**, **11.30am to 6pm on Sunday** (browsing only until noon). Christmas and New Year hours are on [Harrods' plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit).
+> - **Opening times:** Harrods opens at **10am and closes at 9pm Monday to Saturday**. On **Sunday** it opens at **11.30am and closes at 6pm**, and nothing can be bought until noon.
+> - **What it is for:** the **Food Halls** on the ground floor, the building, and gifts with the Harrods name on them. The fashion floors are designer labels. Entry is free.
 > - **Getting there:** **Knightsbridge** station, Piccadilly line, a minute's walk. It has been step-free since April 2025.
 > - **Afternoon tea:** **The Georgian**, fourth floor, **£87 a head**, children £45, with live piano.
-> - **What decides a visit:** Sunday. The doors open at 11.30am but nothing can be bought until noon, and the store shuts at 6pm. Entry is free every day.
+
+---
+
+## Harrods opening times: what time does it open and close?
+
+**Harrods is open from 10am to 9pm Monday to Saturday, and from 11.30am to 6pm on Sunday.** The Food Halls keep the same hours.
+
+| Day | Opens | Closes |
+| :--- | :--- | :--- |
+| Monday to Saturday | 10am | 9pm |
+| Sunday | 11.30am, browsing only until noon | 6pm |
+| Easter Sunday (28 March 2027) | Closed | Closed |
+| Christmas Day | Closed | Closed |
+
+*Hours from Harrods' [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit), November 2026. Any change for a bank holiday is posted there.*
+
+The restaurants have their own last orders: the final afternoon tea seating at The Georgian is 7pm, or 6pm on Sunday, and Harrods Café takes its last guests at 8pm, or 5pm on Sunday.
 
 ---
 
 Harrods fills a block of Brompton Road in Knightsbridge, behind a terracotta front that is outlined in lights after dark. Inside are 18 restaurants, bars and cafés, a fine jewellery department that began as the Gem Rooms in 1911, and the Food Halls, which Harrods bills as "the world's greatest food emporium". Most visitors come to look, eat and buy one small thing in a green bag.
-
----
-
-## Opening hours
-
-| Day | Store | Food Halls |
-| :--- | :--- | :--- |
-| Monday to Saturday | 10am–9pm | 10am–9pm |
-| Sunday | 11.30am–6pm, browsing only until noon | 11.30am–6pm, browsing only until noon |
-
-*Hours from Harrods' [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit) and [Food Halls page](https://www.harrods.com/en-gb/c/departments/harrods-food-halls), 25 and 26 November 2026.*
-
-**New Year:** check Harrods' [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit) for 31 December and 1 January. {until=2027-01-01}
-
-The Sunday rule for large shops applies to Harrods as to every big store in England: six hours of trading, which is why the tills wait until noon.
 
 ---
 
@@ -213,7 +218,7 @@ For a hotel within walking distance, see [where to stay in South Kensington](/ar
 
 - 🏬 **[London department stores compared](/articles/london-department-stores-compared/)**: Harrods, Fortnum's, Selfridges, Liberty, Harvey Nichols and John Lewis side by side.
 - 🫖 **[Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)**: the Piccadilly food hall, the hampers and the Diamond Jubilee Tea Salon.
-- 🛍️ **[Selfridges guide](/articles/selfridges-guide/)**: the Oxford Street store, open to 10pm.
+- 🛍️ **[Selfridges guide](/articles/selfridges-guide/)**: the Oxford Street store, its Foodhall and its rooftop restaurant.
 - 🌸 **[Liberty London guide](/articles/liberty-london-guide/)**: the Tudor-revival store off Regent Street.
 - 🛒 **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy.
 - 🧾 **[Tax-free shopping in London](/articles/tax-free-shopping-london/)**: how shipping abroad takes the VAT off.

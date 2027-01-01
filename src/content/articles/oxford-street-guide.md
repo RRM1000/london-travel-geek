@@ -3,7 +3,7 @@ title: "Oxford Street, Traffic-Free: The Shops, the Food and the Streets Off It"
 seoTitle: "Oxford Street London: Traffic-Free Guide & Shops 2027"
 description: "Oxford Street has been traffic-free between Orchard Street and Great Portland Street since 26 October 2026. Where the closure runs, what happens to buses and bikes, which end to use, the shops worth the trip, where to eat and the side streets to turn into."
 publishedAt: 2026-10-31
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 reviewBy: 2027-02-28
 sites: [london]
 canonicalSite: london
@@ -85,7 +85,7 @@ Two stores, one beyond each end of the closure. [499-517 Oxford Street](https://
 
 ### Selfridges
 
-400 Oxford Street, and the store the closure starts beside. It opened in March 1909 and is open **10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday**, according to its own [London store page](https://www.selfridges.com/GB/en/features/info/stores/london/). The windows face a pedestrian street. Our [Selfridges guide](/articles/selfridges-guide/) covers the floors and restaurants.
+400 Oxford Street, and the store the closure starts beside. It opened in March 1909 and is open **10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday**, according to its own [London store page](https://www.selfridges.com/GB/en/stores/london/). The windows face a pedestrian street. Our [Selfridges guide](/articles/selfridges-guide/) covers the floors and restaurants.
 
 ![The columned stone front of Selfridges on Oxford Street, floodlit at night](../../assets/articles/oxford-street-guide/selfridges-oxford-street.jpg)
 
@@ -238,7 +238,7 @@ Both run north from the east end of Oxford Street. Rathbone Place is where Fitzr
 ## Quieter times
 
 - **Weekday mornings.** Oxford Street's own advice is weekday mornings for a quieter visit, and late afternoon or evening for the Christmas lights. It says weekends and the last days before Christmas are busier.
-- **Late-opening shops.** Selfridges is open to 10pm Monday to Saturday. John Lewis stays open until 9pm on Thursdays.
+- **Late-opening shops.** Selfridges is open to 9pm Monday to Saturday. John Lewis stays open until 9pm on Thursdays.
 - **Evenings for the lights.** Our [Christmas lights walk](/articles/christmas-lights-walk-london/) has the dates and the quietest nights, and [Christmas in London](/articles/christmas-in-london/) has the other displays.
 - **Oxford Circus on busy Saturdays.** TfL can close the station's entrances when crowds build; Bond Street and Tottenham Court Road are the alternatives.
 
