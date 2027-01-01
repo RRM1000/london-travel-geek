@@ -711,7 +711,7 @@ Booking: walk-in
 
 ## Wetherspoons, and why they earn a mention
 
-Four London Wetherspoons are in buildings people would pay to look at, and each opens in the morning.
+Four London Wetherspoons are in buildings people would pay to look at, and each opens in the morning. The other [Wetherspoons in central London](/articles/best-wetherspoons-pubs-london/), with their hours, have their own guide.
 
 Order at the bar or through the app.
 

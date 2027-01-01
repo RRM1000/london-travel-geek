@@ -5,14 +5,16 @@ description: "The best Wetherspoons in London, or best spoons: a 1913 banking ha
 heroImage: "../../assets/articles/best-wetherspoons-pubs-london/hamilton-hall.jpg"
 heroImageAlt: "The gilded former ballroom of Hamilton Hall, a Wetherspoons inside Liverpool Street station, with chandeliers and ornate plasterwork"
 publishedAt: 2026-09-18
-updatedAt: 2026-10-26
-reviewBy: 2027-01-26
+updatedAt: 2027-01-01
+reviewBy: 2027-03-02
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
 tags: [pubs, cheap eats, budget travel, British food, London history]
 draft: false
 faq:
+  - q: "Which Wetherspoons are in central London?"
+    a: "In the West End: Piccadilly Hall on Shaftesbury Avenue, The Moon Under Water on Leicester Square, The Montagu Pyke on Charing Cross Road, and Shakespeare's Head and Penderel's Oak in Holborn. There are branches in or beside St Pancras, Euston, Paddington, Victoria, Waterloo, London Bridge, Cannon Street and Liverpool Street stations, and The Crosse Keys and The Liberty Bounds are in the City."
   - q: "How much cheaper is a pint at Wetherspoons than a normal London pub?"
     a: "Wetherspoon publishes drink prices only in its app and on the bar's own list. A pint of lager or cask ale in an ordinary Zone 1 pub runs £6 to £8; at a Wetherspoons, and at most pubs in outer London, it tends to be roughly half that, around £3 to £4, depending on the branch. For scale, Wetherspoon chairman Sir Tim Martin put the average price of a pint at approximately £5 in a September 2025 statement reprinted in the company's 2025 annual report. That is a UK-wide figure."
   - q: "What time does breakfast stop at Wetherspoons?"
@@ -21,60 +23,49 @@ faq:
     a: "Yes. Tea and coffee are £1.89 each with free refills all day, every day; decaffeinated is the one exclusion. The coffee is 100% Arabica Lavazza."
   - q: "Does Wetherspoons have a loyalty card or points scheme?"
     a: "No. The Wetherspoon app orders to your table, pays by card, Apple Pay, Payit or PayPal, reorders a round, and books its hotels. It has no points or rewards."
-  - q: "Which London Wetherspoons is worth visiting just for the building?"
+  - q: "What is the fanciest Wetherspoons in London?"
     a: "The Crosse Keys, a marble-columned 1913 banking hall on Gracechurch Street, and Hamilton Hall, the former ballroom of the Great Eastern Hotel at Liverpool Street station. The Ledger Building at Canary Wharf is a Grade I-listed dock office from the early 1800s."
   - q: "Do Wetherspoons pubs take table bookings?"
     a: "No. Every branch is walk-in, order at the bar or through the app."
 ---
 
-**The best Wetherspoons in London are the ones in buildings that were something else: The Crosse Keys, a 1913 banking hall in the City; Hamilton Hall, the old ballroom at Liverpool Street station; and The Ledger Building, a Grade I-listed dock office at Canary Wharf.** Wetherspoon has bought banking halls, ballrooms, cinemas and dock offices, kept the marble and the plasterwork, and put an £8.68 fried breakfast and a £1.89 bottomless coffee underneath.
+> 💡 **The Short Version.** The best Wetherspoons in London are in buildings that used to be something else. The [table below](#wetherspoons-in-central-london-where-they-are-and-opening-hours) has the central branches with their opening hours.
+> - **The banking hall:** **The Crosse Keys** in the City, a marble-columned 1913 banking hall.
+> - **The old ballroom:** **Hamilton Hall** at Liverpool Street station, the Great Eastern Hotel's ballroom and the chain's first pub in central London.
+> - **Grade I-listed:** **The Ledger Building**, an early-1800s dock office in Canary Wharf.
+> - **In the West End:** **The Montagu Pyke**, a 1911 cinema on Charing Cross Road, and **Piccadilly Hall** on Shaftesbury Avenue, open 7am to midnight every day.
+> - **The price:** a pint costs roughly half what a standard Zone 1 pub charges, and tea and coffee are £1.89 with free refills all day.
 
-> 💡 **The Short Version.**
-> - **The banking hall:** **The Crosse Keys**, a marble 1913 banking hall.
-> - **The old ballroom:** **Hamilton Hall**, the Great Eastern Hotel's old ballroom and the chain's first pub in central London.
-> - **Grade I-listed:** **The Ledger Building** in Canary Wharf.
-> - **Also worth a trip:** **The Liberty Bounds** at Tower Hill, **The Rochester Castle** in Stoke Newington, trading since 1991, and **The Mossy Well** in Muswell Hill.
-> - **At the stations:** four more sit inside or beside King's Cross/St Pancras, Euston, Paddington and Waterloo.
-> - **The price:** a pint costs roughly half what a standard Zone 1 pub charges, and tea and coffee refills are free all day at £1.89.
+## Wetherspoons in central London: where they are and opening hours
 
-## The practical case
-
-### What it actually costs
-
-Every branch sets its own prices, and the printed table menus (Hamilton Hall's, for example) list food and coffee in full but leave beer, wine and spirits blank, pointing to the app instead. A pint of lager or cask ale in an ordinary Zone 1 pub runs **£6 to £8**; at a Wetherspoons, or at most pubs in outer London, it tends to be roughly half that, **around £3 to £4**. A City pint and a Muswell Hill pint are not the same number.
-
-For scale, Wetherspoon's chairman, Sir Tim Martin, put the average price of a pint at **approximately £5** in a September 2025 statement reprinted in the company's 2025 annual report. That is a UK-wide figure, not a Wetherspoon one.
-
-### The food
-
-The menu is the same at every branch: burgers, curries, jacket potatoes, pub classics. At Hamilton Hall's table menu, small plates are **three for £14.99** (three for £12 on Mondays), a burger deal with chips and a drink is **£7.99 to £9.49**, a curry with a drink is **£10.43 to £14.20** depending on the dish and whether the drink is alcoholic, jacket potatoes start at **£6.99**, and an all-day brunch of two eggs, bacon, two sausages, beans and chips is **£12.17** with a soft drink.
-
-### The breakfast
-
-Wetherspoon's own site says the breakfast menu runs from 8am until noon, seven days a week. At Hamilton Hall's prices, a Small breakfast (egg, bacon, sausage, beans, hash brown) is **£6.13**, the Traditional adds a second hash brown and a slice of toast for **£7.01**, and the Large (two eggs, bacon, two sausages, beans, three hash browns, mushroom, two toast) is **£8.68**. Vegetarian and vegan versions sit in the same band. Eggs Benedict is £7.36, and a breakfast muffin with tea, coffee, hot chocolate or a soft drink is £6.01.
-
-### The coffee refill
-
-Tea and coffee are **£1.89 each**, with free refills all day, every day; decaffeinated is the one exclusion. The coffee is 100% Arabica Lavazza. Users of the ordering app report that a refill ordered to the table still has to be collected from the counter.
-
-### Everything else
-
-**The app orders to your table**, food, a round of drinks or both, and pays by card, Apple Pay, Payit or PayPal, with a reorder function for buying rounds. It also books Wetherspoon's more than 50 hotels across England, Ireland, Scotland and Wales. **There is no loyalty scheme.**
-
-**The real ale is a real selling point.** Wetherspoon ran its first beer festival in 1990 and has run one twice a year since, with up to 50 beers at past festivals. **280 Wetherspoon pubs** are in CAMRA's Good Beer Guide 2026, and the group holds Cask Marque accreditation.
-
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-wetherspoons-pubs-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
-
-## Six branches built into something else
-
-| Branch | Area | Wetherspoon since | Building's earlier life |
+| Pub | Area | Opening hours | Address |
 | --- | --- | --- | --- |
-| **The Crosse Keys** | City, EC3V 0DR | 1999 | HQ of the Hongkong and Shanghai Banking Corporation, opened 1913 |
-| **Hamilton Hall** | Liverpool Street station, EC2M 7PY | 1991 — the chain's first pub in central London and at a station | Ballroom of the Great Eastern Hotel; Grade II listed |
-| **The Liberty Bounds** | Tower Hill, EC3N 4AA | 1999 | Just outside the City's old "liberty" boundary, by the Tower Hill scaffold site |
-| **The Ledger Building** | West India Quay, Canary Wharf, E14 4AL | 2001 | Early-1800s dock office that held the West India Docks' ledgers; Grade I listed |
-| **The Rochester Castle** | Stoke Newington, N16 0NY | 1991 | Rebuilt 1801 on a site trading as The Green Dragon since at least 1702 |
-| **The Mossy Well** | Muswell Hill, N10 3SH | 2015 | An Express Dairy tea room from 1900, later licensed premises |
+| **Piccadilly Hall** | Piccadilly Circus | 7am–midnight daily | 30 Shaftesbury Avenue, W1D 7EJ |
+| **The Moon Under Water** | Leicester Square | 8am–11pm; Fri–Sat to 11.30pm, Sun to 10.30pm | 28 Leicester Square, WC2H 7LE |
+| **The Montagu Pyke** | Soho | 8am–11pm; Fri–Sat to 11.30pm; Sun 10am–10.30pm | 105–107 Charing Cross Road, WC2H 0BP |
+| **Shakespeare's Head** | Holborn | 8am–midnight; Fri–Sat to 1am | 64–68 Kingsway, WC2B 6BG |
+| **Penderel's Oak** | Holborn | From 8am Mon–Fri, 10am Sat–Sun; to midnight Thu–Sat, 10pm Sun | 283–288 High Holborn, WC1V 7HP |
+| **The Barrel Vault** | St Pancras station | 6.30am–midnight; Fri–Sat to 1am; Sun 7.30am–11pm | Pancras Road, N1C 4QP |
+| **The Captain Flinders** | Euston | 8am–11.30pm; Fri–Sat to 12.30am, Sun to 10.30pm | 34–38 Eversholt Street, NW1 1DA |
+| **The Metropolitan Bar** | Baker Street | 8am–midnight; Sun to 11.30pm | 7 Station Approach, Marylebone Road, NW1 5LD |
+| **The Sir Alexander Fleming** | Paddington | 8am–11pm; Fri–Sat to 11.30pm, Sun to 10.30pm | 5 Merchant Square, W2 1AS |
+| **Wetherspoons** | Victoria station, first floor | 6am–midnight; Sun 8am–11pm | Victoria station concourse, SW1V 1JT |
+| **Willow Walk** | Victoria | 8am–midnight; Sun to 11pm | 25 Wilton Road, SW1V 1LW |
+| **The Lion, The Unicorn** | Waterloo station | From 7.30am Mon–Fri, 8am Sat–Sun; to midnight, Fri–Sat to 1am | The Sidings, SE1 7BH |
+| **The Sun Wharf** | London Bridge | 6.30am–midnight; Sun to 11pm | 50 Tooley Street, SE1 2TF |
+| **The Pommelers Rest** | Tower Bridge | 8am–midnight; Fri–Sat to 1am | 196–198 Tower Bridge Road, SE1 2UN |
+| **The Liberty Bounds** | Tower Hill | 8am–midnight daily | 15 Trinity Square, EC3N 4AA |
+| **The Goodman's Field** | Aldgate | 8am–11pm daily | 87–91 Mansell Street, E1 8AL |
+| **The Crosse Keys** | Bank and Monument | From 8am Mon–Fri, 8.30am Sat, 9.30am Sun; to 11pm, Fri to midnight | 9 Gracechurch Street, EC3V 0DR |
+| **The Sir John Hawkshaw** | Cannon Street station | 8am–10pm; Sun 10am–6pm | Cannon Street station, EC4N 6AP |
+| **Hamilton Hall** | Liverpool Street station | 7am–11.30pm; Sun 9am–10.30pm | Liverpool Street station, EC2M 7PY |
+| **The Masque Haunt** | Old Street | 8am–11pm; Fri–Sat to midnight | 168–172 Old Street, EC1V 9BP |
+
+*Hours from Wetherspoon's own pub pages, 1 January 2027.*
+
+Most branches stop admitting under-18s between 8pm and 9pm, and Hamilton Hall at 6pm. **The Benjamin Franklin** opens at 11 Strand, by Charing Cross, on **Tuesday 2 March 2027**.
+
+## London's best Wetherspoons for the building
 
 ### The Crosse Keys, City of London
 
@@ -151,11 +142,27 @@ The Crosse Keys, Hamilton Hall and this one get a fuller architectural write-up 
 
 *The Ledger Building, West India Quay.*
 
+### The Montagu Pyke, Soho
+
+*105–107 Charing Cross Road, WC2H 0BP · closes 11pm (11.30pm Fri–Sat, 10.30pm Sun)*
+
+```venue-card
+What to see: A 1911 cinema auditorium
+Closes: 11pm, 11.30pm Fri–Sat, 10.30pm Sun
+Where: 105–107 Charing Cross Road, WC2H 0BP
+```
+
+Built in 1911 as Pyke's Cambridge Circus Cinematograph Theatre, the last of the cinemas opened by the exhibitor Montagu Pyke. It later traded as the Tatler, Filmcenta and a three-screen Cannon, and from 1988 to 1996 was a home of the Marquee Club music venue. Wetherspoon moved in afterwards.
+
+![The double-height former cinema auditorium inside The Montagu Pyke, with a barrel-vaulted ceiling, round windows and framed rock posters on the walls](../../assets/articles/best-wetherspoons-pubs-london/the-montagu-pyke.jpg)
+
+*The Montagu Pyke's old cinema auditorium.*
+
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-wetherspoons-pubs-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Near the mainline stations
 
-Besides Hamilton Hall, above, four more London termini have a Wetherspoons, and three of the four opened in 2024 or 2025.
+Three of these four opened in 2024 or 2025. Hamilton Hall, above, is the one at Liverpool Street.
 
 ### The Barrel Vault, King's Cross / St Pancras
 
@@ -223,9 +230,7 @@ Opened in September 2024 on the upper-ground floor of The Sidings, and named aft
 
 *The Lion, The Unicorn, Waterloo.*
 
-Victoria has two branches: **Willow Walk** on Wilton Road, and one inside the station that has traded as **Wetherspoons** since March 1993.
-
-## Further out, and one more worth the detour
+## Further out
 
 ### The Rochester Castle, Stoke Newington
 
@@ -259,21 +264,33 @@ This building was Belle Vue Lodge by the early 1800s, an Express Dairy tea room 
 
 *The Mossy Well's datestone.*
 
-### The Montagu Pyke, Soho
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-wetherspoons-pubs-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-*105–107 Charing Cross Road, WC2H 0BP · closes 11pm (11.30pm Fri–Sat, 10.30pm Sun)*
+## What a pint, a meal and a coffee cost at Wetherspoons
 
-```venue-card
-What to see: A 1911 cinema auditorium
-Closes: 11pm, 11.30pm Fri–Sat, 10.30pm Sun
-Where: 105–107 Charing Cross Road, WC2H 0BP
-```
+### What it actually costs
 
-Built in 1911 as Pyke's Cambridge Circus Cinematograph Theatre, the last of the cinemas opened by the exhibitor Montagu Pyke. It later traded as the Tatler, Filmcenta and a three-screen Cannon, and from 1988 to 1996 was a home of the Marquee Club music venue. Wetherspoon moved in afterwards.
+Every branch sets its own prices, and the printed table menus (Hamilton Hall's, for example) list food and coffee in full but leave beer, wine and spirits blank, pointing to the app instead. A pint of lager or cask ale in an ordinary Zone 1 pub runs **£6 to £8**; at a Wetherspoons, or at most pubs in outer London, it tends to be roughly half that, **around £3 to £4**. A City pint and a Muswell Hill pint are not the same number.
 
-![The double-height former cinema auditorium inside The Montagu Pyke, with a barrel-vaulted ceiling, round windows and framed rock posters on the walls](../../assets/articles/best-wetherspoons-pubs-london/the-montagu-pyke.jpg)
+For scale, Wetherspoon's chairman, Sir Tim Martin, put the average price of a pint at **approximately £5** in a September 2025 statement reprinted in the company's 2025 annual report. That is a UK-wide figure, not a Wetherspoon one.
 
-*The Montagu Pyke's old cinema auditorium.*
+### The food
+
+The menu is the same at every branch: burgers, curries, jacket potatoes, pub classics. At Hamilton Hall's table menu, small plates are **three for £14.99** (three for £12 on Mondays), a burger deal with chips and a drink is **£7.99 to £9.49**, a curry with a drink is **£10.43 to £14.20** depending on the dish and whether the drink is alcoholic, jacket potatoes start at **£6.99**, and an all-day brunch of two eggs, bacon, two sausages, beans and chips is **£12.17** with a soft drink.
+
+### The breakfast
+
+Wetherspoon's own site says the breakfast menu runs from 8am until noon, seven days a week. At Hamilton Hall's prices, a Small breakfast (egg, bacon, sausage, beans, hash brown) is **£6.13**, the Traditional adds a second hash brown and a slice of toast for **£7.01**, and the Large (two eggs, bacon, two sausages, beans, three hash browns, mushroom, two toast) is **£8.68**. Vegetarian and vegan versions sit in the same band. Eggs Benedict is £7.36, and a breakfast muffin with tea, coffee, hot chocolate or a soft drink is £6.01.
+
+### The coffee refill
+
+Tea and coffee are **£1.89 each**, with free refills all day, every day; decaffeinated is the one exclusion. The coffee is 100% Arabica Lavazza. Users of the ordering app report that a refill ordered to the table still has to be collected from the counter.
+
+### Everything else
+
+**The app orders to your table**, food, a round of drinks or both, and pays by card, Apple Pay, Payit or PayPal, with a reorder function for buying rounds. It also books Wetherspoon's more than 50 hotels across England, Ireland, Scotland and Wales. **There is no loyalty scheme.**
+
+**The real ale is a real selling point.** Wetherspoon ran its first beer festival in 1990 and has run one twice a year since, with up to 50 beers at past festivals. **311 Wetherspoon pubs** are in CAMRA's Good Beer Guide 2027, and the group holds Cask Marque accreditation.
 
 For a sit-down Sunday lunch, our [best Sunday roast guide](/articles/best-sunday-roast-london/) covers the pubs worth booking. For more of London's cheapest good meals, see our [cheap eats guide](/articles/cheap-eats-london/) and [best breakfast and brunch guide](/articles/best-breakfast-brunch-london/).
 
