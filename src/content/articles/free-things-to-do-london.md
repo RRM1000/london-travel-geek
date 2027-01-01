@@ -377,7 +377,7 @@ If you would rather have a guide, our [walking tours](/articles/best-walking-tou
 | --- | --- | --- |
 | **November to early January** | Christmas lights | Oxford Street, Regent Street and the rest of the West End cost nothing to walk under. The [Christmas lights walk](/articles/christmas-lights-walk-london/) puts the stops in order. |
 | **1 January 2027** | New Year's Day Parade | 1pm to 4.30pm through the West End, free to watch standing. See the [January guide](/articles/things-to-do-in-london-in-january/). |
-| **19 to 30 January 2027** | Winter Lights, Canary Wharf | Light installations around the estate, 5pm to 10pm, no booking. See the [January guide](/articles/things-to-do-in-london-in-january/#winter-lights-canary-wharf--19-to-30-january). |
+| **19 to 30 January 2027** | Winter Lights, Canary Wharf | Light installations around the estate, 5pm to 10pm, no booking. See our [Winter Lights map and route](/articles/canary-wharf-winter-lights/). |
 | **21 January to 21 February 2027** | The Light Festival, Battersea Power Station | Six light works inside the building and along the river. See the [Battersea Power Station guide](/articles/battersea-power-station-guide/). |
 | **February** | Chinese New Year | The New Year falls on Saturday 6 February 2027; the free parade and the celebrations in Trafalgar Square and Chinatown follow on a Sunday. See the [Chinese New Year guide](/articles/chinese-new-year-london/). |
 | **11 April 2027** | The Boat Race | Two rowing races between Oxford and Cambridge, free to watch from the bank from Putney to Mortlake. See the [Boat Race guide](/articles/boat-race-london-guide/). |

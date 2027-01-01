@@ -11,7 +11,7 @@ sites: [london]
 canonicalSite: london
 category: "Things to do"
 tags: [Canary Wharf, Winter Lights, free things to do, January, walks, light festivals]
-draft: true
+draft: false
 faq:
   - q: "When is Canary Wharf Winter Lights 2027?"
     a: "Tuesday 19 to Saturday 30 January 2027, from 5pm to 10pm every evening. It is the 11th edition."
