@@ -234,6 +234,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 - ⚽ **[Sports Bars in London](/articles/best-sports-bars-london/)** — where to watch football, rugby and the NFL, and which bars take bookings
 - 🥽 **[The Best VR Experiences in London](/articles/best-vr-experiences-london/)** — zombie shooters for groups of up to 24
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎤 **[The Best Karaoke in London](/articles/best-karaoke-london/)** — private rooms, KTV and free pub nights
 - 🎲 **[Casinos in London: Which Are Still Open](/articles/casinos-london/)**
 - ✨ **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**

@@ -433,7 +433,7 @@ They welcome people of any religion or none, and any standard of voice.
 
 ## Things to try for one night
 
-For pottery, printing and jewellery, see [craft workshops](/articles/craft-workshops-london/). For darts, golf and the bigger games bars, see [competitive socialising](/articles/competitive-socialising-london/).
+For pottery, printing and jewellery, see [craft workshops](/articles/craft-workshops-london/). For darts, golf and the bigger games bars, see [competitive socialising](/articles/competitive-socialising-london/). For retro cabinets and pinball over a drink, see [arcade bars in London](/articles/arcades-london/).
 
 ### Neon painting in the dark, Angel
 

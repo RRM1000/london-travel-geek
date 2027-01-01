@@ -237,6 +237,8 @@ The [live music venues guide](/articles/best-live-music-venues-london/) covers t
 
 Most escape rooms are priced for a team of two or three at least, but two games take a single player. **Enigma Quests' Escape Arcade in Holborn** (86 Fetter Lane, Chancery Lane) is 30 five-minute challenges over an hour, from **£22 a player**, in units of one to four; the team says many of the games work solo and asks you to check which before you book. **clueQuest's outdoor missions** are phone-led walks, Mission Seven Dials in Covent Garden and Mission SUNSCREEN in the City, priced at **£39 a team starting from a team of one**, which you can pause and finish later. Our [escape rooms in London guide](/articles/escape-rooms-london/) has the details.
 
+Pinball and retro cabinets need no second player either: see [the best arcades in London](/articles/arcades-london/).
+
 ---
 
 ## The river on your own

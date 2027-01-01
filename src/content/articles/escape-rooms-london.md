@@ -313,6 +313,7 @@ The two games are from the King's Cross escape room company. **Mission Seven Dia
 ## Continue planning your London trip
 
 - 🎲 **[Competitive Socialising in London](/articles/competitive-socialising-london/)** — darts, shuffleboard, crazy golf and The Crystal Maze LIVE Experience
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎲 **[Board Game Cafés in London](/articles/board-game-cafes-london/)** — table fees, libraries and booking for a quieter kind of puzzle
 - 🎭 **[Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**

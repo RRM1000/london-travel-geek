@@ -752,6 +752,7 @@ There are more in [free things to do in London](/articles/free-things-to-do-lond
 - ✨ **[Immersive experiences in London](/articles/immersive-experiences-london/)**: every show, with how much joining in each one asks for
 - 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)**: ceilidhs, wrestling, magic and other evenings for a group
 - 🎯 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: darts, golf, shuffleboard and the other games bars
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🍽️ **[Special occasion restaurants](/articles/special-occasion-restaurants-london/)**: the rooms to book for a birthday dinner
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: days out by age and area
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)**: castles, cities and coast, if the birthday falls on a free day

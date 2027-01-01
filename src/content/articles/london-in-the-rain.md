@@ -153,7 +153,7 @@ London's two Westfield centres are fully roofed malls.
 
 **Mail Rail**, at the Postal Museum in Bloomsbury — a miniature train on a circular route through the Post Office's own tunnels beneath Mount Pleasant, about fifteen minutes end to end. The £20.50 ticket covers the museum too; see our [Postal Museum guide](/articles/postal-museum-guide/).
 
-**Babylon Park**, Camden — an underground, three-storey theme park at Hawley Wharf with an indoor rollercoaster, a drop tower and arcade games throughout. Tickets are sold online and at the door, and the rollercoaster and drop tower have a 105cm minimum height.
+**Babylon Park**, Camden — an underground, three-storey theme park at Hawley Wharf with an indoor rollercoaster, a drop tower and arcade games throughout. Tickets are sold online and at the door, and the rollercoaster and drop tower have a 105cm minimum height. For pinball and retro cabinets, see our [arcades in London guide](/articles/arcades-london/).
 
 **The Porchester Spa**, Bayswater — an Art Deco Turkish bath from 1929, Grade II* listed, with two steam rooms, a tepidarium, caldarium and laconium, a sauna and a plunge pool. Single-sex days: men Monday, Wednesday and Saturday; women Tuesday, Thursday and Friday; mixed on Sunday.
 

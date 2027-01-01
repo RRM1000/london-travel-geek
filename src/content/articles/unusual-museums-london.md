@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Inside_the_Cinema_Muse
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-12-25
-updatedAt: 2026-12-25
+updatedAt: 2027-01-01
 reviewBy: 2027-01-14
 sites: [london]
 canonicalSite: london
@@ -239,7 +239,7 @@ Button: Visit the website | https://www.novelty-automation.com/
 
 A shop full of home-made arcade machines by the engineer Tim Hunkin, all of them jokes about modern life. You launder money, load a home nuclear reactor, get frisked by a pair of rubber gloves, or hold your hand in the cage of a panting dog for as long as you dare.
 
-**£28 buys 35 tokens, enough to play every machine once.** Five cost £6.
+**£28 buys 35 tokens, enough to play every machine once.** Five cost £6. For pinball and retro arcade bars, see [arcades in London](/articles/arcades-london/).
 
 There is a bar evening on Thursday 7 January 2027, 5pm to 9pm. {until=2027-01-07}
 

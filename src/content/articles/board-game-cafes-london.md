@@ -3,7 +3,7 @@ title: "Board Game Cafés in London: Table Fees, Game Libraries and Booking"
 seoTitle: "Board Game Cafes in London: Fees, Games and Booking"
 description: "Ten London board game cafés and tabletop bars with each one's table fee, library size, booking rules and age limits, from Draughts in a Waterloo railway arch to a fantasy tavern in Shoreditch."
 publishedAt: 2026-11-30
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
@@ -341,6 +341,7 @@ Food and drink are extra everywhere. The fee is charged per hour, per session or
 ## Continue planning your London trip
 
 - 🎮 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**: darts, shuffleboard, crazy golf and immersive games, with prices and age limits
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎂 **[Birthday Ideas in London](/articles/birthday-ideas-london/)**: games, karaoke rooms and boats, with prices and group sizes
 - 👋 **[How to Meet People in London](/articles/meet-people-london/)**: run clubs, language nights and the Draughts board game meetup for people on their own
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)**: prices, group sizes and ages for puzzle rooms

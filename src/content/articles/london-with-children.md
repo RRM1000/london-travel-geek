@@ -258,7 +258,7 @@ Where: Castlehaven Road · Camden Town
 Button: Visit the website | https://babylonpark.com/london/
 ```
 
-An indoor amusement park a minute from Camden Lock, on three levels: reception at street level, a restaurant and toddler soft play on the mezzanine, and the rides down in the basement: **a rollercoaster, a drop tower, bumper cars, a carousel, VR and a wall of arcade machines**. **There is no minimum age, but the height rule covers the rollercoaster and the drop tower**, which rules out most three-year-olds and some fours. You either buy a wristband for unlimited rides or load Babylon coins and pay per go; for an hour with one child, the coins work out cheaper. Prams are allowed, with a buggy park inside.
+An indoor amusement park a minute from Camden Lock, on three levels: reception at street level, a restaurant and toddler soft play on the mezzanine, and the rides down in the basement: **a rollercoaster, a drop tower, bumper cars, a carousel, VR and a wall of arcade machines**. **There is no minimum age, but the height rule covers the rollercoaster and the drop tower**, which rules out most three-year-olds and some fours. You either buy a wristband for unlimited rides or load Babylon coins and pay per go; for an hour with one child, the coins work out cheaper. Prams are allowed, with a buggy park inside. Our [arcades guide](/articles/arcades-london/) says which other game rooms let children in, and until when.
 
 ![Neon-lit alien-themed rides and a flying saucer carousel inside Babylon Park in Camden](../../assets/articles/london-with-children/babylon-park-camden.jpg)
 

@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Rowans_Tenpin_Bowl_202
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-12-13
-updatedAt: 2026-12-13
+updatedAt: 2027-01-01
 lastFullCheck: 2026-12-13
 reviewBy: 2027-03-13
 sites: [london]
@@ -134,6 +134,7 @@ A six-lane alley in a Victorian building that belonged to Davy's, the wine merch
 ## Continue planning your London trip
 
 - 🎯 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: darts, crazy golf and shuffleboard bars, if the group wants more than bowling
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🤸 **[Trampoline parks in London](/articles/trampoline-parks-london/)**: Flip Out and Oxygen prices, grip-sock rules and age limits
 - 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)**: karting, indoor skydiving and rafting, with age limits

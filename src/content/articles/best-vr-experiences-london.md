@@ -253,6 +253,7 @@ More rides with an engine are in our guide to [adrenaline activities in London](
 - 🎭 **[The best immersive experiences in London](/articles/immersive-experiences-london/)**: shows with live actors and projected art, no headset needed
 - 🔐 **[Escape rooms in London](/articles/escape-rooms-london/)**: prices, group sizes and which room to book
 - 🎲 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: darts, bowling, golf and karaoke
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🎢 **[Adrenaline activities in London](/articles/adrenaline-activities-london/)**: bungee jumps, speedboats and indoor skydiving
 - ☔ **[London in the rain](/articles/london-in-the-rain/)**: what to do when it pours
 - 🧒 **[London with children](/articles/london-with-children/)**: museums, animals and rides by age

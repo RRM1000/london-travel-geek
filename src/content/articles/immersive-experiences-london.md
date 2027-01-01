@@ -866,6 +866,7 @@ It isn't for anyone with epilepsy, a heart problem or a pacemaker. Eclipso also 
 - 🎬 **[The Best Independent Cinemas in London](/articles/best-cinemas-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🎲 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**
+- 🕹️ **[Arcades in London](/articles/arcades-london/)**: retro arcade bars, pinball and family arcades, with age limits
 - 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — a made-up musical, wrestling, a 1920s party and other odd evenings
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)**
 - 🗺️ **[Unusual Restaurants in London](/articles/unusual-restaurants-london/)**
