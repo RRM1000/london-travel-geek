@@ -312,12 +312,12 @@ Follow the yellow line painted on the pavement from Barbican station to find the
 
 ### South London Gallery, Peckham
 
-*Free · Wed 12–9pm, Thu–Sun 12–6pm · 65–67 and 82 Peckham Road SE5 8UH*
+*Free · Wed–Sun 12–6pm · 65–67 and 82 Peckham Road SE5 8UH*
 
 ```venue-card
 Don't miss: The converted fire station opposite
 Price: Free
-Opening times: Wed 12pm to 9pm, Thu to Sun 12pm to 6pm
+Opening times: Wed to Sun 12pm to 6pm
 Where: 65–67 and 82 Peckham Road, SE5 8UH
 ```
 
