@@ -48,14 +48,21 @@ faq:
     a: "Under-11s travel free on buses and trams, and on the Tube with a fare-paying adult. Visitors aged 11–15 pay half the adult fare for up to 14 days once staff add the Young Visitor discount to an Oyster card."
 ---
 
-> 💡 **The Short Version:** **A London bus fare is £1.85 a journey** (since 1 November 2026) and the **daily bus cap is £5.55**. **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak** (Zones 1–2: £3.60 and £3.10). **The Zones 1–2 daily cap is £8.90** across Tube, bus, tram, DLR, Overground and Elizabeth line, as long as you tap the same contactless card, phone or Oyster every time. A paper single costs £7.00 and a Zones 1–2 Day Travelcard £16.60, so buy neither. Under-11s travel free and 11–15s pay half. Tube caps and Travelcards are frozen until March 2027, when TfL's draft budget assumes [fares go up by 4.2%](https://www.london.gov.uk/tfl-fares-increase-expected-soon).
+> 💡 **The Short Version:** **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak, and a bus costs £1.85.** Tap in with a contactless card, phone or Oyster and you stop paying at **£8.90 a day** in Zones 1–2, or at **£5.55** if you only use buses and trams. Use the same card or phone every time, as a phone and a bank card count as two accounts. Don't buy a paper single (£7.00) or a Zones 1–2 Day Travelcard (£16.60). Under-11s travel free and 11–15s pay half. Tube caps and Travelcards are frozen until March 2027, when TfL's draft budget assumes [fares go up by 4.2%](https://www.london.gov.uk/tfl-fares-increase-expected-soon).
 
-Contactless or Oyster pay as you go is normally the cheapest choice for an adult visitor, because eligible journeys are capped automatically.
+| Adult fare | Price |
+| --- | --- |
+| Tube single, Zone 1 | **£3.10** peak, **£3.00** off-peak |
+| Tube single, Zones 1–2 | **£3.60** peak, **£3.10** off-peak |
+| Tube single, Zones 1–6 | **£5.90** peak, **£4.00** off-peak |
+| Bus or tram, any distance | **£1.85** |
+| Most you pay in a day, Zones 1–2 | **£8.90** |
+| Most you pay in a day, buses and trams only | **£5.55** |
+| Most you pay Monday to Sunday, Zones 1–2 | **£44.70** |
+| Monthly bus pass | **£100.30** |
+| Monthly Travelcard, Zones 1–2 | **£171.70** |
 
-> 🌟 **3 Golden Rules for London Transit.**
-> 1. **Always use Contactless or Oyster:** Never buy single paper tickets at station ticket machines.
-> 2. **Stick to one card or device:** A phone and a bank card count as two accounts, and capping stops working.
-> 3. **Let daily capping work for you:** it is almost always cheaper than a paper Day Travelcard.
+*Contactless and Oyster prices. Peak is 06:30–09:29 and 16:00–18:59, Monday to Friday.*
 
 Not sure which payment method to choose? Read the [complete Oyster card and contactless guide](/articles/oyster-card-guide-london/), including the current card fee, where Oyster works and when your own bank card is the better option.
 
@@ -98,28 +105,6 @@ The **Hopper Fare** allows you to make unlimited bus and tram journeys across Lo
 * **Tube transfers:** Taking the Underground between two bus rides does not cancel the Hopper window. The Tube fare is charged separately, and the second bus is still free if you board within 60 minutes of the first.
 
 For detailed journey scenarios, read the [worked examples in our bus and tram guide](/articles/how-to-use-london-buses-and-trams/#mixing-buses-and-the-underground).
-
-## Peak and off-peak times
-
-Peak and off-peak pricing mainly affects the Underground, DLR, London Overground, Elizabeth line and National Rail journeys using pay as you go.
-
-| Fare period | When it applies |
-| --- | --- |
-| Morning peak | Monday to Friday, **06:30–09:29** |
-| Evening peak | Monday to Friday, **16:00–18:59** |
-| Off-peak | Monday to Friday before 06:30, 09:30–15:59 and after 19:00 |
-| Weekends and public holidays | Off-peak all day |
-
-The time you **touch in at the start** normally determines whether a single rail fare is peak or off-peak.
-
-There are important exceptions:
-
-- Journeys starting outside Zone 1 between 16:00 and 18:59 and ending in Zone 1 are charged an off-peak fare.
-- On the Elizabeth line Reading extension, the evening contra-peak rule applies more widely to journeys heading towards London.
-- It does not apply in the same way on Southeastern high speed, Gatwick Express or Heathrow Express.
-- Tube and Elizabeth line journeys to or from Heathrow that start, end or pass through Zone 1 are charged peak fares.
-
-Because the exceptions are journey-specific, check unusual or expensive routes in the [Single Fare Finder](https://tfl.gov.uk/fares/find-fares/single-fare-finder).
 
 ## How much is the Tube? London Underground prices by zone
 
@@ -181,25 +166,48 @@ The tables above are the standard zonal fares. For a specific journey — partic
 
 For Zones 1–6 the 2026 daily peak and off-peak caps are the same. Some outer-zone combinations have a lower off-peak cap; consult TfL's [complete 2026 caps table](https://content.tfl.gov.uk/adult-fares.pdf).
 
-The weekly cap follows a fixed **Monday-to-Sunday** week, not a rolling seven days. If your trip starts mid-week, a 7-Day Travelcard may be better value.
+The weekly cap follows a fixed **Monday-to-Sunday** week, not a rolling seven days.
 
 Heathrow Express and Southeastern high-speed journeys are excluded from these caps and from Travelcards. River Bus and Cable Car fares are also separate.
 
-## Comparing Daily Capping vs. 7-Day Travelcards
+## London Underground tickets: contactless, Travelcard or paper single?
 
-A **7-Day Travelcard** is only worth buying if you will travel a lot on 5 to 7 consecutive days and your trip starts mid-week, spanning two Monday-to-Sunday weeks. Otherwise pay as you go is cheaper.
+**Most people don't need a ticket: tap in and out with a contactless card, phone or Oyster.** A paper single costs £7.00 whatever the distance, and a paper Day Travelcard costs more than the daily cap in every set of zones below.
 
-* **Flexible Start Date:** Unlike contactless weekly capping (which strictly runs Monday to Sunday), a **7-Day Travelcard can start on any day of the week** you choose (e.g. Wednesday to Tuesday). It is valid for 7 consecutive days starting at 04:30 on your chosen start date, and can be purchased up to 30 days in advance.
-* **Bonus River Discount:** a valid Travelcard takes **33% off** standard [Uber Boat River Bus fares](#river-bus-prices).
+| Zones | Daily cap | Day Travelcard, anytime | Day Travelcard, off-peak | 7 Day Travelcard | Monthly Travelcard |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Zones 1–2 | £8.90 | £16.60 | £16.60 | £44.70 | £171.70 |
+| Zones 1–3 | £10.50 | £16.60 | £16.60 | £52.50 | £201.60 |
+| Zones 1–4 | £12.80 | £16.60 | £16.60 | £64.20 | £246.60 |
+| Zones 1–5 | £15.30 | £23.60 | £16.60 | £76.40 | £293.40 |
+| Zones 1–6 | £16.30 | £23.60 | £16.60 | £81.60 | £313.40 |
 
-> **Quick Example (Zones 1–2).**  
-> The daily contactless cap for Zones 1–2 is **£8.90**, while a 7-Day Travelcard costs **£44.70**. 
-> - If you travel over **4 days**, contactless capping costs **£35.60** (saving you £9.10 compared to a Travelcard).
-> - If you travel heavily for **5 full days**, contactless capping reaches **£44.50** (5 × £8.90), making a 7-Day Travelcard virtually identical in cost.
+A **7 Day Travelcard** costs the same as the Monday–Sunday cap, so it only helps if you travel a lot on five or more days that run across two Monday-to-Sunday weeks, such as Wednesday to Tuesday. In Zones 1–2, five days at the daily cap come to £44.50, 20p less than the Travelcard.
 
-A 7-Day Travelcard costs the same as the Monday–Sunday cap for its zones.
+- It can start on any day and runs for seven days from 04:30. You can buy it up to 30 days ahead.
+- It takes **33% off** standard [Uber Boat River Bus fares](#river-bus-prices).
 
-> **Avoid paper Day Travelcards.** A Zones 1–2 Day Travelcard is **£16.60**, against the **£8.90** daily cap. Zones 1–6 is **£23.60** anytime or **£16.60** off-peak, against the **£16.30** cap. TfL has frozen Travelcard prices, and with them the caps, until March 2027.
+## Peak and off-peak times
+
+Peak and off-peak pricing mainly affects the Underground, DLR, London Overground, Elizabeth line and National Rail journeys using pay as you go.
+
+| Fare period | When it applies |
+| --- | --- |
+| Morning peak | Monday to Friday, **06:30–09:29** |
+| Evening peak | Monday to Friday, **16:00–18:59** |
+| Off-peak | Monday to Friday before 06:30, 09:30–15:59 and after 19:00 |
+| Weekends and public holidays | Off-peak all day |
+
+The time you **touch in at the start** normally determines whether a single rail fare is peak or off-peak.
+
+There are important exceptions:
+
+- Journeys starting outside Zone 1 between 16:00 and 18:59 and ending in Zone 1 are charged an off-peak fare.
+- On the Elizabeth line Reading extension, the evening contra-peak rule applies more widely to journeys heading towards London.
+- It does not apply in the same way on Southeastern high speed, Gatwick Express or Heathrow Express.
+- Tube and Elizabeth line journeys to or from Heathrow that start, end or pass through Zone 1 are charged peak fares.
+
+Because the exceptions are journey-specific, check unusual or expensive routes in the [Single Fare Finder](https://tfl.gov.uk/fares/find-fares/single-fare-finder).
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-public-transport-costs-and-fares-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

@@ -193,7 +193,7 @@ The [River Bus Comedy Night](https://www.thamesclippers.com/whats-on-and-offers/
 
 - 🌇 **[The Best Rooftop and Riverside Restaurants in London](/articles/best-rooftop-restaurants-london/)** — the riverside rooms worth getting off the boat for
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
-* 💷 [London Transport Fares & Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [Tube, bus and river boat fares in London](/articles/london-public-transport-costs-and-fares/)
 * 🚇 [How to Use the London Underground](/articles/how-to-use-the-london-underground/)
 * 🚌 [How to Use London Buses and Trams](/articles/how-to-use-london-buses-and-trams/)
 * 💳 [Oyster Card vs. Contactless Guide](/articles/oyster-card-guide-london/)

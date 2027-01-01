@@ -197,7 +197,7 @@ Top up an Oyster card at any station ticket machine:
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
 * 🚇 [How to Use the London Underground](/articles/how-to-use-the-london-underground/)
 * 🚆 [London Tube and Rail Lines Guide](/articles/london-tube-and-rail-lines-guide/)
-* 💷 [London Transport Fares and Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [How much the Tube and buses cost in London](/articles/london-public-transport-costs-and-fares/)
 * 🚌 [How to Use London Buses and Trams](/articles/how-to-use-london-buses-and-trams/)
 * 🚢 [How to Use London River Boats](/articles/how-to-use-london-river-boats/)
 * 💰 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)

@@ -65,7 +65,7 @@ For almost all adult visitors, tapping a **contactless bank card or mobile walle
 > 2. **One card per person:** Every traveller aged 11 or over must tap their own separate card or phone. Two people cannot share one card.  
 > 3. **Avoid Card Clash:** Keep your payment card separate from other contactless cards so the yellow reader doesn't charge the wrong card.
 
-Tube fares hold until March 2027. For full pricing details, peak hours, and Travelcard comparisons, read our complete guide to [London Transport Fares and Costs 2027](/articles/london-public-transport-costs-and-fares/).
+Tube fares hold until March 2027. For full pricing details, peak hours, and Travelcard comparisons, read [how much the Tube costs in 2027](/articles/london-public-transport-costs-and-fares/).
 
 ---
 

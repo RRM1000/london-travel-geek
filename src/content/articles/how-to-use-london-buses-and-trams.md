@@ -141,7 +141,7 @@ London Trams operate across South London surrounding **Croydon, Wimbledon, Becke
 
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
 * 🚇 [How to Use the London Underground](/articles/how-to-use-the-london-underground/)
-* 💷 [London Transport Fares and Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [London bus fares, caps and monthly passes](/articles/london-public-transport-costs-and-fares/)
 * 💳 [Oyster Card vs. Contactless Guide](/articles/oyster-card-guide-london/)
 * 🚢 [How to Use London River Boats](/articles/how-to-use-london-river-boats/)
 * ♿ [Step-Free London](/articles/step-free-london/) – Ramps, assistance and which stations work

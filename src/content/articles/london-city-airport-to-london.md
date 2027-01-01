@@ -93,7 +93,7 @@ London City Airport has **one terminal**.
 * ✈️ [Heathrow Airport to London Transport Guide](/articles/heathrow-airport-to-london/)
 * ✈️ [Gatwick Airport to London Transport Guide](/articles/gatwick-airport-to-london/)
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
-* 💷 [London Transport Fares and Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [London Tube and bus fares 2027](/articles/london-public-transport-costs-and-fares/)
 * 💰 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * 🧳 [Luggage Storage in London](/articles/luggage-storage-london/) — why London City itself has no left-luggage desk, and where the nearest one is
 
