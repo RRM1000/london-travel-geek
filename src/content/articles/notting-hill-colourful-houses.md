@@ -5,7 +5,7 @@ description: "Notting Hill's colorful houses are on eleven residential streets, 
 heroImage: "../../assets/articles/notting-hill-colourful-houses/hillgate-place-corner.jpg"
 heroImageAlt: "A corner terrace of small houses on Hillgate Place painted pale blue, red, cream and yellow under a clear sky"
 publishedAt: 2026-09-06
-updatedAt: 2026-10-26
+updatedAt: 2027-01-01
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -27,15 +27,16 @@ faq:
     a: "About two hours at a photographing pace, covering roughly 3.5km from Notting Hill Gate to Ladbroke Grove. Walked briskly without stopping it is closer to 50 minutes, and the first four streets alone take about twenty."
 ---
 
-**Notting Hill's colourful houses are on the residential streets around Portobello Road, not on it.** The best of them is a cluster of four streets (Hillgate Place, Farmer Street, Hillgate Street and Jameson Street) two to three minutes from Notting Hill Gate station. Most people walk Portobello Road's length, photograph some painted shopfronts and leave puzzled.
+> 💡 **The Short Version:** Notting Hill's colourful houses are on the residential streets either side of Portobello Road, not on Portobello Road itself, which has painted shopfronts and [the market](/articles/portobello-road-market-guide/).
+> - **Start here:** **Hillgate Place**, two minutes from Notting Hill Gate station, with Farmer Street, Hillgate Street and Jameson Street beside it. They are far quieter than the streets further north.
+> - **The strongest colours:** **Lancaster Road**, four minutes from Ladbroke Grove station, and the busiest with photographers.
+> - **Bigger and paler:** **Lansdowne Road** and **Elgin Crescent**, four- and five-storey stucco houses in cream, yellow and powder blue.
+> - **The *Love Actually* house:** the pink one at 27 **St Luke's Mews**.
+> - **When, and how long:** a weekday morning, not market-day Saturday. All eleven streets are a 3.5km walk, about two hours with photographs. It's free.
 
-Portobello Road, Golborne Road, Lancaster Road and Elgin Crescent also appear in our [best streets in London](/articles/best-streets-london/) ranking, counted by how many sources name them.
+## Where are the colourful houses in Notting Hill? Map and streets
 
-This guide is a route through the eleven streets that have the colour, in walking order, from Notting Hill Gate to Ladbroke Grove. It also covers where the cherry blossom is in spring. For the market, the antique arcades, Golborne Road and where to eat, see our [Notting Hill area guide](/articles/notting-hill-area-guide/); the two work on the same day.
-
-> 💡 **The Short Version:** Start at **Hillgate Place**, two minutes from Notting Hill Gate and the prettiest street, with a fraction of the crowd. **Lancaster Road** has the strongest colours and the most photographers. **Lansdowne Road** and **Elgin Crescent** are the grand pale stucco version. **Portobello Road** itself is shopfronts, not houses: go there for [the market](/articles/portobello-road-market-guide/), not the colour.
-
-## The route
+The eleven streets run from Notting Hill Gate station in the south to Ladbroke Grove in the north, numbered here in walking order.
 
 <details class="restaurant-map-shell" open>
   <summary>
@@ -68,7 +69,7 @@ This guide is a route through the eleven streets that have the colour, in walkin
 | **10** | Lancaster Road | The postcard row: the strongest colours of the lot |
 | **11** | St Luke's Mews | Cobbled mews, and the Love Actually pink house |
 
-## Start with the four streets nobody visits
+## Hillgate Village: the four streets to see first
 
 ![A terrace of small houses on Farmer Street painted blue, pink and cream, with a classic car parked outside](../../assets/articles/notting-hill-colourful-houses/farmer-street-terrace.jpg)
 
@@ -203,6 +204,7 @@ The whole route is free, outdoors and step-free on pavements throughout.
 You finish at Ladbroke Grove, the top of Portobello Road, so the obvious continuation is to walk back down it.
 
 - **[The Notting Hill area guide](/articles/notting-hill-area-guide/)** — the market, the antique arcades most visitors walk past, Golborne Road and the Churchill Arms.
+- **[The best streets in London](/articles/best-streets-london/)** — Lancaster Road, Elgin Crescent, Portobello Road and Golborne Road against the rest of the city.
 - **[London's best markets](/articles/best-london-markets/)** — where Portobello sits among them, and which days each one actually runs.
 - **[Free things to do in London](/articles/free-things-to-do-london/)** — this walk is one of them.
 - **[The best parks and gardens](/articles/best-parks-gardens-london/)** — Holland Park and the Kyoto Garden are fifteen minutes south of where you started.

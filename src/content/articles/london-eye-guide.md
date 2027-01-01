@@ -24,7 +24,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Thames_and_London_Eye_
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
-  - q: "How much are tickets for the London Eye?"
+  - q: "How much does the London Eye cost?"
     a: "Walk-up tickets cost £39 for an adult and £35 for a child aged 2 to 15. Booking online in advance drops that to from £29 and from £26, rising with demand. Flexi Fast Track costs from £49 online or £54 at the gate. Infants under 2 go free."
   - q: "Is Fast Track worth it on the London Eye?"
     a: "On quiet days the Standard queue is 20 to 30 minutes and Fast Track 5 to 10, so the upgrade buys at most 25 minutes for £15 to £20. At weekends and in school holidays Standard queues can run to an hour or more, which is when Fast Track pays."
@@ -35,7 +35,7 @@ faq:
   - q: "What is the best time of day to book the London Eye?"
     a: "For the view, book a slot 30 minutes before sunset: you board in daylight, reach the 135-metre top in the golden hour and come down as the bridges light up. For the shortest queue, book the first slot of the day."
   - q: "Is the London Eye open in January?"
-    a: "It is closed on Christmas Day and from 11 to 24 January 2027 for annual maintenance, reopening on 25 January. From 4 to 10 January and from 25 January to 12 February it opens 11am to 6pm. It is also closed on Christmas Day."
+    a: "Partly. It is closed from 11 to 24 January 2027 for annual maintenance, reopening on 25 January. From 4 to 10 January and from 25 January to 12 February it opens 11am to 6pm."
   - q: "What can you see from the top of the London Eye?"
     a: "Up to 40 kilometres (25 miles) on a clear day, according to the operator. The Houses of Parliament and Westminster Abbey are to the south, Buckingham Palace, Wembley Stadium and, on a clear day, Windsor Castle to the west, St Paul's, the BT Tower and the Olympic Park to the north, and the Shard, Tower Bridge, Canary Wharf and the O2 to the east."
   - q: "How many people are in a London Eye capsule?"
@@ -55,13 +55,11 @@ faq:
 > 💡 **The Short Version:**
 > - **The price:** An adult London Eye ticket costs **from £29 online** and **£39 at the gate**; a child aged 2 to 15 is **from £26 online** and **£35 at the gate**, and under-2s go free. Book online.
 > - **Bundles:** Merlin's five-attraction bundle (the Eye, Madame Tussauds, SEA LIFE, the Dungeon and Shrek's Adventure) runs **from £59 online against £184 at door prices**, or £132 at the cheapest advance prices bought separately. The Eye-plus-Tussauds combo is **from £49 against £78 separately**. <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=london-eye-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The London Pass on GetYourGuide</a> adds the Eye to 100+ other sights, including the Tower of London and Westminster Abbey.
-> - **Dates and slots:** [check London Eye availability](#check-london-eye-availability) for your date below.
 > - **Quietest times:** the first slot of the day or late towards closing, on a term-time weekday. Weekends, school holidays and summer are busiest. The time on your ticket is when you **join the queue**, not when you board.
-> - **Fast Track:** Standard queues run 20 to 30 minutes on a quiet day and 5 to 10 for Fast Track, rising to an hour or more at peak times. Flexi Fast Track costs **from £49 online / £54 at the gate** against Standard's **from £29 / £39**.
+> - **Fast Track:** **from £49 online** or £54 at the gate. It cuts a 20 to 30 minute queue to 5 to 10 on a quiet day, and matters most at weekends and in school holidays, when Standard can take an hour or more.
 > - **Sunset:** Book a slot **30 minutes before sunset** on your date. You board in daylight, reach the top at dusk and see Parliament and the bridges light up on the way down.
 > - **Closed:** on **25 December** and from **11 to 24 January 2027** for annual maintenance, reopening on 25 January.
 > - **Weather:** Tickets are non-refundable, but you can reschedule for free up to an hour before arrival (up to 24 hours, three times, on a multi-attraction ticket) through the booking portal.
-> - **Luggage:** Suitcases can't ride the wheel; the ticket hall stores them for **£5 an item (£25 overnight)** and takes buggies for free.
 
 ```book-box
 Title: Ways to book the London Eye
@@ -72,23 +70,9 @@ Option: Several sights | Five Merlin attractions | From £59 | The Eye, Madame T
 Note: Adult prices, January 2027. The Eye is £39 at the gate, and closed from 11 to 24 January 2027.
 ```
 
-## Check London Eye availability
+## How much is the London Eye? Ticket prices for 2027
 
-Standard entry from £29, with free cancellation up to 24 hours before your slot. Pick a date to see the slots left:
-
-<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="170451" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
-
----
-
-The London Eye stands 135 metres (443 feet) tall on the South Bank of the Thames. Its 32 glass capsules give 360-degree views of up to 40 kilometres (25 miles) on a clear day.
-
-Tickets bought online are cheaper than at the gate, and the operator does not guarantee tickets on the day: walk-up slots can sell out at weekends and in school holidays.
-
----
-
-## Ticket prices and booking options
-
-The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing: tickets cost more at weekends, in school holidays and on peak summer dates. These are the prices on the [operator's tickets page](https://www.londoneye.com/tickets-and-prices/) on 1 January 2027.
+**A London Eye ticket costs from £29 for an adult and from £26 for a child aged 2 to 15 if you book online, or £39 and £35 at the gate.** Under-2s go free. Online prices rise at weekends, in school holidays and in summer. The operator does not guarantee tickets on the day, and walk-up slots can sell out at weekends and in school holidays. These are the prices on the [operator's tickets page](https://www.londoneye.com/tickets-and-prices/) on 1 January 2027.
 
 | Ticket Type | Adult (16+) | Child (2–15) | Under 2 | Key Details |
 | :--- | :--- | :--- | :--- | :--- |
@@ -102,7 +86,15 @@ The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing
 | **The London Pass (Go City)** | **Included** | **Included** | **Free** | 100+ London attractions included. Requires free advance reservation on the Go City portal. |
 | **Merlin Annual Pass** | **Included** | **Included** | **Free** | Pre-booking fee required (£1–£5) depending on pass tier; excluded on select peak dates. |
 
-Online tickets need a timed entry slot. The time is when you join the queue: you can't join before it, and there is a 15-minute grace period if you're late. Slots for your date are in the [availability checker](#check-london-eye-availability) at the top of this page.
+Online tickets need a timed entry slot. The time is when you join the queue: you can't join before it, and there is a 15-minute grace period if you're late. Slots for your date are in the [availability checker](#check-london-eye-availability) below.
+
+---
+
+## Check London Eye availability
+
+Standard entry from £29, with free cancellation up to 24 hours before your slot. Pick a date to see the slots left:
+
+<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="170451" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ---
 
@@ -126,6 +118,7 @@ Hours for any other date are on the operator's [opening hours page](https://www.
 
 **The flight:**
 - One rotation takes **30 minutes**.
+- The wheel is **135 metres (443 feet)** tall, with views of up to 40 kilometres (25 miles) on a clear day.
 - There are **32 capsules**, each holding up to **25 people**. You share yours with other passengers unless you book a private capsule.
 - The capsules are being refurbished one at a time in a programme due to finish in early 2029, so one capsule is off the wheel and an empty cage hangs in its place. The operator says the ride is unchanged.
 
@@ -313,7 +306,7 @@ Every passenger goes through security before boarding. Bags and belongings are c
 ### Luggage and storage
 Large suitcases and bulky bags can't ride the capsule; security will ask you to check them in. The ticket hall's storage desk charges **£5 per item**, collected by 7pm the same day, or **£25** if you leave something overnight. Buggies and pushchairs can be folded into the capsule or left at the same desk for free, also collected by 7pm.
 
-To avoid carrying a case to County Hall, use the staffed **Excess Baggage Company** counter on the main concourse of Waterloo station (open daily 07:00 to 23:00) is a five-minute walk away. See our [luggage storage in London guide](/articles/luggage-storage-london/) for pricing and nearby app-based drop points.
+To avoid carrying a case to County Hall, use the staffed **Excess Baggage Company** counter on the main concourse of Waterloo station (open daily 07:00 to 23:00), a five-minute walk away. See our [luggage storage in London guide](/articles/luggage-storage-london/) for pricing and nearby app-based drop points.
 
 ### Wheelchair and accessibility access
 The London Eye is fully step-free:

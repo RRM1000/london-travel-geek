@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Pontoon_Dock_DLR_stati
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-14
-updatedAt: 2026-12-17
+updatedAt: 2027-01-01
 reviewBy: 2027-03-09
 sites: [london]
 canonicalSite: london
@@ -33,16 +33,49 @@ faq:
     a: "Yes, if you want Westfield, the Olympic Park or the Central and Elizabeth lines as well. The Jubilee line starts at Stratford and reaches North Greenwich in seven to nine minutes, about 25 minutes door to door. The last eastbound train back is 01:01 Monday to Thursday and 00:16 on a Sunday."
 ---
 
-The O2 has one station, North Greenwich, on one Tube line, the Jubilee, and the station is five minutes' walk from the doors. Only two hotels are within walking distance of the arena itself: the InterContinental next door and the Holiday Inn Express, 15 minutes away on the same peninsula. Everything else is across the Thames, which has no crossing on foot here, or in Greenwich town. So the useful question is which hotel is a short walk from a Jubilee station, close enough that the last train and the queue at the gates don't decide how your night ends. The same goes for indigo at The O2, the smaller venue on the same site. Our [O2 travel guide](/articles/the-o2-travel-guide/) covers parking, the cable car and the boat.
-
 > 💡 **The Short Version.**
-> - **Within walking distance:** **[InterContinental London – The O2](hotel:intercontinental-the-o2)**, joined to the arena by a private walkway, and **[Holiday Inn Express London – Greenwich](hotel:holiday-inn-express-greenwich-peninsula)**, 15 minutes' walk. Both cost far more on a show night.
+> - **Within walking distance, and there are only two:** **[InterContinental London – The O2](hotel:intercontinental-the-o2)**, about 250 metres from the arena by a private walkway, and **[Holiday Inn Express London – Greenwich](hotel:holiday-inn-express-greenwich-peninsula)**, 15 minutes' walk. Both cost far more on a show night.
 > - **Where most people stay:** **Canary Wharf** and **Canning Town**, one stop either side of North Greenwich, two minutes on the train.
 > - **The cheapest beds:** **[ibis London Canning Town](hotelscom:h19692814)**, opposite the station at a typical £106, and **[Travelodge London Docklands Central](https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel)**, £34.99 on an October Sunday.
 > - **The central base:** **London Bridge**, nine minutes on the Jubilee. [Novotel London Canary Wharf](hotel:novotel-canary-wharf) is from £156, two Jubilee minutes away.
 > - **The last train:** on Fridays and Saturdays the Jubilee runs all night. Other nights the last train west leaves North Greenwich at 00:19, or 23:45 on a Sunday.
 
-## The bases compared
+## Hotels within walking distance of The O2 arena
+
+**Two hotels are within walking distance of The O2: the InterContinental, next door, and the Holiday Inn Express, about 15 minutes away on the same peninsula.** There is no way across the Thames on foot here, so every other hotel near The O2 means a short train or bus ride.
+
+| Hotel | Walk to The O2 | Show night (Sunday) | Same Sunday, one week later |
+| --- | --- | --- | --- |
+| **InterContinental London – The O2**, Classic Room | About 250 m | **£465** | **£261** |
+| **Holiday Inn Express London – Greenwich**, Double Standard with breakfast | About 15 min | **£276** | **£68** |
+
+*Prices for a single-headliner arena show on a Sunday, from our [O2 travel guide](/articles/the-o2-travel-guide/). For a three-day international sporting event, the same InterContinental room was £610 to £615 a night.*
+
+**[InterContinental London – The O2](hotel:intercontinental-the-o2)** has 493 rooms, suites and apartments at 1 Waterview Drive, SE10 0TW, with a spa and 17-metre pool, three restaurants and two bars. It is about 250 metres from the arena, and a private walkway leads straight into The O2; North Greenwich station is a few minutes further. On-site parking is £52 a day.
+
+<div class="photo-row">
+
+![A large room at InterContinental London – The O2 with a king bed, a velvet armchair and chaise, a walnut TV wall and a picture window looking across the Thames to the Canary Wharf towers](../../assets/articles/where-to-stay-near-the-o2/intercontinental-the-o2-room.jpg)
+
+![The bathroom at InterContinental London – The O2: a tiled bath with a hand shower, a basin on a black granite counter under a long backlit mirror, and a separate glass shower reflected behind](../../assets/articles/where-to-stay-near-the-o2/intercontinental-the-o2-bathroom.jpg)
+
+</div>
+
+**[Holiday Inn Express London – Greenwich](hotel:holiday-inn-express-greenwich-peninsula)** is on Bugsby's Way at the south end of the peninsula, about 15 minutes' walk from The O2 and North Greenwich station, or a short ride on the 161 or 180 bus. Breakfast is included, it has family rooms, and parking is £35 a day.
+
+<div class="photo-row">
+
+![A twin room at Holiday Inn Express London – Greenwich with two single beds under grey padded headboards, red cushions and grey-and-red runners, a navy wall, a lit curtain pelmet and a wall-mounted TV](../../assets/articles/where-to-stay-near-the-o2/holiday-inn-express-greenwich-room.jpg)
+
+![The ensuite at Holiday Inn Express London – Greenwich: white marble-effect tiles with a patterned border, a corner basin with a teal splashback, a glass shelf and a glass-doored shower cubicle](../../assets/articles/where-to-stay-near-the-o2/holiday-inn-express-greenwich-bathroom.jpg)
+
+</div>
+
+**Walking back is worth the money** when there's no big show that night, when you're here for a matinee or [Up at The O2](/articles/up-at-the-o2/), or with young children who need to be in bed soon after the encore. On a big night, the same money buys a room in Canary Wharf or Stratford and change.
+
+## Hotels near The O2 by train: the areas compared
+
+The O2 has one station, North Greenwich, on one Tube line, the Jubilee, and it is five minutes' walk from the doors. Pick a hotel a short walk from a Jubilee station and you avoid a second train after the show. The same goes for indigo at The O2, the smaller venue on the same site. Our [O2 travel guide](/articles/the-o2-travel-guide/) covers parking, the cable car and the boat.
 
 | Base | On the train | Door to door | Watch out for |
 | --- | --- | --- | --- |
@@ -56,7 +89,7 @@ The O2 has one station, North Greenwich, on one Tube line, the Jubilee, and the 
 
 *Door-to-door times include the walk from the hotel and from North Greenwich to The O2's doors, for a Saturday evening arrival and a 23:00 weekday departure.*
 
-## Every hotel here, by the walk
+## Hotels near The O2, by journey time
 
 | Hotel | Walk | Then | Door to door |
 | --- | --- | --- | --- |
@@ -236,39 +269,6 @@ After a big event, TfL holds the crowd outside and lets people into the station 
 The Jubilee runs all night on Friday and Saturday nights only; the DLR and the Elizabeth line do not run through the night. So on a Friday or Saturday, the Royal Docks and East India are the only bases here without an all-night train: after the last DLR, take the Night Tube to Canning Town and then a night bus from there (the 474 towards ExCeL's eastern end, the N15 towards East India) or a taxi. There's a taxi rank at North Greenwich bus station.
 
 TfL doesn't add late trains for O2 events. If your show is due to finish after 23:30 on a Sunday, the last westbound train is 23:45, so the eastern bases are the safer bet.
-
-## Hotels within walking distance of The O2
-
-Only two hotels are on the Greenwich Peninsula within walking distance of the arena, and both reprice on a show night. These figures, from our [O2 travel guide](/articles/the-o2-travel-guide/), are for a standard single-headliner arena show on a Sunday:
-
-| | Show night (Sunday) | Same Sunday, one week later |
-| --- | --- | --- |
-| **InterContinental London – The O2** (Classic Room) | **£465** | **£261** |
-| **Holiday Inn Express London – Greenwich** (Double Standard, breakfast included) | **£276** | **£68** |
-
-For a three-day international sporting event at the arena, the same InterContinental room came out at **£610 to £615** a night.
-
-**The peninsula is the right call** when there's no big show that night, when you're here for a matinee or [Up at The O2](/articles/up-at-the-o2/), or with young children who need to be in bed soon after the encore. On a big night, the same money buys a room in Canary Wharf or Stratford and change.
-
-**[InterContinental London – The O2](hotel:intercontinental-the-o2)** has 493 rooms, suites and apartments at 1 Waterview Drive, SE10 0TW, with a spa and 17-metre pool, three restaurants and two bars. It is about 250 metres from the arena, and a private walkway leads straight into The O2; North Greenwich station is a few minutes further. On-site parking is £52 a day.
-
-<div class="photo-row">
-
-![A large room at InterContinental London – The O2 with a king bed, a velvet armchair and chaise, a walnut TV wall and a picture window looking across the Thames to the Canary Wharf towers](../../assets/articles/where-to-stay-near-the-o2/intercontinental-the-o2-room.jpg)
-
-![The bathroom at InterContinental London – The O2: a tiled bath with a hand shower, a basin on a black granite counter under a long backlit mirror, and a separate glass shower reflected behind](../../assets/articles/where-to-stay-near-the-o2/intercontinental-the-o2-bathroom.jpg)
-
-</div>
-
-**[Holiday Inn Express London – Greenwich](hotel:holiday-inn-express-greenwich-peninsula)** is on Bugsby's Way at the south end of the peninsula, about 15 minutes' walk from The O2 and North Greenwich station, or a short ride on the 161 or 180 bus. Breakfast is included, it has family rooms, and parking is £35 a day.
-
-<div class="photo-row">
-
-![A twin room at Holiday Inn Express London – Greenwich with two single beds under grey padded headboards, red cushions and grey-and-red runners, a navy wall, a lit curtain pelmet and a wall-mounted TV](../../assets/articles/where-to-stay-near-the-o2/holiday-inn-express-greenwich-room.jpg)
-
-![The ensuite at Holiday Inn Express London – Greenwich: white marble-effect tiles with a patterned border, a corner basin with a teal splashback, a glass shelf and a glass-doored shower cubicle](../../assets/articles/where-to-stay-near-the-o2/holiday-inn-express-greenwich-bathroom.jpg)
-
-</div>
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="where-to-stay-near-the-o2-before-the-show" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="145554,786079,500638"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
