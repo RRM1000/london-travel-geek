@@ -29,7 +29,7 @@ heroImageLicense: "CC BY 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 ---
 
-**London's Christmas lights bus tours cost about £20 to £34 a head and run every evening from mid-November to 30 December, on a 75- to 90-minute loop past the Regent Street angels, Piccadilly Circus and the Trafalgar Square tree.** Most take a break on Christmas Day, and the vintage Routemaster is off on Christmas Eve too. Brigit's Bakery's tea bus and its open-top tour carry on into January, to 5 January 2027 this season.
+**London's Christmas lights bus tours cost about £20 to £34 a head and run every evening from mid-November to 30 December, on a 75- to 90-minute loop past the Regent Street angels, Piccadilly Circus and the Trafalgar Square tree.** Most take a break on Christmas Day, and the vintage Routemaster is off on Christmas Eve too. Brigit's Bakery's tea bus and its open-top tour carry on into January; in 2026/27 they ran to 5 January.
 
 > 💡 **The Short Version.**
 > - **Last night: 30 December** on the Routemaster, Big Bus and the open-top tours. **No tours on Christmas Day**; the Routemaster also skips Christmas Eve.

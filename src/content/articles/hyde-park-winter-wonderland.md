@@ -36,7 +36,7 @@ heroImageAlt: "An aerial night view over Hyde Park Winter Wonderland showing the
 The £1 off-peak entry slots ran Monday to Thursday in November. The ice rink is £19.25 at peak, the circus £19.80, and a two-person ice-sculpting station £78.65. This guide lists every published price.
 
 > 💡 **The Short Version.**
-> - **Dates:** mid-November to early January; 19 November 2026 to 3 January 2027 this season. **Closed Christmas Day only.**
+> - **Dates:** mid-November to early January; 19 November to 3 January in 2026/27. **Closed Christmas Day only.**
 > - **Hours:** closes **10pm** every night, **last entry 21:30**. Opens 10am, except 28 December to 1 January, when it opens at 11am.
 > - **Entry:** everyone needs a timed ticket, under-2s included (free). **£5.50 / £8.25** in advance, booking fees included, on the [official tickets page](https://hydeparkwinterwonderland.com/tickets-guide/) and through [London Box Office](https://www.londonboxoffice.co.uk/hyde-park-winter-wonderland-tickets). More on the door, and no re-entry.
 > - **Booking:** everything is on sale, and advance prices stop at 23:59 the day before. On the day costs more: the adult ice rink is £14.65 off-peak and £21.25 peak at the door, against £12.65 and £19.25 in advance.

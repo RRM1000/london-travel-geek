@@ -86,12 +86,6 @@ The stage version of the 20th Century Studios film, sold through Disney's own bo
 
 Broadway and West End singers perform the songs of Disney's princesses. Most performances are at 7pm, with 2pm matinees. [Tickets](https://www.disneytickets.co.uk/disney-princess-the-concert-tickets).
 
-### The Muppet Christmas Carol in Concert, Eventim Apollo
-
-*Saturday 28 November 2026, 3pm only · Hammersmith, W6 9QH*
-
-The 1992 film shown with its score played live. It is the only London date. [Tickets](https://www.disneytickets.co.uk/muppet-christmas-carol-tickets).
-
 For everything else on in the West End, see [the London theatre guide](/articles/london-theatre-guide/) and [the best Christmas shows](/articles/christmas-shows-london/).
 
 ## Secret Cinema: Disney's Pirates of the Caribbean, Greenwich Peninsula
