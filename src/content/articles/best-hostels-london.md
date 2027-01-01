@@ -42,7 +42,7 @@ This guide covers **fifteen London hostels**. One puts a private shower and toil
 > - **With children:** **[YHA London Central](hotel:yha-london-central)**, which takes them on ordinary terms.
 > - **By King's Cross:** **[Clink 261](hotel:clink261)**, with shared bathrooms on every room type.
 
-> 🛏️ **Not sure a dorm is what you want?** London also has five real [capsule hotels](/articles/pod-hotels-london/) — a sealed berth with a shutter, from about £33 a night at Piccadilly Circus. What you give up is the kitchen, and at three of the five, the front desk.
+> 🛏️ **Not sure a dorm is what you want?** London also has six [pod and capsule hotels](/articles/pod-hotels-london/) — a sealed berth with a shutter, from about £33 a night at Piccadilly Circus. What you give up is the kitchen, and at three of the six, the front desk.
 
 ## What you are actually booking
 
@@ -513,7 +513,7 @@ Under-18s can stay only with a parent or guardian over 25, in a privately booked
 
 ## If a hostel is not the answer
 
-**You want privacy without the price of a hotel room.** A [capsule](/articles/pod-hotels-london/) gives you a sealed berth with a shutter for about £33 at Piccadilly Circus. You lose the kitchen and, at three of the five, the front desk.
+**You want privacy without the price of a hotel room.** A [capsule](/articles/pod-hotels-london/) gives you a sealed berth with a shutter for about £33 at Piccadilly Circus. You lose the kitchen and, at three of the six, the front desk.
 
 **There are two or more of you.** A [windowless hotel room](/articles/windowless-hotel-rooms-london/) adds roughly £5 a night for the second guest.
 

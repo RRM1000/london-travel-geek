@@ -5,7 +5,7 @@ description: "A pod hotel in London means a capsule hotel, and six sell real cap
 heroImage: "../../assets/articles/pod-hotels-london/zedwell-capsule-corridor.jpg"
 heroImageAlt: "A corridor of sleeping capsules at a Zedwell capsule hotel, lit strips along the floor and signage reading Cocoon 5.163-5.164 and Toilets Showers"
 publishedAt: 2026-07-05
-updatedAt: 2026-12-25
+updatedAt: 2027-01-01
 reviewBy: 2027-03-09
 sites: [london]
 canonicalSite: london
@@ -35,11 +35,7 @@ faq:
     a: "You get more privacy for about the same money — a solid shutter instead of a curtain, your own light and socket, and no one else's alarm at 6am. What you usually lose is the hostel's social side: none of the dedicated capsule hotels runs organised events, only Cosmos has even a mini-kitchen, and three have no front desk at all. St Christopher's Village is the exception, because it is a hostel first: capsules upstairs, Belushi's bar and events downstairs."
 ---
 
-**A pod hotel in London means a capsule hotel, and six places in London sell real capsules.** A capsule, also sold as a pod, sleep pod or nest, is an enclosed berth roughly the size of a single bed. At Zedwell it is lined in oak with a shutter you slide shut. You cannot stand up in it, and the bathrooms are shared. It costs from about £33 a night one minute from Piccadilly Circus.
-
-Ordinary hostels with curtained "pod" bunks and small-room hotels such as YOTEL are not counted; the section on what gets miscalled a capsule hotel explains why, and where to find a pod hostel instead.
-
-> 💡 **The Short Version.**
+> 💡 **The Short Version.** A pod hotel in London means a capsule hotel: an enclosed berth about the size of a single bed, too low to stand up in, with shared bathrooms. Six places sell them, from about £33 a night by Piccadilly Circus.
 > - **The one to book:** **[Zedwell Capsule Piccadilly Circus](hotel:zedwell-piccadilly-capsule)**, the UK's largest capsule hotel by Zedwell's count, with over 1,000 berths one minute from the Tube and a 24-hour front desk. £33 to £68 a night, sampled on 7 September 2026.
 > - **A smaller Zedwell:** **[Zedwell Capsule Leicester Square](hotel:zedwell-leicester-place-capsule)**, 222 capsules above the Prince Charles Cinema, with a female-only floor.
 > - **A bar and a social side:** **[St Christopher's Village](hotel:st-christophers-village)** at London Bridge, a hostel with capsules from £30 and double capsules for two.
@@ -47,7 +43,26 @@ Ordinary hostels with curtained "pod" bunks and small-room hotels such as YOTEL 
 > - **East London, with a desk to work at:** **[Cosmos Capsule Hub](hotelscom:3235871552)** off Brick Lane, from £41, with a laptop table, TV and safe in every capsule.
 > - **Bethnal Green:** **[The GreenHouse](hotel:greenhouse-capsules)**, small, unstaffed, £42 to £53.
 
+Hostels with curtained "pod" bunks and small-room hotels such as YOTEL aren't capsule hotels; see [what gets miscalled one](#what-gets-miscalled-a-capsule-hotel).
+
 > 🛏️ **Want the kitchen and the bar instead?** That is a [hostel](/articles/best-hostels-london/), and our guide compares them: which dorms are en-suite, which have real female-only rooms, and the age limits that will refuse you at the desk. Beds start around £11.
+
+## How much is a capsule hotel in London?
+
+**Single capsules start at about £30 a night at St Christopher's Village and £33 at Zedwell in Piccadilly Circus, and go up to £119 at Otherwander in Soho.** Rates are the cheapest and dearest across five dates: a quiet Sunday, a February midweek, an October Saturday, the second Saturday of December and a Saturday in April.
+
+| | Per night | What moves it |
+| --- | --- | --- |
+| **[Zedwell Capsule Piccadilly Circus](hotel:zedwell-piccadilly-capsule)** | **£33 – £68** | Cheapest sampled capsule on every date |
+| **Zedwell Capsule Piccadilly, female floor** | £40 – £75 | About £7 a night above the mixed floors |
+| **[The GreenHouse Capsules](hotel:greenhouse-capsules)** | £42 – £53 | Barely moves all year |
+| **[St Christopher's Village](hotel:st-christophers-village)** | £53 – £166 | A double capsule, so £27 a head for two; single capsules advertised from £30 in December 2026 |
+| **[Otherwander Soho](hotel:otherwander-soho)** | £62 – £119 | Roughly double Zedwell throughout |
+| **[Cosmos Capsule Hub](hotelscom:3235871552)** | From £41 | Its own advertised starting price, December 2026 |
+
+**Capsules reprice less than hotel rooms.** A Zedwell berth roughly doubled between the cheapest and dearest night sampled; a windowless private room at the same address tripled. So a capsule saves you most in December and least on a quiet Sunday.
+
+**The GreenHouse's price moves £11 across the year**, which makes it dearer than Zone 1 in October and cheaper in December.
 
 ## A private room for a little more
 
@@ -64,88 +79,7 @@ Ordinary hostels with curtained "pod" bunks and small-room hotels such as YOTEL 
 
 More choice: [the best budget hotels in London](/articles/best-budget-hotels-london/), all £150 or less on a typical night, and [where to stay in Shoreditch](/articles/where-to-stay-shoreditch/), where most of the design hotels are £180 to £250.
 
-## What a night in one is actually like
-
-![Inside a sleeping capsule, a mattress and pillow in a wood-lined berth with hooks and a shelf, too low to stand in](../../assets/articles/pod-hotels-london/zedwell-capsule-interior.jpg)
-
-*Inside a capsule.*
-
-**You check in and are given a floor and a berth number.** The capsules run in stacked pairs, upper and lower, down long corridors, and the floors are quiet by design.
-
-Zedwell's are natural oak with a **solid sliding shutter**, not a curtain, so nobody can see in once it is closed. There is a Hypnos mattress with Egyptian cotton sheets, filtered air, a dimmable light, a socket and a shelf. Leicester Place puts the size at **1.2 sq m**.
-
-**It locks from the inside with a catch.** Zedwell supplies no padlock for locking it from the outside (see the rules below). Otherwander uses a smart lock and The GreenHouse an access code.
-
-**Everything else is down the corridor.** Bathrooms are shared floors of individual shower stalls, each with its own changing space; Zedwell's are rainfall showers with toiletries provided.
-
-**The trade-off:** there is no desk, no chair, nowhere to put a suitcase and nowhere to sit up. If you want any daytime in the room, this is the wrong booking.
-
-## The facilities, and what is shared
-
-| | Zedwell Capsule (both) | St Christopher's Village | Otherwander Soho | Cosmos Capsule Hub | The GreenHouse |
-| --- | --- | --- | --- | --- | --- |
-| **Front desk** | 24 hours | 24 hours | **None** — smart lock | **None** — self-service | **None** — access code |
-| **Capsule closes with** | Solid sliding shutter | Blackout curtain | Smart lock | Electronic lock | Access code |
-| **Bathrooms** | Shared, private stalls | Shared | Shared, private stalls | Shared shower cabins | Shared |
-| **Bar / events** | No | **Yes, Belushi's** | No | No; coworking space | No |
-| **Kitchen** | No | Microwave in the common room | No | Mini-kitchen with microwave | No |
-| **Luggage** | £15 a piece, non-refundable | Lockers, luggage room | — | Lockers; safe in each capsule | — |
-| **Women-only** | A floor at both | Oasis floor (dorms) | No | No | No |
-| **Breakfast** | No | Bookable | No | Free tea, coffee and fruit | No |
-| **Check-in / out** | 3pm / 10am | 3pm / **11am** | 3pm / 10am | Not published | 2pm / **11am** |
-| **Age** | 18+ | 18+ | 18+ | Not published | 18+ |
-
-**None of the capsule hotels has a full self-catering kitchen.** Cosmos has a mini-kitchen with a microwave and St Christopher's a microwave in the common room. Zedwell allows food deliveries, but they must be eaten in the common areas, never in the dormitories.
-
-**Otherwander, Cosmos and The GreenHouse have no front desk.** At Otherwander and The GreenHouse you register online and a smart-lock code or access code arrives by email in the 24 hours before you arrive. Zedwell and St Christopher's staff reception around the clock.
-
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="pod-hotels-london-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
-
-## The rules that catch people out
-
-**Zedwell does not give you a lock.** The capsule closes with a catch on the inside, but to lock it while you are *out* you need your own **38mm padlock** or one **bought on site for £8** from a vending machine. Nothing is issued at check-in. Otherwander uses a smart lock, Cosmos an electronic lock and The GreenHouse an access code. St Christopher's capsules close with a curtain, so valuables go in the lockers.
-
-**Luggage does not go in the capsule.** Hooks for a small backpack, room for a slim bag beside the mattress, nothing more. Zedwell's luggage room is **£15 per piece and non-refundable** — on two nights with one case, about a quarter of what the bed costs.
-
-**Check-out is early.** Zedwell and Otherwander go at 10am; St Christopher's Village and The GreenHouse at 11am. Only Zedwell publishes a tariff for moving either end:
-
-| | Check-in | Check-out | Early check-in | Late check-out |
-| --- | --- | --- | --- | --- |
-| **Zedwell Capsule** (both) | 3pm | **10am** | £20 before noon, £10 noon–3pm | £20 to noon, £30 to 2pm |
-| **St Christopher's Village** | 3pm | 11am | Small fee, book ahead | Small fee, book ahead |
-| **Otherwander Soho** | 3pm–midnight | **10am** | Charged; ask the price | Charged; ask the price |
-| **The GreenHouse** | 2pm–midnight | 11am | Ask the hotel | Ask the hotel |
-
-**Stay past 2pm at Zedwell and you are charged a full night.** Otherwander says early check-in and late check-out "can be arranged for an extra charge", so ask the price before you count on it.
-
-**Late arrival is free at Zedwell**, where reception is open around the clock, and St Christopher's also staffs its desk 24 hours. Otherwander and The GreenHouse take arrivals until midnight, so check the cut-off against a late flight.
-
-**You can ask for a bottom bunk**, and for a high or low floor, when you book. Both are free and neither is guaranteed.
-
-**Everyone needs photo ID**, and Zedwell, Otherwander, St Christopher's and The GreenHouse are strictly 18 and over.
-
-**Groups can book a whole dormitory.** Zedwell Leicester Square's rooms run from 3 to 100 capsules.
-
-## What it costs
-
-Rates are the cheapest and dearest across five dates: a quiet Sunday, a February midweek, an October Saturday, the second Saturday of December and a Saturday in April.
-
-| | Per night | What moves it |
-| --- | --- | --- |
-| **[Zedwell Capsule Piccadilly Circus](hotel:zedwell-piccadilly-capsule)** | **£33 – £68** | Cheapest sampled capsule on every date |
-| **Zedwell Capsule Piccadilly, female floor** | £40 – £75 | About £7 a night above the mixed floors |
-| **[The GreenHouse Capsules](hotel:greenhouse-capsules)** | £42 – £53 | Barely moves all year |
-| **[St Christopher's Village](hotel:st-christophers-village)** | £53 – £166 | A double capsule, so £27 a head for two; single capsules advertised from £30 in December 2026 |
-| **[Otherwander Soho](hotel:otherwander-soho)** | £62 – £119 | Roughly double Zedwell throughout |
-| **[Cosmos Capsule Hub](hotelscom:3235871552)** | From £41 | Its own advertised starting price, December 2026 |
-
-**Capsules reprice less than hotel rooms.** A Zedwell berth roughly doubled between the cheapest and dearest night sampled; a windowless private room at the same address tripled. So a capsule saves you most in December and least on a quiet Sunday.
-
-**The GreenHouse's price moves £11 across the year**, which makes it dearer than Zone 1 in October and cheaper in December.
-
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="pod-hotels-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
-
-## The capsule hotels, and which to book
+## The pod and capsule hotels in London, and which to book
 
 ### Zedwell Capsule Piccadilly Circus — book this one
 
@@ -276,6 +210,70 @@ The entrance is private. Rated **7.3 out of 10 across 41 guest reviews**.
 The drawback: **£42 in Zone 2 against £33 in Zone 1** on a quiet night. It earns its place in December, when Zedwell climbs and this does not.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="pod-hotels-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
+## What a night in one is actually like
+
+![Inside a sleeping capsule, a mattress and pillow in a wood-lined berth with hooks and a shelf, too low to stand in](../../assets/articles/pod-hotels-london/zedwell-capsule-interior.jpg)
+
+*Inside a capsule.*
+
+**You check in and are given a floor and a berth number.** The capsules run in stacked pairs, upper and lower, down long corridors, and the floors are quiet by design.
+
+Zedwell's are natural oak with a **solid sliding shutter**, not a curtain, so nobody can see in once it is closed. There is a Hypnos mattress with Egyptian cotton sheets, filtered air, a dimmable light, a socket and a shelf. Leicester Place puts the size at **1.2 sq m**.
+
+**It locks from the inside with a catch.** Zedwell supplies no padlock for locking it from the outside (see the rules below). Otherwander uses a smart lock and The GreenHouse an access code.
+
+**Everything else is down the corridor.** Bathrooms are shared floors of individual shower stalls, each with its own changing space; Zedwell's are rainfall showers with toiletries provided.
+
+**The trade-off:** there is no desk, no chair, nowhere to put a suitcase and nowhere to sit up. If you want any daytime in the room, this is the wrong booking.
+
+## The facilities, and what is shared
+
+| | Zedwell Capsule (both) | St Christopher's Village | Otherwander Soho | Cosmos Capsule Hub | The GreenHouse |
+| --- | --- | --- | --- | --- | --- |
+| **Front desk** | 24 hours | 24 hours | **None** — smart lock | **None** — self-service | **None** — access code |
+| **Capsule closes with** | Solid sliding shutter | Blackout curtain | Smart lock | Electronic lock | Access code |
+| **Bathrooms** | Shared, private stalls | Shared | Shared, private stalls | Shared shower cabins | Shared |
+| **Bar / events** | No | **Yes, Belushi's** | No | No; coworking space | No |
+| **Kitchen** | No | Microwave in the common room | No | Mini-kitchen with microwave | No |
+| **Luggage** | £15 a piece, non-refundable | Lockers, luggage room | — | Lockers; safe in each capsule | — |
+| **Women-only** | A floor at both | Oasis floor (dorms) | No | No | No |
+| **Breakfast** | No | Bookable | No | Free tea, coffee and fruit | No |
+| **Check-in / out** | 3pm / 10am | 3pm / **11am** | 3pm / 10am | Not published | 2pm / **11am** |
+| **Age** | 18+ | 18+ | 18+ | Not published | 18+ |
+
+**None of the capsule hotels has a full self-catering kitchen.** Cosmos has a mini-kitchen with a microwave and St Christopher's a microwave in the common room. Zedwell allows food deliveries, but they must be eaten in the common areas, never in the dormitories.
+
+**Otherwander, Cosmos and The GreenHouse have no front desk.** At Otherwander and The GreenHouse you register online and a smart-lock code or access code arrives by email in the 24 hours before you arrive. Zedwell and St Christopher's staff reception around the clock.
+
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="pod-hotels-london-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
+## The rules that catch people out
+
+**Zedwell does not give you a lock.** The capsule closes with a catch on the inside, but to lock it while you are *out* you need your own **38mm padlock** or one **bought on site for £8** from a vending machine. Nothing is issued at check-in. Otherwander uses a smart lock, Cosmos an electronic lock and The GreenHouse an access code. St Christopher's capsules close with a curtain, so valuables go in the lockers.
+
+**Luggage does not go in the capsule.** Hooks for a small backpack, room for a slim bag beside the mattress, nothing more. Zedwell's luggage room is **£15 per piece and non-refundable** — on two nights with one case, about a quarter of what the bed costs.
+
+**Check-out is early.** Zedwell and Otherwander go at 10am; St Christopher's Village and The GreenHouse at 11am. Only Zedwell publishes a tariff for moving either end:
+
+| | Check-in | Check-out | Early check-in | Late check-out |
+| --- | --- | --- | --- | --- |
+| **Zedwell Capsule** (both) | 3pm | **10am** | £20 before noon, £10 noon–3pm | £20 to noon, £30 to 2pm |
+| **St Christopher's Village** | 3pm | 11am | Small fee, book ahead | Small fee, book ahead |
+| **Otherwander Soho** | 3pm–midnight | **10am** | Charged; ask the price | Charged; ask the price |
+| **The GreenHouse** | 2pm–midnight | 11am | Ask the hotel | Ask the hotel |
+
+**Stay past 2pm at Zedwell and you are charged a full night.** Otherwander says early check-in and late check-out "can be arranged for an extra charge", so ask the price before you count on it.
+
+**Late arrival is free at Zedwell**, where reception is open around the clock, and St Christopher's also staffs its desk 24 hours. Otherwander and The GreenHouse take arrivals until midnight, so check the cut-off against a late flight.
+
+**You can ask for a bottom bunk**, and for a high or low floor, when you book. Both are free and neither is guaranteed.
+
+**Everyone needs photo ID**, and Zedwell, Otherwander, St Christopher's and The GreenHouse are strictly 18 and over.
+
+**Groups can book a whole dormitory.** Zedwell Leicester Square's rooms run from 3 to 100 capsules.
+
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="pod-hotels-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## What gets miscalled a capsule hotel
 

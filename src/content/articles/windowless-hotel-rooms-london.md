@@ -559,7 +559,7 @@ To test it cheaply, take **the £70 Inside Double at Z Tottenham Court Road**; t
 
 Zedwell also runs two **capsule** properties and calls the sleeping unit there a "Capsule Cocoon", so *cocoon* appears on both products. A capsule is a berth in a shared dormitory with shared bathrooms, at roughly a third of the price of a room. **Look for "Capsule" in the property name.**
 
-Every room in this guide has its own lockable door and en-suite shower. Our [London capsule hotels guide](/articles/pod-hotels-london/) covers the five capsule properties.
+Every room in this guide has its own lockable door and en-suite shower. Our [London capsule hotels guide](/articles/pod-hotels-london/) covers the capsule hotels.
 
 For a longer stay at a lower price, compare an [aparthotel](/articles/aparthotels-london/): a kitchen changes the arithmetic more than a missing window. To keep the window, [the best budget hotels in London](/articles/best-budget-hotels-london/) lists hotels whose typical night came to £150 or less.
 
