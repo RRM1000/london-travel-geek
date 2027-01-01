@@ -3,8 +3,8 @@ title: "London Food Deals: 2-for-1, Percentage Off, Student Discounts and Offers
 seoTitle: "London Food Deals 2027: 2-for-1, Discounts & Offers"
 description: "Restaurant offers across London: 2-for-1 deals, percentage-off offers, student and Blue Light discounts, deals for each day of the week, BYO nights, app sign-up rewards and birthday freebies, with the days, times and conditions."
 publishedAt: 2026-11-11
-updatedAt: 2026-12-28
-reviewBy: 2027-01-11
+updatedAt: 2027-01-01
+reviewBy: 2027-01-15
 sites:
   - london
 canonicalSite: london
@@ -49,9 +49,9 @@ London restaurant offers fall into a few types: two meals for the price of one, 
 >
 > On First Table and EatClub, the service charge is worked out on the bill before the discount.
 
-> 🥂 **January 2027 offers.** Ten Three Cheers pubs take 50% off food from Monday to Wednesday, Carluccio's takes 50% off mains, and Prezzo takes 40% off food from 4 January. Each needs a voucher or code first: see [January restaurant deals](/articles/january-restaurant-deals-london/). {until=2027-01-31}
+> 🥂 **January 2027 offers.** Ten Three Cheers pubs take 50% off food from Monday to Wednesday, Carluccio's takes 50% off mains, and Prezzo takes 40% off food from 4 January. Zizzi gives a free main with another from 3 to 29 January, and Hawksmoor does rump steak and a side for £19 until 30 January. Most need a voucher or code first: see [January restaurant deals](/articles/january-restaurant-deals-london/). {until=2027-01-31}
 
-*Offers as listed by each restaurant, December 2026.*
+*Offers as listed by each restaurant, January 2027.*
 
 ---
 

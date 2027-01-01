@@ -3,8 +3,8 @@ title: "Boxing Day Sales in London 2026: Opening Hours, the January Sales and Ge
 seoTitle: "Boxing Day Sales London 2026: Hours, Shops & Trains"
 description: "Boxing Day is Saturday 26 December 2026. Westfield and Bicester Village open at 8am, Selfridges at 9am, and John Lewis stays shut. The opening hours, the January sales, Bicester Village's Extraordinary Sale, and what runs on the Tube and trains that day."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-27
-reviewBy: 2027-01-04
+updatedAt: 2027-01-01
+reviewBy: 2027-01-18
 sites:
   - london
 canonicalSite: london
@@ -31,7 +31,7 @@ faq:
   - q: "Do the Tube and trains run on Boxing Day?"
     a: "The Tube and buses run, with most Tube services starting later than normal. National Rail trains mostly do not: on 26 December 2026 only Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express ran a limited service, and the Elizabeth line was shut."
   - q: "When does the Bicester Village sale end?"
-    a: "On 17 January 2027. Its Extraordinary Sale started on 10 December 2026, with up to 60% off the original retail price on selected lines in the boutiques taking part, and up to 70% off from 28 December."
+    a: "On 17 January 2027. Its Extraordinary Sale started on 10 December 2026, with up to 60% off the original retail price on selected lines in the boutiques taking part, and up to 70% off since 28 December."
   - q: "Can I get the VAT back on sale shopping in London?"
     a: "No. The VAT refund for visitors ended in Great Britain on 1 January 2021. The one tax-free route is a shop shipping your purchase to an address outside the UK, which Selfridges, Harrods and some Bicester Village boutiques do."
 heroImage: "../../assets/articles/boxing-day-sales-london/selfridges-oxford-street-sale-signs-boxing-day-2017.jpg"
@@ -42,12 +42,12 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** The Boxing Day sales run on into January. **Selfridges** has up to 50% off, **Liberty** up to 40%, and **[Bicester Village's Extraordinary Sale](#what-is-on-sale-and-until-when)** has up to 60% off, rising to 70% from 28 December, until **17 January 2027**. At **London Designer Outlet** in Wembley, BOSS and Clarks go up to 70% off, also to 17 January.
+> 💡 **The Short Version:** The Boxing Day sales run on into January. **Selfridges** has up to 50% off, **Liberty** up to 40%, and **[Bicester Village's Extraordinary Sale](#what-is-on-sale-and-until-when)** has up to 70% off until **17 January 2027**. At **London Designer Outlet** in Wembley, BOSS and Clarks go up to 70% off, also to 17 January.
 >
-> - **New Year's Day:** Selfridges opens at 10am, Liberty at 11am and both Westfields at noon. **[John Lewis on Oxford Street is closed](#opening-hours-to-new-years-day-and-in-january)**. {until=2027-01-01}
+> - **New Year's Day:** Selfridges opens at 10am, Liberty at 11am and both Westfields at noon. **[John Lewis on Oxford Street is closed](#opening-hours-on-new-years-day-and-in-january)**. {until=2027-01-01}
 > - **Trains until 3 January:** [none between Liverpool Street and Shenfield](#trains-and-tube-until-3-january), and fewer from Paddington. {until=2027-01-03}
 
-*Hours, dates and offers as listed by the shops, TfL and the train operators on 27 December 2026.*
+*Hours, dates and offers as listed by the shops, TfL and the train operators between 27 December 2026 and 1 January 2027.*
 
 **Eating out between shops:** half-price food at pubs, 50% off mains at Carluccio's and £26 set menus are on our [January restaurant deals](/articles/january-restaurant-deals-london/) page, with the voucher or booking each one needs.
 
@@ -58,7 +58,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 - **[Selfridges](https://www.selfridges.com/GB/en/cat/sale/)**: up to 50% off, including shoes and sunglasses.
 - **[Liberty](https://www.libertylondon.com/)**: up to 40% off.
 - **[Harvey Nichols](https://www.harveynichols.com/sale/)**: up to 50% off online, since before Christmas.
-- **[Bicester Village's Extraordinary Sale](https://www.thebicestercollection.com/bicester-village/en/offers/the-extraordinary-sale/)**: **10 December 2026 to 17 January 2027**, with up to 60% off the original retail price on selected lines in the boutiques taking part. **From 28 December the top cut rises to 70%.** Members scan their membership code at the till.
+- **[Bicester Village's Extraordinary Sale](https://www.thebicestercollection.com/bicester-village/en/offers/the-extraordinary-sale/)**: **10 December 2026 to 17 January 2027**, with up to 60% off the original retail price on selected lines in the boutiques taking part. **The top cut rose to 70% on 28 December.** Members scan their membership code at the till.
 - **[Outlet Shopping at The O2](https://www.outletshoppingattheo2.co.uk/)**: up to 70% off the original retail price across more than 60 brands, including Nike, adidas and Levi's.
 - **Harrods** took up to 60% off selected lines in its 2025 winter sale.
 
@@ -66,28 +66,28 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 | Ends | Shop and discount |
 |---|---|
-| 31 December 2026 | Tommy Hilfiger up to 70% {until=2026-12-31} |
 | 3 January 2027 | Puma up to 50% off outlet prices {until=2027-01-03} |
-| 10 January 2027 | Trespass up to 70%; Calvin Klein, French Connection and Dune London up to 60%; Crocs up to 50% {until=2027-01-10} |
+| 10 January 2027 | Trespass and Calvin Klein up to 70%; French Connection and Dune London up to 60%; Crocs up to 50% {until=2027-01-10} |
 | 15 January 2027 | Vans up to 50% {until=2027-01-15} |
 | 17 January 2027 | BOSS and Clarks up to 70%; Adidas, New Balance, ASICS, Guess, Moss and The Body Shop up to 50%; Timberland up to 40%; The North Face up to 30% |
+| 18 January 2027 | ProCook up to 50% |
 | 31 January 2027 | Rituals up to 70%; Levi's up to 30%; Nike Unite 30% off when you spend £30 |
 
-## Opening hours to New Year's Day and in January
+## Opening hours on New Year's Day and in January
 
-| Shop or centre | Mon 28 Dec | Thu 31 Dec | Fri 1 Jan | Usual hours in January |
-|---|---|---|---|---|
-| [Selfridges](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) | 9am–10pm | 9am–8pm | 10am–9pm | 10am–10pm; Sun 11.30am–6pm |
-| [John Lewis, Oxford Street](https://www.johnlewis.com/our-shops/oxford-street) | 10am–9pm | 10am–6pm | **Closed** | 10am–8pm, Thu to 9pm; Sun 11.30am–6pm |
-| [Liberty](https://www.libertylondon.com/uk/information-hub) | 10am–8pm | 10am–8pm | 11am–8pm | 10am–8pm; Sun 11.30am–6pm |
-| [Westfield London](https://www.westfield.com/en/united-kingdom/london/news/christmas-and-new-year-opening-hours/139594) and [Stratford City](https://www.westfield.com/en/united-kingdom/stratfordcity/news/christmas-and-new-year-opening-hours/139595) | 10am–9pm | 10am–6pm | 12pm–9pm | Typically 10am–9pm; Sun 12pm–6pm |
-| [Brent Cross](https://www.brentcross.co.uk/opening-hours) | 10am–8pm | 10am–6pm | 12pm–6pm | 10am–8pm; Sun 11am–6pm |
-| [Bicester Village](https://www.thebicestercollection.com/bicester-village/en/visit/) | 8am–9pm | Closes 5pm | 10am–8pm | Changes with the season |
-| [London Designer Outlet](https://www.londondesigneroutlet.com/opening-times/) | 10am–8pm | 10am–5pm | 11am–8pm | 10am–8pm; Sun 11am–6pm |
+| Shop or centre | Fri 1 Jan | Usual hours in January |
+|---|---|---|
+| [Selfridges](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) | 10am–9pm | 10am–10pm; Sun 11.30am–6pm |
+| [John Lewis, Oxford Street](https://www.johnlewis.com/our-shops/oxford-street) | **Closed** | 10am–8pm, Thu to 9pm; Sun 11.30am–6pm |
+| [Liberty](https://www.libertylondon.com/uk/information-hub) | 11am–8pm | 10am–8pm; Sun 11.30am–6pm |
+| [Westfield London](https://www.westfield.com/en/united-kingdom/london/news/christmas-and-new-year-opening-hours/139594) and [Stratford City](https://www.westfield.com/en/united-kingdom/stratfordcity/news/christmas-and-new-year-opening-hours/139595) | 12pm–9pm | Typically 10am–9pm; Sun 12pm–6pm |
+| [Brent Cross](https://www.brentcross.co.uk/opening-hours) | 12pm–6pm | 10am–8pm; Sun 11am–6pm |
+| [Bicester Village](https://www.thebicestercollection.com/bicester-village/en/visit/) | 10am–8pm | Changes with the season |
+| [London Designer Outlet](https://www.londondesigneroutlet.com/opening-times/) | 11am–8pm | 10am–8pm; Sun 11am–6pm |
 
 **On Sunday 3 January**, Brent Cross opens 12pm to 6pm, an hour later than its usual Sunday. {until=2027-01-03}
 
-**On Oxford Street**, Primark Marble Arch opens 8am to 9pm on New Year's Eve and 9am to 10pm on New Year's Day, and Mango 10am to 6pm and 10am to 10pm. IKEA is closed on New Year's Day, as is John Lewis. [Oxford Street's festive hours guide](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/) lists each store. {until=2027-01-01}
+**On Oxford Street**, Primark Marble Arch opens 9am to 10pm on New Year's Day and Mango 10am to 10pm. IKEA is closed on New Year's Day, as is John Lewis. [Oxford Street's festive hours guide](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/) lists each store. {until=2027-01-01}
 
 **Harrods** opens 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday, and publishes its holiday hours on its [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit).
 
@@ -104,8 +104,6 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ### Regent Street, Liberty and Covent Garden
 
 **[Liberty](/articles/liberty-london-guide/) is on Great Marlborough Street**, behind Oxford Circus. On Sundays the tills open at noon, half an hour after the doors. Regent Street, Carnaby and Covent Garden set hours shop by shop, so check the one you want.
-
-Covent Garden's Piazza has its snowfall on the hour from noon to 9pm until 31 December 2026. {until=2026-12-31}
 
 ### Knightsbridge
 
@@ -127,17 +125,15 @@ Covent Garden's Piazza has its snowfall on the hour from noon to 9pm until 31 De
 
 **Bicester Village's Extraordinary Sale runs to 17 January 2027.** Chiltern trains go there from London Marylebone. Oyster and contactless are not valid on that line, so buy a ticket. Our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the trip.
 
-**London Designer Outlet** at Wembley Park has its Tommy Hilfiger, Calvin Klein, Adidas and BOSS sales on, and is reached by the Jubilee and Metropolitan lines to Wembley Park, or Chiltern to Wembley Stadium. **Outlet Shopping at The O2** is at North Greenwich on the Jubilee line; our [shopping guide](/articles/shopping-in-london/) compares the two.
+**London Designer Outlet** at Wembley Park has its Calvin Klein, Adidas and BOSS sales on, and is reached by the Jubilee and Metropolitan lines to Wembley Park, or Chiltern to Wembley Stadium. **Outlet Shopping at The O2** is at North Greenwich on the Jubilee line; our [shopping guide](/articles/shopping-in-london/) compares the two.
 
 ## Trains and Tube until 3 January
 
 **The Tube runs through to the new year, but engineering work cuts several routes into London until Sunday 3 January 2027** ([TfL](https://tfl.gov.uk/christmas-travel), [National Rail](https://www.nationalrail.co.uk/travel-information/christmas/)): {until=2027-01-03}
 
 - **London Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Liverpool Street and Romford, from 27 December to 3 January. {until=2027-01-03}
-- **London Paddington:** no Elizabeth line, Heathrow Express or GWR trains between Paddington and Heathrow or Reading until 30 December (use the Piccadilly line for Heathrow), then no Elizabeth line west of West Drayton until 3 January, with disruption to the west of England and South Wales until then. {until=2027-01-03}
-- **London Charing Cross:** engineering work on 28 December and from 1 to 3 January. {until=2027-01-03}
-- **London Waterloo:** a reduced timetable on 28 December. {until=2026-12-28}
-- **East London:** until 29 December, no Hammersmith & City line between Moorgate and Barking, no District line between East Ham and Barking, no c2c trains, and no Suffragette line between Woodgrange Park and Barking Riverside. {until=2026-12-29}
+- **London Paddington:** no Elizabeth line west of West Drayton until 3 January, with disruption to the west of England and South Wales until then. {until=2027-01-03}
+- **London Charing Cross:** engineering work from 1 to 3 January. {until=2027-01-03}
 - **Piccadilly line:** no service between Rayners Lane and Uxbridge until 3 January. {until=2027-01-03}
 
 Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the full Christmas rail closures, and the [transport guide](/articles/getting-around-london-transport-guide/) covers the usual routes.

@@ -3,7 +3,7 @@ title: "London Deals: Food, Drink, Theatre, Days Out, Gyms and Spas"
 seoTitle: "London Deals 2027: Food, Theatre, Gyms & Days Out"
 description: "Every kind of London deal in one place: restaurant and happy hour offers, cheap theatre seats, 2-for-1 attraction entry with a train ticket, gym, spa and cinema deals, and student discounts, with the offers ending soonest at the top."
 publishedAt: 2026-11-24
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 reviewBy: 2027-01-17
 sites: [london]
 canonicalSite: london
@@ -75,8 +75,8 @@ The offers ending soonest come first, then deals that run every day. Click one f
 
 ## Seasonal
 
-- 🛍️ **[January sales](/articles/boxing-day-sales-london/)**: what is still on at Selfridges, Liberty and the outlets, with end dates, and New Year's Day opening hours. {until=2027-01-31}
+- 🛍️ **[January sales](/articles/boxing-day-sales-london/)**: what is still on at Selfridges, Liberty and the outlets, with end dates and January opening hours. {until=2027-01-31}
 - 🛍️ **[Black Friday in London](/articles/black-friday-london/)**: which shops open late and where to shop; the next one is 26 November 2027.
-- 🥂 **[January restaurant deals](/articles/january-restaurant-deals-london/)**: half-price food, set menus from £26, Dry January drinks and Veganuary offers for January 2027.
+- 🥂 **[January restaurant deals](/articles/january-restaurant-deals-london/)**: half-price food, free second mains, £10 and £16 set menus, Dry January drinks and Veganuary offers. {until=2027-01-31}
 - 🥞 **[Pancake Day in London](/articles/pancake-day-london/)**: the City pancake races on Tuesday 9 February 2027, and My Old Dutch's £7.50 Monday.
 - 💐 **[Mother's Day in London](/articles/mothers-day-london/)**: The Ritz's Mother's Day lunch, roasts and afternoon tea for Sunday 7 March 2027.

@@ -3,8 +3,8 @@ title: "National Rail 2FOR1: How to Actually Get Two-for-One on London Attractio
 seoTitle: "2 for 1 London Attractions by Train: How It Works"
 description: "2FOR1 in London: show a National Rail ticket for a free second entry at the Tower of London, Kew and Westminster Abbey. Oyster does not count; the London Eye is a third off."
 publishedAt: 2026-07-02
-updatedAt: 2026-12-27
-reviewBy: 2027-02-15
+updatedAt: 2027-01-01
+reviewBy: 2027-01-18
 sites:
   - london
 canonicalSite: london
@@ -19,11 +19,11 @@ tags:
 draft: false
 faq:
   - q: "Which London attractions are 2 for 1 with National Rail?"
-    a: "More than a hundred, including the Tower of London, Kew Gardens, Westminster Abbey, Hampton Court Palace, Kensington Palace, London Zoo, St Paul's Cathedral, Tower Bridge, The View from The Shard, Cutty Sark and the Arsenal, Chelsea, Spurs and Wembley stadium tours. The London Eye, Madame Tussauds, SEA LIFE and the London Dungeon are a third off instead."
+    a: "More than a hundred, including the Tower of London, Kew Gardens, Westminster Abbey, Hampton Court Palace, Kensington Palace, London Zoo, St Paul's Cathedral, Tower Bridge, Cutty Sark and the Arsenal, Chelsea, Spurs and Wembley stadium tours. The London Eye, Madame Tussauds, SEA LIFE and the London Dungeon are a third off instead."
   - q: "Can I use Oyster or contactless for 2FOR1?"
     a: "No. Days Out Guide lists Oyster cards, contactless bank cards and payment apps, Freedom Passes, and Travelcards bought at Underground or DLR stations as invalid. The one exception is a Gold Card record card for an Annual Season ticket held on Oyster. There is no way to print a TfL journey history as a substitute — that route does not exist, despite being widely repeated online."
   - q: "Do I need to print the voucher?"
-    a: "No. The voucher is an eVoucher, shown on your phone with your train tickets. Paper vouchers stopped being issued at the end of March 2026, and they cannot be used after 31 December 2026."
+    a: "No. The voucher is an eVoucher, shown on your phone with your train tickets. Paper vouchers can no longer be used: the last day for them was 31 December 2026."
   - q: "Is the London Eye 2FOR1?"
     a: "No. The London Eye is one third off, not two-for-one, and it requires advance booking. The same applies to Madame Tussauds, SEA LIFE London Aquarium, the London Dungeon and Shrek's Adventure — all Merlin attractions, all a third off rather than 2FOR1."
   - q: "Is 2FOR1 worth it if I already live in London?"
@@ -55,9 +55,9 @@ There are two redemption routes, and **which one applies is set per attraction**
 | Route | Examples | What you do |
 | --- | --- | --- |
 | **Pay at the door** | Tower of London, Kew, Westminster Abbey | Show the eVoucher on your phone; sometimes a QR code is scanned |
-| **Advance booking required** | Tower Bridge, St Paul's, The Shard | Book on the attraction's own site using a named ticket type, then show train tickets on arrival |
+| **Advance booking required** | Tower Bridge, St Paul's, London Zoo | Book on the attraction's own site using a named ticket type, then show train tickets on arrival |
 
-**Paper vouchers stop on 31 December 2026.** That is the last day to use one you printed before April 2026, or one from a station leaflet. The 2FOR1 offer itself carries on in 2027 with eVouchers and advance booking ([Days Out Guide terms](https://www.daysoutguide.co.uk/terms-and-conditions)).
+**Paper vouchers stopped on 31 December 2026**, whether printed at home or taken from a station leaflet. Attractions accept eVouchers and advance bookings only ([Days Out Guide terms](https://www.daysoutguide.co.uk/terms-and-conditions)).
 
 ---
 
@@ -124,13 +124,12 @@ There are more than a hundred 2FOR1 offers in London. The adult price is the one
 | **[ZSL London Zoo](/articles/london-zoo-guide/)** | Advance booking | from £27.70 | Excludes Christmas Day |
 | **[St Paul's Cathedral](/articles/st-pauls-cathedral-guide/)** | Advance booking | £27.00 | Mon–Sat only; book one "National Rail Days Out - Two Visitors" ticket, which covers both of you. Closed 25 December 2026 |
 | **[Tower Bridge](/articles/tower-bridge-guide/)** | Advance booking | £18.00 | Choose the "National Rail Days Out - Two Visitors" ticket type, quantity one, and bring a valid National Rail ticket for each visitor. Closed 24–26 December |
-| **[The View from The Shard](/articles/the-shard-guide/)** | Advance booking | £32.00–£51.00 | Book **24 hours ahead**; full-price general entry only. **Listed for visits to 31 December 2026 only** |
 | **[Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/)** | Advance booking | £22.00 | Closed 24–26 December |
 | **Emirates Stadium tour (Arsenal)** | Advance booking | £36.00 | Monday to Friday only; not on home match days or public holidays |
 | **London Transport Museum** | Pay at the door | £27.00 | Buy an **annual pass** and get a second day pass free |
 | **Big Bus hop-on hop-off tour** | Advance booking | from £43.99 | Open-top sightseeing bus |
 
-Also 2FOR1: the Moco Museum of modern and contemporary art, Shakespeare's Globe tours, the Royal Albert Hall tour, the Charles Dickens Museum, Chelsea Physic Garden, the Household Cavalry Museum, the Guards Museum, the Jewel Tower and Wellington Arch, Eltham Palace, Apsley House, Syon Gardens, the Chelsea, Spurs, Wembley and London Stadium tours, and river trips with City Cruises and Thames Rockets.
+Also 2FOR1: Shakespeare's Globe tours, the Royal Albert Hall tour, the Charles Dickens Museum, Chelsea Physic Garden, the Household Cavalry Museum, the Guards Museum, the Jewel Tower and Wellington Arch, Eltham Palace, Apsley House, Syon Gardens, the Chelsea, Spurs, Wembley and London Stadium tours, and river trips with City Cruises.
 
 **Paid exhibitions are included too**, at Tate Modern, Tate Britain, the National Gallery and the British Museum. They change with each show, so check the listing.
 
@@ -146,7 +145,7 @@ The three royal palaces do not take 2FOR1 on these dates, which include the firs
 | **Hampton Court Palace** | 28 November 2026 to 5 January | 26 to 29 March | 17 July to 31 August | 3 to 31 December |
 | **Kensington Palace** | 19 December 2026 to 5 January | 26 to 29 March | 24 July to 31 August | 18 to 31 December |
 
-**Three London listings end on 31 December 2026:** The View from The Shard, Thames Rockets and the Twist Museum. The Renoir and Love exhibition at the National Gallery stays 2FOR1 to 17 January 2027, two weeks before the show itself closes.
+**Three London offers ended on 31 December 2026:** [The View from The Shard](/articles/the-shard-guide/), Thames Rockets and the Twist Museum. The Renoir and Love exhibition at the National Gallery stays 2FOR1 to 17 January 2027, two weeks before the show itself closes.
 
 > ⚠️ **Not in the scheme at all:** the **Churchill War Rooms**, [HMS Belfast](/articles/hms-belfast-guide/), Buckingham Palace and the Royal Mews, the Royal Academy, [Sky Garden](/articles/sky-garden-guide/) and the Postal Museum, where an adult ticket with the Mail Rail ride is £20.50 on its own site.
 
@@ -186,15 +185,13 @@ Our [transport costs guide](/articles/london-public-transport-costs-and-fares/) 
 
 ## Practical notes
 
-**Station leaflets** with a paper voucher, given out at some stations served by c2c, Stansted Express, Greater Anglia, LNER, GWR and Chiltern, are accepted until 31 December 2026. {until=2026-12-31}
-
-**If you have an old leaflet or a printed voucher in January 2027**, get the eVoucher for the same attraction on your phone instead.
+**If you have an old station leaflet or a printed voucher**, get the eVoucher for the same attraction on your phone instead.
 
 **Attractions can refuse** photocopied, damaged or defaced vouchers, and can refuse entry where the conditions have not been met, with no refund.
 
 **Anyone can use it** — residents and overseas visitors alike. The only requirement is that you travelled by National Rail.
 
-*Offers, prices and rules as at 23 December 2026. Attractions rotate in and out of the scheme, so confirm on the attraction's Days Out Guide listing before you travel.*
+*Offers, prices and rules as at 1 January 2027. Attractions rotate in and out of the scheme, so confirm on the attraction's Days Out Guide listing before you travel.*
 
 ---
 

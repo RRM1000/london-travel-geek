@@ -3,8 +3,8 @@ title: "London Restaurant Deals: Set Lunch and Pre-Theatre Menus"
 seoTitle: "London Restaurant Deals 2027: Set Lunch & Pre-Theatre"
 description: "Fixed-price menus across London — set lunch, pre-theatre and early evening — from £9.95 to Michelin-starred, with prices, the days and times they run, and what the same food costs at dinner."
 publishedAt: 2026-07-20
-updatedAt: 2026-12-28
-reviewBy: 2027-01-31
+updatedAt: 2027-01-01
+reviewBy: 2027-01-18
 sites:
   - london
 canonicalSite: london
@@ -24,9 +24,9 @@ faq:
   - q: "Which London restaurant has the best-value set lunch?"
     a: "For the size of the saving, Chez Bruce in Wandsworth — £40.50 for two courses against £98.50 for three at dinner. For an outright cheap lunch, Franco Manca at £12.50 for a pizza and a soft drink, or Brasserie Zédel at £16.95 for two courses."
   - q: "Do I need to book a set lunch?"
-    a: "Usually yes, and for the fine dining ones well in advance. Set menus often carry table-size limits — Quo Vadis caps at four, Hawksmoor at six or seven — and some, like Hoppers and Som Saa, require the whole table to take the set menu."
+    a: "Usually yes, and for the fine dining ones well in advance. Set menus often carry table-size limits — Quo Vadis caps at four — and some, like Hoppers and Som Saa, require the whole table to take the set menu."
   - q: "Are set lunch menus available at weekends?"
-    a: "Mostly not. The great majority run Monday to Friday, and several stop at Thursday. A few run daily, including Trinity in Clapham and the prix-fixe at The Delaunay, and Hawksmoor runs its set lunch on Saturdays as well."
+    a: "Mostly not. The great majority run Monday to Friday, and several stop at Thursday. A few run daily, including Trinity in Clapham and the prix-fixe at The Delaunay, and Hawksmoor runs its January set menu on Saturdays as well."
   - q: "Is a pre-theatre menu the same thing?"
     a: "Almost. It is the same fixed-price idea moved to early evening, usually finishing before 7pm. Several restaurants run both, at the same price."
 heroImage: "../../assets/articles/restaurant-deals-london/mezze-sharing-table.jpg"
@@ -35,7 +35,7 @@ heroImageAlt: "An overhead view of a shared mezze spread on a patterned tiled ta
 
 Fixed-price lunch and early-evening menus serve the same kitchen's food for less than the same dishes cost at dinner. Where a price is a saving, the table says what dinner costs instead.
 
-> 💡 **The Short Version:** **Chez Bruce** is the biggest saving here: £40.50 against £98.50 at dinner. **Frankie & Benny's** from £9.95, **Tonkotsu** at £10.50 and **Franco Manca** at £12.50 are the cheapest, with **Hera** in Stratford at £13.90, **Dishoom** at £16 and **Brasserie Zédel** at £16.95 close behind. **Hawksmoor** does two courses and a side for £30, and **Manzi's** in Soho does two courses for £16. **Bocca di Lupo** at £18 works for lunch and pre-theatre alike. And most of these run **Monday to Friday only**.
+> 💡 **The Short Version:** **Chez Bruce** is the biggest saving here: £40.50 against £98.50 at dinner. **Frankie & Benny's** from £9.95, **Tonkotsu** at £10.50 and **Franco Manca** at £12.50 are the cheapest, with **Hera** in Stratford at £13.90, **Dishoom** at £16 and **Brasserie Zédel** at £16.95 close behind. **Hawksmoor** does rump steak and a side for £19 until 30 January 2027, and **Manzi's** in Soho does two courses for £16. **Bocca di Lupo** at £18 works for lunch and pre-theatre alike. And most of these run **Monday to Friday only**.
 
 > ⚠️ **Prices change and menus rotate.** Confirm on the restaurant's own site before you travel.
 
@@ -51,7 +51,7 @@ Fixed-price lunch and early-evening menus serve the same kitchen's food for less
 
 **Time windows are tight.** Most run from midday to somewhere between 2.15pm and 6pm. Restaurant Gordon Ramsay's is 12:00–13:30.
 
-**Sometimes the whole table has to take it.** Hoppers and Som Saa both require it, and several cap the table size — Quo Vadis at four, Hawksmoor at six or seven.
+**Sometimes the whole table has to take it.** Hoppers and Som Saa both require it, and several cap the table size — Quo Vadis at four.
 
 ---
 
@@ -61,7 +61,7 @@ Fine dining at set-lunch prices; ★ marks Michelin stars.
 
 {deals list=restaurant-deals-london#the-biggest-savings-fine-dining-at-lunch}
 
-**Chez Bruce is the biggest saving.** The "Brucie Bonus" is £40.50 for two courses when the same kitchen charges £98.50 for three in the evening, under half price.
+**Chez Bruce is the biggest saving.** The "Brucie Bonus" is £40.50 for two courses when the same kitchen charges £98.50 for three in the evening, under half price. The restaurant is closed from 4 January 2027 and reopens on the evening of the 19th, so the first lunch is Wednesday 20 January.
 
 ![The frontage of Chez Bruce beside Wandsworth Common](../../assets/articles/best-french-restaurants-london/chez-bruce.jpg)
 *Chez Bruce, Wandsworth. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2879798210), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -112,7 +112,7 @@ Fine dining at set-lunch prices; ★ marks Michelin stars.
 
 {deals list=restaurant-deals-london#chain-and-mini-chain-set-menus}
 
-**[Hawksmoor's seasonal set menu](https://thehawksmoor.com/set-menus/)** is £30 for two courses or £35 for three, with a side, Monday to Saturday from 12pm to 5pm. Rump steak is one of the mains; swapping it for sirloin adds £5 and fillet tail £10. Tables are capped at seven, or six at Spitalfields.
+**[Hawksmoor's January set menu](https://thehawksmoor.com/january-steak/)** is a 35-day dry-aged rump steak and a side for £19, with two courses at £23 and three at £26, Monday to Saturday until 30 January 2027. It runs at lunch and from 4.45pm to 5.30pm, and until 9.30pm on weekdays in Knightsbridge. Swapping the rump for sirloin adds £5 and fillet tail £10.
 
 ![The glass-fronted Hawksmoor restaurant at Wood Wharf, lit at night beside the dock](../../assets/articles/best-chain-restaurants-london/hawksmoor-wood-wharf.jpg)
 *Hawksmoor, Wood Wharf. Photo: [The wub](https://commons.wikimedia.org/wiki/File:Hawksmoor,_Wood_Wharf_-_2022-02-09.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
@@ -133,7 +133,7 @@ The [chain restaurants guide](/articles/best-chain-restaurants-london/) covers t
 
 ## More set lunches across London
 
-Prices as listed by each restaurant in December 2026.
+Prices as listed by each restaurant in January 2027.
 
 ### Soho, Covent Garden and the Strand
 
@@ -165,9 +165,9 @@ Pre-theatre menus run in the early evening, usually finishing by about 6.30pm.
 
 {deals list=restaurant-deals-london#pre-theatre-and-early-evening}
 
-**Opium's** price needs a booking for one of its four bars (Apothecary, Peony, Attic or Academy). **The Rubens** takes 15% off pre-theatre dining at any of its bars and restaurants for ticket holders for Six, Wicked and Hamilton, and charges full price if you cannot show a same-day ticket. **The Montague's** Avenue Q menu is £94 / £104 with a ticket to the show at the Shaftesbury Theatre, which needs 48 hours' notice.
+**Opium's** price needs a booking for one of its four bars (Apothecary, Peony, Attic or Academy). **The Rubens** takes 15% off pre-theatre dining at any of its bars and restaurants for ticket holders for Six, Wicked and Hamilton, and charges full price if you cannot show a same-day ticket.
 
-**In January 2027 two Paddington restaurants serve their lunch menus at dinner**, every day from 2 to 17 January: **[Ayllu](https://www.ayllu.co.uk/news-offers/january)** has five Japanese-Peruvian courses for £29, and **[Smith's Bar & Grill](https://www.smithsbarandgrill.co.uk/whats-on/january)** two courses for £26. More of the month's menus are on our [January restaurant deals](/articles/january-restaurant-deals-london/) page. {until=2027-01-17}
+**In January 2027 two Paddington restaurants serve their lunch menus at dinner**, every day from 2 to 17 January: **[Ayllu](https://www.ayllu.co.uk/news-offers/january)** has five Japanese-Peruvian courses for £29, and **[Smith's Bar & Grill](https://www.smithsbarandgrill.co.uk/whats-on/january)** two courses for £26. **Gaucho** has two courses for £10 at weekday lunch from 4 to 31 January. More of the month's menus are on our [January restaurant deals](/articles/january-restaurant-deals-london/) page. {until=2027-01-17}
 
 **Bocca di Lupo** is two minutes from Shaftesbury Avenue and its window runs to 6.30pm, late enough for a 7.30pm curtain.
 

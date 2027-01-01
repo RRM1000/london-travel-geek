@@ -3,7 +3,7 @@ title: "The Best Cinema Deals in London: Memberships, Discounts and Cheap Ticket
 seoTitle: "London Cinema Deals 2027: Memberships & Cheap Tickets"
 description: "Every cinema membership and discount in London compared — Cineworld, Odeon, Picturehouse, Curzon, Everyman and the independents — plus which is worth it at your viewing habits."
 publishedAt: 2026-08-30
-updatedAt: 2026-11-24
+updatedAt: 2027-01-01
 sites:
   - london
 canonicalSite: london
@@ -90,7 +90,7 @@ Looking for a screening worth paying full price for? Our monthly guide to [speci
 | **Genesis**, Mile End | £12 | Friday to Sunday |
 | **Vue** | from £2.49 | Booked online, varies by site and screening |
 
-Genesis charges the same £4.99 to every category from Monday to Wednesday, with no cheaper concession. Friday to Sunday it is £12.
+Genesis charges the same £4.99 to every category from Monday to Wednesday, with no cheaper concession. Friday to Sunday it is £12. Its Studios 4 and 5 cost more: £10 Monday to Thursday and £15 Friday to Sunday.
 
 In summer the cheapest film is free and outdoors: Everyman on the Canal at King's Cross and three other open-air screens charge nothing. Our [outdoor cinema guide](/articles/outdoor-cinema-london/) has the dates.
 
