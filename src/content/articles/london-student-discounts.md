@@ -134,7 +134,7 @@ Our [cinema deals guide](/articles/cinema-deals-london/) compares the subscripti
 - **[Gymbox](https://gymbox.com/students/):** up to 30% off monthly, three-month and 12-month plans for verified students, and a free trial at any club with no card details needed.
 - **[Better](https://www.better.org.uk/leisure-centre/memberships/student):** a cheaper student membership at its council leisure centres, with no long contract, for anyone 16 or over on a course of 16 or more hours a week.
 
-Day passes, joining-fee offers and the full price bands are in our [London gyms guide](/articles/best-gyms-london/).
+Day passes, joining-fee offers and the full price bands are in our comparison of [London gym memberships](/articles/best-gyms-london/).
 
 ---
 

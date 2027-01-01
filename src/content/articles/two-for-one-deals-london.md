@@ -34,6 +34,8 @@ Two-for-one in London is mostly a drinks offer: cocktail chains run it every day
 
 > ⚠️ **Most cocktail offers need two of the same drink, and none combine with another offer.** Order the pair together, and show any app or card before you order.
 
+For sights rather than food, see our guide to [2 for 1 London attractions with a train ticket](/articles/national-rail-2for1-london-attractions/).
+
 *Offers as listed by each restaurant, January 2027.*
 
 **Zizzi's and ASK Italian's free mains are January offers.** Zizzi's runs from 3 to 29 January 2027, all day Monday to Friday and from 5pm on Sunday, with a code from its free Zillionaires' Club. ASK Italian's starts on 3 January, Sunday to Friday, with a code in the ASK Perks app. {until=2027-01-29}

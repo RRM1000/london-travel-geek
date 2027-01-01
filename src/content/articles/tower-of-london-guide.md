@@ -77,6 +77,8 @@ Anyone on Universal Credit, Working Tax Credit, Pension Credit, Employment and S
 
 Book direct through [Historic Royal Palaces](https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/) or as an official <a href="https://www.getyourguide.com/activity/-t21253?partner_id=WWP7I0R&amp;cmp=tower-of-london-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">timed entry ticket on GetYourGuide</a>, which matches the gate price and includes free cancellation up to 24 hours before.
 
+**Coming by train?** Two adults with National Rail tickets can get in for the price of one on most dates outside the school holidays. See [2 for 1 Tower of London tickets](/articles/national-rail-2for1-london-attractions/) for the dates and the voucher.
+
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="21253" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ---

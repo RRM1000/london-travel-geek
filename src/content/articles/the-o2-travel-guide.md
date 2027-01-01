@@ -217,7 +217,7 @@ For a major event the swing is bigger: the InterContinental's Classic Room came 
 
 **[Holiday Inn Express London Greenwich](hotel:holiday-inn-express-greenwich-peninsula)** — the budget option on Bugsby's Way, about 15 minutes' walk from The O2 and the station, with breakfast included (the InterContinental charges extra). On-site parking is £35 a day.
 
-The simpler recommendation is to stay on the **Jubilee line** and ride in. Our [O2 hotel guide](/articles/where-to-stay-near-the-o2/) compares Canary Wharf, Canning Town, the Royal Docks, Stratford and London Bridge by door-to-door time and last train home.
+The simpler recommendation is to stay on the **Jubilee line** and ride in. Our guide to [hotels near The O2](/articles/where-to-stay-near-the-o2/) covers the two within walking distance and compares Canary Wharf, Canning Town, the Royal Docks, Stratford and London Bridge by door-to-door time and last train home.
 
 ---
 

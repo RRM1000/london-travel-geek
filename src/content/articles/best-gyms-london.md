@@ -19,6 +19,10 @@ faq:
     a: "Fitness4Less at £20 a month, the same at all three clubs: Canning Town, Cambridge Heath and Southwark, the last two minutes from Southwark Underground. PureGym at £22.99 in Croydon and Wembley and The Gym Group at £23.99 in Alperton, Colindale and Wembley Central are the cheapest of the big estates, but those are their outer-London prices, not their central ones."
   - q: "Are council leisure centres cheaper than commercial gyms?"
     a: "Not for membership. Better charges £34.25 a month at Phoenix in Hammersmith but £60.00 at Vauxhall and £59.50 at Chelsea Sports Centre, dearer than most budget chains and some mid-range ones. Public leisure wins on casual use: a single swim runs £3.20 to £11.50, against £26 to £35 for one boutique class, and several boroughs let residents swim free."
+  - q: "Is Virgin Active or Third Space better in Islington?"
+    a: "For swimming lengths and for families, Virgin Active at Angel: it has a 25-metre pool, a spa, childcare and children's swimming lessons. For the spa, Third Space: a 20-metre pool, Finnish and infrared saunas, a hydropool and a cold plunge, at £287 a month plus a £100 joining fee. Virgin Active gives its Angel price on a tour."
+  - q: "Is it cheaper to pay per class or get a gym membership in London?"
+    a: "A membership, if you go to a studio every week. One boutique class is £26 to £35, while memberships bring it down to £14.58 at 1Rebel and £15.67 at Psycle. For one class now and then, pay per class, because membership credits usually expire within the month. PureGym (at most clubs) and The Gym Group include classes in a membership of £23 to £50 a month."
   - q: "Which London gyms have a swimming pool?"
     a: "Nuffield Health has one at 31 of its 33 London clubs, the exceptions being Battersea and Bromley. David Lloyd has one at every London club. Bannatyne has one at all four. Fitness First has one at 7 of its 17. Virgin Active has one at almost every club, and Third Space at 11 of 17. No PureGym, Gym Group, JD Gyms, Snap Fitness, énergie, Fitness4Less or Gymbox in London has a pool."
   - q: "Do London gyms charge a joining fee?"
@@ -29,15 +33,13 @@ faq:
     a: "Often. At Britannia in Hackney, two swims a week for a year costs £522.90 on pay-as-you-go against £672.50 on a membership, and the membership only pulls level at about three visits a week. Everyone Active's own FAQ says membership wins from twice a week; on Better's published numbers that is optimistic."
 ---
 
-The joining fee, the clause that lets one chain move you onto a dearer club's rate, and the **£3.20 swim that needs no membership** are what decide the cost of a London gym, and the monthly price on the poster leaves out the first two.
-
 > 💡 **The Short Version.**
-> - **Public is not automatically cheaper:** Better runs from £34.25 at Phoenix to £60.00 at Vauxhall, dearer than most commercial chains.
-> - **Casual swimming:** public leisure wins outright, at £3.20 at Crystal Palace against £26 to £35 for a single boutique class.
-> - **The cheapest membership:** **Fitness4Less** at £20, flat across all three clubs, including one in Zone 1.
-> - **The joining fee:** **Virgin Active** charges £25 to £250 depending on the club, and roughly doubles it if you go rolling.
-> - **No fee:** **JD Gyms** is the only commercial chain in London with a standing no-fee policy.
-> - **Swimming twice a week:** pay-as-you-go beats the membership by £150 a year at Britannia.
+> - **The price:** a London gym membership costs **£20 to £345 a month**. Budget chains are £20 to £50, mid-range £50 to £140 and premium £160 to £345, and each club sets its own price.
+> - **The cheapest:** **Fitness4Less** at £20 at all three clubs, including one in Zone 1. **PureGym** starts at £22.99 and **The Gym Group** at £23.99, both in outer London.
+> - **With a pool:** **Nuffield Health**, from £77, has one at 31 of its 33 clubs. **Third Space**, £257 to £345, has one at 11 of 17. The budget chains have none.
+> - **Council leisure centres:** not always cheaper. **Better** runs from £34.25 at Phoenix in Hammersmith to £60 at Vauxhall.
+> - **The joining fee:** £25 to £250 at **Virgin Active**, £100 at Third Space, £29 at most Nuffield clubs. **JD Gyms** is the only commercial chain that never charges one.
+> - **If you only swim:** pay per visit. Two swims a week cost £150 a year less than a membership at Britannia in Hackney, and a swim at Crystal Palace is £3.20.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 
@@ -45,9 +47,9 @@ The joining fee, the clause that lets one chain move you onto a dearer club's ra
 
 ---
 
-## What a London gym actually costs
+## Gym membership prices in London compared
 
-Ordered cheapest first within each block: budget chains, then mid-range, then premium, then public leisure. Boutique studios sell classes rather than gym floors and have their own table further down.
+Budget chains come first, then mid-range, premium and council-run centres. Studios that sell classes by the session have [their own table](#boutique-studios-the-price-is-per-class).
 
 | Brand | London sites | Monthly | Joining fee | Contract | Pool |
 | --- | --- | --- | --- | --- | --- |
@@ -77,12 +79,26 @@ Ordered cheapest first within each block: budget chains, then mid-range, then pr
 
 **Reading the "from" column.** Several floor prices are restricted tiers rather than a normal adult membership: Be Well's £15 is its disability membership, Everyone Active's £30 is swim-only at Porchester, Move Southwark's £31.99 is a concession rate, and Virgin Active's £160 is a twelve-month rate at two of the five London clubs that quote a price. The ceiling figures include multi-site tiers: Better's £72 is its UK-wide pass, and Third Space's £345 opens all seventeen clubs.
 
-**David Lloyd against Third Space**, the two premium chains with the most London clubs:
+---
 
-| Brand | London clubs | Monthly | Joining fee | Pool | Contract | Cheapest way in |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Third Space** | 17 | £257–£345 | £100 (£200 all-clubs) | 11 of 17 | Rolling on notice, fixed term sold | £257 at Canary Wharf, City, Moorgate or Wood Wharf; no day pass, and a freeze costs £40 a month |
-| **David Lloyd** | 20 | On enquiry | On enquiry | Every club | 12 months, or 3 months | The Club tier, off-peak only: 11am–4pm weekdays and after 2pm at weekends, without racquets or spa |
+## Which London gym is worth the money?
+
+**If you train five times a week,** even a dear gym is cheap per visit, so pay for the club you will use. Five visits a week is about 22 a month:
+
+| Membership | A month | Per visit |
+| --- | --- | --- |
+| **Fitness4Less** | £20 | 92p |
+| **PureGym**, Clapham | £49.99 | £2.31 |
+| **Nuffield Health**, Ilford | £77 | £3.55 |
+| **Digme Fitness**, unlimited classes | £159 | £7.34 |
+| **1Rebel**, unlimited classes | £229 | £10.57 |
+| **Third Space**, Islington | £287 | £13.25 |
+
+**Is a pool and spa worth paying more for?** Yes, if you will use them at least twice a week. A £23 to £50 budget gym plus one £6.40 public swim a week comes to £51 to £78 a month, about the price of Nuffield's cheapest clubs. At two swims a week it is £78 to £105, and Nuffield adds a sauna and steam room.
+
+**Is a multi-club membership worth it?** Yes, if you will train near both home and work. It costs about £6 a month more at PureGym in Croydon, £9 at Better's Britannia, and £12 to £42 at Third Space. Snap Fitness includes every club on every plan. PureGym, Fitness First, Bannatyne and Virgin Active only let you into clubs priced the same as yours or lower, so [join at the dearer of the two](#the-multi-site-tier-that-is-really-a-price-band).
+
+**What £250 to £300 a month buys:** one Third Space club, at £257 to £287, or for £299 every Third Space except Mayfair and Chelsea. Virgin Active's Chiswick Riverside is £300 on twelve months, plus a £250 joining fee, and opens every Virgin Active club.
 
 ---
 
@@ -148,6 +164,20 @@ At Islington the ladder is **£109 off-peak, £128 Anytime, £150 rolling**, so 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-gyms-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Premium: £160 to £345
+
+### Virgin Active, Third Space or David Lloyd?
+
+**Third Space publishes its prices, Virgin Active has more clubs and more pools, and David Lloyd has racquets and a pool at every club.**
+
+| Brand | London clubs | Monthly | Joining fee | Pool | Contract |
+| --- | --- | --- | --- | --- | --- |
+| **Virgin Active** | 32 | £160–£300 at the five clubs with a published price | £25–£250 | Almost every club | 12 months, or rolling |
+| **Third Space** | 17 | £257–£345 | £100 (£200 all-clubs) | 11 of 17 | Rolling on notice, fixed term sold |
+| **David Lloyd** | 20 | On enquiry | On enquiry | Every club | 12 months, or 3 months |
+
+**In Islington,** choose Virgin Active at Angel to swim lengths or if you have children: it has a 25-metre pool, a spa, childcare and swimming lessons, and gives its price on a tour. Choose Third Space for the spa: it has a 20-metre, six-lane pool, Finnish and infrared saunas, a hydropool and a cold plunge, and costs £287 a month plus the £100 joining fee.
+
+### What each premium club charges
 
 **Virgin Active quotes a price for five of its 32 London clubs:** Mayfair, Chiswick Riverside, Kensington, Canary Riverside and Strand. At the other 27, including Aldersgate, Bank, Barbican, Clapham, Islington Angel, Moorgate, Notting Hill, Swiss Cottage, Tower Bridge and Wimbledon, you book a tour to find out.
 
@@ -229,13 +259,13 @@ Everyone Active's FAQ says: "if you intend to visit the centre at least twice a 
 
 **The cards need the same arithmetic.** A Hackney card at £49.70 saves £1.85 a swim, so it needs **27 swims a year** to break even. An Islington concession card at £38.50 needs about **16**. A Kensington and Chelsea resident card is free and breaks even on the first visit. At Vauxhall a non-member swim is £9.25 against £6.50 with the card, so the card pays for itself in about 27 swims.
 
-**In the boutique world the membership always wins on unit price:** Psycle is £29 a single credit against £15.67 a class on PSYCLE15; 1Rebel £26 a session against £14.58 on All-Access 12; Heartcore £35 against £22.14; SoulCycle £28 against £19.50. Every one of those memberships carries a minimum term and an expiry.
+**At a boutique studio, a membership is cheaper per class than paying each time:** Psycle is £29 a single credit against £15.67 a class on PSYCLE15; 1Rebel £26 a session against £14.58 on All-Access 12; Heartcore £35 against £22.14; SoulCycle £28 against £19.50. Every one of those memberships carries a minimum term and an expiry.
 
 ---
 
 ## Boutique studios: the price is per class
 
-Boutique studios sell a booked class at £26 to £35, then a way of paying less per class in exchange for going more often. **Nothing here has a pool.**
+**A boutique gym membership in London costs £69 to £350 a month, and a single class £26 to £35.** The cheapest memberships cover four or five classes a month; unlimited is £159 at Digme and £229 at 1Rebel. None has a pool.
 
 | Studio | London sites | One class | Membership from | Membership to | Restrictions |
 | --- | --- | --- | --- | --- | --- |
