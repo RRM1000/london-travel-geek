@@ -54,9 +54,10 @@
       "picks": [
         {
           "name": "Zizzi",
-          "type": "other",
-          "text": "A second main for £1, with the free app",
-          "when": "Mon–Fri, and Sunday from 5pm"
+          "type": "two-for-one",
+          "offer": "Buy one adult main",
+          "text": "Buy one main, get another free, with the free app",
+          "when": "3–29 January: Mon–Fri, and Sunday from 5pm"
         },
         {
           "name": "Made in Italy",
@@ -210,7 +211,7 @@
         {
           "name": "Chez Bruce",
           "text": "Two courses £40.50, against £98.50 for dinner",
-          "when": "Tue–Fri lunch",
+          "when": "Tue–Fri lunch, from 20 January",
           "type": "set-menu"
         },
         {
