@@ -1,6 +1,6 @@
 ---
 title: "Harrods: Opening Hours, the Food Halls, Afternoon Tea, Dress Code and Tax-Free Shipping"
-seoTitle: "Harrods London: Hours, Food Halls, Dress Code & Tips"
+seoTitle: "Harrods Opening Times: Hours, Food Halls & Tips"
 description: "Harrods is open 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday. The Food Halls, afternoon tea at The Georgian (£87), the restaurants, the dress code, the sales and tax-free shipping."
 publishedAt: 2026-12-07
 updatedAt: 2027-01-01

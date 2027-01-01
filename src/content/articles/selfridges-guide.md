@@ -1,6 +1,6 @@
 ---
 title: "Selfridges London: Opening Hours, the Foodhall, Christmas Windows, Restaurants and Tax-Free Shipping"
-seoTitle: "Selfridges London: Hours, Foodhall, Windows & Tips"
+seoTitle: "Selfridges Opening Times: Hours, Foodhall & Tips"
 description: "Selfridges on Oxford Street floor by floor: the Foodhall, the Wonder Room, the Corner Shop and the rooftop restaurant, opening hours, the sale, where to eat, and how Tax-Free Shipping works."
 publishedAt: 2026-12-07
 updatedAt: 2027-01-01
