@@ -18,7 +18,7 @@ faq:
   - q: "When is the London Marathon 2027?"
     a: "Over two days for the first and only time: Saturday 24 and Sunday 25 April 2027, with 100,000 runners across the weekend. It is free to watch from anywhere on the course."
   - q: "Where are the Ashes Tests in London in 2027?"
-    a: "Lord's hosts the second Test, from Wednesday 30 June to Sunday 4 July, and the Kia Oval the fifth, from Thursday 29 July to Monday 2 August. At Lord's, the first four days are fully allocated after its ballot, and day five goes on sale in early 2027. The Oval has run its own ballot, with general sale from December 2026."
+    a: "Lord's hosts the second Test, from Wednesday 30 June to Sunday 4 July, and the Kia Oval the fifth, from Thursday 29 July to Monday 2 August. At Lord's, the first four days are fully allocated after its ballot, and day five goes on sale in early 2027. The Oval has run its own ballot, followed by a general sale."
   - q: "Is Formula E racing in London in 2027?"
     a: "No. The London E-Prix has moved from ExCeL London to Brands Hatch in Kent, where it runs as a double-header on Saturday 29 and Sunday 30 May 2027."
   - q: "Is the Tour de France coming to London in 2027?"

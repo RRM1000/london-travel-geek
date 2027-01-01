@@ -20,7 +20,7 @@ faq:
   - q: "Is Blenheim Palace open in winter?"
     a: "Yes. The Park is open daily from 09:00 to 18:00 and the shop from 09:30 to 17:30. The Palace State Rooms are closed on Monday 4, Tuesday 5 and Wednesday 6 January 2027 and reopen on Thursday 7 January. On cold days some areas close for frost, snow or high winds."
   - q: "How much is the Blenheim Palace light trail?"
-    a: "The 2026 Illuminated Trail, which ends on Sunday 3 January 2027, cost £25 to £36 for an adult and £19 to £25 for a child aged 3 to 16, depending on the date, plus a £1 booking fee per ticket. Tickets bought on the day cost £2 more."
+    a: "The 2026 Illuminated Trail cost £25 to £36 for an adult and £19 to £25 for a child aged 3 to 16, depending on the date, plus a £1 booking fee per ticket. Tickets bought on the day cost £2 more."
   - q: "Is there a discount for arriving by train?"
     a: "Yes, 20% off Palace, Park and Gardens tickets for visitors arriving by train, bus or bike. Use the code GREEN20 when booking online and show proof of travel on arrival."
   - q: "Is parking free at Blenheim Palace?"

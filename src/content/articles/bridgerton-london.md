@@ -23,7 +23,7 @@ faq:
   - q: "Where is the real Bridgerton family house?"
     a: "The exterior is Ranger's House in Greenwich Park, Chesterfield Walk, SE10 8QX. English Heritage describes it as the exterior of the Bridgerton home. The house interior opens on select dates in 2027; the exterior is free any day. For series four, Benedict Bridgerton's terrace scene and the house's below-stairs kitchen were filmed at Ham House in Richmond, a separate National Trust property that doubles as three different addresses in the show."
   - q: "Can you visit Castle Howard, the Duke of Hastings's estate?"
-    a: "Yes. Castle Howard's own website says it 'doubled as Clyvedon Castle, the Duke of Hastings' home' in series one, and its holiday cottages sit in Coneysthorpe, used as Clyvedon village. The house's Christmas event ends on 3 January 2027, so check its opening dates before you book a train. A self-guided visit takes 40 to 60 minutes. Allow at least two hours each way to York, plus a bus or taxi on to the house."
+    a: "Yes. Castle Howard's own website says it 'doubled as Clyvedon Castle, the Duke of Hastings' home' in series one, and its holiday cottages sit in Coneysthorpe, used as Clyvedon village. The house opens by season, so check its dates before you book a train. A self-guided visit takes 40 to 60 minutes. Allow at least two hours each way to York, plus a bus or taxi on to the house."
   - q: "Is there a Bridgerton walking tour in London?"
     a: "Yes. A 2½-hour Bridgerton walking tour of Greenwich costs £27 on GetYourGuide, taking in the Queen's House and the Royal Observatory, which has been closed to visitors since 2 November 2026. The best-reviewed Bridgerton tours are in Bath: two walking tours from £20, with 408 and 519 reviews."
   - q: "Can the public visit Lancaster House, used for St James's Palace?"
@@ -179,7 +179,7 @@ Most of the grand interiors were filmed outside London. Each needs a full day.
 | Wilton House, near Salisbury, Wiltshire | Hyde Park, Hastings House interior, St James's throne room (S1) | Open summer months only; still a private family home |
 | Hatfield House, Hertfordshire | Featheringtons' interior (S1); Queen Charlotte | House and gardens closed for the season; park open weekends |
 | Painshill, Cobham, Surrey | Garden scenes (S1) | Open daily, 10am–4pm |
-| Castle Howard, North Yorkshire | Clyvedon Castle, the Duke of Hastings's estate (S1) | Christmas event ends 3 January 2027; check opening dates |
+| Castle Howard, North Yorkshire | Clyvedon Castle, the Duke of Hastings's estate (S1) | Opens by season; check the dates |
 | Blenheim Palace, Oxfordshire | Buckingham House (S3) | Park and Gardens £31 adult online |
 | Basildon Park, Berkshire | Featherington garden (S2); Lady Tilley Arnold's home (S3) | £20 house and garden |
 | Claydon House, Buckinghamshire | The wedding breakfast (S3) | £12 house and garden; gardens closed until March 2027 |
@@ -217,7 +217,7 @@ A landscape garden of follies, a Gothic Temple and a Crystal Grotto, used for **
 
 Castle Howard's own website states that the house **"doubled as Clyvedon Castle, the Duke of Hastings' home that he shares with his new wife Daphne."** Its holiday cottages sit in the real village of **Coneysthorpe**, used on screen as Clyvedon village.
 
-**The house's Christmas event ends on 3 January 2027**, so check its opening dates before you book a train. A self-guided visit takes 40 to 60 minutes. Budget at least two hours each way on the train to York, plus a bus or taxi on to the house, which makes it a very long single day and better as an overnight. Worth it only if you want to see Castle Howard itself.
+**The house opens by season**, so check its dates before you book a train. A self-guided visit takes 40 to 60 minutes. Budget at least two hours each way on the train to York, plus a bus or taxi on to the house, which makes it a very long single day and better as an overnight. Worth it only if you want to see Castle Howard itself.
 
 ### Blenheim Palace, Oxfordshire
 

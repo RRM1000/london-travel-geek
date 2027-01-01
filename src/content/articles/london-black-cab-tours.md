@@ -4,7 +4,7 @@ seoTitle: "London Black Cab Tours: Private Taxi Tours Compared"
 description: "A private black cab tour of London costs about £300 to £320 for a cab of up to six on GetYourGuide, or from £185 for two hours booked direct. What the tours cover, the Beatles and night versions, pick-up, wheelchair access and when a bus is better value."
 publishedAt: 2026-12-21
 updatedAt: 2027-01-01
-reviewBy: 2027-06-01
+reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"

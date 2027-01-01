@@ -264,6 +264,8 @@ Button: Book a table | https://www.chezbruce.co.uk/booking/
 
 White tablecloths and French cooking by the Common, on both of the Infatuation's lists: romantic restaurants and date-night restaurants. **The free corkage** is for one bottle per person and up to four a table: tell the reservations team when you book.
 
+Chez Bruce is closed from 4 January and reopens on Wednesday 20 January 2027. {until=2027-01-19}
+
 For a view with dinner, our [rooftop and riverside restaurants guide](/articles/best-rooftop-restaurants-london/) has Duck & Waffle on the 40th floor of 110 Bishopsgate, open 24 hours, and Aqua Shard on level 31 of the Shard. The [French restaurants guide](/articles/best-french-restaurants-london/) has more bistros in the same vein as Bouchon Racine and Casse-Croûte.
 
 ## Views and evenings out

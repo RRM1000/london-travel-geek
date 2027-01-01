@@ -3,7 +3,7 @@ title: "Bermondsey Area Guide: Maltby Street, the Beer Mile and Shad Thames"
 seoTitle: "Bermondsey Guide: Maltby Street Market & the Beer Mile"
 description: "A complete Bermondsey guide: Maltby Street Market's weekend hours, the Bermondsey Beer Mile, White Cube, Shad Thames warehouses and the Friday antiques market."
 publishedAt: 2026-08-19
-updatedAt: 2026-10-26
+updatedAt: 2027-01-01
 reviewBy: 2027-01-26
 sites:
   - london
@@ -56,7 +56,7 @@ faq:
   - q: "What is the Bermondsey Beer Mile?"
     a: "A run of breweries and taprooms in the railway arches between Bermondsey and South Bermondsey, most of which open at weekends. It is not an official route and the line-up changes, so check opening hours before setting out. Saturdays are when nearly all of them trade."
   - q: "When is Maltby Street Market open?"
-    a: "Saturdays 10.30am to 5pm and Sundays 11am to 4pm. It is shut over Christmas and reopens on Saturday 9 January 2027. It runs along Ropewalk, a narrow alley under the railway arches, so go before midday at the weekend. Monday to Thursday there is no market."
+    a: "Saturdays 10.30am to 5pm and Sundays 11am to 4pm. It shuts over Christmas and New Year. It runs along Ropewalk, a narrow alley under the railway arches, so go before midday at the weekend. Monday to Thursday there is no market."
   - q: "Is White Cube Bermondsey free?"
     a: "Yes, entry is free. White Cube describes the Bermondsey gallery as Europe's largest commercial gallery space. It shows major contemporary artists on Bermondsey Street and closes between exhibitions, so check what is on."
   - q: "What is the Bermondsey Antiques Market?"
@@ -117,7 +117,9 @@ The spine of the area, running south from London Bridge: Georgian houses, wareho
 
 A run of railway arches under the Bermondsey viaduct, smaller and less polished than Borough Market ten minutes north.
 
-> ⚠️ **Check the day before you travel.** The market runs **Saturday 10.30am to 5pm and Sunday 11am to 4pm**, and reopens after Christmas on **Saturday 9 January 2027**. On weekdays Ropewalk is an alley with shuttered arches.
+> ⚠️ **Check the day before you travel.** The market runs **Saturday 10.30am to 5pm and Sunday 11am to 4pm**. On weekdays Ropewalk is an alley with shuttered arches.
+>
+> The market is shut for the New Year and reopens on **Saturday 9 January 2027**. {until=2027-01-08}
 
 **A handful of arches trade through the week**: **40 Maltby Street** is a wine shop and restaurant, open for dinner Wednesday to Saturday and lunch Thursday to Saturday.
 

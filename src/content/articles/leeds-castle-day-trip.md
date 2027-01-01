@@ -106,7 +106,7 @@ Leeds Castle names Evan Evans, Golden Tours and Premium Tours as coach operators
 
 Admission covers the Castle, the gardens and about 500 acres of grounds. Inside, the rooms are staged as a 1930s house party hosted by Lady Baillie, the Anglo-American heiress who restored the Castle. The multimedia guide, included with Explorer and Ultimate Explorer tickets, covers its 900 years, from six medieval queens to Lady Baillie. The Black Swan Ferry runs on weekends and school holidays, but is not in operation from November until 11 February 2027.
 
-- **The Castle** opens 10:30 to 15:30 from 4 January 2027.
+- **The Castle** opens 10:30 to 15:30 in winter.
 - **The maze and grotto**, the playgrounds and the beach close earlier than the grounds, at 15:00 in midwinter.
 - **Birds of prey** have a centre and displays; the centre closes at 15:00 in midwinter.
 - **The Dog Collar Museum** shows a selection of the Castle's historic collars, included with admission.

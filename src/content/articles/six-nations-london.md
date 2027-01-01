@@ -284,7 +284,7 @@ The Evening Standard calls this sports pub the one for Wales fans.
 - **Walk-in pubs fill early.** At the Porterhouse at weekends and the Sheephaven Bay on big match days, be there well before kick-off.
 - **Super Saturday runs late.** The last day, 13 March, ends with Ireland v France at 8.10pm; check your pub's closing time.
 
-*Screens, bookings and opening hours are those on each venue's own site, as at 19 December 2026.*
+*Screens, bookings and opening hours are those on each venue's own site.*
 
 The rest of London's sporting year, including the Red Roses against France at Twickenham on 15 May in the Women's Six Nations, is in [London sporting events 2027](/articles/london-sporting-events-2027/).
 

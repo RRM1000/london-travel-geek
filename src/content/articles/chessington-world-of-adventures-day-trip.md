@@ -24,7 +24,7 @@ faq:
   - q: "Is Chessington in London?"
     a: "Yes. It is in Greater London, and Chessington South station is in Zone 6 of the London fare zones. Every entrance to the resort is also inside the ULEZ."
   - q: "Is Chessington open in winter?"
-    a: "Only on set dates. It opens with selected rides to 3 January 2027, and again for February half-term, 12 to 21 February, from £24 online. The main season runs from March to October."
+    a: "Only on set dates. The next are in February half-term, 12 to 21 February 2027, from £24 online. The main season runs from March to October."
   - q: "What age is Chessington best for?"
     a: "Roughly 3 to 12. Most rides need 0.9m to 1.2m, the zoo and aquarium are included, and only one ride, Rattlesnake, needs 1.4m. Teenagers after big coasters will get more from Thorpe Park."
   - q: "Can you take a picnic into Chessington?"

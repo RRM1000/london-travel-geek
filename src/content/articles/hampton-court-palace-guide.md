@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are tickets to Hampton Court Palace?"
-    a: "An adult ticket is £30.00 online off-peak (weekdays) or £33.00 peak (weekends and bank holidays). Children aged 5–17 are £15.00–£16.50, and under-5s are free. During the Winter Palace, which ends on 3 January 2027, an adult pays £33.00 or £36.00. Senior, student and disabled-concession tickets are £24.30–£26.30. An optional 10% donation is added at checkout. For visits from 6 to 24 January 2027, tickets booked online at least a day ahead are half price with the code HCP50: £15 for an adult on a weekday, £16.50 at weekends."
+    a: "An adult ticket is £30.00 online off-peak (weekdays) or £33.00 peak (weekends and bank holidays). Children aged 5–17 are £15.00–£16.50, and under-5s are free. Senior, student and disabled-concession tickets are £24.30–£26.30. An optional 10% donation is added at checkout. For visits from 6 to 24 January 2027, tickets booked online at least a day ahead are half price with the code HCP50: £15 for an adult on a weekday, £16.50 at weekends."
   - q: "How long do you need at Hampton Court Palace?"
     a: "Historic Royal Palaces recommends at least three hours to see the state rooms and gardens, and four hours or more if you want the maze, the Great Vine and a proper walk through the grounds. The palace suggests a two-hour, three-hour and full-day route."
   - q: "How do you get to Hampton Court Palace from London?"
@@ -58,7 +58,7 @@ Allow longer than you think. The Tudor Kitchens cover half an acre, the gardens 
 
 ## Tickets and prices
 
-Historic Royal Palaces charges standard prices for most of the year, with peak (weekends and bank holidays) dearer than off-peak (weekdays). Prices rise while the Winter Palace, the Christmas walkthrough, is on: it ends on 3 January 2027.
+Historic Royal Palaces charges standard prices for most of the year, with peak (weekends and bank holidays) dearer than off-peak (weekdays). Prices also rise during the Winter Palace, the Christmas walkthrough.
 
 | Ticket | Off-peak (weekday) | Peak (weekend/bank holiday) | Notes |
 | :--- | ---: | ---: | :--- |
@@ -79,7 +79,9 @@ Entry to Hampton Court Palace is included in the London Pass, which pays off onl
 
 Book direct through [Historic Royal Palaces' ticket page](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/), or buy it with an audio guide through the <a href="https://www.getyourguide.com/london-l57/hampton-court-palace-entry-ticket-with-audio-guide-t1498698/?partner_id=WWP7I0R&cmp=hampton-court-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court Palace Entry Ticket with Audio Guide</a>.
 
-**Opening hours:** 10am–4pm, last entry 3pm. In school term time the palace opens Wednesday to Sunday only, closed Monday and Tuesday; in Easter, summer, Christmas and half-term school holidays it opens daily. To 3 January 2027, Winter Palace hours are 10am–4.30pm, last entry 2.30pm.
+**Opening hours:** 10am–4pm, last entry 3pm. In school term time the palace opens Wednesday to Sunday only, closed Monday and Tuesday; in Easter, summer, Christmas and half-term school holidays it opens daily.
+
+Winter Palace hours are 10am–4.30pm, last entry 2.30pm. {until=2027-01-03}
 
 ---
 
