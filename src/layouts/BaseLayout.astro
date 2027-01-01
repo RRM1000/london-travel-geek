@@ -505,6 +505,22 @@ const jsonLd = JSON.stringify(
         }
       }
     </script>
+    <!-- Takes a seasonal link or card off the page the day after its season ends, between builds (src/lib/season.ts). -->
+    <script is:inline>
+      (function () {
+        var today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" });
+        document.querySelectorAll("[data-season-until]").forEach(function (el) {
+          if (el.getAttribute("data-season-until") >= today) return;
+          var list = el.closest("[data-season-list]");
+          var spare = list && !el.hidden && list.querySelector("[data-season-spare]");
+          if (spare) {
+            spare.hidden = false;
+            spare.removeAttribute("data-season-spare");
+          }
+          el.remove();
+        });
+      })();
+    </script>
   </body>
 </html>
 

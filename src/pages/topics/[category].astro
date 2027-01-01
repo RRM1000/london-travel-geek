@@ -10,6 +10,7 @@ import { categoryToSlug } from "../../lib/taxonomy";
 import { articleScore } from "../../lib/pageAnalytics";
 import { groupArticles } from "../../lib/topicGroups";
 import { activeSeasonalSlugs } from "../../data/seasonal";
+import { monthJustGone, outOfSeason, seasonEnds } from "../../lib/season";
 
 export async function getStaticPaths() {
   const articles = await getCollection("articles");
@@ -53,7 +54,11 @@ const allArticles = (await getCollection("articles")).filter(
 // (most guides have no traffic yet) break the same way the homepage does:
 // most recently updated, then title, so the order is deliberate rather than
 // however getCollection happened to read the files off disk.
+const past = (slug: string) => outOfSeason(slug) || monthJustGone(slug);
 const sorted = [...allArticles].sort((a, b) => {
+  // A guide to a season or month that is over goes to the end, however well read it was.
+  const pastDiff = Number(past(a.id)) - Number(past(b.id));
+  if (pastDiff !== 0) return pastDiff;
   const scoreDiff = articleScore(b.id) - articleScore(a.id);
   if (scoreDiff !== 0) return scoreDiff;
   const updatedDiff =
@@ -96,7 +101,7 @@ const cardProps = (article: SiteArticle) => ({
       <div class="topic__group">
         <h2 class="topic__group-heading">In season</h2>
         <div class="grid grid--3">
-          {inSeason.map((article) => <ArticleCard {...cardProps(article)} />)}
+          {inSeason.map((article) => <ArticleCard {...cardProps(article)} seasonUntil={seasonEnds(article.id)} />)}
         </div>
       </div>
     )}

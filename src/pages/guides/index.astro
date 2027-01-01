@@ -6,10 +6,13 @@ import SectionHeading from "../../components/SectionHeading.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { activeSite } from "../../sites";
 import { categoryHref } from "../../lib/taxonomy";
+import { monthJustGone, outOfSeason } from "../../lib/season";
 
+const past = (slug: string) => outOfSeason(slug) || monthJustGone(slug);
 const articles = (await getCollection("articles"))
   .filter((article) => !article.data.draft && article.data.sites.includes(activeSite.id))
-  .sort((a, b) => a.data.category.localeCompare(b.data.category) || b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+  // A guide to a season or month that is over goes to the end of its topic.
+  .sort((a, b) => a.data.category.localeCompare(b.data.category) || Number(past(a.id)) - Number(past(b.id)) || b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
 const categories = Array.from(
   articles.reduce((groups, article) => {

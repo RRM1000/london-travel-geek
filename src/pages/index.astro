@@ -27,7 +27,7 @@ import SectionHeading from "../components/SectionHeading.astro";
 import PlannerBox from "../components/PlannerBox.astro";
 import NewsletterSignup from "../components/NewsletterSignup.astro";
 import { articleScore } from "../lib/pageAnalytics";
-import { outOfSeason } from "../lib/season";
+import { outOfSeason, seasonEnds } from "../lib/season";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { activeSite } from "../sites";
 import { categoryHref } from "../lib/taxonomy";
@@ -110,36 +110,45 @@ const CATEGORY_LINE: Record<string, string> = {
 const featuredCategories = Object.entries(FEATURED)
   .map(([label, slugs]) => {
     const inCategory = articles.filter((a) => a.data.category === label);
+    const current = inCategory.filter((a) => !outOfSeason(a.id));
     // Keep the hand-picked order. A slug that no longer exists is skipped
     // rather than rendering a hole, and the row backfills from the newest in
     // that category so it is never short.
     const picked = slugs
-      .map((slug) => inCategory.find((a) => a.id === slug))
+      .map((slug) => current.find((a) => a.id === slug))
       .filter((a): a is (typeof inCategory)[number] => Boolean(a));
-    const backfill = inCategory.filter((a) => !picked.includes(a));
+    const backfill = current.filter((a) => !picked.includes(a));
+    const items = [...picked, ...backfill].slice(0, 3);
+    // One card waits, hidden, for each whose season ends within days.
+    const waiting = [...picked, ...backfill].slice(3).filter((a) => !seasonEnds(a.id));
     return {
       label,
       count: inCategory.length,
-      items: [...picked, ...backfill].slice(0, 3),
+      items,
+      spares: waiting.slice(0, items.filter((a) => seasonEnds(a.id)).length),
     };
   })
   .filter((c) => c.items.length > 0);
 
 // Anything already shown in a row above must not reappear down here.
 const featuredIds = new Set(
-  featuredCategories.flatMap((c) => c.items.map((a) => a.id)),
+  featuredCategories.flatMap((c) => [...c.items, ...c.spares].map((a) => a.id)),
 );
-const latestArticles = articles.filter((a) => !featuredIds.has(a.id));
+const latestArticles = articles.filter((a) => !featuredIds.has(a.id) && !outOfSeason(a.id));
 // The most-read guides of the last 28 days, by the part of the title before the colon. Under the
 // hero, so a visitor sees what other readers came for.
 const shortTitle = (t: string) => t.split(/[:(,]| [-–] /)[0].replace(/^(The|A) /, "").replace(/ 20\d\d$/, "").trim();
 // A page whose season has passed (Black Friday in December) keeps its views for weeks; outOfSeason leaves it out.
-const popular = [...articles]
+const popularPool = [...articles]
   .filter((a) => !outOfSeason(a.id))
   .sort((a, b) => articleScore(b.id) - articleScore(a.id))
-  .map((a) => ({ href: `/articles/${a.id}/`, label: shortTitle(a.data.title) }))
-  .filter((a) => a.label.length <= 34)
-  .slice(0, 6);
+  .map((a) => ({ href: `/articles/${a.id}/`, label: shortTitle(a.data.title), until: seasonEnds(a.id), spare: false }))
+  .filter((a) => a.label.length <= 34);
+const popularTop = popularPool.slice(0, 6);
+const popular = [
+  ...popularTop,
+  ...popularPool.slice(6).filter((a) => !a.until).slice(0, popularTop.filter((a) => a.until).length).map((a) => ({ ...a, spare: true })),
+];
 const heroTitle =
   activeSite.id === "london"
     ? "A Geek's Guide to London."
@@ -301,9 +310,10 @@ const heroSlides = [
     primary: { href: "/guides/", label: "Explore all guides" },
     secondary: { href: "/articles/london-itineraries-by-days-and-interests/", label: "Plan your trip" },
     caption: "The Houses of Parliament and Westminster Bridge from the Thames",
+    until: undefined as string | undefined,
   },
   // Five guides after the site's own slide: few enough that the bar's segments can be clicked.
-  ...HERO_GUIDES.filter((g) => !g.months || g.months.includes(buildMonth)).slice(0, 5).flatMap((g) => {
+  ...HERO_GUIDES.filter((g) => (!g.months || g.months.includes(buildMonth)) && !outOfSeason(g.slug)).slice(0, 5).flatMap((g) => {
     const a = articles.find((x) => x.id === g.slug);
     if (!a?.data.heroImage) return [];
     const credit = a.data.heroImageCredit
@@ -319,6 +329,7 @@ const heroSlides = [
       primary: { href: g.href ?? `/articles/${a.id}/`, label: g.cta },
       secondary: allGuides,
       caption: credit,
+      until: seasonEnds(a.id),
     }];
   }),
 ];
@@ -329,7 +340,7 @@ const heroSlides = [
   <section class="hero" data-hero>
     <div class="hero__bg">
       {heroSlides.map((slide, i) => (
-        <div class:list={["hero__slide", { "is-active": i === 0 }]}>
+        <div class:list={["hero__slide", { "is-active": i === 0 }]} data-season-until={slide.until}>
           <Image
             src={slide.image}
             alt={i === 0 ? slide.alt : ""}
@@ -346,7 +357,7 @@ const heroSlides = [
     <div class="container hero__content">
       <div class="hero__stack">
         {heroSlides.map((slide, i) => (
-          <div class:list={["hero__copy", { "is-active": i === 0 }]} data-hero-copy>
+          <div class:list={["hero__copy", { "is-active": i === 0 }]} data-hero-copy data-season-until={slide.until}>
             {i === 0 ? <h1>{slide.title}</h1> : <p class="hero__title">{slide.title}</p>}
             <p class="hero__subtitle">{slide.text}</p>
             <div class="hero__actions">
@@ -360,7 +371,7 @@ const heroSlides = [
         {heroSlides.length > 1 && (
           <ol class="hero__steps" style={`--steps: ${heroSlides.length}`}>
             {heroSlides.map((slide, i) => (
-              <li>
+              <li data-season-until={slide.until}>
                 <button
                   type="button"
                   class:list={["hero__step", { "is-active": i === 0 }]}
@@ -375,7 +386,7 @@ const heroSlides = [
         )}
         <p class="hero__caption" data-hero-caption>{heroSlides[0].caption}</p>
         <template data-hero-captions>
-          {heroSlides.map((slide) => <span>{slide.caption}</span>)}
+          {heroSlides.map((slide) => <span data-until={slide.until}>{slide.caption}</span>)}
         </template>
       </div>
     </div>
@@ -392,8 +403,8 @@ const heroSlides = [
     </form>
     <div class="find__popular">
       <p>Popular this month</p>
-      <ul>
-        {popular.map((p) => <li><a href={p.href}>{p.label}</a></li>)}
+      <ul data-season-list>
+        {popular.map((p) => <li data-season-until={p.until} data-season-spare={p.spare ? "" : undefined} hidden={p.spare || undefined}><a href={p.href}>{p.label}</a></li>)}
       </ul>
     </div>
   </div>
@@ -479,14 +490,16 @@ const heroSlides = [
           href={categoryHref(category.label)}
           linkLabel={`All ${category.count} ${CATEGORY_NOUN[category.label] ?? category.label.toLowerCase()} guides`}
         />
-        <div class="grid grid--3">
-          {category.items.map((article) => (
+        <div class="grid grid--3" data-season-list>
+          {[...category.items, ...category.spares].map((article, i) => (
             <ArticleCard
               title={article.data.title}
               description={article.data.description}
               href={`/articles/${article.id}/`}
               image={article.data.heroImage}
               imageAlt={article.data.heroImageAlt}
+              seasonUntil={seasonEnds(article.id)}
+              spare={i >= category.items.length}
             />
           ))}
         </div>
@@ -658,9 +671,11 @@ const heroSlides = [
   const copies = hero ? [...hero.querySelectorAll<HTMLElement>("[data-hero-copy]")] : [];
   const steps = hero ? [...hero.querySelectorAll<HTMLButtonElement>(".hero__step")] : [];
   const caption = hero?.querySelector<HTMLElement>("[data-hero-caption]");
-  const captions = [...(hero?.querySelector<HTMLTemplateElement>("[data-hero-captions]")?.content.children ?? [])].map(
-    (el) => el.textContent ?? "",
-  );
+  // BaseLayout's script has already taken out the slides whose season is over; their captions sit in a template.
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" });
+  const captions = [...(hero?.querySelector<HTMLTemplateElement>("[data-hero-captions]")?.content.children ?? [])]
+    .filter((el) => (el.getAttribute("data-until") ?? today) >= today)
+    .map((el) => el.textContent ?? "");
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let current = 0;
   let timer: number | undefined;
@@ -697,7 +712,8 @@ const heroSlides = [
 
   if (slides.length > 1) {
     document.documentElement.style.setProperty("--hero-show", `${SHOW_MS}ms`);
-    steps.forEach((step) => step.addEventListener("click", () => show(Number(step.dataset.step))));
+    steps.forEach((step, i) => step.addEventListener("click", () => show(i)));
+    steps[0]?.closest("ol")?.style.setProperty("--steps", String(steps.length));
     schedule();
     // Once the hero has scrolled away, stop it: a slow computer was redrawing it unseen.
     new IntersectionObserver(([entry]) => {

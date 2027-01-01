@@ -22,6 +22,7 @@ import heroImage from "../../assets/articles/best-live-music-venues-london/royal
 import listingsJson from "../../data/listings.json";
 import { LABEL, addDays, upcoming, listHtml, firstRunDayOf, type Listings } from "../../lib/whats-on";
 import { withExhibitions } from "../../lib/exhibitions";
+import { seasonEnds, seasonOver } from "../../lib/season";
 import "../../styles/whats-on.css";
 
 // The exhibitions and conventions from events.json (MCM Comic Con, New
@@ -187,16 +188,16 @@ import { EVENTS_EMAIL } from "../../lib/remark-submit-event.mjs";
     <h2 id="plan-the-night">Plan the night</h2>
     <ul>
       <li><a href="/whats-on/on-sale/">Tickets going on sale soon</a>, by the day they are released</li>
-      <li><a href="/articles/christmas-shows-london/">Christmas shows and pantomimes</a>, with dates, prices and age guidance</li>
-      <li><a href="/articles/chinese-new-year-london/">Chinese New Year in London 2027</a>: the parade, Chinatown and where to eat</li>
-      <li><a href="/articles/valentines-day-london/">Valentine's Day in London 2027</a>: where to book, the views and the cruises</li>
+      {!seasonOver("christmas-shows-london") && <li data-season-until={seasonEnds("christmas-shows-london")}><a href="/articles/christmas-shows-london/">Christmas shows and pantomimes</a>, with dates, prices and age guidance</li>}
+      {!seasonOver("chinese-new-year-london") && <li data-season-until={seasonEnds("chinese-new-year-london")}><a href="/articles/chinese-new-year-london/">Chinese New Year in London 2027</a>: the parade, Chinatown and where to eat</li>}
+      {!seasonOver("valentines-day-london") && <li data-season-until={seasonEnds("valentines-day-london")}><a href="/articles/valentines-day-london/">Valentine's Day in London 2027</a>: where to book, the views and the cruises</li>}
       <li><a href="/articles/six-nations-london/">Where to watch the Six Nations in London 2027</a>: every kick-off time and the pubs showing the matches</li>
-      <li><a href="/articles/st-patricks-day-london/">St Patrick's Day in London 2027</a>: the parade, the free festival and the Irish pubs</li>
-      <li><a href="/articles/easter-in-london/">Easter in London 2027</a>: egg hunts, Easter services and what shuts on Easter Sunday</li>
-      <li><a href="/articles/boat-race-london-guide/">The Boat Race 2027</a>: where to stand from Putney to Mortlake, and the riverside pubs</li>
-      <li><a href="/articles/chelsea-flower-show-guide/">Chelsea Flower Show 2027</a>: the ticket types, which day to pick and the free flower displays outside</li>
-      <li><a href="/articles/pride-in-london-guide/">Pride in London 2027</a>: the parade route, the free stages and which stations to use</li>
-      <li><a href="/articles/trooping-the-colour-london/">Trooping the Colour 2027</a>: the dates, the ticket ballot and where to stand for free</li>
+      {!seasonOver("st-patricks-day-london") && <li data-season-until={seasonEnds("st-patricks-day-london")}><a href="/articles/st-patricks-day-london/">St Patrick's Day in London 2027</a>: the parade, the free festival and the Irish pubs</li>}
+      {!seasonOver("easter-in-london") && <li data-season-until={seasonEnds("easter-in-london")}><a href="/articles/easter-in-london/">Easter in London 2027</a>: egg hunts, Easter services and what shuts on Easter Sunday</li>}
+      {!seasonOver("boat-race-london-guide") && <li data-season-until={seasonEnds("boat-race-london-guide")}><a href="/articles/boat-race-london-guide/">The Boat Race 2027</a>: where to stand from Putney to Mortlake, and the riverside pubs</li>}
+      {!seasonOver("chelsea-flower-show-guide") && <li data-season-until={seasonEnds("chelsea-flower-show-guide")}><a href="/articles/chelsea-flower-show-guide/">Chelsea Flower Show 2027</a>: the ticket types, which day to pick and the free flower displays outside</li>}
+      {!seasonOver("pride-in-london-guide") && <li data-season-until={seasonEnds("pride-in-london-guide")}><a href="/articles/pride-in-london-guide/">Pride in London 2027</a>: the parade route, the free stages and which stations to use</li>}
+      {!seasonOver("trooping-the-colour-london") && <li data-season-until={seasonEnds("trooping-the-colour-london")}><a href="/articles/trooping-the-colour-london/">Trooping the Colour 2027</a>: the dates, the ticket ballot and where to stand for free</li>}
       <li>London in <a href="/articles/things-to-do-in-london-in-may/">May</a>, <a href="/articles/things-to-do-in-london-in-june/">June</a>, <a href="/articles/things-to-do-in-london-in-july/">July</a> and <a href="/articles/things-to-do-in-london-in-august/">August</a>: what is on in each month, and what to book first</li>
       <li><a href="/articles/london-music-festivals-2027/">London music festivals 2027</a>: the dates already set, and the ones a train ride away</li>
       <li><a href="/articles/london-concerts-2027/">London concerts 2027</a>: the stadium, park and arena gigs announced so far</li>

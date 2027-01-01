@@ -813,3 +813,6 @@ html.wwmap-full-open, html.wwmap-full-open body { overflow: hidden; }
   .wwmap__chips::-webkit-scrollbar { display: none; }
   .wwmap__btn { font-size: 0.75rem; padding: 0.3rem 0.6rem; }
 }
+
+/* A guide waiting for a seasonal one in the same row to go (see the end of BaseLayout.astro). */
+[data-season-spare] { display: none !important; }

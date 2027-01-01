@@ -91,9 +91,9 @@ export const londonSite: SiteConfig = {
           // October and the best ones sell out, so surfacing it the month
           // before is the useful moment, not the month of.
           { label: "Bonfire Night", href: "/articles/bonfire-night-london/", months: [9, 10, 11], until: [11, 5] },
-          { label: "Christmas in London", href: "/articles/christmas-in-london/", months: [10, 11, 12] },
+          { label: "Christmas in London", href: "/articles/christmas-in-london/", months: [10, 11, 12, 1], until: [1, 3] },
           { label: "Christmas markets", href: "/articles/christmas-markets-london/", months: [11, 12] },
-          { label: "Winter Wonderland", href: "/articles/hyde-park-winter-wonderland/", months: [10, 11, 12, 1] },
+          { label: "Winter Wonderland", href: "/articles/hyde-park-winter-wonderland/", months: [10, 11, 12, 1], until: [1, 3] },
           // Fifth in November, so it waits behind the four above; in December
           // Black Friday has gone and it moves up ahead of London in the rain.
           { label: "New Year's Eve", href: "/articles/new-years-eve-london/", months: [11, 12] },

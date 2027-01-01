@@ -13,6 +13,10 @@ interface Props {
   imageAlt?: string;
   /** What the image panel shows when there is no photo; defaults to the label's first two letters. */
   monogram?: string;
+  /** The guide's last day in season: BaseLayout's script takes the card off the page the day after. */
+  seasonUntil?: string;
+  /** Hidden until a card whose season has ended leaves the same row. */
+  spare?: boolean;
 }
 
 const {
@@ -24,12 +28,14 @@ const {
   image,
   imageAlt = "",
   monogram,
+  seasonUntil,
+  spare = false,
 } = Astro.props;
 
 const TagElement = empty ? "div" : "a";
 ---
 
-<TagElement class:list={["article-card", { slot: empty }]} href={empty ? undefined : href}>
+<TagElement class:list={["article-card", { slot: empty }]} href={empty ? undefined : href} data-season-until={seasonUntil} data-season-spare={spare ? "" : undefined} hidden={spare || undefined}>
   <div class="article-card__image" aria-hidden={image ? undefined : "true"}>
     {image ? (
       <Image

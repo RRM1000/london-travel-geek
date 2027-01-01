@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import type { SiteConfig, NavigationChild } from "../sites";
 import SiteLogo from "./SiteLogo.astro";
+import { endsSoon } from "../lib/season";
 
 import eatImage from "../assets/articles/eat-in-london-guide/eat-in-london-guide.jpg";
 import areasImage from "../assets/articles/best-areas-to-visit-london/best-areas-to-visit-london.jpg";
@@ -67,8 +68,27 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
       !(c.until && month === c.until[0] && day > c.until[1]),
   );
   return hits.length
-    ? hits.slice(0, RAIL_MAX)
-    : (item.seasonalFallback ?? []).slice(0, RAIL_MAX);
+    ? hits
+    : (item.seasonalFallback ?? []);
+};
+// The last day a link belongs in the rail, if that is days away: BaseLayout's script drops it the day after
+// and shows the next one waiting, so the season turns over on its date and not at the next build.
+const railEnds = (c: NavigationChild): string | undefined => {
+  const pad = (n: number) => String(n).padStart(2, "0");
+  if (c.until && c.until[0] === month) return endsSoon(`${pad(month)}-${pad(c.until[1])}`);
+  const next = (month % 12) + 1;
+  if (!c.months || c.months.includes(next)) return undefined;
+  return endsSoon(`${pad(month)}-${new Date(today.getFullYear(), month, 0).getDate()}`);
+};
+const rail = (children: NavigationChild[]) => {
+  const shown = children.slice(0, RAIL_MAX).map((child) => ({ child, until: railEnds(child), spare: false }));
+  const leaving = shown.filter((s) => s.until).length;
+  const waiting = children
+    .slice(RAIL_MAX)
+    .filter((child) => !railEnds(child))
+    .slice(0, leaving)
+    .map((child) => ({ child, until: undefined, spare: true }));
+  return [...shown, ...waiting];
 };
 ---
 
@@ -150,9 +170,9 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
                           <div class="mega-panel__seasonal">
                             <p class="mega-panel__seasonal-title">{item.secondary.title}</p>
-                            <ul>
-                              {seasonal.map((child) => (
-                                <li>
+                            <ul data-season-list>
+                              {rail(seasonal).map(({ child, until, spare }) => (
+                                <li data-season-until={until} data-season-spare={spare ? "" : undefined} hidden={spare || undefined}>
                                   <a href={child.href} aria-current={isCurrent(child.href) ? "page" : undefined}>
                                     {child.label}
                                   </a>
@@ -284,9 +304,9 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
                     {seasonal.length > 0 && item.secondary && (
                       <>
                         <p class="mobile-nav__sub-title">{item.secondary.title}</p>
-                        <ul>
-                          {seasonal.map((child) => (
-                            <li>
+                        <ul data-season-list>
+                          {rail(seasonal).map(({ child, until, spare }) => (
+                            <li data-season-until={until} data-season-spare={spare ? "" : undefined} hidden={spare || undefined}>
                               <a href={child.href} aria-current={isCurrent(child.href) ? "page" : undefined}>
                                 {child.label}
                               </a>
