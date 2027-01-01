@@ -100,7 +100,7 @@ The national chain, and the one two YouTube channels filmed: big centres with ar
 ![Bowling lanes 9 to 12 at Rowans in Finsbury Park, with pins lit purple under a blue-green projected wall](../../assets/articles/bowling-london/rowans.jpg)
 *Rowans, Finsbury Park. Photo: Tom Page, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)*
 
-Two floors of 24 lanes, 13 pool tables, karaoke booths and a dance floor, open until 12.30am Sunday to Thursday and **2.30am on Fridays and Saturdays**. An adult game is £9 before 6pm Monday to Friday, £10.20 on Monday to Thursday evenings, £11.50 on Friday and Saturday evenings and £11 on weekend days, including £1 shoe hire; children 12 and under get 50p off (13 December 2026). On top comes an **admission fee of £1, or £5 after 7pm on Fridays and Saturdays**. **Only over-21s, with photo ID, are admitted after 7pm on Fridays and Saturdays**, and under-18s must leave by 10pm on other nights.
+Two floors of 24 lanes, 14 pool tables, karaoke booths and a dance floor, open until 12.30am Sunday to Thursday and **2.30am on Fridays and Saturdays**. An adult game is £9 before 6pm Monday to Friday, £10.20 on Monday to Thursday evenings, £11.50 on Friday and Saturday evenings and £11 on weekend days, including £1 shoe hire; children 12 and under get 50p off (13 December 2026). On top comes an **admission fee of £1, or £5 after 7pm on Fridays and Saturdays**. **Only over-21s, with photo ID, are admitted after 7pm on Fridays and Saturdays**, and under-18s must leave by 10pm on other nights.
 
 ## Discobowl Lewisham
 

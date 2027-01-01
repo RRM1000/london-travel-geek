@@ -209,7 +209,7 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 
 ### Masters snooker — Alexandra Palace, 10 to 17 January
 
-**The Masters is invitation-only, for the world's top 16 ranked players, in the West Hall**, with doors at 11.30am and a crowd of just over 2,000. It has been at Alexandra Palace since 2012. Under-16s must be with an adult over 21. Tickets are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/johnstones-paint-masters-snooker-2027/).
+**The Masters is invitation-only, for the world's top 16 ranked players, in the West Hall**, with doors at 11.30am and a crowd of just over 2,000. It has been at Alexandra Palace since 2012. Under-16s must be with an adult over 21. Tickets are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/johnstones-paint-masters-snooker-2027/). To play afterwards, see [where to play pool and snooker in London](/articles/pool-and-snooker-london/).
 
 ### FA Cup third round — Saturday 9 January
 

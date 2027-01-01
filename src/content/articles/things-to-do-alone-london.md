@@ -241,6 +241,8 @@ Pinball and retro cabinets need no second player either: see [the best arcades i
 
 ---
 
+**A table to practise on** needs no opponent either: [Shades in Deptford](/articles/pool-and-snooker-london/#shades-deptford) lets members play alone at half price on its snooker and American pool tables.
+
 ## The river on your own
 
 **The Uber Boat by Thames Clippers is a commuter service, not a tour**, so you can sit at the back with the river going past and nobody narrating. Westminster to Greenwich takes in the Tower, Canary Wharf and the Cutty Sark. **Pay before boarding**: online and app fares are cheaper than at the pier, Oyster and contactless work, and the TfL daily cap doesn't apply. [Thames Clippers' ticket page](https://www.thamesclippers.com/plan-your-journey/ticket-information) has the fares. Our [river boat guide](/articles/how-to-use-london-river-boats/) explains the routes, and [Thames river cruises](/articles/thames-river-cruises-london/) covers the sightseeing boats.
