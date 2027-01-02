@@ -5,7 +5,7 @@ description: "Where to eat well in London on a budget — a £3.95 pizza in Fitz
 heroImage: "../../assets/articles/cheap-eats-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Street food counters in Camden Market, including a focaccia stall and a burrito stall"
 publishedAt: 2026-08-27
-updatedAt: 2026-12-17
+updatedAt: 2027-01-02
 lastFullCheck: 2026-12-01
 reviewBy: 2027-03-01
 sites: [london]
@@ -459,14 +459,14 @@ The **big plate chicken** is a Xinjiang stew of chicken on the bone with potato 
 
 ### Marie's Café, Waterloo
 
-*£ · 90 Lower Marsh · BYO, £1 corkage*
+*£ · 90 Lower Marsh · BYO, £2 corkage*
 
 ```venue-card
 What to order: Pad thai, or an English breakfast
 Price: Pad thai £6.50, stir-fries from £5.50
 Opening times: Mon–Fri 7am to 10.30pm, Sat 7am to 4pm and 5pm to 10.30pm
 Closed: Sunday
-Good to know: Bring your own bottle, £1 corkage a head
+Good to know: Bring your own bottle, £2 corkage a head
 Where: 90 Lower Marsh
 Button: Visit the website | https://mariescafe.has.restaurant/
 ```

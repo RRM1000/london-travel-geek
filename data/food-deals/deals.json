@@ -566,6 +566,23 @@
   }
  },
  {
+  "name": "Frankie & Benny's",
+  "slug": null,
+  "site": "https://www.frankieandbennys.com/",
+  "type": "all-you-can-eat",
+  "offer": "90 minutes of bottomless pizza, pasta and sides",
+  "price": "£15 per person",
+  "days": "Daily, 5 to 28 January 2027",
+  "times": null,
+  "conditions": "A code for each person; the whole table takes part; drinks are extra; may not run on event days",
+  "branches": "Covent Garden, The O2 and Wembley",
+  "startDate": "2027-01-05",
+  "endDate": "2027-01-28",
+  "sourceUrl": "https://www.frankieandbennys.com/offers",
+  "checked": "2027-01-01",
+  "quote": "get BOTTOMLESS pizza, pasta & sides for 90 minutes for just £15pp"
+ },
+ {
   "name": "Grand Rasoi/Grand Chai",
   "slug": null,
   "site": "https://www.grandrasoi-e1.co.uk/",
@@ -580,6 +597,23 @@
   "sourceUrl": "https://www.grandrasoi-e1.co.uk/buffet",
   "checked": "2026-12-02",
   "quote": "Adults - £16.95 per head Children aged 4 to 11 - £8.95 per head"
+ },
+ {
+  "name": "Heavenly Desserts",
+  "slug": "brand-heavenlydesserts",
+  "site": "https://www.heavenlydesserts.co.uk/",
+  "type": "all-you-can-eat",
+  "offer": "Unlimited pancakes in five flavours for £7",
+  "price": "£7",
+  "days": null,
+  "times": "No time limit",
+  "conditions": null,
+  "branches": "Ealing",
+  "endDate": null,
+  "sourceUrl": "https://www.heavenlydesserts.co.uk/blog",
+  "checked": "2027-01-02",
+  "quote": "5 flavours. Unlimited pancakes. Unlimited time. Just £7!",
+  "area": "Ealing"
  },
  {
   "name": "Highyaki",
@@ -1529,6 +1563,22 @@
   }
  },
  {
+  "name": "Abokado",
+  "slug": null,
+  "site": "https://abokado.com/",
+  "type": "app-reward",
+  "offer": "Stamps in the free app: coffee at 3, gyoza at 5 and a meal worth up to £10 at 7",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "App members also get 2-for-1 coffee 10am–12pm and 2pm–4pm",
+  "branches": "London branches",
+  "endDate": null,
+  "sourceUrl": "https://abokado.com/club",
+  "checked": "2027-01-02",
+  "quote": "Two coffees for the price of one, 10am–12pm and 2pm–4pm."
+ },
+ {
   "name": "Angler",
   "slug": "angler-moorgate",
   "site": "https://anglerrestaurant.com/",
@@ -1697,6 +1747,24 @@
   "quote": "You'll receive un petit cadeau, a small gift, just for downloading our app from the Apple or Google Play store."
  },
  {
+  "name": "Bridge Baker",
+  "slug": null,
+  "site": "https://www.bridgebaker.co.uk/",
+  "type": "app-reward",
+  "offer": "Points ladder: free pastry at 150 points, coffee and cake at 450, pizza at 900",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "3 points for every £1; rewards expire after 90 days",
+  "branches": "Fulham",
+  "endDate": null,
+  "sourceUrl": "https://www.bridgebaker.co.uk/rewards/",
+  "checked": "2027-01-02",
+  "quote": "Earn 3 points for every £1 you spend, online and in store.",
+  "placeId": 88633,
+  "area": "Fulham"
+ },
+ {
   "name": "Bubble Magik",
   "slug": "bubble-magik-ealing",
   "site": "https://bubblemagik.com/",
@@ -1779,6 +1847,23 @@
   "sourceUrl": "https://www.cocodimama.co.uk/club-coco",
   "checked": "2026-11-12",
   "quote": "Earn nine stamps and you can choose your reward."
+ },
+ {
+  "name": "Coffecinno",
+  "slug": null,
+  "site": "https://coffecinno.co.uk/",
+  "type": "app-reward",
+  "offer": "A free drink of any size for every 7 points",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": null,
+  "branches": "South Ruislip",
+  "endDate": null,
+  "sourceUrl": "https://coffecinno.co.uk/",
+  "checked": "2027-01-02",
+  "quote": "7 points = 1 free drink (any size, any drink).",
+  "placeId": 108822
  },
  {
   "name": "Costa",
@@ -2287,6 +2372,22 @@
   }
  },
  {
+  "name": "Mooboo",
+  "slug": "mooboo",
+  "site": "https://www.mooboo.co/",
+  "type": "app-reward",
+  "offer": "A free bubble tea for every 8 points, one point a drink",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Scan the app before you pay; the free drink is worth up to £5.20",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.mooboo.co/mooboo-app/",
+  "checked": "2027-01-02",
+  "quote": "Every drink you buy is a point, and 8 points gets you a free drink."
+ },
+ {
   "name": "Nando's",
   "slug": null,
   "site": "https://www.nandos.co.uk/",
@@ -2509,6 +2610,22 @@
   "quote": "Earn 10 Stars for every £1 spent. Redeem for as little as 150 Stars across a bigger range"
  },
  {
+  "name": "SushiDog",
+  "slug": null,
+  "site": "https://www.sushidog.co.uk/",
+  "type": "app-reward",
+  "offer": "Free tater tots or miso soup on your first visit, and 10 points for every £1",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Join SushiDog Pack and scan the loyalty card",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.sushidog.co.uk/loyalty",
+  "checked": "2027-01-02",
+  "quote": "Every £1 spent adds 10 points to your account."
+ },
+ {
   "name": "TGI Fridays",
   "slug": null,
   "site": "https://www.tgifridays.co.uk/",
@@ -2601,6 +2718,24 @@
     ]
    }
   }
+ },
+ {
+  "name": "The Royal Chilli",
+  "slug": null,
+  "site": "https://theroyalchilli.com/",
+  "type": "app-reward",
+  "offer": "20% off a dine-in bill for joining the free Rewards Club",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "From the day after you join, for 30 days; over-16s",
+  "branches": "Kingsley Road, Hounslow",
+  "endDate": null,
+  "sourceUrl": "https://theroyalchilli.com/rewards-terms",
+  "checked": "2027-01-02",
+  "quote": "New members receive a voucher for 20% off a dine-in bill (up to £20 off).",
+  "placeId": 115088,
+  "area": "Hounslow"
  },
  {
   "name": "TOKii",
@@ -2710,6 +2845,32 @@
      "[Wagamama](https://www.wagamama.com/soul-club)",
      "A birthday gift",
      "Soul Club app. All branches"
+    ]
+   }
+  }
+ },
+ {
+  "name": "Wahaca",
+  "slug": null,
+  "site": "https://www.wahaca.co.uk/",
+  "type": "app-reward",
+  "offer": "A free plate of tacos for joining Casa Wahaca",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Free to join by email",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.wahaca.co.uk/casa-wahaca/",
+  "checked": "2027-01-02",
+  "quote": "to welcome you to Casa Wahaca, choose a plate of tacos to enjoy, on the house.",
+  "show": {
+   "food-deals-london#a-reward-for-joining": {
+    "pos": -1,
+    "cells": [
+     "[Wahaca](https://www.wahaca.co.uk/casa-wahaca/)",
+     "A free plate of tacos",
+     "Join Casa Wahaca by email. All branches"
     ]
    }
   }
@@ -2871,6 +3032,33 @@
   "offer": "Costa Club members get a free treat from the sweet counter on their birthday.",
   "conditions": "Needs a date of birth on your account and marketing opt-in; redeem up to seven days after your birthday, no purchase needed.",
   "quote": "we’ll add a reward for a free treat from our sweet counter to your account in time for your birthday"
+ },
+ {
+  "name": "Cosy Club",
+  "slug": null,
+  "site": "https://cosyclub.co.uk/",
+  "type": "birthday",
+  "offer": "Your first drink free if your birthday is in January",
+  "price": null,
+  "days": "January 2027",
+  "times": null,
+  "conditions": "Say it is your birthday when you book",
+  "branches": "All branches, including Westfield Stratford City",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://cosyclub.co.uk/january/",
+  "checked": "2027-01-01",
+  "quote": "just let us know it’s your birthday when you book and your first drink is on us.",
+  "show": {
+   "birthday-freebies-london#deals": {
+    "pos": 0.5,
+    "cells": [
+     "[Cosy Club](https://cosyclub.co.uk/january/)",
+     "A free first drink, for January birthdays",
+     "Say it is your birthday when you book. All branches, including Westfield Stratford City"
+    ]
+   }
+  }
  },
  {
   "name": "DAIU (birthday)",
@@ -3059,6 +3247,32 @@
   "sourceUrl": "https://www.starbucks.co.uk/",
   "checked": "2026-11-12",
   "quote": "Gold members get free extras on the house, plus a free drink on your birthday"
+ },
+ {
+  "name": "Wahaca",
+  "slug": null,
+  "site": "https://www.wahaca.co.uk/",
+  "type": "birthday",
+  "offer": "A free first round of birthday margaritas, one for everyone at the table",
+  "price": null,
+  "days": "Your birthday",
+  "times": null,
+  "conditions": "Join Casa Wahaca with your date of birth",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.wahaca.co.uk/casa-wahaca/",
+  "checked": "2027-01-02",
+  "quote": "Your first round of birthday margaritas will be on us, that's right - one for everyone at the table!",
+  "show": {
+   "birthday-freebies-london#deals": {
+    "pos": -1,
+    "cells": [
+     "[Wahaca](https://www.wahaca.co.uk/casa-wahaca/)",
+     "A round of margaritas, one for everyone at the table",
+     "Join Casa Wahaca with your date of birth"
+    ]
+   }
+  }
  },
  {
   "name": "Albert's Schloss",
@@ -3371,6 +3585,35 @@
   }
  },
  {
+  "name": "Barge East",
+  "slug": "barge-east",
+  "site": "https://www.bargeeast.com/",
+  "type": "bottomless",
+  "offer": "Bottomless drinks with brunch or lunch: 90 minutes, up to six drinks each",
+  "price": "Classic +£15pp; Premium +£25pp, on top of food",
+  "days": "Saturday",
+  "times": "lunch",
+  "conditions": "Priced in addition to food; the whole table takes the same package; one drink per person per order; over-18s only",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.bargeeast.com/bottomless-drinks",
+  "checked": "2026-12-21",
+  "quote": "Each package lasts 90 minutes, with up to six drinks per person.",
+  "show": {
+   "bottomless-brunch-london#every-price-side-by-side": {
+    "pos": 35,
+    "cells": [
+     "**Barge East**",
+     "Hackney Wick",
+     "£49",
+     "90",
+     "£0.54",
+     "Starter and main, Saturdays"
+    ]
+   }
+  }
+ },
+ {
   "name": "Barrio",
   "slug": null,
   "site": null,
@@ -3396,35 +3639,6 @@
      "90",
      "£0.33",
      "1 sharing birdcage per 2"
-    ]
-   }
-  }
- },
- {
-  "name": "Barge East",
-  "slug": "barge-east",
-  "site": "https://www.bargeeast.com/",
-  "type": "bottomless",
-  "offer": "Bottomless drinks with brunch or lunch: 90 minutes, up to six drinks each",
-  "price": "Classic +£15pp; Premium +£25pp, on top of food",
-  "days": "Saturday",
-  "times": "lunch",
-  "conditions": "Priced in addition to food; the whole table takes the same package; one drink per person per order; over-18s only",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.bargeeast.com/bottomless-drinks",
-  "checked": "2026-12-21",
-  "quote": "Each package lasts 90 minutes, with up to six drinks per person.",
-  "show": {
-   "bottomless-brunch-london#every-price-side-by-side": {
-    "pos": 35,
-    "cells": [
-     "**Barge East**",
-     "Hackney Wick",
-     "£49",
-     "90",
-     "£0.54",
-     "Starter and main, Saturdays"
     ]
    }
   }
@@ -4360,6 +4574,23 @@
   }
  },
  {
+  "name": "Megan's",
+  "slug": null,
+  "site": "https://megans.co.uk/",
+  "type": "bottomless",
+  "offer": "January bottomless: 90 minutes of cocktails, bubbles and beer for £20.27 instead of £25",
+  "price": "£20.27 per person",
+  "days": "daily, from 1 January 2027",
+  "times": "all day",
+  "conditions": null,
+  "branches": "all",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://megans.co.uk/offers/20-27-bottomless/",
+  "checked": "2027-01-01",
+  "quote": "Enjoy classic bottomless cocktails, bubbles & beer for just £20.27pp at Megan's throughout January. Any day, all day, at every Megan's."
+ },
+ {
   "name": "Mr Bao",
   "slug": "mr-bao",
   "site": "https://mrbao.co.uk/",
@@ -4782,6 +5013,23 @@
   "quote": "Go bottomless: 2 Courses for £30, 3 Courses for £35. Includes unlimited Prosecco for 2hrs)"
  },
  {
+  "name": "Santo Remedio",
+  "slug": "santo-remedio",
+  "site": "https://www.santoremedio.co.uk/",
+  "type": "bottomless",
+  "offer": "90 minutes of bottomless margaritas, cava, wine, sangria or beer for £30 on top of brunch",
+  "price": "£30",
+  "days": "Friday to Sunday",
+  "times": "12pm–4pm",
+  "conditions": "Order any two dishes as well",
+  "branches": "Shoreditch",
+  "endDate": null,
+  "sourceUrl": "https://www.santoremedio.co.uk/menu-shoreditch",
+  "checked": "2027-01-02",
+  "quote": "You have the option to make brunch bottomless with a £30pp supplement",
+  "area": "Shoreditch"
+ },
+ {
   "name": "Shuffle Club, Side Hustle Kitchen",
   "slug": null,
   "site": "https://shuffleclub.com/",
@@ -4916,6 +5164,24 @@
     ]
    }
   }
+ },
+ {
+  "name": "Sycamore, Middle Eight Hotel",
+  "slug": null,
+  "site": "https://www.middleeight.com/",
+  "type": "bottomless",
+  "offer": "Unlimited pasta, bottomless prosecco or Aperol spritz and a tiramisu for £45",
+  "price": "£45",
+  "days": "Saturday",
+  "times": "12pm–3pm",
+  "conditions": null,
+  "branches": "Covent Garden",
+  "endDate": null,
+  "sourceUrl": "https://www.middleeight.com/eat-and-drink/bottomless-pasta-brunch/",
+  "checked": "2027-01-02",
+  "quote": "Enjoy unlimited servings of six Italian pasta dishes, accompanied by bottomless Prosecco or Aperol Spritz, and a classic tiramisu to finish.",
+  "placeId": 36634,
+  "area": "Covent Garden"
  },
  {
   "name": "Tap on the Line",
@@ -5083,6 +5349,24 @@
   }
  },
  {
+  "name": "The Broadcaster",
+  "slug": null,
+  "site": "https://www.thebroadcaster.co.uk/",
+  "type": "bottomless",
+  "offer": "Free-flowing prosecco or mimosas with any main course from £24",
+  "price": "from £24",
+  "days": "Saturday and Sunday",
+  "times": "12pm–2pm",
+  "conditions": null,
+  "branches": "White City",
+  "endDate": null,
+  "sourceUrl": "https://www.thebroadcaster.co.uk/whats-on",
+  "checked": "2027-01-02",
+  "quote": "order any main course and free-flowing Prosecco or mimosas from £24pp is yours for the taking.",
+  "placeId": 89199,
+  "area": "White City"
+ },
+ {
   "name": "The Gun",
   "slug": "the-gun",
   "site": "https://www.thegundocklands.com/?utm_source=googlemybusiness&utm_medium=organic&utm_campaign=yext&utm_content=P194&y_source=1_MTIyMzcxOTMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
@@ -5097,6 +5381,42 @@
   "sourceUrl": "https://www.thegundocklands.com/whats-on/bottomless-sunday-roast",
   "checked": "2026-11-22",
   "quote": "Order an a la carte main and get bottomless wine on us!"
+ },
+ {
+  "name": "The Last Talisman",
+  "slug": null,
+  "site": "https://thelasttalisman.com/",
+  "type": "bottomless",
+  "offer": "90 minutes of bottomless drinks with a main: beer, wine and bubbles £35, or cocktails £40",
+  "price": "£35 / £40",
+  "days": "Saturday",
+  "times": "12pm–3pm",
+  "conditions": null,
+  "branches": "Bermondsey Street",
+  "endDate": null,
+  "sourceUrl": "https://thelasttalisman.com/",
+  "checked": "2027-01-02",
+  "quote": "Choose bottomless beer, wine and bubbles for £35, or go bottomless on cocktails for £40.",
+  "placeId": 173655,
+  "area": "Bermondsey"
+ },
+ {
+  "name": "The Little Orange Door",
+  "slug": null,
+  "site": "https://www.thelittleorangedoor.co.uk/",
+  "type": "bottomless",
+  "offer": "90 minutes of bottomless drinks for £23.50 on top of a brunch dish",
+  "price": "£23.50",
+  "days": "Saturday",
+  "times": "last bookings 3.30pm",
+  "conditions": "Food is charged separately; group brunch with food and drinks is £38.50",
+  "branches": "Clapham",
+  "endDate": null,
+  "sourceUrl": "https://www.thelittleorangedoor.co.uk/bottomless-prosecco-brunch-clapham-1",
+  "checked": "2027-01-02",
+  "quote": "Purchase any brunch dish and add 1.5 hours of bottomless drinks for £23.5pp per person on top (Food Charged Separately)",
+  "placeId": 137884,
+  "area": "Clapham"
  },
  {
   "name": "The Little Yellow Door Limited",
@@ -5600,6 +5920,24 @@
   "quote": "BYOB ( BRING YOUR OWN BOTTLE)"
  },
  {
+  "name": "Jaflong Tandoori",
+  "slug": null,
+  "site": "https://www.jaflongtandoori.com/",
+  "type": "byo",
+  "offer": "Bring your own bottle with no corkage charge",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Tables are kept for 90 minutes",
+  "branches": "Ham, near Richmond",
+  "endDate": null,
+  "sourceUrl": "https://www.jaflongtandoori.com/",
+  "checked": "2027-01-02",
+  "quote": "Bring your own bottle, with no corkage charge.",
+  "placeId": 168066,
+  "area": "Richmond"
+ },
+ {
   "name": "Kaosarn",
   "slug": null,
   "site": "https://www.kaosarnlondon.co.uk/",
@@ -5679,22 +6017,22 @@
   "slug": "maries-cafe",
   "site": "https://mariescafe.has.restaurant/",
   "type": "byo",
-  "offer": "Bring your own alcohol for £1 corkage per person",
-  "price": "£1 per person corkage",
+  "offer": "Bring your own alcohol for £2 corkage per person",
+  "price": "£2 per person corkage",
   "days": null,
   "times": null,
   "conditions": null,
   "branches": "all",
   "endDate": null,
   "sourceUrl": "https://mariescafe.has.restaurant/menu/",
-  "checked": "2026-11-11",
-  "quote": "Feel free to bring your own alcoholic beverages - a corkage charge of £1 per person is applied",
+  "checked": "2027-01-02",
+  "quote": "Maries welcomes you to bring your own alcoholic drinks – a corkage charge of £2.00 per person applies.",
   "show": {
    "food-deals-london#bring-your-own-bottle": {
     "pos": 4,
     "cells": [
      "[Marie's Café](https://mariescafe.has.restaurant/menu/)",
-     "£1 a person",
+     "£2 a person",
      "—",
      "Waterloo"
     ]
@@ -6268,6 +6606,42 @@
   "quote": "Margarita Mondays £5 pizza and £5 margarita cocktails all day Monday"
  },
  {
+  "name": "Malmaison London (Chez Mal)",
+  "slug": null,
+  "site": "https://www.malmaison.com/",
+  "type": "day-deal",
+  "offer": "50% off steaks: flat iron £13, New York strip £14.50, fillet £19.50",
+  "price": null,
+  "days": "Thursday",
+  "times": "5pm–9pm",
+  "conditions": "Everyone orders two courses; choose \"steak night\" when you book",
+  "branches": "Charterhouse Square, Farringdon",
+  "endDate": null,
+  "sourceUrl": "https://www.malmaison.com/offers/food-drink-offers/steak-night/",
+  "checked": "2027-01-02",
+  "quote": "Enjoy 50% off our steaks, when you indulge in 2 courses.",
+  "placeId": 119402,
+  "area": "Farringdon"
+ },
+ {
+  "name": "Malmaison London (Chez Mal)",
+  "slug": null,
+  "site": "https://www.malmaison.com/",
+  "type": "day-deal",
+  "offer": "Beer-battered fish burger, fries and a glass of prosecco for £24.50",
+  "price": "£24.50",
+  "days": "Friday",
+  "times": null,
+  "conditions": null,
+  "branches": "Charterhouse Square, Farringdon",
+  "endDate": null,
+  "sourceUrl": "https://www.malmaison.com/offers/food-drink-offers/fish-fizz-friday/",
+  "checked": "2027-01-02",
+  "quote": "paired with a bubbling glass of Prosecco for just £24.50",
+  "placeId": 119402,
+  "area": "Farringdon"
+ },
+ {
   "name": "Mamma Dough",
   "slug": "mamma-dough",
   "site": "https://mammadough.co.uk/",
@@ -6334,6 +6708,22 @@
     ]
    }
   }
+ },
+ {
+  "name": "Megan's",
+  "slug": null,
+  "site": "https://megans.co.uk/",
+  "type": "day-deal",
+  "offer": "Any classic kebab or bowl for £12",
+  "price": "£12",
+  "days": "Monday to Wednesday",
+  "times": "from 3pm",
+  "conditions": "Lamb or double kebab and the salmon bowl cost £3 more",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://megans.co.uk/offers/babs-and-bowls/",
+  "checked": "2027-01-02",
+  "quote": "Any classic ‘bab or bowl for £12, every Monday – Wednesday, from 3pm."
  },
  {
   "name": "Mezcalito Express",
@@ -6460,6 +6850,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Prezzo",
+  "slug": null,
+  "site": "https://www.prezzo.co.uk/",
+  "type": "day-deal",
+  "offer": "Classic pizza for £5",
+  "price": "£5",
+  "days": "Tuesday",
+  "times": "from 12pm",
+  "conditions": "Code in the Club Prezzo app; buy a drink; 5 to 26 January 2027",
+  "branches": "Not at Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue",
+  "startDate": "2027-01-05",
+  "endDate": "2027-01-26",
+  "sourceUrl": "https://prezzo.co.uk/about/offers/",
+  "checked": "2026-12-27",
+  "quote": "The offer is valid every Tuesday from Tuesday 5th January 2027 to 26th January 2027."
  },
  {
   "name": "Princess Victoria",
@@ -6747,6 +7154,24 @@
   "sourceUrl": "https://www.thebarrelproject.co.uk/",
   "checked": "2026-12-02",
   "quote": "Every Thursday from open till close, enjoy a pint for £5."
+ },
+ {
+  "name": "The Broadcaster",
+  "slug": null,
+  "site": "https://www.thebroadcaster.co.uk/",
+  "type": "day-deal",
+  "offer": "Pub favourites and signature dishes for £15",
+  "price": "£15",
+  "days": "Friday",
+  "times": "12pm–5pm",
+  "conditions": null,
+  "branches": "White City",
+  "endDate": null,
+  "sourceUrl": "https://www.thebroadcaster.co.uk/whats-on",
+  "checked": "2027-01-02",
+  "quote": "Enjoy fixed prices on our pub favourites and signature dishes for just £15.",
+  "placeId": 89199,
+  "area": "White City"
  },
  {
   "name": "The Brookmill Pub",
@@ -7208,6 +7633,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "The Waterway",
+  "slug": "the-waterway",
+  "site": "https://www.thewaterway.co.uk/",
+  "type": "day-deal",
+  "offer": "Winter Club card: 50% off food on Mondays",
+  "price": null,
+  "days": "Monday",
+  "times": null,
+  "conditions": "Free Winter Club card; not redeemable in December or Easter weekend",
+  "branches": "The Waterway and The Summerhouse",
+  "startDate": "2027-01-01",
+  "endDate": "2027-03-31",
+  "sourceUrl": "https://www.thewaterway.co.uk/winter-club",
+  "checked": "2026-12-27",
+  "quote": "1/2 price food on Mondays"
  },
  {
   "name": "Tsaretta Spice",
@@ -8274,6 +8716,22 @@
   }
  },
  {
+  "name": "Slug & Lettuce",
+  "slug": null,
+  "site": "https://www.slugandlettuce.co.uk/",
+  "type": "discount-group",
+  "offer": "Students get 25% off food",
+  "price": null,
+  "days": "Sunday to Thursday",
+  "times": "all day",
+  "conditions": "Verify a student email address in the MiXR app",
+  "branches": "Selected bars",
+  "endDate": null,
+  "sourceUrl": "https://www.slugandlettuce.co.uk/student-bar",
+  "checked": "2027-01-02",
+  "quote": "Students get 25% off food all day, Sunday to Thursday!"
+ },
+ {
   "name": "Tavern on the Hill",
   "slug": null,
   "site": "https://www.tavernonthehill.co.uk/",
@@ -8433,6 +8891,38 @@
     ]
    }
   }
+ },
+ {
+  "name": "Wahaca",
+  "slug": null,
+  "site": "https://www.wahaca.co.uk/",
+  "type": "discount-group",
+  "offer": "Students get £3 tacos and £5 margaritas on Wahaca Wednesdays",
+  "price": "£3 tacos / £5 margaritas",
+  "days": "Wednesday",
+  "times": "all day",
+  "conditions": "Show a student ID",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.wahaca.co.uk/students/",
+  "checked": "2027-01-02",
+  "quote": "Enjoy £3 tacos every Wednesday, plus £5 Margaritas in London, Cardiff and Brighton, or £5 Churros in Edinburgh."
+ },
+ {
+  "name": "Wenzel's",
+  "slug": "brand-wenzels",
+  "site": "https://www.wenzels.co.uk/",
+  "type": "discount-group",
+  "offer": "Students get a baguette, sandwich or wrap with a snack and drink for £5, and 10% off everything else",
+  "price": "£5 / 10% off",
+  "days": null,
+  "times": null,
+  "conditions": "Show a student ID; in store only",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.wenzels.co.uk/students-meet-your-new-5-meal-deal/",
+  "checked": "2027-01-02",
+  "quote": "Students also get 10% OFF everything else at Wenzel’s* when you show your valid student ID."
  },
  {
   "name": "Wildwood",
@@ -8811,6 +9301,24 @@
   "quote": "Happy Hour NOT AVAILABLE DURING DECEMBER TUESDAY – SATURDAY 5pm – 7pm & 9pm – Close Bobo Cocktails £6.95"
  },
  {
+  "name": "Boom Battle Bar",
+  "slug": null,
+  "site": "https://www.boombattlebar.co.uk/",
+  "type": "happy-hour",
+  "offer": "2-for-1 cocktails",
+  "price": null,
+  "days": "Monday to Thursday",
+  "times": "4pm–7pm",
+  "conditions": "Not on some dates in November and December",
+  "branches": "Wandsworth",
+  "endDate": null,
+  "sourceUrl": "https://www.boombattlebar.co.uk/uk/wandsworth/social-events/happy-hour/",
+  "checked": "2027-01-02",
+  "quote": "Our BOOM HAPPY HOUR deals are available Monday – Thursday 4 – 7pm",
+  "placeId": 199112,
+  "area": "Wandsworth"
+ },
+ {
   "name": "Bottle And Rye",
   "slug": null,
   "site": "https://www.bottleandrye.com/",
@@ -8825,6 +9333,23 @@
   "sourceUrl": "https://www.bottleandrye.com/",
   "checked": "2026-12-02",
   "quote": "Join us from 5-6.30pm Tuesday to Saturday for our Happy Hour with £8 martinis and £5 wines."
+ },
+ {
+  "name": "BoxHall City",
+  "slug": "boxhall-city",
+  "site": "https://www.boxhall.co.uk/?utm_medium=organic&utm_source=gbp&utm_campaign=homepage",
+  "type": "happy-hour",
+  "offer": "£4 pints of Caffrey's or Madrí",
+  "price": "£4 a pint",
+  "days": "Monday to Thursday, from 4 January 2027",
+  "times": "4pm to 6pm",
+  "conditions": null,
+  "branches": "Liverpool Street",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-28",
+  "sourceUrl": "https://www.boxhall.co.uk/blog/january-offers",
+  "checked": "2026-12-27",
+  "quote": "Enjoy £4 pints of Caffrey’s or Madrí at BOX HALL , between 4-6PM Monday to Thursday."
  },
  {
   "name": "BOXPARK Wembley",
@@ -9002,6 +9527,24 @@
   "quote": "Happy hour every day, 4 to 6pm, with half-price Tommy's and frozen margaritas."
  },
  {
+  "name": "El Dude Brothers",
+  "slug": null,
+  "site": "https://www.eldudebrothers.co.uk/",
+  "type": "happy-hour",
+  "offer": "£5 selected pints and £8 negronis",
+  "price": "£5 pints / £8 negronis",
+  "days": "Daily",
+  "times": "4pm–7pm",
+  "conditions": null,
+  "branches": "Westgate Street, Hackney",
+  "endDate": null,
+  "sourceUrl": "https://www.eldudebrothers.co.uk/",
+  "checked": "2027-01-02",
+  "quote": "£5 selected draught pints and £8 negronis, every day from 4pm to 7pm.",
+  "placeId": 302522,
+  "area": "Hackney"
+ },
+ {
   "name": "Famous Three Kings",
   "slug": null,
   "site": "https://famousthreekings.co.uk/",
@@ -9171,6 +9714,41 @@
     ]
    }
   }
+ },
+ {
+  "name": "Holy Carrot",
+  "slug": "holy-carrot",
+  "site": "https://www.holycarrot.co.uk/",
+  "type": "happy-hour",
+  "offer": "2-for-1 cocktails",
+  "price": null,
+  "days": "Monday to Thursday",
+  "times": "5pm–7pm",
+  "conditions": "Selected cocktails",
+  "branches": "Spitalfields",
+  "endDate": null,
+  "sourceUrl": "https://www.holycarrot.co.uk/",
+  "checked": "2027-01-02",
+  "quote": "enjoy two-for-one cocktails across a selection of our signature serves.",
+  "area": "Spitalfields"
+ },
+ {
+  "name": "Hotel du Vin Wimbledon",
+  "slug": null,
+  "site": "https://www.hotelduvin.com/",
+  "type": "happy-hour",
+  "offer": "A glass of Champagne for £8",
+  "price": "£8",
+  "days": "Monday to Friday",
+  "times": "3pm–7pm",
+  "conditions": "In the bar only",
+  "branches": "Cannizaro House, Wimbledon",
+  "endDate": null,
+  "sourceUrl": "https://www.hotelduvin.com/offers/food-drink/happy-days/",
+  "checked": "2027-01-02",
+  "quote": "Take a seat in our cosy bar and let us pour you a perfectly chilled glass of Champagne for just £8",
+  "placeId": 244207,
+  "area": "Wimbledon"
  },
  {
   "name": "Ippudo",
@@ -9381,6 +9959,24 @@
   "quote": "6 oysters for £10 - Thursday - Saturday - 17:00 - 19:00"
  },
  {
+  "name": "Malmaison London (Chez Mal)",
+  "slug": null,
+  "site": "https://www.malmaison.com/",
+  "type": "happy-hour",
+  "offer": "£6 prosecco, £4.50 pints of Cruzcampo and £8 cocktails from a short list",
+  "price": "£6 / £4.50 / £8",
+  "days": "Monday to Friday",
+  "times": "3pm–7pm",
+  "conditions": null,
+  "branches": "Charterhouse Square, Farringdon",
+  "endDate": null,
+  "sourceUrl": "https://www.malmaison.com/offers/food-drink-offers/happy-hour/",
+  "checked": "2027-01-02",
+  "quote": "Available Monday to Friday 15:00-19:00.",
+  "placeId": 119402,
+  "area": "Farringdon"
+ },
+ {
   "name": "Manzi's",
   "slug": "manzis-soho",
   "site": "https://manzis.co.uk/",
@@ -9498,6 +10094,22 @@
     ]
    }
   }
+ },
+ {
+  "name": "Megan's",
+  "slug": null,
+  "site": "https://megans.co.uk/",
+  "type": "happy-hour",
+  "offer": "£8 cocktails and £25 bottles of prosecco",
+  "price": "£8 / £25",
+  "days": "Monday to Friday",
+  "times": "5pm–7pm",
+  "conditions": "Not on bank holidays",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://megans.co.uk/offers/happy-hour-megans/",
+  "checked": "2027-01-02",
+  "quote": "Join us Monday – Friday from 5–7pm for £8 cocktails and bottles of prosecco for just £25."
  },
  {
   "name": "Mezcalito Express",
@@ -9962,6 +10574,23 @@
   }
  },
  {
+  "name": "Simmons",
+  "slug": null,
+  "site": "https://www.simmonsbar.co.uk/",
+  "type": "happy-hour",
+  "offer": "January happy hour until 10pm: 2-for-1 cocktails, £4 pints and Guinness, £5 Aperol Spritzes",
+  "price": "2-for-1 cocktails; £4 pints; £5 spritzes",
+  "days": "Daily, from 1 January 2027",
+  "times": "until 10pm",
+  "conditions": "Bookings of four or more get a free sharing teapot",
+  "branches": "all",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.simmonsbar.co.uk/event/january/",
+  "checked": "2027-01-01",
+  "quote": "Happy Hour til 10pm every day in January. Even Saturdays."
+ },
+ {
   "name": "Sucre",
   "slug": "sucre-london",
   "site": "https://sucrerestaurant.com/",
@@ -10077,6 +10706,24 @@
   "sourceUrl": "https://www.thechocolatecocktailclub.co.uk/whatson",
   "checked": "2026-12-27",
   "quote": "Every Wednesday to Friday from 5–8pm, our Happy Hour brings you a delicious selection of cocktails at 2 for £14"
+ },
+ {
+  "name": "The Colonel Fawcett",
+  "slug": null,
+  "site": "https://thecolonelfawcett.co.uk/",
+  "type": "happy-hour",
+  "offer": "Two margaritas for £14 and £5.90 pints of selected beers",
+  "price": "£14 for two / £5.90",
+  "days": "Tuesday to Sunday",
+  "times": "all day",
+  "conditions": "Pints cost more in December",
+  "branches": "Camden",
+  "endDate": null,
+  "sourceUrl": "https://thecolonelfawcett.co.uk/",
+  "checked": "2027-01-02",
+  "quote": "And two Margs for £14, every day",
+  "placeId": 36527,
+  "area": "Camden"
  },
  {
   "name": "The Conductor",
@@ -10221,6 +10868,24 @@
   "sourceUrl": "https://www.herculespillars.co.uk/happy-hour/",
   "checked": "2026-12-02",
   "quote": "2 for 1 cocktails, every weekday Monday to Friday, 4pm to 7pm"
+ },
+ {
+  "name": "The Last Talisman",
+  "slug": null,
+  "site": "https://thelasttalisman.com/",
+  "type": "happy-hour",
+  "offer": "£5 pints, £5 house wine and 2-for-1 signature cocktails",
+  "price": "£5 / 2 for 1",
+  "days": "Tuesday to Friday",
+  "times": "5pm–8pm",
+  "conditions": null,
+  "branches": "Bermondsey Street",
+  "endDate": null,
+  "sourceUrl": "https://thelasttalisman.com/happy-hour-on-bermondsey-street-the-last-talisman",
+  "checked": "2027-01-02",
+  "quote": "Offer available on Tue-Fri from 5 pm to 8 pm.",
+  "placeId": 173655,
+  "area": "Bermondsey"
  },
  {
   "slug": "venue-osm-w119476480",
@@ -10544,6 +11209,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Bacchanalia",
+  "slug": "bacchanalia",
+  "site": "https://bacchanalia.co.uk/",
+  "type": "kids-eat-free",
+  "offer": "One child aged 10 or under eats free with each adult: starter, main and dessert",
+  "price": null,
+  "days": "Sunday",
+  "times": "12pm–4.30pm",
+  "conditions": "With Opera Sunday Lunch; the adults' set menu is £49 for two courses or £54 for three",
+  "branches": "Mayfair",
+  "endDate": null,
+  "sourceUrl": "https://bacchanalia.co.uk/sunday-opera-lunch/",
+  "checked": "2027-01-02",
+  "quote": "With every adult dining, one child aged 10 and under is welcomed to enjoy a complimentary meal, including a starter, main and dessert from our children’s menu.",
+  "area": "Mayfair"
  },
  {
   "name": "Banana Tree",
@@ -11083,6 +11765,23 @@
   "quote": "Our Kids Eat Free offer means that children under 10 can enjoy a free mini pizza."
  },
  {
+  "name": "Sandwich Sandwich",
+  "slug": null,
+  "site": "https://sandwichsandwich.co.uk/",
+  "type": "kids-eat-free",
+  "offer": "One free kids' meal with each adult sandwich",
+  "price": null,
+  "days": "Saturday and Sunday",
+  "times": null,
+  "conditions": "One child per paying adult",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://sandwichsandwich.co.uk/menu/",
+  "checked": "2027-01-02",
+  "quote": "*One free kids’ meal is available with the purchase of an adult sandwich. Limit one child per paying adult.",
+  "placeId": 36701
+ },
+ {
   "name": "Shoryu Ramen",
   "slug": null,
   "site": "https://www.shoryuramen.com/",
@@ -11456,6 +12155,42 @@
   "quote": "Five visits over two weeks, that's enough loyalty points to redeem them for a coffee."
  },
  {
+  "name": "Kitchen at Holmes, Holmes Hotel",
+  "slug": null,
+  "site": "https://www.holmeshotel.com/",
+  "type": "loyalty",
+  "offer": "15% off food and drink, and 25% off weekend brunch, with a Friends of Holmes pass",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Up to 6 people, or 4 at brunch",
+  "branches": "Marylebone",
+  "endDate": null,
+  "sourceUrl": "https://www.holmeshotel.com/friends-of-holmes/",
+  "checked": "2027-01-02",
+  "quote": "15% off your food and drink bill",
+  "placeId": 208334,
+  "area": "Marylebone"
+ },
+ {
+  "name": "Malmaison London (Chez Mal)",
+  "slug": null,
+  "site": "https://www.malmaison.com/",
+  "type": "loyalty",
+  "offer": "10% off food and drink with free Club Mal membership",
+  "price": null,
+  "days": "Daily",
+  "times": null,
+  "conditions": "Show the Club Mal mobile pass",
+  "branches": "Charterhouse Square, Farringdon",
+  "endDate": null,
+  "sourceUrl": "https://www.malmaison.com/club-mal/",
+  "checked": "2027-01-02",
+  "quote": "Enjoy 10% off breakfast, dinner & drinks at Chez Mal bars & restaurants - valid 7 days a week!",
+  "placeId": 119402,
+  "area": "Farringdon"
+ },
+ {
   "name": "Miller & Carter",
   "slug": null,
   "site": "https://www.millerandcarter.co.uk/",
@@ -11470,6 +12205,24 @@
   "sourceUrl": "https://www.millerandcarter.co.uk/offers",
   "checked": "2026-11-24",
   "quote": "Enjoy restaurant offers and perks like a complimentary glass of Prosecco when you download and register."
+ },
+ {
+  "name": "Olive & Oak",
+  "slug": null,
+  "site": "https://oliveandoakdining.co.uk/",
+  "type": "loyalty",
+  "offer": "Loyalty card: coffee on visit 2, beers on visit 3, two mains for one on visit 4 and 30% off on visit 5",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Minimum spend £25 to £40; not on set menus",
+  "branches": "Ealing",
+  "endDate": null,
+  "sourceUrl": "https://oliveandoakdining.co.uk/loyalty/",
+  "checked": "2027-01-02",
+  "quote": "Order two à la carte mains and the cheaper main is free.",
+  "placeId": 63896,
+  "area": "Ealing"
  },
  {
   "name": "The Brown Cow",
@@ -11536,6 +12289,40 @@
   "quote": "Stay up to date by signing up to the Carvery Club and receive 25% off food* on your next visit"
  },
  {
+  "name": "Bella Italia",
+  "slug": null,
+  "site": "https://www.bellaitalia.co.uk/",
+  "type": "meal-deal",
+  "offer": "Any pasta for £5",
+  "price": "£5",
+  "days": "Daily, 5 to 28 January 2027",
+  "times": null,
+  "conditions": "Code by email or in the app; tables of up to 10; premium pastas £2.49 more",
+  "branches": "Not at Paddington",
+  "startDate": "2027-01-05",
+  "endDate": "2027-01-28",
+  "sourceUrl": "https://www.bellaitalia.co.uk/5-pound-pasta-offer",
+  "checked": "2027-01-01",
+  "quote": "Join us from 5-28 January, when once again, your favourite dishes are just £5 each!"
+ },
+ {
+  "name": "BoxHall City",
+  "slug": "boxhall-city",
+  "site": "https://www.boxhall.co.uk/?utm_medium=organic&utm_source=gbp&utm_campaign=homepage",
+  "type": "meal-deal",
+  "offer": "Lunch and a soft drink for £10 at 11 of the kitchens",
+  "price": "£10",
+  "days": "Daily, from 1 January 2027",
+  "times": "12pm to 4pm",
+  "conditions": "Order from the QR code at your table",
+  "branches": "Liverpool Street",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.boxhall.co.uk/blog/january-offers",
+  "checked": "2026-12-27",
+  "quote": "Enjoy a delicious lunch and a soft drink for just £10 this January."
+ },
+ {
   "name": "BrewDog Upminster",
   "slug": null,
   "site": "https://brewdog.com/pages/bars/upminster",
@@ -11568,6 +12355,39 @@
   "quote": "our lunch menu, starting from just £12.95 (including a soft drink!)"
  },
  {
+  "name": "Comptoir Libanais",
+  "slug": null,
+  "site": "https://www.comptoirlibanais.com/",
+  "type": "meal-deal",
+  "offer": "Wrap, lentil soup and fries or salad for £11.45",
+  "price": "£11.45",
+  "days": "Daily, from 5 January 2027",
+  "times": "until 6pm",
+  "conditions": null,
+  "branches": "All London restaurants except Westfield",
+  "endDate": null,
+  "sourceUrl": "https://www.comptoirlibanais.com/blog/winterspecials/",
+  "checked": "2027-01-02",
+  "quote": "The £11.45 lunch deal includes a wrap, soup and a choice of fries or salad.",
+  "startDate": "2027-01-05"
+ },
+ {
+  "name": "Las Iguanas",
+  "slug": null,
+  "site": "https://www.iguanas.co.uk/",
+  "type": "meal-deal",
+  "offer": "Tapas bundles: three tapas for £15 or five for £20",
+  "price": "£15 for three; £20 for five",
+  "days": "Sunday to Thursday",
+  "times": null,
+  "conditions": null,
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.iguanas.co.uk/offers",
+  "checked": "2026-12-21",
+  "quote": "Get 3 for £15 , or go big with 5 for £20 . Mix, match and make it your own. Available Sun-Thur."
+ },
+ {
   "name": "Manuka Kitchen",
   "slug": null,
   "site": "https://manukakitchen.co.uk/",
@@ -11582,6 +12402,55 @@
   "sourceUrl": "https://manukakitchen.co.uk/brunch-in-fulham/",
   "checked": "2026-12-02",
   "quote": "£10 Breakfast Special Early bird Any light dish + a coffee. Available before 10am, Monday to Sunday."
+ },
+ {
+  "name": "Maxwell's Bar & Grill",
+  "slug": null,
+  "site": "https://www.maxwells.co.uk/",
+  "type": "meal-deal",
+  "offer": "Big Smash Burger for £15, and £5 pints and prosecco",
+  "price": "£15 burger, £5 drinks",
+  "days": "Every day in January 2027",
+  "times": "all day",
+  "conditions": null,
+  "branches": "Covent Garden",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.maxwells.co.uk/whats-on",
+  "checked": "2027-01-01",
+  "quote": "£15 BIG SMASH BURGER and £5 Pints & Prosecco, all day, every day in January."
+ },
+ {
+  "name": "Slug & Lettuce",
+  "slug": null,
+  "site": "https://www.slugandlettuce.co.uk/",
+  "type": "meal-deal",
+  "offer": "A dish from the lunch menu and a soft drink from £8",
+  "price": "from £8",
+  "days": "Monday to Friday",
+  "times": "12pm–4pm",
+  "conditions": "Prices vary by bar; a pint or glass of wine is £2 more",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.slugandlettuce.co.uk/offers/lunch-and-a-drink",
+  "checked": "2027-01-02",
+  "quote": "From just £8*, you’ll get one dish from our lunch menu plus a refreshing soft drink"
+ },
+ {
+  "name": "Slug & Lettuce",
+  "slug": null,
+  "site": "https://www.slugandlettuce.co.uk/",
+  "type": "meal-deal",
+  "offer": "One course and a drink from £13, or two courses and a drink from £17",
+  "price": "from £13 / £17",
+  "days": "Monday to Friday",
+  "times": "4pm–9pm",
+  "conditions": "Prices vary by bar",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.slugandlettuce.co.uk/offers",
+  "checked": "2027-01-02",
+  "quote": "Available Monday to Friday from 4pm–9pm"
  },
  {
   "name": "Sobe Burger / Wanna Smash",
@@ -11710,6 +12579,23 @@
   "sourceUrl": "https://www.wasabi.uk.com/new-mini-bentos-meal-deal/",
   "checked": "2026-11-12",
   "quote": "you can turn your new favourite mini bento into a Mini Bento Bundle from just £8.95"
+ },
+ {
+  "name": "Wetherspoon",
+  "slug": null,
+  "site": "https://www.jdwetherspoon.com/",
+  "type": "meal-deal",
+  "offer": "January sale: pints from 99p, and a margherita pizza or a chicken burger and chips with a soft drink from £4.99",
+  "price": "from 99p a pint, from £4.99 a meal",
+  "days": "Daily, 4 to 14 January 2027",
+  "times": null,
+  "conditions": "Prices vary by pub",
+  "branches": "Not airport pubs",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-14",
+  "sourceUrl": "https://www.jdwetherspoon.com/news/wetherspoon-jan-sale-2027/",
+  "checked": "2027-01-01",
+  "quote": "including a pint of Worthington’s beer from 99p"
  },
  {
   "name": "You Me Sushi",
@@ -32517,6 +33403,24 @@
   "quote": "Fresh oysters for £1 each, every Monday."
  },
  {
+  "name": "Apex Temple Court Hotel (Chambers)",
+  "slug": null,
+  "site": "https://www.apexhotels.co.uk/",
+  "type": "percent-off",
+  "offer": "20% off at Chambers restaurant with a Dennis & Gnasher trail map",
+  "price": null,
+  "days": "Daily",
+  "times": null,
+  "conditions": "Show a Fleet Street Quarter trail map; a free hot drink too, Friday to Sunday 1pm–4pm",
+  "branches": "Fleet Street",
+  "endDate": "2027-01-15",
+  "sourceUrl": "https://www.apexhotels.co.uk/destinations/london/apex-temple-court-hotel/whats-on/",
+  "checked": "2027-01-02",
+  "quote": "Anyone with a trail map can enjoy 20% off at our Chambers restaurant at Apex Temple Court any day",
+  "placeId": 48756,
+  "area": "City of London"
+ },
+ {
   "name": "ASK Italian",
   "slug": null,
   "site": "https://www.askitalian.co.uk/",
@@ -32544,20 +33448,71 @@
   }
  },
  {
-  "name": "ASK Italian",
+  "name": "Bella Italia",
   "slug": null,
-  "site": "https://www.askitalian.co.uk/",
-  "type": "set-menu",
-  "offer": "Christmas Set Menu: two or three courses",
-  "price": "£24.95 for two courses; £29.95 for three",
+  "site": "https://www.bellaitalia.co.uk/",
+  "type": "percent-off",
+  "offer": "25% off the bill with a same-day ticket for an activity such as a film, mini golf, bowling or laser tag",
+  "price": "25% off",
+  "days": "Daily, until 3 January 2027",
+  "times": null,
+  "conditions": "Show the same-day activity ticket",
+  "branches": "all",
+  "endDate": "2027-01-03",
+  "sourceUrl": "https://www.bellaitalia.co.uk/offers",
+  "checked": "2027-01-01",
+  "quote": "Get 25% off the bill when you show us your same-day activity ticket. Available every day until 3 January 2027."
+ },
+ {
+  "name": "Bella Italia",
+  "slug": null,
+  "site": "https://www.bellaitalia.co.uk/",
+  "type": "percent-off",
+  "offer": "£15 off when you spend £30 or more on Sunday 3 January 2027",
+  "price": "£15 off £30",
+  "days": "Sunday 3 January 2027",
+  "times": null,
+  "conditions": "Sign up online for the code; selected restaurants only",
+  "branches": "all",
+  "endDate": "2027-01-03",
+  "sourceUrl": "https://www.bellaitalia.co.uk/offers",
+  "checked": "2027-01-01",
+  "quote": "Sign up now and enjoy £15 off when you spend £30 or more on Sunday 3 January 2027."
+ },
+ {
+  "name": "Blakemore Hyde Park Hotel",
+  "slug": null,
+  "site": "https://www.blakemorehydepark.com/",
+  "type": "percent-off",
+  "offer": "20% off the King's Guard afternoon tea: £31.95 instead of £39.95",
+  "price": "£31.95",
   "days": null,
   "times": null,
-  "conditions": null,
-  "branches": "all",
-  "endDate": "2027-01-04",
-  "sourceUrl": "https://www.askitalian.co.uk/occasions/christmas",
+  "conditions": "Price per adult",
+  "branches": "Hyde Park",
+  "endDate": null,
+  "sourceUrl": "https://www.blakemorehydepark.com/seasonal-special-offer-afternoon-teas/",
+  "checked": "2027-01-02",
+  "quote": "£31.95 per adult (reduced from £39.95)",
+  "placeId": 243906,
+  "area": "Bayswater"
+ },
+ {
+  "name": "Brasserie Blanc",
+  "slug": null,
+  "site": "https://www.brasserieblanc.com/",
+  "type": "percent-off",
+  "offer": "25% or 50% off mains when you order two courses",
+  "price": null,
+  "days": "Monday to Friday all day, Saturday to 5pm, 2 January to 11 February 2027",
+  "times": null,
+  "conditions": "Join Le Club or the mailing list in January for 25%; those who joined before the end of 2026 get 50%. À la carte only, not fillet steak or chateaubriand; up to eight people",
+  "branches": "Chancery Lane, Southbank and Threadneedle Street",
+  "startDate": "2027-01-02",
+  "endDate": "2027-02-11",
+  "sourceUrl": "https://brasserieblanc.com/news/brighten-up-january-with-50-off-mains/",
   "checked": "2027-01-01",
-  "quote": "Our Christmas Set Menu is filled with brand-new festive specials, returning favourites and plenty of ASK classics. ... Choose two courses (£24.95) or three courses (£29.95)."
+  "quote": "enjoy 50% off mains when you order two courses from our à la carte menu"
  },
  {
   "name": "Bread Street Kitchen",
@@ -32585,6 +33540,57 @@
     ]
    }
   }
+ },
+ {
+  "name": "Carluccio's",
+  "slug": null,
+  "site": "https://www.carluccios.com/",
+  "type": "percent-off",
+  "offer": "50% off mains in January",
+  "price": null,
+  "days": "Daily, from 1 January 2027",
+  "times": null,
+  "conditions": "Emailed voucher; eat in only; not with set menus",
+  "branches": "South Kensington and St Pancras",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.carluccios.com/pages/offers",
+  "checked": "2027-01-01",
+  "quote": "50% off mains. Available 1st January until 31st January 2027."
+ },
+ {
+  "name": "Comptoir Libanais",
+  "slug": null,
+  "site": "https://www.comptoirlibanais.com/",
+  "type": "percent-off",
+  "offer": "Sharing Feast for two, £29.95 instead of £59.95",
+  "price": "£29.95 for two",
+  "days": "Daily, from 1 January 2027",
+  "times": null,
+  "conditions": "Voucher code; one per table",
+  "branches": "Not at Westfield",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.comptoirlibanais.com/promotions/",
+  "checked": "2027-01-01",
+  "quote": null
+ },
+ {
+  "name": "Comptoir Libanais",
+  "slug": null,
+  "site": "https://www.comptoirlibanais.com/",
+  "type": "percent-off",
+  "offer": "25% off the bill for up to four people",
+  "price": "25% off",
+  "days": "Daily, 1 to 31 January 2027",
+  "times": null,
+  "conditions": "Voucher code; one per table",
+  "branches": "Not at Stansted Airport",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.comptoirlibanais.com/promotions/",
+  "checked": "2027-01-01",
+  "quote": "Enjoy 25% off your total bill for up to four people. Valid from 1st to 31st January 2027."
  },
  {
   "name": "Corner Corner",
@@ -32638,6 +33644,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Crust Bros",
+  "slug": null,
+  "site": "https://www.crustbros.co.uk/",
+  "type": "percent-off",
+  "offer": "30% off food in January",
+  "price": "30% off",
+  "days": "Daily, 4 to 31 January 2027",
+  "times": null,
+  "conditions": "Emailed voucher, used once; eat in; not drinks, set menus or the kids' menu",
+  "branches": "Waterloo and Covent Garden",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.crustbros.co.uk/blog/january-pizza-offer",
+  "checked": "2027-01-01",
+  "quote": "From 4th to 31st January 2027, we're giving you 30% off your food bill at Crust Bros Waterloo and Covent Garden."
  },
  {
   "name": "Escocesa",
@@ -32742,6 +33765,34 @@
   "quote": "Get 30% OFF MAINS when you show us your same-day activity ticket."
  },
  {
+  "name": "Greene King",
+  "slug": null,
+  "site": "https://www.greeneking.co.uk/",
+  "type": "percent-off",
+  "offer": "33% off food with the free Greene King app",
+  "price": null,
+  "days": "Daily, from 5 January 2027",
+  "times": null,
+  "conditions": "Register for Rewards and opt in; spend at least £10 on food, maximum discount £50, over-18s. Not on meal deals",
+  "branches": "Most managed Greene King pubs; not Metropolitan, Hive, Nest or Crafted Pubs",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.greeneking.co.uk/order-and-pay-app",
+  "checked": "2027-01-02",
+  "quote": "Download the Greene King app, register for Rewards and opt in to enjoy 33% off your entire food bill.",
+  "startDate": "2027-01-05",
+  "show": {
+   "food-deals-london#percentage-off-deals": {
+    "pos": -1,
+    "cells": [
+     "[Greene King](https://www.greeneking.co.uk/order-and-pay-app)",
+     "33% off food",
+     "Daily, 5 to 31 January 2027",
+     "Register for Rewards in the free app and opt in; spend £10 or more on food. Most managed pubs"
+    ]
+   }
+  }
+ },
+ {
   "name": "Grill 4 All",
   "slug": null,
   "site": "https://grill4all.co.uk/",
@@ -32783,6 +33834,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Heartwood Inns",
+  "slug": null,
+  "site": "https://heartwoodinns.com/",
+  "type": "percent-off",
+  "offer": "25%, 35% or 50% off mains when you order two courses",
+  "price": null,
+  "days": "Monday to Friday all day, Saturday to 5pm, from 2 January 2027",
+  "times": null,
+  "conditions": "Sign up to the newsletter in January for 25%; Heartwood Treats members and subscribers who joined before 1 January get 35%; members with three visits in a year get 50%. Not on fillet steak or chateaubriand",
+  "branches": "Ruislip, Teddington, Southgate, Upminster and others",
+  "startDate": "2027-01-02",
+  "endDate": "2027-02-11",
+  "sourceUrl": "https://whitebearruislip.com/blog/enjoy-50-off-in-january/",
+  "checked": "2027-01-01",
+  "quote": "Enjoy up to 50% off mains at every Heartwood Inn this January when you order two"
  },
  {
   "name": "Homies on Donkeys",
@@ -32854,6 +33922,23 @@
   "quote": "Join us for a late-night treat from 9pm on Fridays and Saturdays, and enjoy 20% off our À La Carte menu."
  },
  {
+  "name": "Leadbelly's bar and kitchen",
+  "slug": null,
+  "site": "https://leadbellysbar.co.uk/",
+  "type": "percent-off",
+  "offer": "20% off a main meal and a drink in January",
+  "price": null,
+  "days": "Daily, from 1 January 2027",
+  "times": null,
+  "conditions": "No booking needed",
+  "branches": "Canada Water",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://leadbellysbar.co.uk/january-offer/",
+  "checked": "2027-01-01",
+  "quote": "20% off your main meal and a drink , all January long"
+ },
+ {
   "name": "Lokma",
   "slug": null,
   "site": "https://lokmarestaurant.com/",
@@ -32884,6 +33969,23 @@
   "sourceUrl": "https://www.myolddutch.com/my-special-offers/",
   "checked": "2026-12-02",
   "quote": "20% OFF TUESDAY TO FRIDAY VALID ALL DAY"
+ },
+ {
+  "name": "OXO Tower Restaurant",
+  "slug": null,
+  "site": "https://oxotowerrestaurant.com/",
+  "type": "percent-off",
+  "offer": "25% off food at lunch, dinner and afternoon tea",
+  "price": "25% off",
+  "days": "Daily",
+  "times": "Afternoon tea 2pm to 4.40pm",
+  "conditions": "Book through the Hot Dinners offer page and write “Hot Dinners” in the special requests box. Food only, up to 12 people",
+  "branches": "OXO Tower Wharf, South Bank",
+  "startDate": "2026-12-21",
+  "endDate": "2027-02-05",
+  "sourceUrl": "https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/oxo-tower-restaurant-winter-offer",
+  "checked": "2027-01-01",
+  "quote": "Hot Dinners readers can enjoy 25% off their food bill at OXO Tower Restaurant from 21 December – 5 February 2027."
  },
  {
   "name": "Pret A Manger",
@@ -32937,6 +34039,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Prezzo",
+  "slug": null,
+  "site": "https://www.prezzo.co.uk/",
+  "type": "percent-off",
+  "offer": "40% off food in January and early February",
+  "price": null,
+  "days": "Daily, from 4 January 2027",
+  "times": "from 12pm",
+  "conditions": "Code from the website; book ahead; buy a drink; up to 12 people",
+  "branches": "Not at the Strand, Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue",
+  "startDate": "2027-01-04",
+  "endDate": "2027-02-11",
+  "sourceUrl": "https://prezzo.co.uk/about/offers/",
+  "checked": "2026-12-27",
+  "quote": "The offer is valid from Monday 4th January until Thursday 11th February 2027."
  },
  {
   "name": "Prince Albert",
@@ -33068,6 +34187,42 @@
   "quote": "20% off all food and drink every Thursday for our locals!"
  },
  {
+  "name": "Tattu",
+  "slug": "tattu-london",
+  "site": "https://tattu.co.uk/",
+  "type": "percent-off",
+  "offer": "30% off food",
+  "price": null,
+  "days": "Sunday to Thursday all day, Friday until 4.45pm",
+  "times": null,
+  "conditions": "Book through the Winter Sale link. Not on drinks, lunch menus, the Sunday roast, the evening set menu, Wagyu or lobster",
+  "branches": "Soho",
+  "endDate": "2027-02-07",
+  "sourceUrl": "https://tattu.co.uk/winter-sale/",
+  "checked": "2027-01-02",
+  "quote": "Available all day Sunday to Thursday and until 4:45pm on Fridays.",
+  "startDate": "2027-01-01",
+  "area": "Soho"
+ },
+ {
+  "name": "The Broadcaster",
+  "slug": null,
+  "site": "https://www.thebroadcaster.co.uk/",
+  "type": "percent-off",
+  "offer": "20% off the whole bill late at night",
+  "price": null,
+  "days": "Tuesday to Saturday",
+  "times": "from 9pm",
+  "conditions": null,
+  "branches": "White City",
+  "endDate": null,
+  "sourceUrl": "https://www.thebroadcaster.co.uk/whats-on",
+  "checked": "2027-01-02",
+  "quote": "Late night diners now benefit from 20% off the total bill, from 9pm onwards.",
+  "placeId": 89199,
+  "area": "White City"
+ },
+ {
   "name": "The Café at Clifton Nurseries",
   "slug": "clifton-nurseries-cafe",
   "site": "https://www.clifton.co.uk/london-nursery-garden-centre/cafe",
@@ -33109,6 +34264,23 @@
   "sourceUrl": "https://theharrisonpub.com/",
   "checked": "2026-12-02",
   "quote": "10% Off food plus non-alcholic drink Mon to Fri 12-4pm"
+ },
+ {
+  "name": "The Mayfair Chippy",
+  "slug": "the-mayfair-chippy",
+  "site": "https://www.mayfairchippy.com/",
+  "type": "percent-off",
+  "offer": "Half-price Mayfair Classic: fish, chips, mushy peas and sauces for £13.63 instead of £27.25",
+  "price": "£13.63",
+  "days": "Daily, from 1 January 2027",
+  "times": null,
+  "conditions": "Book 24 hours ahead, up to six people; not for takeaway",
+  "branches": "Knightsbridge",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.mayfairchippy.com/knightsbridge-january-sale",
+  "checked": "2027-01-01",
+  "quote": "our iconic Mayfair Classic is half price , yours for just £13.63 instead of the usual £27.25"
  },
  {
   "name": "The Selkirk",
@@ -33166,6 +34338,84 @@
      "Tuesday to Friday, until 31 March 2027",
      "Free Winter Club card; not redeemable in December or Easter weekend. The Waterway and The Summerhouse, Little Venice"
     ]
+   }
+  }
+ },
+ {
+  "name": "Three Cheers pubs",
+  "slug": null,
+  "site": "https://www.threecheers.co.uk/",
+  "type": "percent-off",
+  "offer": "50% off food in January at ten pubs",
+  "price": null,
+  "days": "Monday to Wednesday, from 4 January 2027",
+  "times": null,
+  "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main. The Abbeville, Bolingbroke, Rosendale and Trafalgar start on 6 January; The Princess Victoria runs 6 to 28 January, Monday to Thursday",
+  "branches": "The Abbeville, Avalon, Bedford, Bolingbroke, Latchmere, Princess Victoria, Rosendale, Stonhouse, Tommyfield and Trafalgar",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-28",
+  "sourceUrl": "https://www.theavalonlondon.com/discount/",
+  "checked": "2027-01-01",
+  "quote": "You can enjoy our 50% off food offer, Monday-Wednesday , from 4th-27th January",
+  "venues": {
+   "The Avalon": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Bedford": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Latchmere": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Stonhouse": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Tommyfield": {
+    "offer": "50% off food in January",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Abbeville": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Bolingbroke": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Rosendale": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Trafalgar": {
+    "offer": "50% off food in January",
+    "days": "Monday to Wednesday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-27",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
+   },
+   "The Princess Victoria": {
+    "offer": "50% off food in January",
+    "days": "Monday to Thursday, from 6 January 2027",
+    "startDate": "2027-01-06",
+    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
    }
   }
  },
@@ -33332,6 +34582,24 @@
   "sourceUrl": "https://caravanandco.com/pages/our-restaurant-menus",
   "checked": "2026-11-11",
   "quote": "Our pre-theatre set menu is available Mon-Fri from 12pm, Sat-Sun from 5pm."
+ },
+ {
+  "name": "Crudo",
+  "slug": null,
+  "site": "https://eatcrudo.com/",
+  "type": "pre-theatre",
+  "offer": "Five sharing plates for £35 a head, before or after a show",
+  "price": "£35",
+  "days": "Daily",
+  "times": "until 6pm and after 9pm",
+  "conditions": null,
+  "branches": "Seven Dials, Covent Garden",
+  "endDate": null,
+  "sourceUrl": "https://eatcrudo.com/pre-theatre-menu-covent-garden",
+  "checked": "2027-01-02",
+  "quote": "Crudo Seven Dials offers a five-plate Latin American sharing menu for £35 per person, available daily until 6pm and after 9pm.",
+  "placeId": 34898,
+  "area": "Covent Garden"
  },
  {
   "name": "Dalloway Terrace",
@@ -33795,6 +35063,24 @@
   }
  },
  {
+  "name": "Sycamore, Middle Eight Hotel",
+  "slug": null,
+  "site": "https://www.middleeight.com/",
+  "type": "pre-theatre",
+  "offer": "Pre-theatre menu: two courses from £28 or three from £33",
+  "price": "£28 / £33",
+  "days": null,
+  "times": "Before the theatre",
+  "conditions": null,
+  "branches": "Covent Garden",
+  "endDate": null,
+  "sourceUrl": "https://www.middleeight.com/eat-and-drink/pre-theatre-dining/",
+  "checked": "2027-01-02",
+  "quote": "Two courses from £28, three courses from £33.",
+  "placeId": 36634,
+  "area": "Covent Garden"
+ },
+ {
   "name": "Tamarind",
   "slug": "tamarind",
   "site": "https://www.tamarindrestaurant.com/",
@@ -34005,6 +35291,38 @@
   }
  },
  {
+  "name": "PizzaExpress",
+  "slug": null,
+  "site": "https://www.pizzaexpress.com/",
+  "type": "price-hook",
+  "offer": "Any Classic pizza for £9.99 when you order online",
+  "price": "£9.99",
+  "days": null,
+  "times": null,
+  "conditions": "Collection and delivery only; download the voucher first",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.pizzaexpress.com/offers",
+  "checked": "2026-12-28",
+  "quote": "Get any Classic / Gluten-Free Pizzas for £9.99 when you order online via PizzaExpress Delivers or Collection."
+ },
+ {
+  "name": "PizzaExpress",
+  "slug": null,
+  "site": "https://www.pizzaexpress.com/",
+  "type": "price-hook",
+  "offer": "Sharing Feast for four: two large Classic pizzas, a Dough Balls Sharer and two sides",
+  "price": "£12.50 per person",
+  "days": "Daily",
+  "times": null,
+  "conditions": "Dine in; no code needed",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.pizzaexpress.com/offers",
+  "checked": "2026-12-28",
+  "quote": "Feed 4 for £12.50 per person with 2 Large Classic pizzas, 1 portion of Dough Balls Sharer and 2 sides."
+ },
+ {
   "name": "28-50",
   "slug": null,
   "site": "https://www.2850.co.uk/",
@@ -34102,6 +35420,22 @@
   }
  },
  {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "type": "set-menu",
+  "offer": "Christmas Set Menu: two or three courses",
+  "price": "£24.95 for two courses; £29.95 for three",
+  "days": null,
+  "times": null,
+  "conditions": null,
+  "branches": "all",
+  "endDate": "2027-01-04",
+  "sourceUrl": "https://www.askitalian.co.uk/occasions/christmas",
+  "checked": "2027-01-01",
+  "quote": "Our Christmas Set Menu is filled with brand-new festive specials, returning favourites and plenty of ASK classics. ... Choose two courses (£24.95) or three courses (£29.95)."
+ },
+ {
   "name": "Authentique Epicerie and Bar",
   "slug": null,
   "site": "http://authentique-epicerie.com/",
@@ -34116,6 +35450,23 @@
   "sourceUrl": "http://authentique-epicerie.com/events/",
   "checked": "2026-12-02",
   "quote": "2 courses £21 · 3 courses £24"
+ },
+ {
+  "name": "Ayllu",
+  "slug": "ayllu",
+  "site": "https://www.ayllu.co.uk",
+  "type": "set-menu",
+  "offer": "January dinner: five Japanese-Peruvian courses",
+  "price": "£29",
+  "days": "Daily, from 2 January 2027",
+  "times": "dinner, last booking 9pm",
+  "conditions": null,
+  "branches": "Paddington",
+  "startDate": "2027-01-02",
+  "endDate": "2027-01-17",
+  "sourceUrl": "https://www.ayllu.co.uk/news-offers/january",
+  "checked": "2027-01-01",
+  "quote": "The five-course set menu is served at dinner every day until Sunday 17 January at £29 per person."
  },
  {
   "name": "Babur",
@@ -34142,6 +35493,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Babur",
+  "slug": "babur",
+  "site": "https://www.babur.info/",
+  "type": "set-menu",
+  "offer": "January set menu: two courses",
+  "price": "£24.95 at lunch, £29.95 at dinner",
+  "days": "Sunday to Thursday in January",
+  "times": null,
+  "conditions": "The whole table takes it; ask for the Set Menu",
+  "branches": "all",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.babur.info/offers",
+  "checked": "2027-01-01",
+  "quote": "Enjoy two courses for £24.95 per person at lunchtime or £29.95 per person for dinner"
  },
  {
   "name": "Baccala",
@@ -34184,6 +35552,24 @@
     ]
    }
   }
+ },
+ {
+  "name": "Bacchanalia",
+  "slug": "bacchanalia",
+  "site": "https://bacchanalia.co.uk/",
+  "type": "set-menu",
+  "offer": "£36 set menu",
+  "price": "£36",
+  "days": "Monday to Thursday all day, Friday and Saturday 12pm–4.45pm",
+  "times": null,
+  "conditions": null,
+  "branches": "Mayfair",
+  "endDate": null,
+  "sourceUrl": "https://bacchanalia.co.uk/menus/",
+  "checked": "2027-01-02",
+  "quote": "Mon - Thurs, All Day | Fri - Sat, 12pm - 4.45pm",
+  "startDate": "2027-01-02",
+  "area": "Mayfair"
  },
  {
   "name": "Balthazar",
@@ -34452,6 +35838,24 @@
   }
  },
  {
+  "name": "Brasserie of Light",
+  "slug": "brasserie-of-light",
+  "site": "https://brasserie-of-light.co.uk/",
+  "type": "set-menu",
+  "offer": "Feel Good set menu: two courses for £26.95 or three for £36.95",
+  "price": "£26.95 / £36.95",
+  "days": "Sunday to Friday, from 4 January 2027",
+  "times": "11.30am–6.30pm",
+  "conditions": null,
+  "branches": "Selfridges",
+  "endDate": "2027-03-02",
+  "sourceUrl": "https://brasserie-of-light.co.uk/events-at-brasserie-of-light/the-feel-good-edit-set-menu/",
+  "checked": "2027-01-02",
+  "quote": "Available between 4th January and 2nd March, Sunday to Friday, 11.30am – 6.30pm.",
+  "startDate": "2027-01-04",
+  "area": "Mayfair"
+ },
+ {
   "name": "Brasserie Zédel",
   "slug": null,
   "site": null,
@@ -34702,6 +36106,40 @@
   "quote": "Sally’s 3-course set lunch – STILL only £45!"
  },
  {
+  "name": "Clio",
+  "slug": "clio",
+  "site": "http://www.cliorestaurant.co.uk/",
+  "type": "set-menu",
+  "offer": "Set lunch: two courses for £29.50 or three for £35",
+  "price": "£29.50 / £35",
+  "days": "Monday to Friday",
+  "times": "at lunch",
+  "conditions": null,
+  "branches": "Marylebone",
+  "endDate": null,
+  "sourceUrl": "http://www.cliorestaurant.co.uk/set-lunch/",
+  "checked": "2027-01-02",
+  "quote": "Two courses £29.50 · Three courses £35",
+  "area": "Marylebone"
+ },
+ {
+  "name": "Clos Maggiore",
+  "slug": null,
+  "site": "https://www.closmaggiore.com/",
+  "type": "set-menu",
+  "offer": "Weekday set lunch with a glass of bubbles",
+  "price": "£29.50 two courses / £34.50 three",
+  "days": "Monday to Friday, from 1 January 2027",
+  "times": "12pm to 2.15pm",
+  "conditions": "Not 12 to 14 February",
+  "branches": "all",
+  "startDate": "2027-01-01",
+  "endDate": null,
+  "sourceUrl": "https://www.closmaggiore.com/menus",
+  "checked": "2027-01-01",
+  "quote": "Two courses 29.50 including a glass of bubbles Three courses 34.50 including a glass of bubbles"
+ },
+ {
   "name": "Colbert",
   "slug": null,
   "site": null,
@@ -34788,6 +36226,41 @@
   "quote": "SET MENU 2 courses £32 per person | 3 courses £38 per person"
  },
  {
+  "name": "Daphne's",
+  "slug": "daphnes-chelsea",
+  "site": "https://daphnes-restaurant.co.uk/",
+  "type": "set-menu",
+  "offer": "January lunch menu: two courses and a glass of Champagne for £32",
+  "price": "£32",
+  "days": "Monday to Friday, from 4 January 2027",
+  "times": "12pm–4pm",
+  "conditions": null,
+  "branches": "Chelsea",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://daphnes-restaurant.co.uk/whats-on/",
+  "checked": "2027-01-02",
+  "quote": "Lunch Set Menu offering two courses for £32, accompanied by a glass of Champagne, available Monday to Friday, 12pm to 4pm from 4th January.",
+  "startDate": "2027-01-04",
+  "area": "Chelsea"
+ },
+ {
+  "name": "Darwin Brasserie, Sky Garden",
+  "slug": "sky-garden",
+  "site": "https://skygarden.london/",
+  "type": "set-menu",
+  "offer": "January set menu: one course £20, two £25 or three £30",
+  "price": "£20 / £25 / £30",
+  "days": null,
+  "times": null,
+  "conditions": null,
+  "branches": "Sky Garden",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://skygarden.london/",
+  "checked": "2027-01-02",
+  "quote": "1 course £20, 2 courses £25, 3 courses £30",
+  "area": "City of London"
+ },
+ {
   "name": "De Roya",
   "slug": null,
   "site": "https://www.deroya.co.uk/",
@@ -34860,6 +36333,23 @@
   "sourceUrl": "https://donatheresa.com/lunchtime-early-bird-menu/",
   "checked": "2026-12-02",
   "quote": "Lunchtime & Early bird Menu 2 Course Menu - £ 16.50"
+ },
+ {
+  "name": "Duck & Waffle",
+  "slug": "duck-and-waffle",
+  "site": "https://duckandwaffle.com/",
+  "type": "set-menu",
+  "offer": "January set menu: three courses for £37.50",
+  "price": "£37.50",
+  "days": "Monday to Friday",
+  "times": "11.30am–5pm",
+  "conditions": null,
+  "branches": "Bishopsgate",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://duckandwaffle.com/london/whats-on/set-menu/",
+  "checked": "2027-01-02",
+  "quote": "3-courses | £37.50",
+  "area": "City of London"
  },
  {
   "name": "El Pirata Of Mayfair",
@@ -34988,6 +36478,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Gaucho",
+  "slug": null,
+  "site": "https://gauchorestaurants.com/",
+  "type": "set-menu",
+  "offer": "The Gaucho Ten: two courses, or a steak sandwich and fries",
+  "price": "£10",
+  "days": "Monday to Friday, 4 to 31 January 2027",
+  "times": "12pm to 5pm",
+  "conditions": null,
+  "branches": "all",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://gauchorestaurants.com/whats-on/january-10-menu",
+  "checked": "2027-01-01",
+  "quote": "Two courses or a steak sandwich for £10 Monday–Friday 12pm–5pm"
  },
  {
   "name": "GINGER",
@@ -35149,6 +36656,23 @@
   }
  },
  {
+  "name": "Holy Carrot",
+  "slug": "holy-carrot",
+  "site": "https://www.holycarrot.co.uk/",
+  "type": "set-menu",
+  "offer": "Express Lunch for £15",
+  "price": "£15",
+  "days": "Monday to Friday",
+  "times": "12pm–3pm",
+  "conditions": null,
+  "branches": "Spitalfields",
+  "endDate": null,
+  "sourceUrl": "https://www.holycarrot.co.uk/lunch-spitalfields",
+  "checked": "2027-01-02",
+  "quote": "Express Lunch is available on our à la carte menu Monday to Friday, 12pm to 3pm.",
+  "area": "Spitalfields"
+ },
+ {
   "name": "Hoppers",
   "slug": null,
   "site": null,
@@ -35284,6 +36808,22 @@
   "sourceUrl": "https://izgarafinchley.co.uk/wp-content/uploads/2026/11/Izgara_Finchley_Lunch_Menu_Service_Charge_Print_Ready_A4.pdf",
   "checked": "2027-01-01",
   "quote": "LUNCH FROM £10.90 Finchley Monday-Friday 12:00-16:00 ... MAKE IT A TWO-COURSE LUNCH FOR ONLY £15.90"
+ },
+ {
+  "name": "Izgara Finchley",
+  "slug": null,
+  "site": "https://izgarafinchley.co.uk/",
+  "type": "set-menu",
+  "offer": "Midweek grill menu",
+  "price": "£24.90 / £29.90",
+  "days": "Monday to Thursday",
+  "times": "5pm to 7pm",
+  "conditions": null,
+  "branches": "Finchley",
+  "endDate": null,
+  "sourceUrl": "https://izgarafinchley.co.uk/offers/",
+  "checked": "2027-01-01",
+  "quote": "Midweek Grill Menu 2 courses £24.90 · 3 courses £29.90"
  },
  {
   "name": "Jamavar",
@@ -35512,22 +37052,6 @@
   "quote": "Enjoy a main course with a soft drink or mocktail for just £10! ... Plus, add tapas for £4 more!"
  },
  {
-  "name": "Las Iguanas",
-  "slug": null,
-  "site": "https://www.iguanas.co.uk/",
-  "type": "meal-deal",
-  "offer": "Tapas bundles: three tapas for £15 or five for £20",
-  "price": "£15 for three; £20 for five",
-  "days": "Sunday to Thursday",
-  "times": null,
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.iguanas.co.uk/offers",
-  "checked": "2026-12-21",
-  "quote": "Get 3 for £15 , or go big with 5 for £20 . Mix, match and make it your own. Available Sun-Thur."
- },
- {
   "name": "Le Petit Citron",
   "slug": null,
   "site": "https://lepetitcitron.co.uk/",
@@ -35677,6 +37201,24 @@
   "quote": "Express Lunch £12.50 Set Menu Bermondsey: Monday - Friday, 12pm - 3pm"
  },
  {
+  "name": "Malmaison London (Chez Mal)",
+  "slug": null,
+  "site": "https://www.malmaison.com/",
+  "type": "set-menu",
+  "offer": "Prix fixe menu: two courses for £24.95 or three for £29.95",
+  "price": "£24.95 / £29.95",
+  "days": "Monday to Saturday at lunch and daily 5pm–7pm",
+  "times": null,
+  "conditions": "Book ahead",
+  "branches": "Charterhouse Square, Farringdon",
+  "endDate": null,
+  "sourceUrl": "https://www.malmaison.com/offers/food-drink-offers/prix-fixe/",
+  "checked": "2027-01-02",
+  "quote": "Available for lunch (except Sunday) and early dining 17:00 - 19:00.",
+  "placeId": 119402,
+  "area": "Farringdon"
+ },
+ {
   "name": "Manzi's",
   "slug": "manzis-soho",
   "site": "https://manzis.co.uk/",
@@ -35762,6 +37304,22 @@
   }
  },
  {
+  "name": "Megan's",
+  "slug": null,
+  "site": "https://megans.co.uk/",
+  "type": "set-menu",
+  "offer": "Megan's by 7: two courses for £18",
+  "price": "£18",
+  "days": "Monday to Friday",
+  "times": "5pm–7pm",
+  "conditions": "Up to 11 people; not on bank holidays",
+  "branches": "Not Islington, Twickenham, Surbiton, Dulwich or Parsons Green",
+  "endDate": null,
+  "sourceUrl": "https://megans.co.uk/offers/megans-by7/",
+  "checked": "2027-01-02",
+  "quote": "Make your after-work plans a little more Megan’s with two courses for just £18, Monday–Friday from 5–7pm"
+ },
+ {
   "name": "Mele e Pere",
   "slug": null,
   "site": "https://www.meleepere.co.uk/",
@@ -35787,6 +37345,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Meraki",
+  "slug": "meraki",
+  "site": "https://meraki-restaurant.com/",
+  "type": "set-menu",
+  "offer": "Lunch set menu: two courses for £29 or three for £35",
+  "price": "£29 / £35",
+  "days": "Daily",
+  "times": "12pm–5pm",
+  "conditions": "Up to 10 people",
+  "branches": "Fitzrovia",
+  "endDate": null,
+  "sourceUrl": "https://meraki-restaurant.com/london/restaurant/menus/",
+  "checked": "2027-01-02",
+  "quote": "Our set menu is available for parties of up to 10 people.",
+  "area": "Fitzrovia"
  },
  {
   "name": "Miller & Carter",
@@ -35974,6 +37549,23 @@
   "sourceUrl": "https://www.opso.co.uk/menus",
   "checked": "2026-11-11",
   "quote": "SET LUNCH MENU Available Mon - Fri: 12:00-15:30"
+ },
+ {
+  "name": "Petersham Nurseries",
+  "slug": "petersham-nurseries",
+  "site": "https://petershamnurseries.com/",
+  "type": "set-menu",
+  "offer": "Winter set menu: two courses for £50 or three for £60",
+  "price": "£50 / £60",
+  "days": "Wednesday to Friday",
+  "times": null,
+  "conditions": null,
+  "branches": "Richmond",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://petershamnurseries.com/",
+  "checked": "2027-01-02",
+  "quote": "Served Wednesday – Friday throughout January",
+  "area": "Richmond"
  },
  {
   "name": "Piazza Firenze",
@@ -36316,6 +37908,43 @@
   "quote": "Choose a starter and main, or a main and dessert, for £35. Make it three courses for £42."
  },
  {
+  "name": "Sam's Riverside",
+  "slug": "sams-riverside",
+  "site": "https://www.samsriverside.co.uk/",
+  "type": "set-menu",
+  "offer": "Wine & Dine: three courses each and a bottle of wine to share, £80 for two",
+  "price": "£80 for two",
+  "days": "Monday to Friday at lunch and Monday to Thursday 5pm–6.30pm, from 4 January 2027",
+  "times": null,
+  "conditions": "For two people",
+  "branches": "Hammersmith",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.samsriverside.co.uk/",
+  "checked": "2027-01-02",
+  "quote": "Enjoy three courses each and a specially selected bottle of wine to share at Sam’s Riverside in Hammersmith.",
+  "startDate": "2027-01-04",
+  "area": "Hammersmith"
+ },
+ {
+  "name": "Sam's Waterside",
+  "slug": null,
+  "site": "https://www.samswaterside.co.uk/",
+  "type": "set-menu",
+  "offer": "Wine & Dine: three courses each and a bottle of wine to share, £70 for two",
+  "price": "£70 for two",
+  "days": "Monday to Friday at lunch and Monday to Thursday 5pm–6.30pm, from 4 January 2027",
+  "times": null,
+  "conditions": "For two people",
+  "branches": "Brentford",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://www.samswaterside.co.uk",
+  "checked": "2027-01-02",
+  "quote": "Enjoy three courses each and a specially selected bottle of wine to share at Sam’s Waterside in Brentford.",
+  "startDate": "2027-01-04",
+  "placeId": 266207,
+  "area": "Brentford"
+ },
+ {
   "name": "Sarastro",
   "slug": null,
   "site": null,
@@ -36393,6 +38022,40 @@
   }
  },
  {
+  "name": "Sexy Fish",
+  "slug": null,
+  "site": "https://sexyfish.com/",
+  "type": "set-menu",
+  "offer": "Two-course set lunch with miso soup and edamame",
+  "price": "£26",
+  "days": "Monday to Friday, from 4 January 2027",
+  "times": "12pm to 5pm",
+  "conditions": "Tables of up to six",
+  "branches": "Mayfair",
+  "startDate": "2027-01-04",
+  "endDate": null,
+  "sourceUrl": "https://sexyfish.com/january/",
+  "checked": "2027-01-01",
+  "quote": "Enjoy two courses for £26 ... Available Monday to Friday, 12pm–5pm, from 4th January"
+ },
+ {
+  "name": "Sexy Fish",
+  "slug": null,
+  "site": "https://sexyfish.com/",
+  "type": "set-menu",
+  "offer": "Three-course set menu",
+  "price": "£36",
+  "days": "Monday to Wednesday all day; Thursday to Saturday 12pm to 5pm; Sunday from 6pm",
+  "times": null,
+  "conditions": "Tables of up to six",
+  "branches": "Mayfair",
+  "startDate": "2027-01-01",
+  "endDate": null,
+  "sourceUrl": "https://sexyfish.com/january/",
+  "checked": "2027-01-01",
+  "quote": "From 1st January , our three course set menu will be priced at £36"
+ },
+ {
   "name": "Shoryu Ramen",
   "slug": null,
   "site": "https://www.shoryuramen.com/",
@@ -36465,6 +38128,23 @@
   "sourceUrl": "https://www.smithsbarandgrill.co.uk/whats-on/business-lunch-paddington",
   "checked": "2026-12-02",
   "quote": "Two courses £26, three courses £29. Monday to Friday, 12pm to 4pm."
+ },
+ {
+  "name": "Smiths Bar And Grill/Ayllu",
+  "slug": null,
+  "site": "https://www.smithsbarandgrill.co.uk/",
+  "type": "set-menu",
+  "offer": "January dinner set menu at Smith's: two courses for £26 or three for £29",
+  "price": "£26 two courses / £29 three",
+  "days": "Daily, from 2 January 2027",
+  "times": "dinner, last booking 9pm",
+  "conditions": null,
+  "branches": "Smith's Bar & Grill, Paddington",
+  "startDate": "2027-01-02",
+  "endDate": "2027-01-17",
+  "sourceUrl": "https://www.smithsbarandgrill.co.uk/whats-on/january",
+  "checked": "2026-12-27",
+  "quote": "two courses for £26 or three for £29, at dinner every day until Sunday 17 January"
  },
  {
   "name": "Sodo Pizza",
@@ -36594,6 +38274,24 @@
   }
  },
  {
+  "name": "Stefania",
+  "slug": null,
+  "site": "https://stefanialondon.co.uk/",
+  "type": "set-menu",
+  "offer": "Two-course lunch for £19.95",
+  "price": "£19.95",
+  "days": null,
+  "times": "at lunch",
+  "conditions": null,
+  "branches": "Notting Hill",
+  "endDate": null,
+  "sourceUrl": "https://stefanialondon.co.uk/",
+  "checked": "2027-01-02",
+  "quote": "Enjoy a relaxed Italian lunch in the heart of Notting Hill with Stefania’s new two-course set menu.",
+  "placeId": 211230,
+  "area": "Notting Hill"
+ },
+ {
   "name": "Sucre",
   "slug": "sucre-london",
   "site": "https://sucrerestaurant.com/",
@@ -36644,6 +38342,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Tampopo",
+  "slug": null,
+  "site": "https://tampopo.co.uk/",
+  "type": "set-menu",
+  "offer": "January set menu: a small plate, a large plate and a drink",
+  "price": "£16",
+  "days": "Daily, 4 to 31 January 2027",
+  "times": null,
+  "conditions": "Ask your server for it; not after 5pm on Friday or Saturday",
+  "branches": "Fitzrovia and Wimbledon",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://tampopo.co.uk/news/16-january/",
+  "checked": "2027-01-01",
+  "quote": "The Secret £16 January Set Menu (Including a drink!) Available from Monday 4 to Sunday 31 January"
  },
  {
   "name": "Tavern",
@@ -36774,6 +38489,70 @@
   }
  },
  {
+  "name": "The Evolv Collection",
+  "slug": null,
+  "site": "https://evolvcollection.com/",
+  "type": "set-menu",
+  "offer": "Celebration Menus: two or three courses with a glass of Piper-Heidsieck Champagne",
+  "price": "from £30 two courses / £35 three",
+  "days": null,
+  "times": null,
+  "conditions": "£35 or £40 at Quaglino's, Le Pont de la Tour, Sartoria Savile Row and Madison",
+  "branches": "Bluebird, Skylon, German Gymnasium, Fiume, Quaglino's, Le Pont de la Tour, Madison and others",
+  "startDate": "2026-12-21",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://evolvcollection.com/celebration-menus/",
+  "checked": "2027-01-01",
+  "quote": "Enjoy two and three course menus from £30 with a complimentary glass of Piper Heidsieck Champagne until 31 st January",
+  "venues": {
+   "Bluebird": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Skylon": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "German Gymnasium": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Fiume": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Butler's Wharf Chop House": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£30 or £35",
+    "conditions": null
+   },
+   "Quaglino's": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   },
+   "Le Pont de la Tour": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   },
+   "Sartoria": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   },
+   "Madison": {
+    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
+    "price": "£35 or £40",
+    "conditions": null
+   }
+  }
+ },
+ {
   "name": "The Gore London",
   "slug": "the-gore-london",
   "site": "https://collezione.starhotels.com/en/our-hotels/the-gore-london/",
@@ -36825,6 +38604,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "The Ivy Collection",
+  "slug": null,
+  "site": "https://ivycollection.com/",
+  "type": "set-menu",
+  "offer": "Showtime set menu: two courses for £22.95 or three for £30.95",
+  "price": "£22.95 / £30.95",
+  "days": "Sunday to Friday, from 4 January 2027",
+  "times": "11.30am–6.30pm",
+  "conditions": "Not 12 to 14 February; prices differ at The Ivy West Street",
+  "branches": "Ivy Collection restaurants",
+  "endDate": "2027-03-02",
+  "sourceUrl": "https://ivycollection.com/the-ivy-menu/showtime-set-menu/",
+  "checked": "2027-01-02",
+  "quote": "Sunday - Friday 11:30am - 6:30pm",
+  "startDate": "2027-01-04"
  },
  {
   "name": "The Ivy West Street",
@@ -37202,6 +38998,23 @@
   "quote": "2 courses from £19.95 and 3 courses from £22.95, valid Sunday to Thursday after 5pm for dine-in only."
  },
  {
+  "name": "Young's pubs",
+  "slug": null,
+  "site": "https://www.youngs.co.uk/",
+  "type": "set-menu",
+  "offer": "Winter set menu: two or three courses",
+  "price": "£19 / £23",
+  "days": "Weekdays, 4 January to 26 February 2027",
+  "times": null,
+  "conditions": "Selected pubs; menus differ from pub to pub",
+  "branches": "Selected pubs",
+  "startDate": "2027-01-04",
+  "endDate": "2027-02-26",
+  "sourceUrl": "https://www.youngs.co.uk/set-menu",
+  "checked": "2027-01-01",
+  "quote": "Two courses for £19 or three courses for £23."
+ },
+ {
   "name": "Zapote",
   "slug": "zapote",
   "site": "https://zapote.co.uk/",
@@ -37226,6 +39039,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Zizzi",
+  "slug": null,
+  "site": "https://www.zizzi.co.uk/",
+  "type": "set-menu",
+  "offer": "Two Dine for £25: a pizza to share, two sides and two soft drinks",
+  "price": "£25 for two",
+  "days": "Monday to Friday, from 5 January 2027",
+  "times": "until 5pm",
+  "conditions": "Classico, Rustica or Calzone pizza; not with other offers; not on event days",
+  "branches": "all",
+  "startDate": "2027-01-05",
+  "endDate": null,
+  "sourceUrl": "https://www.zizzi.co.uk/offers/two-dine-menu",
+  "checked": "2027-01-01",
+  "quote": "A proper little spread for two, for just £25. Monday to Friday, until 5 PM."
  },
  {
   "name": "Zoilo",
@@ -37253,6 +39083,23 @@
     ]
    }
   }
+ },
+ {
+  "name": "Zuma",
+  "slug": "zuma-london",
+  "site": "https://www.zumarestaurant.com/",
+  "type": "set-menu",
+  "offer": "Ebisu lunch: two starters and a main for £55, or three starters and a main for £65",
+  "price": "£55 / £65",
+  "days": "Monday to Friday",
+  "times": "12pm–3pm",
+  "conditions": null,
+  "branches": "Knightsbridge",
+  "endDate": null,
+  "sourceUrl": "https://www.zumarestaurant.com/en/london/whats-on/ebisu-lunch-menu",
+  "checked": "2027-01-02",
+  "quote": "choose two starters and a main for £55, or go all in with three starters and a main for £65.",
+  "area": "Knightsbridge"
  },
  {
   "name": "Banana Tree",
@@ -37693,6 +39540,34 @@
   }
  },
  {
+  "name": "Big Easy",
+  "slug": null,
+  "site": "https://www.bigeasy.co.uk/",
+  "type": "two-for-one",
+  "offer": "Buy one lobster and chips, get one free",
+  "price": "£42.50 for two",
+  "days": "Monday to Friday, 4 to 14 January 2027",
+  "times": "all day",
+  "conditions": null,
+  "branches": "All restaurants",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-14",
+  "sourceUrl": "https://www.bigeasy.co.uk/special-offers/buy-one---get-one-free-lobster-chips",
+  "checked": "2027-01-01",
+  "quote": "BUY ONE - GET ONE FREE! LOBSTER & CHIPS. £42.50",
+  "show": {
+   "two-for-one-deals-london#deals": {
+    "pos": 0,
+    "cells": [
+     "[Big Easy](https://www.bigeasy.co.uk/special-offers/buy-one---get-one-free-lobster-chips)",
+     "Buy one lobster and chips, get one free: £42.50 for two",
+     "Monday to Friday, all day, 4 to 14 January 2027",
+     "Covent Garden, Canary Wharf, Chelsea and Westfield Stratford"
+    ]
+   }
+  }
+ },
+ {
   "name": "Big Penny Social",
   "slug": null,
   "site": "https://bigpennysocial.co.uk/",
@@ -37707,6 +39582,23 @@
   "sourceUrl": "https://bigpennysocial.co.uk/whats-on",
   "checked": "2026-12-02",
   "quote": "2-4-1 DRINKS DEAL MON - FRI / 12PM - 7PM"
+ },
+ {
+  "name": "BrewDog",
+  "slug": null,
+  "site": "https://brewdog.com/",
+  "type": "two-for-one",
+  "offer": "Buy one main or drink, get a second for £1",
+  "price": "£1 for the second",
+  "days": "Daily, from 4 January 2027",
+  "times": null,
+  "conditions": "Book it as the January offer; no walk-ins. Wings, platters, brunch and Sunday roasts left out",
+  "branches": "Waterloo, Canary Wharf and Paddington",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-24",
+  "sourceUrl": "https://brewdog.com/pages/jan-offer",
+  "checked": "2027-01-01",
+  "quote": "BUY ONE, GET ONE FOR £1 4TH – 24TH JANUARY 2027"
  },
  {
   "name": "Buckle Street Studios by Locke",
@@ -37750,6 +39642,23 @@
   "sourceUrl": "https://ldn.celavi.com/",
   "checked": "2026-12-02",
   "quote": "MON - WED BAR Golden Hour Cocktails Grab a friend and head to the bar for 2-for-1 cocktails as the sun sets over London."
+ },
+ {
+  "name": "Cosy Club",
+  "slug": null,
+  "site": "https://cosyclub.co.uk/",
+  "type": "two-for-one",
+  "offer": "Two signature or seasonal cocktails for £15.95",
+  "price": "£15.95 for two",
+  "days": "Daily, from 4 January 2027",
+  "times": "3pm to close",
+  "conditions": null,
+  "branches": "Stratford",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://cosyclub.co.uk/location/stratford/",
+  "checked": "2027-01-01",
+  "quote": "Enjoy any two of our signature, or seasonal cocktails for £15.95, available 3pm until close, everyday from 4th - 31st January."
  },
  {
   "name": "Flat Iron Square",
@@ -37883,6 +39792,23 @@
   "sourceUrl": "https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-tower-bridge.html",
   "checked": "2026-11-24",
   "quote": "There’s also a bar full of lip-smacking drinks with amazing offers like 2 for 1 on cocktails!"
+ },
+ {
+  "name": "Prezzo",
+  "slug": null,
+  "site": "https://www.prezzo.co.uk/",
+  "type": "two-for-one",
+  "offer": "2-for-1 on low and alcohol-free drinks when you order a main",
+  "price": null,
+  "days": "Daily, from 4 January 2027",
+  "times": "from 12pm",
+  "conditions": "Code; a main for each person; the cheaper drink is free",
+  "branches": "Not at Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue",
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-31",
+  "sourceUrl": "https://prezzo.co.uk/about/offers/",
+  "checked": "2026-12-27",
+  "quote": "The offer is valid from Monday 4th January to Sunday 31st January 2027."
  },
  {
   "name": "Sambrook's Brewery Taproom",
@@ -38267,552 +40193,6 @@
   "card": "Tastecard"
  },
  {
-  "name": "The Waterway",
-  "slug": "the-waterway",
-  "site": "https://www.thewaterway.co.uk/",
-  "type": "day-deal",
-  "offer": "Winter Club card: 50% off food on Mondays",
-  "price": null,
-  "days": "Monday",
-  "times": null,
-  "conditions": "Free Winter Club card; not redeemable in December or Easter weekend",
-  "branches": "The Waterway and The Summerhouse",
-  "startDate": "2027-01-01",
-  "endDate": "2027-03-31",
-  "sourceUrl": "https://www.thewaterway.co.uk/winter-club",
-  "checked": "2026-12-27",
-  "quote": "1/2 price food on Mondays"
- },
- {
-  "name": "Clos Maggiore",
-  "slug": null,
-  "site": "https://www.closmaggiore.com/",
-  "type": "set-menu",
-  "offer": "Weekday set lunch with a glass of bubbles",
-  "price": "£29.50 two courses / £34.50 three",
-  "days": "Monday to Friday, from 1 January 2027",
-  "times": "12pm to 2.15pm",
-  "conditions": "Not 12 to 14 February",
-  "branches": "all",
-  "startDate": "2027-01-01",
-  "endDate": null,
-  "sourceUrl": "https://www.closmaggiore.com/menus",
-  "checked": "2027-01-01",
-  "quote": "Two courses 29.50 including a glass of bubbles Three courses 34.50 including a glass of bubbles"
- },
- {
-  "name": "Three Cheers pubs",
-  "slug": null,
-  "site": "https://www.threecheers.co.uk/",
-  "type": "percent-off",
-  "offer": "50% off food in January at ten pubs",
-  "price": null,
-  "days": "Monday to Wednesday, from 4 January 2027",
-  "times": null,
-  "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main. The Abbeville, Bolingbroke, Rosendale and Trafalgar start on 6 January; The Princess Victoria runs 6 to 28 January, Monday to Thursday",
-  "branches": "The Abbeville, Avalon, Bedford, Bolingbroke, Latchmere, Princess Victoria, Rosendale, Stonhouse, Tommyfield and Trafalgar",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-28",
-  "sourceUrl": "https://www.theavalonlondon.com/discount/",
-  "checked": "2027-01-01",
-  "quote": "You can enjoy our 50% off food offer, Monday-Wednesday , from 4th-27th January",
-  "venues": {
-   "The Avalon": {
-    "offer": "50% off food in January",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Bedford": {
-    "offer": "50% off food in January",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Latchmere": {
-    "offer": "50% off food in January",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Stonhouse": {
-    "offer": "50% off food in January",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Tommyfield": {
-    "offer": "50% off food in January",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Abbeville": {
-    "offer": "50% off food in January",
-    "days": "Monday to Wednesday, from 6 January 2027",
-    "startDate": "2027-01-06",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Bolingbroke": {
-    "offer": "50% off food in January",
-    "days": "Monday to Wednesday, from 6 January 2027",
-    "startDate": "2027-01-06",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Rosendale": {
-    "offer": "50% off food in January",
-    "days": "Monday to Wednesday, from 6 January 2027",
-    "startDate": "2027-01-06",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Trafalgar": {
-    "offer": "50% off food in January",
-    "days": "Monday to Wednesday, from 6 January 2027",
-    "startDate": "2027-01-06",
-    "endDate": "2027-01-27",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   },
-   "The Princess Victoria": {
-    "offer": "50% off food in January",
-    "days": "Monday to Thursday, from 6 January 2027",
-    "startDate": "2027-01-06",
-    "conditions": "Voucher from the website; book 24 hours ahead; everyone orders an à la carte main"
-   }
-  }
- },
- {
-  "name": "Carluccio's",
-  "slug": null,
-  "site": "https://www.carluccios.com/",
-  "type": "percent-off",
-  "offer": "50% off mains in January",
-  "price": null,
-  "days": "Daily, from 1 January 2027",
-  "times": null,
-  "conditions": "Emailed voucher; eat in only; not with set menus",
-  "branches": "South Kensington and St Pancras",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.carluccios.com/pages/offers",
-  "checked": "2027-01-01",
-  "quote": "50% off mains. Available 1st January until 31st January 2027."
- },
- {
-  "name": "Prezzo",
-  "slug": null,
-  "site": "https://www.prezzo.co.uk/",
-  "type": "percent-off",
-  "offer": "40% off food in January and early February",
-  "price": null,
-  "days": "Daily, from 4 January 2027",
-  "times": "from 12pm",
-  "conditions": "Code from the website; book ahead; buy a drink; up to 12 people",
-  "branches": "Not at the Strand, Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue",
-  "startDate": "2027-01-04",
-  "endDate": "2027-02-11",
-  "sourceUrl": "https://prezzo.co.uk/about/offers/",
-  "checked": "2026-12-27",
-  "quote": "The offer is valid from Monday 4th January until Thursday 11th February 2027."
- },
- {
-  "name": "Prezzo",
-  "slug": null,
-  "site": "https://www.prezzo.co.uk/",
-  "type": "day-deal",
-  "offer": "Classic pizza for £5",
-  "price": "£5",
-  "days": "Tuesday",
-  "times": "from 12pm",
-  "conditions": "Code in the Club Prezzo app; buy a drink; 5 to 26 January 2027",
-  "branches": "Not at Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue",
-  "startDate": "2027-01-05",
-  "endDate": "2027-01-26",
-  "sourceUrl": "https://prezzo.co.uk/about/offers/",
-  "checked": "2026-12-27",
-  "quote": "The offer is valid every Tuesday from Tuesday 5th January 2027 to 26th January 2027."
- },
- {
-  "name": "Prezzo",
-  "slug": null,
-  "site": "https://www.prezzo.co.uk/",
-  "type": "two-for-one",
-  "offer": "2-for-1 on low and alcohol-free drinks when you order a main",
-  "price": null,
-  "days": "Daily, from 4 January 2027",
-  "times": "from 12pm",
-  "conditions": "Code; a main for each person; the cheaper drink is free",
-  "branches": "Not at Euston, Kensington, Victoria, Glasshouse Street, St Martin's Lane or Northumberland Avenue",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://prezzo.co.uk/about/offers/",
-  "checked": "2026-12-27",
-  "quote": "The offer is valid from Monday 4th January to Sunday 31st January 2027."
- },
- {
-  "name": "The Mayfair Chippy",
-  "slug": "the-mayfair-chippy",
-  "site": "https://www.mayfairchippy.com/",
-  "type": "percent-off",
-  "offer": "Half-price Mayfair Classic: fish, chips, mushy peas and sauces for £13.63 instead of £27.25",
-  "price": "£13.63",
-  "days": "Daily, from 1 January 2027",
-  "times": null,
-  "conditions": "Book 24 hours ahead, up to six people; not for takeaway",
-  "branches": "Knightsbridge",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.mayfairchippy.com/knightsbridge-january-sale",
-  "checked": "2027-01-01",
-  "quote": "our iconic Mayfair Classic is half price , yours for just £13.63 instead of the usual £27.25"
- },
- {
-  "name": "Comptoir Libanais",
-  "slug": null,
-  "site": "https://www.comptoirlibanais.com/",
-  "type": "percent-off",
-  "offer": "Sharing Feast for two, £29.95 instead of £59.95",
-  "price": "£29.95 for two",
-  "days": "Daily, from 1 January 2027",
-  "times": null,
-  "conditions": "Voucher code; one per table",
-  "branches": "Not at Westfield",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.comptoirlibanais.com/promotions/",
-  "checked": "2027-01-01",
-  "quote": null
- },
- {
-  "name": "Heartwood Inns",
-  "slug": null,
-  "site": "https://heartwoodinns.com/",
-  "type": "percent-off",
-  "offer": "25%, 35% or 50% off mains when you order two courses",
-  "price": null,
-  "days": "Monday to Friday all day, Saturday to 5pm, from 2 January 2027",
-  "times": null,
-  "conditions": "Sign up to the newsletter in January for 25%; Heartwood Treats members and subscribers who joined before 1 January get 35%; members with three visits in a year get 50%. Not on fillet steak or chateaubriand",
-  "branches": "Ruislip, Teddington, Southgate, Upminster and others",
-  "startDate": "2027-01-02",
-  "endDate": "2027-02-11",
-  "sourceUrl": "https://whitebearruislip.com/blog/enjoy-50-off-in-january/",
-  "checked": "2027-01-01",
-  "quote": "Enjoy up to 50% off mains at every Heartwood Inn this January when you order two"
- },
- {
-  "name": "BrewDog",
-  "slug": null,
-  "site": "https://brewdog.com/",
-  "type": "two-for-one",
-  "offer": "Buy one main or drink, get a second for £1",
-  "price": "£1 for the second",
-  "days": "Daily, from 4 January 2027",
-  "times": null,
-  "conditions": "Book it as the January offer; no walk-ins. Wings, platters, brunch and Sunday roasts left out",
-  "branches": "Waterloo, Canary Wharf and Paddington",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-24",
-  "sourceUrl": "https://brewdog.com/pages/jan-offer",
-  "checked": "2027-01-01",
-  "quote": "BUY ONE, GET ONE FOR £1 4TH – 24TH JANUARY 2027"
- },
- {
-  "name": "BoxHall City",
-  "slug": "boxhall-city",
-  "site": "https://www.boxhall.co.uk/?utm_medium=organic&utm_source=gbp&utm_campaign=homepage",
-  "type": "meal-deal",
-  "offer": "Lunch and a soft drink for £10 at 11 of the kitchens",
-  "price": "£10",
-  "days": "Daily, from 1 January 2027",
-  "times": "12pm to 4pm",
-  "conditions": "Order from the QR code at your table",
-  "branches": "Liverpool Street",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.boxhall.co.uk/blog/january-offers",
-  "checked": "2026-12-27",
-  "quote": "Enjoy a delicious lunch and a soft drink for just £10 this January."
- },
- {
-  "name": "BoxHall City",
-  "slug": "boxhall-city",
-  "site": "https://www.boxhall.co.uk/?utm_medium=organic&utm_source=gbp&utm_campaign=homepage",
-  "type": "happy-hour",
-  "offer": "£4 pints of Caffrey's or Madrí",
-  "price": "£4 a pint",
-  "days": "Monday to Thursday, from 4 January 2027",
-  "times": "4pm to 6pm",
-  "conditions": null,
-  "branches": "Liverpool Street",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-28",
-  "sourceUrl": "https://www.boxhall.co.uk/blog/january-offers",
-  "checked": "2026-12-27",
-  "quote": "Enjoy £4 pints of Caffrey’s or Madrí at BOX HALL , between 4-6PM Monday to Thursday."
- },
- {
-  "name": "Sexy Fish",
-  "slug": null,
-  "site": "https://sexyfish.com/",
-  "type": "set-menu",
-  "offer": "Two-course set lunch with miso soup and edamame",
-  "price": "£26",
-  "days": "Monday to Friday, from 4 January 2027",
-  "times": "12pm to 5pm",
-  "conditions": "Tables of up to six",
-  "branches": "Mayfair",
-  "startDate": "2027-01-04",
-  "endDate": null,
-  "sourceUrl": "https://sexyfish.com/january/",
-  "checked": "2027-01-01",
-  "quote": "Enjoy two courses for £26 ... Available Monday to Friday, 12pm–5pm, from 4th January"
- },
- {
-  "name": "Sexy Fish",
-  "slug": null,
-  "site": "https://sexyfish.com/",
-  "type": "set-menu",
-  "offer": "Three-course set menu",
-  "price": "£36",
-  "days": "Monday to Wednesday all day; Thursday to Saturday 12pm to 5pm; Sunday from 6pm",
-  "times": null,
-  "conditions": "Tables of up to six",
-  "branches": "Mayfair",
-  "startDate": "2027-01-01",
-  "endDate": null,
-  "sourceUrl": "https://sexyfish.com/january/",
-  "checked": "2027-01-01",
-  "quote": "From 1st January , our three course set menu will be priced at £36"
- },
- {
-  "name": "The Evolv Collection",
-  "slug": null,
-  "site": "https://evolvcollection.com/",
-  "type": "set-menu",
-  "offer": "Celebration Menus: two or three courses with a glass of Piper-Heidsieck Champagne",
-  "price": "from £30 two courses / £35 three",
-  "days": null,
-  "times": null,
-  "conditions": "£35 or £40 at Quaglino's, Le Pont de la Tour, Sartoria Savile Row and Madison",
-  "branches": "Bluebird, Skylon, German Gymnasium, Fiume, Quaglino's, Le Pont de la Tour, Madison and others",
-  "startDate": "2026-12-21",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://evolvcollection.com/celebration-menus/",
-  "checked": "2027-01-01",
-  "quote": "Enjoy two and three course menus from £30 with a complimentary glass of Piper Heidsieck Champagne until 31 st January",
-  "venues": {
-   "Bluebird": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£30 or £35",
-    "conditions": null
-   },
-   "Skylon": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£30 or £35",
-    "conditions": null
-   },
-   "German Gymnasium": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£30 or £35",
-    "conditions": null
-   },
-   "Fiume": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£30 or £35",
-    "conditions": null
-   },
-   "Butler's Wharf Chop House": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£30 or £35",
-    "conditions": null
-   },
-   "Quaglino's": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£35 or £40",
-    "conditions": null
-   },
-   "Le Pont de la Tour": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£35 or £40",
-    "conditions": null
-   },
-   "Sartoria": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£35 or £40",
-    "conditions": null
-   },
-   "Madison": {
-    "offer": "Celebration Menu: two or three courses with a glass of Piper-Heidsieck Champagne",
-    "price": "£35 or £40",
-    "conditions": null
-   }
-  }
- },
- {
-  "name": "Smiths Bar And Grill/Ayllu",
-  "slug": null,
-  "site": "https://www.smithsbarandgrill.co.uk/",
-  "type": "set-menu",
-  "offer": "January dinner set menu at Smith's: two courses for £26 or three for £29",
-  "price": "£26 two courses / £29 three",
-  "days": "Daily, from 2 January 2027",
-  "times": "dinner, last booking 9pm",
-  "conditions": null,
-  "branches": "Smith's Bar & Grill, Paddington",
-  "startDate": "2027-01-02",
-  "endDate": "2027-01-17",
-  "sourceUrl": "https://www.smithsbarandgrill.co.uk/whats-on/january",
-  "checked": "2026-12-27",
-  "quote": "two courses for £26 or three for £29, at dinner every day until Sunday 17 January"
- },
- {
-  "name": "Ayllu",
-  "slug": "ayllu",
-  "site": "https://www.ayllu.co.uk",
-  "type": "set-menu",
-  "offer": "January dinner: five Japanese-Peruvian courses",
-  "price": "£29",
-  "days": "Daily, from 2 January 2027",
-  "times": "dinner, last booking 9pm",
-  "conditions": null,
-  "branches": "Paddington",
-  "startDate": "2027-01-02",
-  "endDate": "2027-01-17",
-  "sourceUrl": "https://www.ayllu.co.uk/news-offers/january",
-  "checked": "2027-01-01",
-  "quote": "The five-course set menu is served at dinner every day until Sunday 17 January at £29 per person."
- },
- {
-  "name": "Simmons",
-  "slug": null,
-  "site": "https://www.simmonsbar.co.uk/",
-  "type": "happy-hour",
-  "offer": "January happy hour until 10pm: 2-for-1 cocktails, £4 pints and Guinness, £5 Aperol Spritzes",
-  "price": "2-for-1 cocktails; £4 pints; £5 spritzes",
-  "days": "Daily, from 1 January 2027",
-  "times": "until 10pm",
-  "conditions": "Bookings of four or more get a free sharing teapot",
-  "branches": "all",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.simmonsbar.co.uk/event/january/",
-  "checked": "2027-01-01",
-  "quote": "Happy Hour til 10pm every day in January. Even Saturdays."
- },
- {
-  "name": "Megan's",
-  "slug": null,
-  "site": "https://megans.co.uk/",
-  "type": "bottomless",
-  "offer": "January bottomless: 90 minutes of cocktails, bubbles and beer for £20.27 instead of £25",
-  "price": "£20.27 per person",
-  "days": "daily, from 1 January 2027",
-  "times": "all day",
-  "conditions": null,
-  "branches": "all",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://megans.co.uk/offers/20-27-bottomless/",
-  "checked": "2027-01-01",
-  "quote": "Enjoy classic bottomless cocktails, bubbles & beer for just £20.27pp at Megan's throughout January. Any day, all day, at every Megan's."
- },
- {
-  "name": "Cosy Club",
-  "slug": null,
-  "site": "https://cosyclub.co.uk/",
-  "type": "two-for-one",
-  "offer": "Two signature or seasonal cocktails for £15.95",
-  "price": "£15.95 for two",
-  "days": "Daily, from 4 January 2027",
-  "times": "3pm to close",
-  "conditions": null,
-  "branches": "Stratford",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://cosyclub.co.uk/location/stratford/",
-  "checked": "2027-01-01",
-  "quote": "Enjoy any two of our signature, or seasonal cocktails for £15.95, available 3pm until close, everyday from 4th - 31st January."
- },
- {
-  "name": "Leadbelly's bar and kitchen",
-  "slug": null,
-  "site": "https://leadbellysbar.co.uk/",
-  "type": "percent-off",
-  "offer": "20% off a main meal and a drink in January",
-  "price": null,
-  "days": "Daily, from 1 January 2027",
-  "times": null,
-  "conditions": "No booking needed",
-  "branches": "Canada Water",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://leadbellysbar.co.uk/january-offer/",
-  "checked": "2027-01-01",
-  "quote": "20% off your main meal and a drink , all January long"
- },
- {
-  "name": "Bella Italia",
-  "slug": null,
-  "site": "https://www.bellaitalia.co.uk/",
-  "type": "percent-off",
-  "offer": "25% off the bill with a same-day ticket for an activity such as a film, mini golf, bowling or laser tag",
-  "price": "25% off",
-  "days": "Daily, until 3 January 2027",
-  "times": null,
-  "conditions": "Show the same-day activity ticket",
-  "branches": "all",
-  "endDate": "2027-01-03",
-  "sourceUrl": "https://www.bellaitalia.co.uk/offers",
-  "checked": "2027-01-01",
-  "quote": "Get 25% off the bill when you show us your same-day activity ticket. Available every day until 3 January 2027."
- },
- {
-  "name": "Bella Italia",
-  "slug": null,
-  "site": "https://www.bellaitalia.co.uk/",
-  "type": "percent-off",
-  "offer": "£15 off when you spend £30 or more on Sunday 3 January 2027",
-  "price": "£15 off £30",
-  "days": "Sunday 3 January 2027",
-  "times": null,
-  "conditions": "Sign up online for the code; selected restaurants only",
-  "branches": "all",
-  "endDate": "2027-01-03",
-  "sourceUrl": "https://www.bellaitalia.co.uk/offers",
-  "checked": "2027-01-01",
-  "quote": "Sign up now and enjoy £15 off when you spend £30 or more on Sunday 3 January 2027."
- },
- {
-  "name": "PizzaExpress",
-  "slug": null,
-  "site": "https://www.pizzaexpress.com/",
-  "type": "price-hook",
-  "offer": "Any Classic pizza for £9.99 when you order online",
-  "price": "£9.99",
-  "days": null,
-  "times": null,
-  "conditions": "Collection and delivery only; download the voucher first",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.pizzaexpress.com/offers",
-  "checked": "2026-12-28",
-  "quote": "Get any Classic / Gluten-Free Pizzas for £9.99 when you order online via PizzaExpress Delivers or Collection."
- },
- {
-  "name": "PizzaExpress",
-  "slug": null,
-  "site": "https://www.pizzaexpress.com/",
-  "type": "price-hook",
-  "offer": "Sharing Feast for four: two large Classic pizzas, a Dough Balls Sharer and two sides",
-  "price": "£12.50 per person",
-  "days": "Daily",
-  "times": null,
-  "conditions": "Dine in; no code needed",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.pizzaexpress.com/offers",
-  "checked": "2026-12-28",
-  "quote": "Feed 4 for £12.50 per person with 2 Large Classic pizzas, 1 portion of Dough Balls Sharer and 2 sides."
- },
- {
   "name": "Zizzi",
   "slug": null,
   "site": "https://www.zizzi.co.uk/",
@@ -38828,297 +40208,5 @@
   "sourceUrl": "https://www.zizzi.co.uk/offers/adults-eat-free",
   "checked": "2027-01-01",
   "quote": "Buy a main. Get a main free."
- },
- {
-  "name": "Zizzi",
-  "slug": null,
-  "site": "https://www.zizzi.co.uk/",
-  "type": "set-menu",
-  "offer": "Two Dine for £25: a pizza to share, two sides and two soft drinks",
-  "price": "£25 for two",
-  "days": "Monday to Friday, from 5 January 2027",
-  "times": "until 5pm",
-  "conditions": "Classico, Rustica or Calzone pizza; not with other offers; not on event days",
-  "branches": "all",
-  "startDate": "2027-01-05",
-  "endDate": null,
-  "sourceUrl": "https://www.zizzi.co.uk/offers/two-dine-menu",
-  "checked": "2027-01-01",
-  "quote": "A proper little spread for two, for just £25. Monday to Friday, until 5 PM."
- },
- {
-  "name": "Bella Italia",
-  "slug": null,
-  "site": "https://www.bellaitalia.co.uk/",
-  "type": "meal-deal",
-  "offer": "Any pasta for £5",
-  "price": "£5",
-  "days": "Daily, 5 to 28 January 2027",
-  "times": null,
-  "conditions": "Code by email or in the app; tables of up to 10; premium pastas £2.49 more",
-  "branches": "Not at Paddington",
-  "startDate": "2027-01-05",
-  "endDate": "2027-01-28",
-  "sourceUrl": "https://www.bellaitalia.co.uk/5-pound-pasta-offer",
-  "checked": "2027-01-01",
-  "quote": "Join us from 5-28 January, when once again, your favourite dishes are just £5 each!"
- },
- {
-  "name": "Frankie & Benny's",
-  "slug": null,
-  "site": "https://www.frankieandbennys.com/",
-  "type": "all-you-can-eat",
-  "offer": "90 minutes of bottomless pizza, pasta and sides",
-  "price": "£15 per person",
-  "days": "Daily, 5 to 28 January 2027",
-  "times": null,
-  "conditions": "A code for each person; the whole table takes part; drinks are extra; may not run on event days",
-  "branches": "Covent Garden, The O2 and Wembley",
-  "startDate": "2027-01-05",
-  "endDate": "2027-01-28",
-  "sourceUrl": "https://www.frankieandbennys.com/offers",
-  "checked": "2027-01-01",
-  "quote": "get BOTTOMLESS pizza, pasta & sides for 90 minutes for just £15pp"
- },
- {
-  "name": "Brasserie Blanc",
-  "slug": null,
-  "site": "https://www.brasserieblanc.com/",
-  "type": "percent-off",
-  "offer": "25% or 50% off mains when you order two courses",
-  "price": null,
-  "days": "Monday to Friday all day, Saturday to 5pm, 2 January to 11 February 2027",
-  "times": null,
-  "conditions": "Join Le Club or the mailing list in January for 25%; those who joined before the end of 2026 get 50%. À la carte only, not fillet steak or chateaubriand; up to eight people",
-  "branches": "Chancery Lane, Southbank and Threadneedle Street",
-  "startDate": "2027-01-02",
-  "endDate": "2027-02-11",
-  "sourceUrl": "https://brasserieblanc.com/news/brighten-up-january-with-50-off-mains/",
-  "checked": "2027-01-01",
-  "quote": "enjoy 50% off mains when you order two courses from our à la carte menu"
- },
- {
-  "name": "Crust Bros",
-  "slug": null,
-  "site": "https://www.crustbros.co.uk/",
-  "type": "percent-off",
-  "offer": "30% off food in January",
-  "price": "30% off",
-  "days": "Daily, 4 to 31 January 2027",
-  "times": null,
-  "conditions": "Emailed voucher, used once; eat in; not drinks, set menus or the kids' menu",
-  "branches": "Waterloo and Covent Garden",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.crustbros.co.uk/blog/january-pizza-offer",
-  "checked": "2027-01-01",
-  "quote": "From 4th to 31st January 2027, we're giving you 30% off your food bill at Crust Bros Waterloo and Covent Garden."
- },
- {
-  "name": "OXO Tower Restaurant",
-  "slug": null,
-  "site": "https://oxotowerrestaurant.com/",
-  "type": "percent-off",
-  "offer": "25% off food at lunch, dinner and afternoon tea",
-  "price": "25% off",
-  "days": "Daily",
-  "times": "Afternoon tea 2pm to 4.40pm",
-  "conditions": "Book through the Hot Dinners offer page and write “Hot Dinners” in the special requests box. Food only, up to 12 people",
-  "branches": "OXO Tower Wharf, South Bank",
-  "startDate": "2026-12-21",
-  "endDate": "2027-02-05",
-  "sourceUrl": "https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/oxo-tower-restaurant-winter-offer",
-  "checked": "2027-01-01",
-  "quote": "Hot Dinners readers can enjoy 25% off their food bill at OXO Tower Restaurant from 21 December – 5 February 2027."
- },
- {
-  "name": "Gaucho",
-  "slug": null,
-  "site": "https://gauchorestaurants.com/",
-  "type": "set-menu",
-  "offer": "The Gaucho Ten: two courses, or a steak sandwich and fries",
-  "price": "£10",
-  "days": "Monday to Friday, 4 to 31 January 2027",
-  "times": "12pm to 5pm",
-  "conditions": null,
-  "branches": "all",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://gauchorestaurants.com/whats-on/january-10-menu",
-  "checked": "2027-01-01",
-  "quote": "Two courses or a steak sandwich for £10 Monday–Friday 12pm–5pm"
- },
- {
-  "name": "Tampopo",
-  "slug": null,
-  "site": "https://tampopo.co.uk/",
-  "type": "set-menu",
-  "offer": "January set menu: a small plate, a large plate and a drink",
-  "price": "£16",
-  "days": "Daily, 4 to 31 January 2027",
-  "times": null,
-  "conditions": "Ask your server for it; not after 5pm on Friday or Saturday",
-  "branches": "Fitzrovia and Wimbledon",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://tampopo.co.uk/news/16-january/",
-  "checked": "2027-01-01",
-  "quote": "The Secret £16 January Set Menu (Including a drink!) Available from Monday 4 to Sunday 31 January"
- },
- {
-  "name": "Young's pubs",
-  "slug": null,
-  "site": "https://www.youngs.co.uk/",
-  "type": "set-menu",
-  "offer": "Winter set menu: two or three courses",
-  "price": "£19 / £23",
-  "days": "Weekdays, 4 January to 26 February 2027",
-  "times": null,
-  "conditions": "Selected pubs; menus differ from pub to pub",
-  "branches": "Selected pubs",
-  "startDate": "2027-01-04",
-  "endDate": "2027-02-26",
-  "sourceUrl": "https://www.youngs.co.uk/set-menu",
-  "checked": "2027-01-01",
-  "quote": "Two courses for £19 or three courses for £23."
- },
- {
-  "name": "Big Easy",
-  "slug": null,
-  "site": "https://www.bigeasy.co.uk/",
-  "type": "two-for-one",
-  "offer": "Buy one lobster and chips, get one free",
-  "price": "£42.50 for two",
-  "days": "Monday to Friday, 4 to 14 January 2027",
-  "times": "all day",
-  "conditions": null,
-  "branches": "All restaurants",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-14",
-  "sourceUrl": "https://www.bigeasy.co.uk/special-offers/buy-one---get-one-free-lobster-chips",
-  "checked": "2027-01-01",
-  "quote": "BUY ONE - GET ONE FREE! LOBSTER & CHIPS. £42.50",
-  "show": {
-   "two-for-one-deals-london#deals": {
-    "pos": 0,
-    "cells": [
-     "[Big Easy](https://www.bigeasy.co.uk/special-offers/buy-one---get-one-free-lobster-chips)",
-     "Buy one lobster and chips, get one free: £42.50 for two",
-     "Monday to Friday, all day, 4 to 14 January 2027",
-     "Covent Garden, Canary Wharf, Chelsea and Westfield Stratford"
-    ]
-   }
-  }
- },
- {
-  "name": "Comptoir Libanais",
-  "slug": null,
-  "site": "https://www.comptoirlibanais.com/",
-  "type": "percent-off",
-  "offer": "25% off the bill for up to four people",
-  "price": "25% off",
-  "days": "Daily, 1 to 31 January 2027",
-  "times": null,
-  "conditions": "Voucher code; one per table",
-  "branches": "Not at Stansted Airport",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.comptoirlibanais.com/promotions/",
-  "checked": "2027-01-01",
-  "quote": "Enjoy 25% off your total bill for up to four people. Valid from 1st to 31st January 2027."
- },
- {
-  "name": "Babur",
-  "slug": "babur",
-  "site": "https://www.babur.info/",
-  "type": "set-menu",
-  "offer": "January set menu: two courses",
-  "price": "£24.95 at lunch, £29.95 at dinner",
-  "days": "Sunday to Thursday in January",
-  "times": null,
-  "conditions": "The whole table takes it; ask for the Set Menu",
-  "branches": "all",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.babur.info/offers",
-  "checked": "2027-01-01",
-  "quote": "Enjoy two courses for £24.95 per person at lunchtime or £29.95 per person for dinner"
- },
- {
-  "name": "Maxwell's Bar & Grill",
-  "slug": null,
-  "site": "https://www.maxwells.co.uk/",
-  "type": "meal-deal",
-  "offer": "Big Smash Burger for £15, and £5 pints and prosecco",
-  "price": "£15 burger, £5 drinks",
-  "days": "Every day in January 2027",
-  "times": "all day",
-  "conditions": null,
-  "branches": "Covent Garden",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://www.maxwells.co.uk/whats-on",
-  "checked": "2027-01-01",
-  "quote": "£15 BIG SMASH BURGER and £5 Pints & Prosecco, all day, every day in January."
- },
- {
-  "name": "Wetherspoon",
-  "slug": null,
-  "site": "https://www.jdwetherspoon.com/",
-  "type": "meal-deal",
-  "offer": "January sale: pints from 99p, and a margherita pizza or a chicken burger and chips with a soft drink from £4.99",
-  "price": "from 99p a pint, from £4.99 a meal",
-  "days": "Daily, 4 to 14 January 2027",
-  "times": null,
-  "conditions": "Prices vary by pub",
-  "branches": "Not airport pubs",
-  "startDate": "2027-01-04",
-  "endDate": "2027-01-14",
-  "sourceUrl": "https://www.jdwetherspoon.com/news/wetherspoon-jan-sale-2027/",
-  "checked": "2027-01-01",
-  "quote": "including a pint of Worthington’s beer from 99p"
- },
- {
-  "name": "Izgara Finchley",
-  "slug": null,
-  "site": "https://izgarafinchley.co.uk/",
-  "type": "set-menu",
-  "offer": "Midweek grill menu",
-  "price": "£24.90 / £29.90",
-  "days": "Monday to Thursday",
-  "times": "5pm to 7pm",
-  "conditions": null,
-  "branches": "Finchley",
-  "endDate": null,
-  "sourceUrl": "https://izgarafinchley.co.uk/offers/",
-  "checked": "2027-01-01",
-  "quote": "Midweek Grill Menu 2 courses £24.90 · 3 courses £29.90"
- },
- {
-  "name": "Cosy Club",
-  "slug": null,
-  "site": "https://cosyclub.co.uk/",
-  "type": "birthday",
-  "offer": "Your first drink free if your birthday is in January",
-  "price": null,
-  "days": "January 2027",
-  "times": null,
-  "conditions": "Say it is your birthday when you book",
-  "branches": "All branches, including Westfield Stratford City",
-  "startDate": "2027-01-01",
-  "endDate": "2027-01-31",
-  "sourceUrl": "https://cosyclub.co.uk/january/",
-  "checked": "2027-01-01",
-  "quote": "just let us know it’s your birthday when you book and your first drink is on us.",
-  "show": {
-   "birthday-freebies-london#deals": {
-    "pos": 0.5,
-    "cells": [
-     "[Cosy Club](https://cosyclub.co.uk/january/)",
-     "A free first drink, for January birthdays",
-     "Say it is your birthday when you book. All branches, including Westfield Stratford City"
-    ]
-   }
-  }
  }
 ]

@@ -3,7 +3,7 @@ title: "Kids Eat Free in London: Every Restaurant Deal and Its Small Print"
 seoTitle: "Kids Eat Free London 2027: Every Deal"
 description: "Every kids-eat-free and kids-eat-for-£1 offer with a London branch: the exact terms, the adult spend you have to make, the age limits, and the ten central London Bella Italia branches excluded by name."
 publishedAt: 2026-09-05
-updatedAt: 2026-12-27
+updatedAt: 2027-01-02
 reviewBy: 2027-01-15
 sites:
   - london
@@ -342,7 +342,7 @@ Outside school holidays:
 | South Kensington and the museums | Nothing unconditional. Bella Italia South Kensington is excluded by name; Zizzi through Kids Pass is the only route |
 | South Bank and Waterloo | **Mamuska! in Waterloo, daily.** The Real Greek Bankside on Sundays. Zizzi Bankside, Kids Pass only. Otherwise the £3.80 M&S Café menu |
 | Covent Garden and Leicester Square | **Angus Steakhouse Leicester Square: one child under 9 free per full-paying adult.** **Heddon Street Kitchen, daily.** The Real Greek Covent Garden and St Martin's Lane on Sundays. Zizzi through Kids Pass. **All six Bella Italias here are excluded** |
-| Oxford Street and Soho | **Angus Steakhouse, daily 12–5pm** (not Saturdays at Bond Street and Oxford Circus). Preto Soho on weekday evenings and weekends |
+| Oxford Street and Soho | **Angus Steakhouse, daily 12–5pm** (not Saturdays at Bond Street and Oxford Circus). [Sandwich Sandwich](https://sandwichsandwich.co.uk/menu/) on Tottenham Court Road at weekends, one free kids' meal per adult sandwich. Preto Soho on weekday evenings and weekends |
 | King's Cross | Nothing within walking distance at all |
 | Stratford and Westfield | Bread Street Kitchen Stratford, daily. The Real Greek Westfield Stratford on Sundays. Prezzo Kids Club if you hold it |
 | Greenwich and The O2 | **IKEA Greenwich does 95p kids' meals with no adult purchase**. Las Iguanas at The O2 switches off on event days |

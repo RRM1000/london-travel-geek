@@ -1,0 +1,4032 @@
+{
+ "crawled": "2027-01-02T09:22:40.899Z",
+ "results": [
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Browns",
+   "url": "https://www.browns-restaurants.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.browns-restaurants.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Shake Shack",
+   "url": "https://shakeshack.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://shakeshack.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Nicholson's",
+   "url": "https://www.nicholsonspubs.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.nicholsonspubs.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "spaniards-inn",
+   "name": "The Spaniards Inn",
+   "url": "https://www.thespaniardshampstead.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.thespaniardshampstead.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Fuller's",
+   "url": "https://www.fullers.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.fullers.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "canton-blue",
+   "name": "Canton Blue",
+   "url": "https://www.peninsula.com/en/london/hotel-fine-dining/canton-blue",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.peninsula.com/en/london/hotel-fine-dining/canton-blue",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "en-root",
+   "name": "En Root",
+   "url": "http://www.enrootldn.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.enrootldn.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "golden-chip-hanwell",
+   "name": "The Golden Chip of Hanwell",
+   "url": "https://the-golden-chip.edan.io/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://the-golden-chip.edan.io/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Tossed",
+   "url": "https://www.tossed.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.tossed.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "jin-kichi",
+   "name": "Jin Kichi",
+   "url": "https://jinkichi.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://jinkichi.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Crussh",
+   "url": "https://www.crussh.com/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.crussh.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "enfes-ocakbasi",
+   "name": "Enfes Ocakbaşı",
+   "url": "http://www.enfesocakbasiharingey.co.uk/home",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "http://www.enfesocakbasiharingey.co.uk/home",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "zeit-and-zaatar",
+   "name": "Zeit & Za'atar",
+   "url": "http://zeitzaatar.com/",
+   "alsoSlugs": [],
+   "status": 503,
+   "finalUrl": "http://zeitzaatar.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "guacamoles",
+   "name": "Guacamoles",
+   "url": "https://guacamoles.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://guacamoles.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "din-tai-fung-covent-garden",
+   "name": "Din Tai Fung",
+   "url": "http://www.dintaifung-uk.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "http://www.dintaifung-uk.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "kaffeine",
+   "name": "Kaffeine",
+   "url": "https://kaffeine.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://kaffeine.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "NAMASTE HOLBORN",
+   "url": "https://namasteholborn.com",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://namasteholborn.com",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "brooklands",
+   "name": "Brooklands",
+   "url": "https://www.brooklandslondon.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.brooklandslondon.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "med-salleh-viet",
+   "name": "Med Salleh Viet",
+   "url": "https://medsalleh.co.uk/viet-earls-court",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://medsalleh.co.uk/viet-earls-court",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Lai Loi Street",
+   "url": "http://www.lailoistreet.co.uk/customer/quickorder/setoutlet.action?outletId=3",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "http://www.lailoistreet.co.uk/customer/quickorder/setoutlet.action?outletId=3",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "suvlaki-soho",
+   "name": "Suvlaki",
+   "url": "https://www.suvlaki.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.suvlaki.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "ding-tea",
+   "name": "Ding Tea",
+   "url": "https://www.dingteahackney.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.dingteahackney.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "kateh",
+   "name": "Kateh",
+   "url": "http://www.katehrestaurant.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.katehrestaurant.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "min-tea-chinatown",
+   "name": "Min Tea",
+   "url": "http://mintea.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://mintea.co.uk/",
+   "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Coughlans Bakery",
+   "url": "https://www.coughlansbakery.co.uk/our-shops/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.coughlansbakery.co.uk/our-shops/",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Delta Bakery",
+   "url": "https://delta-bakery.com/",
+   "alsoSlugs": [],
+   "status": 503,
+   "finalUrl": "https://delta-bakery.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Bread By Bike Bakery",
+   "url": "https://breadbybike.com/home",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://breadbybike.com/home",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Spice",
+   "url": "https://spicetandooritakeaway.co.uk",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://spicetandooritakeaway.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Calico Coffee",
+   "url": "https://www.dansbarbershop.london/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.dansbarbershop.london/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "good-friend-chicken",
+   "name": "Good Friend Chicken",
+   "url": "http://jichickens.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "http://jichickens.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "lahore-kebab-house",
+   "name": "Original Lahore Kebab House",
+   "url": "http://www.lahore-kebabhouse.com/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.lahore-kebabhouse.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Roseymoon Cafe",
+   "url": "https://alexscafebistro.business.site",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://alexscafebistro.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Baban's Naan",
+   "url": "https://babans-naan.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://babans-naan.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Coughlans Bakery",
+   "url": "https://www.coughlansbakery.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.coughlansbakery.co.uk/",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Blue Market",
+   "url": "http://www.bluemarket.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.bluemarket.co.uk/",
+   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Palmers Lodge Swiss Cottage",
+   "url": "https://palmerslodges.com/swisscottage/",
+   "alsoSlugs": [],
+   "status": 521,
+   "finalUrl": "https://palmerslodges.com/swisscottage/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Devonshire Hotel",
+   "url": "https://www.thedevonshirelondon.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.thedevonshirelondon.co.uk/",
+   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Eden Kebab",
+   "url": "https://eden-kebab-kingston.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://eden-kebab-kingston.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Flames Kebab",
+   "url": "https://flameskebabenfield.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://flameskebabenfield.co.uk/",
+   "pages": 4,
+   "hits": [
+    {
+     "url": "https://flameskebabenfield.co.uk/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "GET 15% OFF EVERY ONLINE ORDER!"
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "K Hotel Kensington",
+   "url": "https://www.k-hotel.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.k-hotel.co.uk/",
+   "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "nomad-london",
+   "name": "NoMad London",
+   "url": "https://www.hilton.com/en/hotels/lonnmnd-nomad-london/?SEO_id=GMB-EMEA-ND-LONNMND",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.hilton.com/en/hotels/lonnmnd-nomad-london/?SEO_id=GMB-EMEA-ND-LONNMND",
+   "pages": 1,
+   "hits": [
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Save up to 17% off our Best Available Rate* by booking in advance. It pays to plan ahead! "
+    },
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Seniors and their families can save up to 6% off our Best Available Rate* when traveling together. "
+    },
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Honors Members save up to 15% off top attractions, events, and things to do through GetYourGuide when you book a stay at participating hotels. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Thursday and Friday markets",
+   "url": "https://www.lbhf.gov.uk/business/markets/lyric-square",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.lbhf.gov.uk/business/markets-and-street-trading/lyric-square-and-hammersmith-markets",
+   "pages": 4,
+   "hits": [
+    {
+     "url": "https://www.lbhf.gov.uk/apply-it",
+     "types": [
+      "discount-group"
+     ],
+     "text": "Student discount (council tax) "
+    },
+    {
+     "url": "https://www.lbhf.gov.uk/whats-on",
+     "types": [
+      "price-hook"
+     ],
+     "text": "Celebrate 140 years of history with free live music, spectacular light projections, digital art exploring its history and special dining offers, including £14 deals. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Easyhotel London Heathrow",
+   "url": "https://www.easyhotel.com/hotels/united-kingdom/london/london-heathrow",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.easyhotel.com/hotels/united-kingdom/london/london-heathrow",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "17 Hertford Street",
+   "url": "https://hertford-street.co.uk/17-accommodation/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://hertford-street.co.uk/17-accommodation/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Leonardo Royal Hotel London City",
+   "url": "https://www.leonardohotels.co.uk/hotels/london/leonardo-royal-hotel-london-city",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.leonardohotels.co.uk/404",
+   "pages": 2,
+   "hits": [
+    {
+     "url": "https://www.leonardohotels.co.uk/offers",
+     "types": [
+      "percent-off",
+      "app-reward"
+     ],
+     "text": "Join our free loyalty programme and enjoy 10% off every online booking "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Pizza Roma",
+   "url": "https://pizzaromacatford.co.uk",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://pizzaromacatford.co.uk/",
+   "pages": 4,
+   "hits": [
+    {
+     "url": "https://pizzaromacatford.co.uk/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "RECEIVE 20% OFF! "
+    },
+    {
+     "url": "https://pizzaromacatford.co.uk/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% OFF "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Baglioni Hotel London",
+   "url": "https://london.baglionihotels.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.baglionihotels.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "easyHotel Victoria",
+   "url": "https://www.easyhotel.com/hotels/united-kingdom/london/victoria",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.easyhotel.com/hotels/united-kingdom/london/victoria",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Staunton Hotel",
+   "url": "https://www.stauntonhotel.com/",
+   "alsoSlugs": [],
+   "status": 502,
+   "finalUrl": "https://www.stauntonhotel.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "easyHotel Old Street / Barbican",
+   "url": "https://www.easyhotel.com/hotels/united-kingdom/london/london-city-shoreditch",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.easyhotel.com/hotels/united-kingdom/london/london-city-shoreditch",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "the-langham",
+   "name": "The Langham",
+   "url": "http://www.langhamhotels.com/en/the-langham/london/?htl=tllon&src=organic&eng=google&size=na&cid=hotel_yext_profile&y_source=1_MTAxMjgwNTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.langhamhotels.com/en/the-langham/london/?htl=tllon&src=organic&eng=google&size=na&cid=hotel_yext_profile&y_source=1_MTAxMjgwNTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+   "error": "TypeError",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "SQUARE PIZZA",
+   "url": "https://squarepizzase14.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://squarepizzase14.co.uk/",
+   "pages": 4,
+   "hits": [
+    {
+     "url": "https://squarepizzase14.co.uk/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "RECEIVE 10% OFF! "
+    },
+    {
+     "url": "https://squarepizzase14.co.uk/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% OFF "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Jumo",
+   "url": "https://cafe-jumo.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://cafe-jumo.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "easyHotel Croydon Town Centre",
+   "url": "https://www.easyhotel.com/hotels/united-kingdom/london/croydon-town-centre",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.easyhotel.com/hotels/united-kingdom/london/croydon-town-centre",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Cat & Fiddle Public House",
+   "url": "https://the-cat-fiddle.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://the-cat-fiddle.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Crawford Suites Serviced Apartments",
+   "url": "http://www.crawfordsuites.co.uk/ru/index.html",
+   "alsoSlugs": [],
+   "status": 530,
+   "finalUrl": "http://www.crawfordsuites.co.uk/ru/index.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "voco London - Bloomsbury by IHG",
+   "url": "http://www.mercure.com/gb/hotel-8066-mercure-london-bloomsbury/index.shtml",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://mercure.accor.com/gb.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Whistle Stop Fish and Chips",
+   "url": "https://www.whistlestopfish.co.uk/",
+   "alsoSlugs": [],
+   "status": 526,
+   "finalUrl": "https://www.whistlestopfish.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Deptford Market",
+   "url": "https://lewisham.gov.uk/inmyarea/markets/street-markets/deptford-markets",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://lewisham.gov.uk/inmyarea/markets/street-markets/deptford-markets",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Adare Hotel",
+   "url": "https://www.adare-hotel-london.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://domains.atom.com/lpd/name/adare-hotel-london.co.uk",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Olivia Pizza & Beijing Wok London",
+   "url": "https://olivia-pizza.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://olivia-pizza.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "TRIBOS",
+   "url": "https://www.ubereats.com/gb/store/tribos/ZvPEn89cRBGvabItxJajPw?d=2023-02-24&diningMode=DELIVERY&et=810&pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMlRXMTMlMjIlMkMlMjJyZWZlcmVuY2UlMjIlM0ElMjJDaElKYzhXOFM2d01ka2dSdnB0Z1JtV1JxWEElMjIlMkMlMjJyZWZlcmVuY2VUeXBlJTIyJTNBJTIy",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.ubereats.com/gb/store/tribos/ZvPEn89cRBGvabItxJajPw?d=2023-02-24&diningMode=DELIVERY&et=810&pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMlRXMTMlMjIlMkMlMjJyZWZlcmVuY2UlMjIlM0ElMjJDaElKYzhXOFM2d01ka2dSdnB0Z1JtV1JxWEElMjIlMkMlMjJyZWZlcmVuY2VUeXBlJTIyJTNBJTIy",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Pizza Pronto/Bamboo Moon",
+   "url": "https://pizzapronto-london.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://pizzapronto-london.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Jerkfusion",
+   "url": "https://jerkfusion.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://jerkfusion.co.uk/",
+   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Phoenix",
+   "url": "https://phoenixfeltham.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://phoenixfeltham.co.uk/",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Sea Breeze Caribbean Kitchen",
+   "url": "https://seabreezecaribbeankitchen.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://seabreezecaribbeankitchen.co.uk/",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Breadmeister",
+   "url": "https://breadmeister.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://breadmeister.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "berners-tavern",
+   "name": "Berners Tavern",
+   "url": "http://www.bernerstavern.com/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.bernerstavern.com/",
+   "pages": 2,
+   "hits": [
+    {
+     "url": "https://www.bernerstavern.com/our-menus",
+     "types": [
+      "set-menu"
+     ],
+     "text": "Set Menu "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Woodford Hotel London Ltd",
+   "url": "http://woodfordhotel.co.uk/",
+   "alsoSlugs": [],
+   "status": 500,
+   "finalUrl": "http://woodfordhotel.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Super Singhs",
+   "url": "https://www.supersinghs.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://domains.atom.com/lpd/name/supersinghs.co.uk",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "TGF Pizza",
+   "url": "https://tgfpizza-bow.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://tgfpizza-bow.co.uk/",
+   "pages": 4,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Assenheims 56",
+   "url": "https://www.assenheims.co.uk/canary-wharf/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://assenheims.co.uk/canary-wharf",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Leonardo Royal Hotel Tower Bridge Restaurant",
+   "url": "https://www.leonardohotels.co.uk/hotels/london/leonardo-royal-hotel-london-tower-bridge",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.leonardohotels.co.uk/404",
+   "pages": 2,
+   "hits": [
+    {
+     "url": "https://www.leonardohotels.co.uk/offers",
+     "types": [
+      "percent-off",
+      "app-reward"
+     ],
+     "text": "Join our free loyalty programme and enjoy 10% off every online booking "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Cinar Grill",
+   "url": "https://cinar-grill.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://cinar-grill.co.uk/",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Days Inn Hydepark Hotel",
+   "url": "https://www.daysinnhydepark.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.daysinnhydepark.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "London Elizabeth Hotel",
+   "url": "http://www.londonelizabethhotel.com/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "http://www.londonelizabethhotel.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Monkatsu",
+   "url": "https://monkatsu.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://monkatsu.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Unico Gelato & Caffe",
+   "url": "https://unicogelatocaffe.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://unicogelatocaffe.co.uk/",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "easyHotel London South Kensington",
+   "url": "https://www.easyhotel.com/hotels/united-kingdom/london/south-kensington",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.easyhotel.com/hotels/united-kingdom/london/south-kensington",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Caesar Hotel",
+   "url": "https://www.thecaesarhotel.com/en/the-hotel/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.thecaesarhotel.com/en/the-hotel",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mestizo Restaurant and Margarita Bar",
+   "url": "https://www.opentable.co.uk/restref/client/?restref=277317&lang=en-GB&ot_source=Restaurant%20website&corrid=c6192b63-101e-4c9e-a76c-65146ae6d1d8",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.opentable.co.uk/booking/restref/availability?restref=277317&lang=en-GB&ot_source=Restaurant%20website&corrid=c6192b63-101e-4c9e-a76c-65146ae6d1d8",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Sapori",
+   "url": "https://sapori-tw1.business.site",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://sapori-tw1.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Regency Court Hotel",
+   "url": "https://regency-court-hotel.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://regency-court-hotel.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hillspring Lodge",
+   "url": "https://palmerslodges.com/hillspring",
+   "alsoSlugs": [],
+   "status": 521,
+   "finalUrl": "https://palmerslodges.com/hillspring",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Cafe Oporto",
+   "url": "https://cafe-oporto.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://cafe-oporto.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Golden States Chinese Take-away",
+   "url": "https://golden-states.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://golden-states.co.uk/",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Holiday Inn Kensington Forum",
+   "url": "https://www.holidayinn.com/hotels/us/en/london/lonhi/hoteldetail",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.holidayinn.com/hotels/us/en/london/lonhi/hoteldetail",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Radisson Blu Hotel London Bloomsbury",
+   "url": "https://www.radissonblu-edwardian.com/london-hotel-gb-wc1b-3qd/gbmarlbo",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-edwardian-london-bloomsbury-street",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "East Street Market",
+   "url": "https://www.southwark.gov.uk/business/markets-and-street-trading/southwark-markets?chapter=3",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.southwark.gov.uk/business/markets-and-street-trading/southwark-markets?chapter=3",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Eurotraveller hotel",
+   "url": "https://www.eurotravellerhotel.com/premier-hotel.htm",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://eurotravellerhotel.com/premier-hotel.htm",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hilton London Green Park",
+   "url": "https://www3.hilton.com/en/hotels/united-kingdom/hilton-london-green-park-LONGPTW/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6LONGPTW",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.hilton.com/en/?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6LONGPTW",
+   "pages": 1,
+   "hits": [
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Save up to 17% off our Best Available Rate* by booking in advance. It pays to plan ahead! "
+    },
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Seniors and their families can save up to 6% off our Best Available Rate* when traveling together. "
+    },
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Honors Members save up to 15% off top attractions, events, and things to do through GetYourGuide when you book a stay at participating hotels. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Palace Court Hotel",
+   "url": "https://www.palacecourthotel.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.palacecourthotel.com/",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Main House",
+   "url": "https://themainhouse.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://themainhouse.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Club Quarters Hotel",
+   "url": "http://clubquarters.com/london/lincolns-field-inn",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.clubquartershotels.com/london/lincolns-field-inn",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Eurotraveller Hotel - Premier",
+   "url": "https://www.eurotravellerhotel.com/premier-hotel-harrow.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://eurotravellerhotel.com/premier-hotel-harrow.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Linden House Hotel",
+   "url": "https://www.lindenhousehotel.com/en/hotel",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.lindenhousehotel.com/en/hotel",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The KPH",
+   "url": "https://thekph.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://thekph.co.uk/",
+   "error": "ECONNRESET",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Maranton House Hotel",
+   "url": "https://www.marantonhousehotel.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.marantonhousehotel.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Coronation Hotel",
+   "url": "https://www.hydeparkhotels.com/coronation-hotel/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.hydeparkhotels.com/coronation-hotel/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Village Pizza",
+   "url": "https://www.village-pizza.uk/twickenham/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.village-pizza.uk/twickenham/",
+   "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Park Plaza London  Waterloo",
+   "url": "https://www.parkplaza.com/london-hotel-gb-se1-7dp/gbwater/?facilitatorId=PARKPLAZAPPCBMM",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.radissonhotels.com/en-us/brand/park-plaza",
+   "pages": 7,
+   "hits": [
+    {
+     "url": "https://www.radissonhotels.com/en-us/brand/park-plaza",
+     "types": [
+      "percent-off"
+     ],
+     "text": "MenuItem(title=Text(pretitle=null, title=Offers, omebtSearchWidgetTitle=null, subtitle=null, description=null, omebtSearchWidgetDescription=null, shortDescription=null, descriptions=null, infoMessage=null, tempMessage=null, size=null, metric=null, openingHours=null, titleThumbnail=null, subtitleThumbnail=null, titles=null, bulletList=null, time=null, whenToGoes=null, embText=null, redemptionTableC"
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/brand/park-plaza",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Book a family getaway with Park Plaza and enjoy up to 25% off* our best available rates. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards/offers/3kapp",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download our app for exclusive benefits in the palm of your hand.  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards/offers/3kapp",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download the Radisson Hotels app on the App Store or on Google Play and log in with your Radisson Rewards account. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards/offers/3kapp",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Not a member? Join Radisson Rewards today. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards/offers/3kapp",
+     "types": [
+      "app-reward"
+     ],
+     "text": "To be eligible for this Promotion, you must: (i) Be a Radisson Rewards member; (ii) Must have downloaded the App; (iii) Must be logged in to your Radisson Rewards account at the time of booking; (iv) Must book an Eligible Stay using the App.  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/deals-of-the-day",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Found a better rate online? Let us know and we will match it and give you an extra 25% off. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/deals-of-the-day",
+     "types": [
+      "percent-off"
+     ],
+     "text": "- The Deals of the Day Rate is up to 40% off the Best Available Rate at participating hotels in Europe, the Middle East and Africa. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/prepaid",
+     "types": [
+      "percent-off"
+     ],
+     "text": "1) The Offer: The offer provides a Prepaid Rate at Participating Hotels, with a discount between 5% and 25% off the Best Available Rate, depending on the location of the hotel. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/prepaid",
+     "types": [
+      "percent-off"
+     ],
+     "text": "i. Participating Hotels in Europe, the Middle East, and Africa offer up to 20% off the Best Available Rate. Participating Hotels in Asia Pacific offer up to 15% off the Best Available Rate. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "MenuItem(title=Text(pretitle=null, title=Download our App, omebtSearchWidgetTitle=null, subtitle=null, description=null, omebtSearchWidgetDescription=null, shortDescription=null, descriptions=null, infoMessage=null, tempMessage=null, size=null, metric=null, openingHours=null, titleThumbnail=null, subtitleThumbnail=null, titles=null, bulletList=null, time=null, whenToGoes=null, embText=null, redemp"
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download our App "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Join Radisson Rewards "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Because you are already a member of Radisson Rewards, you must call the contact center or edit your profile to join Radisson Rewards for Business. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Plaza Hotel",
+   "url": "http://www.plazahotellondon.co.uk/default.htm",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.plazahotellondon.co.uk/default.htm",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Spice of India",
+   "url": "https://spiceofindiaenfield.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://spiceofindiaenfield.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Greenleafe Hotel",
+   "url": "http://greenleafehotel.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://greenleafehotel.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Radisson Blu Portman Hotel",
+   "url": "https://www.radissonblu.com/en/hotel-london",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.radissonhotels.com/en-us/destination/united-kingdom/london",
+   "pages": 6,
+   "hits": [
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-romance",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Slow down time and escape to one of Europe’s most romantic cities with the Park Plaza Romance Experience. Write your own tale of love this year as you relax in luxury. Be treated to a chilled bottle of bubbles on arrival, delicious breakfast buffet and a late check-out with this delectable package, an ideal treat for the one you adore. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-romance",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Save up to 15% off our Best Available Rate for Radisson Reward Members. Not a member yet? Join now! "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-romance",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Buffet breakfast for two people included  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-romance",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 15% off our Best Available Rate for Radisson Rewards Members  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-family",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Save up to 15% off our best available rate for Radisson Rewards members. Not a member yet? Join now! "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-family",
+     "types": [
+      "kids-eat-free"
+     ],
+     "text": "Book your stay and enjoy exclusive perks like kids eat free, breakfast included, and special savings. "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-gourmet",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Delicious breakfast buffet  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-gourmet",
+     "types": [
+      "set-menu"
+     ],
+     "text": "Menu will be either the restaurants set menu and/or an allocation towards the cost of the meal.  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/hotel-deals/park-plaza-uk-gourmet",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 15% off our Best Available Rates for Radisson Rewards Members  "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "MenuItem(title=Text(pretitle=null, title=Download our App, omebtSearchWidgetTitle=null, subtitle=null, description=null, omebtSearchWidgetDescription=null, shortDescription=null, descriptions=null, infoMessage=null, tempMessage=null, size=null, metric=null, openingHours=null, titleThumbnail=null, subtitleThumbnail=null, titles=null, bulletList=null, time=null, whenToGoes=null, embText=null, redemp"
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download our App "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Join Radisson Rewards "
+    },
+    {
+     "url": "https://www.radissonhotels.com/en-us/rewards",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Because you are already a member of Radisson Rewards, you must call the contact center or edit your profile to join Radisson Rewards for Business. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Home Taste",
+   "url": "https://sydenhamhometaste.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://sydenhamhometaste.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hyde Park Hostel",
+   "url": "http://www.globalkeyuk.com/hyde-park-hostel",
+   "alsoSlugs": [],
+   "status": 500,
+   "finalUrl": "http://www.globalkeyuk.com/hyde-park-hostel",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "browns-hotel-tea",
+   "name": "Brown's Hotel",
+   "url": "https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/",
+   "pages": 8,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Adria Hotel",
+   "url": "http://adria-hotel.guestcentric.net/hotel-overview.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "http://adria-hotel.guestcentric.net/hotel-overview.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "easyHotel.com Paddington",
+   "url": "https://www.easyhotel.com/hotels/united-kingdom/london/paddington",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.easyhotel.com/hotels/united-kingdom/london/paddington",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Derby London City",
+   "url": "https://www.hilton.com/en/hotels/lonerqq-the-derby-london-city/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.hilton.com/en/hotels/lonerqq-the-derby-london-city/",
+   "pages": 1,
+   "hits": [
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Save up to 17% off our Best Available Rate* by booking in advance. It pays to plan ahead! "
+    },
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Seniors and their families can save up to 6% off our Best Available Rate* when traveling together. "
+    },
+    {
+     "url": "https://www.hilton.com/en/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Honors Members save up to 15% off top attractions, events, and things to do through GetYourGuide when you book a stay at participating hotels. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Voco",
+   "url": "https://www.signaturehotels.com/hotel/signature-london-the-j-marylebone/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://signaturehotels.com/hotel/signature-london-the-j-marylebone/",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Rose Park Hotel",
+   "url": "https://www.roseparkhotelpaddington.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.roseparkhotelpaddington.com/",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Himalayan Kitchen",
+   "url": "https://www.himalayankitchen.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.himalayankitchen.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Bromley Chicken",
+   "url": "https://justeat.co.uk/restaurants-bromley-chicken-bromley/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.just-eat.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Radisson Blu Edwardian Heathrow Hotel & Conference Centre, London",
+   "url": "http://www.radissonblu-edwardian.com/middlesex-hotel-gb-ub3-5aw/gbedwair/home",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-edwardian-london-heathrow",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Radisson Blu Hotel London Tottenham Court Road",
+   "url": "https://www.radissonblu-edwardian.com/london-hotel-gb-wc1b-3lb/gbkenilw",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-edwardian-london-kenilworth",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Jijigo",
+   "url": "https://www.jijigo.net/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.jijigo.net/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "dumplings-legend",
+   "name": "Dumplings' Legend",
+   "url": "http://www.dumplingslegend.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.dumplingslegend.com/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Plaice To Be Kebab Bar",
+   "url": "https://the-plaice-to-be-bromley.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://the-plaice-to-be-bromley.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Twenty Nevern Square",
+   "url": "https://www.20nevernsquare.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.20nevernsquare.com/",
+   "error": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Priory Fish Bar",
+   "url": "https://the-priory-fish-bar.edan.io/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://the-priory-fish-bar.edan.io/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Aux Merveilleux de Fred",
+   "url": "https://www.auxmerveilleux.com/Europe",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.auxmerveilleux.com/Europe",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Oregano",
+   "url": "https://theoreganopizza-purley.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://theoreganopizza-purley.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Beauchamp Hotel",
+   "url": "https://www.grangehotels.com/hotels-london/grange-beauchamp-hotel",
+   "alsoSlugs": [],
+   "status": 500,
+   "finalUrl": "https://www.grangehotels.com/hotels-london/grange-beauchamp-hotel",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Ben And Jerrys",
+   "url": "https://www.benjerry.co.uk/london-soho",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.benjerry.co.uk/london-soho",
+   "pages": 3,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Beef Belly",
+   "url": "https://beef-belly-halal.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://beef-belly-halal.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Yaya Cakes",
+   "url": "https://www.yayacakes.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.yayacakes.com/",
+   "error": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Rolls N Rice",
+   "url": "https://rollsnrice.co.uk",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://rollsnrice.co.uk",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Cleopatra Restaurant & Shisha Lounge",
+   "url": "https://cleopatra-shisha-lounge.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://cleopatra-shisha-lounge.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "October 26 Bakery",
+   "url": "http://www.october26.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "http://www.october26.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Leather Lane Market",
+   "url": "https://www.camden.gov.uk/markets",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.camden.gov.uk/markets",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "harrods-dining-hall",
+   "name": "Harrods Dining Hall",
+   "url": "https://www.harrods.com/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+   "pages": 6,
+   "hits": [
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Get an extra 10% off Sale with Rewards. Ts&Cs apply –  Shop Now "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Rewards members get 10% off at our restaurants until Sunday. Ts&Cs apply – Discover "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Womenswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Jewellery "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Menswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Kids "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Beauty "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Home "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Harrods Collection "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Food & Wine "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Hampers "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Extra 10% off Sale "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 30% off Womenswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 30% off Shoes "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 50% off Jimmy Choo "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 50% off Menswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 30% off Beauty "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 50% off Kidswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 30% off Home & Lifestyle "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 25% off Bedding "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 20% off Kitchenware "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 30% off Christmas Trees "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% off Select Wine Cases "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/c/restaurants/dining-hall?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing-harrods-the-deli-food-hall",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 35% off Wine & Spirits "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Get 10% off* selected purchases until Sunday 3rd January. Discount applied at checkout. Read more (0) "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop Extra 10% off Sale "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop 10% off Menswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop 10% off Beauty "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop 10% off Home "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop 10% off Fine Jewellery "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop 10% off Hampers "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Shop 10% off Womenswear "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "10% Off "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Extra 10% Off "
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend",
+     "types": [
+      "two-for-one",
+      "percent-off"
+     ],
+     "text": "[{\"data\":1,\"state\":9989,\"_errors\":10857,\"serverRendered\":155,\"path\":10841},[\"ShallowReactive\",2],{\"breadcrumb-category-24986\":3,\"category-\\u002Frewards-weekend\":26,\"cms:category:\\u002Fen-gb\\u002Frewards-weekend\":33,\"cms:footer\":305,\"cms:glomo\":873,\"i-harrods:heart\":975,\"navigation-trees-transformed\":978,\"plp-rewards-weekend-p0-recommended-[]\":5139,\"useCurrentPromotions\":9705,\"useUser\":9988},{\"id\":"
+    },
+    {
+     "url": "https://www.harrods.com/en-gb/rewards-weekend/womenswear",
+     "types": [
+      "two-for-one",
+      "percent-off"
+     ],
+     "text": "[{\"data\":1,\"state\":10108,\"_errors\":10966,\"serverRendered\":152,\"path\":10950},[\"ShallowReactive\",2],{\"breadcrumb-category-24987\":3,\"category-\\u002Frewards-weekend\\u002Fwomenswear\":23,\"cms:category:\\u002Fen-gb\\u002Frewards-weekend\\u002Fwomenswear\":30,\"cms:footer\":303,\"cms:glomo\":871,\"i-harrods:heart\":973,\"navigation-trees-transformed\":977,\"plp-rewards-weekend\\u002Fwomenswear-p0-recommended-[]\":5143,\""
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Oak Tree Cafe",
+   "url": "https://oak-tree-cafe.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://oak-tree-cafe.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Loh Japandi Kitchen",
+   "url": "https://lohjapandikitchen.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://lohjapandikitchen.com/",
+   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Aquarius Hotel",
+   "url": "https://aquariushotel.co.uk/index.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://aquariushotel.co.uk/index.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "AKA Marylebone",
+   "url": "https://www.stayaka.com/locations/marylebone/default.aspx",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.stayaka.com/locations/marylebone/default.aspx",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Bermondsey Farmers' Market",
+   "url": "https://www.lfm.org.uk/markets/bermondsey/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.lfm.org.uk/markets/bermondsey/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Marylebone Project",
+   "url": "https://www.homeless.org.uk/homeless-england/service/marylebone-project-elgoodportman-house",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://homeless.org.uk/homeless-england/service/marylebone-project-elgoodportman-house/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "My Old Place",
+   "url": "https://my-old-place.business.site",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://my-old-place.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Gurays the Crusty Loaf",
+   "url": "http://www.thecrustyloaf.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "http://www.thecrustyloaf.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Al Maskoof",
+   "url": "https://almaskoof-aliraqi-restaurant-london.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://almaskoof-aliraqi-restaurant-london.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "K West Hotel & Spa",
+   "url": "https://www.k-west.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.k-west.co.uk/",
+   "error": "ETIMEDOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mandeville Hotel",
+   "url": "https://www.mandeville.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.mandeville.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "LSE Bankside House",
+   "url": "https://www.lsevacations.co.uk/Accommodation/Bankside-House/Bankside-House.aspx",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.lsevacations.co.uk/Accommodation/Bankside-House/Bankside-House.aspx",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Belmont Hotel",
+   "url": "https://www.belmont-hotels.com/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.belmont-hotels.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Ace Plaice",
+   "url": "https://aceplaiceltd.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://aceplaiceltd.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mornington Hotel",
+   "url": "https://www.hotellondon.co.uk/",
+   "alsoSlugs": [],
+   "status": 526,
+   "finalUrl": "https://www.hotellondon.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Rice and Spice",
+   "url": "https://riceandspiceorder.co.uk",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://riceandspiceorder.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mikawa",
+   "url": "https://mikawa-japanese-shepherds-bush.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://mikawa-japanese-shepherds-bush.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "New ShangHai Pearl",
+   "url": "https://www.just-eat.co.uk/restaurants-new-shanghai-pearl-carshalton/menu",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.just-eat.co.uk/restaurants-new-shanghai-pearl-carshalton/menu",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "New Kam Tong",
+   "url": "https://newkamtong.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://newkamtong.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "St Elmo Fish Bar",
+   "url": "https://st-elmo-fish-bar.edan.io",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://st-elmo-fish-bar.edan.io/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "HOUNSLOW CENTRAL HOTEL",
+   "url": "https://uk.hotels.com/ho1480775008/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://uk.hotels.com/ho1480775008/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "UTOPIA Coffee & Juicebar",
+   "url": "https://mamitoz-coffee-shop-juice-bar.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://mamitoz-coffee-shop-juice-bar.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Olive Pizza",
+   "url": "https://olive-pizza.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://olive-pizza.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Waakye Joint",
+   "url": "https://safari-london.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://safari-london.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Chick Chicken",
+   "url": "https://www.chickchicken.co.uk",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.chickchicken.co.uk/",
+   "pages": 1,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "SUFI'S",
+   "url": "https://sufis-kingston.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://sufis-kingston.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "orient-london",
+   "name": "Orient London",
+   "url": "https://orientlondon.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://orientlondon.com/",
+   "error": "AbortError",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Sofitel London Heathrow",
+   "url": "http://arorahotels.com",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://arorahotels.com",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mondo Taproom",
+   "url": "https://mondobeer.com/location/tap-house/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.mondobeer.com/location/tap-house",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Komo Pods",
+   "url": "https://komopods.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.hugedomains.com/domain_profile.cfm?d=komopods.com",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Tudor Court Hotel",
+   "url": "http://www.tudorcourtpaddington.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.tudorcourtpaddington.co.uk/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hongdae Pocha",
+   "url": "https://ninniku-soho.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://ninniku-soho.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Princes Square Serviced Apartments",
+   "url": "https://concept-apartments.com/serviced-apartments/princes-square-serviced-apartments/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.concept-apartments.com/serviced-apartments/princes-square-serviced-apartments/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Leonardo Hotel London Heathrow Airport",
+   "url": "https://www.jurysinns.com/hotels/london/leonardo-heathrow-airport",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://business.leonardohotels.co.uk/hotels/london/leonardo-heathrow-airport",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Citadines Trafalgar Square",
+   "url": "http://www.citadines.com/uk/london/trafalgar_square.html",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.discoverasr.com/en/citadines/uk/london/trafalgar_square.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Thistle City Barbican Hotel",
+   "url": "http://www.thistle.com/en/hotels/united_kingdom/london/thistle_city_barbican/index.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.thistle.com/en/hotels/united_kingdom/london/thistle_city_barbican/index.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Royal Trafalgar Hotel",
+   "url": "https://www.thistle.com/hotels/united_kingdom/london/thistle_trafalgar_square/index.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.thistle.com/hotels/united_kingdom/london/thistle_trafalgar_square/index.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Seymour Hotel",
+   "url": "https://www.leventishotels.co.uk/seymour/index.php",
+   "alsoSlugs": [],
+   "status": 500,
+   "finalUrl": "https://www.leventishotels.co.uk/seymour/index.php",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mandalay Picton House Hotel",
+   "url": "https://www.mandalayway.com/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.mandalayway.com/",
+   "pages": 1,
+   "hits": [
+    {
+     "url": "https://www.mandalayway.com/",
+     "types": [
+      "free-item"
+     ],
+     "text": "Building on that safety net, loyalty rewards crown the long haul for committed members. Tiered programs unlock perks like personal hosts, faster cashouts via payid, exclusive tournaments, and birthday gifts as punters climb the ranks. A well-run casino layers points, multipliers, and milestone bonuses, ensuring devoted patrons reap richer returns whenever they fund the next session through their c"
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Thistle Hyde Park",
+   "url": "https://www.thistle.com/en/hotels/london/hyde-park.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.thistle.com/en/hotels/london/hyde-park.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Dragon Inn",
+   "url": "https://dragoninnorder.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://dragoninnorder.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Cheeky Goat Coffee",
+   "url": "https://www.cheekygoat.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.cheekygoat.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Manor Hotel",
+   "url": "https://www.manorhotel.info/en-us",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.manorhotel.info/en-us",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Thistle Kensington Gardens",
+   "url": "https://www.thistle.com/en/hotels/london/kensington-gardens.html",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.thistle.com/en/hotels/london/kensington-gardens.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Oval Farmers' Market",
+   "url": "https://weareccfm.com/locations/oval/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.weareccfm.com/locations/oval/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "CitySpace Borough",
+   "url": "https://www.city-space.com/stay-in-borough",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.hugedomains.com/domain_profile.cfm?d=city-space.com",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Kensington Suite Hotel",
+   "url": "https://www.kensingtonsuitehotel.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.kensingtonsuitehotel.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Victoria Inn London",
+   "url": "http://www.victoriainn.co.uk",
+   "alsoSlugs": [],
+   "status": 410,
+   "finalUrl": "https://www.victoriainn.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Tony'S House Hotel",
+   "url": "https://aga-london-hotels.com/aga-hotels/tonys-house-hotel",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.aga-london-hotels.com/aga-hotels/tonys-house-hotel",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Kensington West Hotel",
+   "url": "http://www.kensingtonwest.org/index.html",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.kensingtonwest.org/index.html",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Apartments",
+   "url": "https://www.theapartments.co.uk/draycott-place-serviced-apartments/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.theapartments.co.uk/draycott-place-serviced-apartments/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Cavendish",
+   "url": "https://www.thecavendish-london.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.discoverasr.com/en/others/united-kingdom/the-cavendish-london",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "London Continental Hotel",
+   "url": "http://londons-continental.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://londons-continental.com/",
+   "error": "EAI_AGAIN",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Nid Ting",
+   "url": "https://nid-ting-thai.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://nid-ting-thai.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Sunborn Hotel",
+   "url": "https://www.sunborn.com/sunborn-london/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.sunborn.com/sunborn-london/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Istanbul Grill, Fish and Chips",
+   "url": "https://istanbul-grill-fish-and-chips.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://istanbul-grill-fish-and-chips.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Regal Hotel",
+   "url": "https://www.regalguesthouse.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.regalguesthouse.com/",
+   "error": "ECONNRESET",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Flemings Mayfair Hotel",
+   "url": "https://www.flemings-mayfair.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.flemings-mayfair.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Paddington Park Hotel",
+   "url": "https://www.paddingtonpark.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.paddingtonpark.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Holiday Inn Express",
+   "url": "http://www.expressgreenwich.co.uk",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/london/longm/hoteldetail",
+   "pages": 7,
+   "hits": [
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/london/longm/hoteldetail",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Kick-start your morning with a free buffet breakfast. Build a bacon bap, granola bowl, or enjoy a coffee and croissant. The choice is yours! Vegan and gluten-free options are available on request - just ask the team."
+    },
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/london/longm/hoteldetail",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download the IHG One Rewards app "
+    },
+    {
+     "url": "https://www.ihg.com/rewardsclub/gb/en/join",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Join IHG® Rewards Club Hotel Rewards Programme | Enrol to earn free nights with IHG's Hotel Points Programme \r"
+    },
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/content/gb/en/deals/hotel-offers",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download the IHG One Rewards app today. Enjoy fast booking and Rewards on the go – however and wherever you travel."
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Asmarino Cafe",
+   "url": "https://asmarinocafe.restaurants-us.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://asmarinocafe.restaurants-us.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Francesco sourdough pizza",
+   "url": "http://www.francescoslondon.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://disco-win-casino-online.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Royal",
+   "url": "https://royal-indian.co.uk",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://royal-indian.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Gallery Hyde Park Hostel",
+   "url": "http://www.galleryhostels.com/our-hostel/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "http://www.galleryhostels.com/our-hostel/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "SACO Marylebone",
+   "url": "https://www.sacoapartments.com/serviced-apartments/uk/london/saco-marylebone-gloucester-place/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.sacoapartments.com/serviced-apartments/uk/london/saco-marylebone-gloucester-place/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Holiday inn express southwark",
+   "url": "https://www.hiexpress.com/hotels/gb/en/london/lonsw/hoteldetail",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.hiexpress.com/hotels/gb/en/london/lonsw/hoteldetail",
+   "pages": 2,
+   "hits": [
+    {
+     "url": "https://www.hiexpress.com/hotels/gb/en/london/lonsw/hoteldetail",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "A central London hotel near Southwark Tube station with free WiFi and free breakfast. Holiday Inn Express® London - Southwark hotel is based in central London, near the Tate Modern. To the hotel is a quick walk from Southwark and Blackfriars Tube stations for easy access around the capital, and the Southwark Tube station gets you to London City Airport in less than half an hour. A leisurely stroll"
+    },
+    {
+     "url": "https://www.hiexpress.com/hotels/gb/en/london/lonsw/hoteldetail",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Start the day with the Free Breakfast buffet served in the Great Room, including a spread of fresh pastries and cereals, plus baked beans, tomatoes, hash browns, bacon, scrambled eggs and sausages. "
+    },
+    {
+     "url": "https://www.hiexpress.com/hotels/gb/en/london/lonsw/hoteldetail",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download the IHG One Rewards app "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Holland Inn Hotel",
+   "url": "https://www.hollandinnhotel.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.hollandinnhotel.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The 29 London Hotel",
+   "url": "https://www.booking.com/Share-gQnSSs",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.booking.com/Share-gQnSSs",
+   "pages": 3,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Pop In Sam's Cafe",
+   "url": "https://pop-in-sams-cafe.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://pop-in-sams-cafe.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Grill Heist",
+   "url": "https://www.grillheist.co.uk",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.grillheist.co.uk",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Ramada London North M1",
+   "url": "http://www.daysinn.co.uk/hotels/united-kingdom/london/days-hotel-london-north-m1/hotel-overview",
+   "alsoSlugs": [],
+   "status": 504,
+   "finalUrl": "http://www.daysinn.co.uk/hotels/united-kingdom/london/days-hotel-london-north-m1/hotel-overview",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Imperial Hotel",
+   "url": "https://www.imperialhotels.co.uk/imperial",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.imperialhotels.co.uk/imperial",
+   "pages": 1,
+   "hits": [
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Up to 15% off when you book in advance "
+    },
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "percent-off"
+     ],
+     "text": "Book in your stay at least 3 days in advance and get up to 15% off. The further ahead you book, the higher the reward. "
+    },
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "percent-off",
+      "day-deal"
+     ],
+     "text": "30% off a Sunday Night Stay "
+    },
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "day-deal"
+     ],
+     "text": "Sunday nights just got better "
+    },
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "day-deal"
+     ],
+     "text": "Stay with us for three consecutive nights and 30% of your Sunday night stay is on us. "
+    },
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "As well as the addition of a delicious English Breakfast buffet to your hotel stay, our hotel packages include the option of central London parking and a bottle of fine wine waiting for you in your room, ideal for special occasions! "
+    },
+    {
+     "url": "https://www.imperialhotels.co.uk/offers/",
+     "types": [
+      "day-deal"
+     ],
+     "text": "Throughout the year, we have a number of fantastic hotel deals including saving 30% on Sunday night stays, park for free in London and free breakfasts for solo travellers at selected hotels. "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Citadines South Kensington",
+   "url": "https://www.citadines.com/en/united-kingdom/london/citadines-south-kensington-london.html",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.discoverasr.com/en/citadines/en/united-kingdom/london/citadines-south-kensington-london.html",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Beijing Garden",
+   "url": "https://beijinggarden-enfield.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://beijinggarden-enfield.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Oakley Hotel",
+   "url": "http://oakleyhotel.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "http://oakleyhotel.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Blakes Hotel",
+   "url": "https://www.blakeshotels.com/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.blakeshotels.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hotel Orlando",
+   "url": "https://www.hotelorlando.co.uk/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://hotelorlando.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Holiday Inn Express - London Croydon Hotel",
+   "url": "https://www.hiexpress.com/hotels/us/en/croydon/loncr/hoteldetail",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/london/loncr/hoteldetail",
+   "pages": 7,
+   "hits": [
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/london/loncr/hoteldetail",
+     "types": [
+      "kids-eat-free"
+     ],
+     "text": "Kids eat free "
+    },
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/london/loncr/hoteldetail",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Free hot/cold breakfast buffet for all guests. Guests can enjoy a selection of hot items like bacon, sausages, and scrambled eggs, alongside continental options such as pastries, cereals, fruit, and yoghurt. Fresh coffee, tea, and juices are also available—perfect for a quick and satisfying start to the day. "
+    },
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/london/loncr/hoteldetail",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download the IHG One Rewards app "
+    },
+    {
+     "url": "https://www.ihg.com/rewardsclub/us/en/join",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Join IHG® Rewards Club Hotel Rewards Program | Enroll to earn free nights with IHG's Hotel Points Program "
+    },
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/content/us/en/deals/hotel-offers",
+     "types": [
+      "app-reward"
+     ],
+     "text": "Download the IHG One Rewards app today. Enjoy fast booking and Rewards on the go – however and wherever you travel."
+    },
+    {
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/london/loncr/hoteldetail/events-facilities",
+     "types": [
+      "all-you-can-eat"
+     ],
+     "text": "Host events for up to 65 people in the hotel's eight modern, naturally lit conference rooms. Enjoy free WiFi and views over London in the spacious, top-floor rooms. Talk with a helpful member of staff to arrange a hot buffet or sandwiches for delegates. \r"
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Coffee Underground",
+   "url": "https://coffee-underground-coffee-shop.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://coffee-underground-coffee-shop.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Flow Coffee",
+   "url": "https://flowcoffee.london/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://flowcoffee.london/",
+   "error": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "St. George's Apartments",
+   "url": "https://londonapartments.mydirectstay.com/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://londonapartments.mydirectstay.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Flava Pepper",
+   "url": "https://www.flavapepper.com",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.flavapepper.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Royale Chulan Hyde Park",
+   "url": "https://www.trc-hydeparkhotel.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.trc-hydeparkhotel.com/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Chiswick Rooms",
+   "url": "https://www.bestwestern.co.uk/hotels/best-western-chiswick-rooms-84418/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.bestwestern.co.uk/hotels/best-western-chiswick-rooms-84418/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Pizza TW2",
+   "url": "https://www.tw2-pizza.co.uk/",
+   "alsoSlugs": [],
+   "status": 200,
+   "finalUrl": "https://tw2-pizza.co.uk/",
+   "pages": 4,
+   "hits": [
+    {
+     "url": "https://tw2-pizza.co.uk/",
+     "types": [
+      "set-menu"
+     ],
+     "text": "Any 2 Pizzas from set menu "
+    }
+   ]
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Le Sorelle",
+   "url": "https://www.lesorelleriverbarge.com",
+   "alsoSlugs": [],
+   "status": 401,
+   "finalUrl": "https://www.lesorelleriverbarge.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Shindes Pure Veg",
+   "url": "https://shindes.com/",
+   "alsoSlugs": [],
+   "status": 402,
+   "finalUrl": "https://shindes.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "PIZZA DIRECT LIMITED",
+   "url": "https://pizzadirect.co/",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://demographic.me/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Long Boys",
+   "url": "https://www.longboys.co.uk/",
+   "alsoSlugs": [],
+   "status": 500,
+   "finalUrl": "https://www.longboys.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Old Oak Cafe",
+   "url": "https://old-oak-cafe1937.business.site",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://old-oak-cafe1937.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Purley Dragon",
+   "url": "http://www.purleydragon.com",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.purleydragon.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Oxbridge Apartments",
+   "url": "https://www.oxbridge-apartments.com/",
+   "alsoSlugs": [],
+   "status": 500,
+   "finalUrl": "https://www.oxbridge-apartments.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "La Barca Pizzeria",
+   "url": "http://www.labarcapizzeria.co.uk/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://labarcapizzeria.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Kkini",
+   "url": "https://kkini-korean-restaurant.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://kkini-korean-restaurant.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Mona Lisa Cafe",
+   "url": "https://mona-lisa.business.site/",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://mona-lisa.business.site/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Fraser Suites Queens Gate",
+   "url": "https://www.frasersproperty.com/reits/fht/our-portfolio-overview/our-portfolio/uk_fraser-suites-queens-gate-london",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://www.frasersproperty.com/reits/fht/our-portfolio-overview/our-portfolio/uk_fraser-suites-queens-gate-london",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Comfort Inn Hyde Park",
+   "url": "https://www.choicehotels.com/en-uk/united-kingdom/london/comfort-inn-hotels/gb182",
+   "alsoSlugs": [],
+   "status": 403,
+   "finalUrl": "https://www.choicehotels.com/en-uk/united-kingdom/london/comfort-inn-hotels/gb182",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Thai Garden",
+   "url": "https://thai-garden.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://thai-garden.co.uk/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Joli",
+   "url": "https://livejoli.com",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://livejoli.com",
+   "error": "AbortError",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Cakes & Bakes",
+   "url": "https://cakesbakes.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://cakesbakes.co.uk/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Pickwick Hall Hostel",
+   "url": "https://www.pickwickhall.com",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.pickwickhall.com",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Merlyn Court Hotel",
+   "url": "http://www.merlyncourthotel.com/home3.htm",
+   "alsoSlugs": [],
+   "status": 404,
+   "finalUrl": "https://merlyncourthotel.com/home3.htm",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Park Grand London Lancaster Gate",
+   "url": "https://www.parkgrandlancastergate.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.parkgrandlancastergate.co.uk/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Ramada London Finchley",
+   "url": "http://www.ramada.co.uk/hotels/united-kingdom/london/ramada-finchley/hotel-overview",
+   "alsoSlugs": [],
+   "status": 503,
+   "finalUrl": "http://www.ramada.co.uk/hotels/united-kingdom/london/ramada-finchley/hotel-overview",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Shaftesbury Suites London Marble Arch",
+   "url": "https://www.shaftesburyhotels.com/hotel-marble-arch-suites-105.htm",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.shaftesburyhotels.com/hotel-marble-arch-suites-105.htm",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Draycott Hotel",
+   "url": "https://www.draycotthotel.com/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://www.draycotthotel.com/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Antepliler Kunefe",
+   "url": "https://antepliler.com/antepliler-kunefe/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "https://antepliler.com/antepliler-kunefe/",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hertfords Mayfair Apartments",
+   "url": "http://www.hertfordsmayfairapartments.co.uk/",
+   "alsoSlugs": [],
+   "status": 0,
+   "finalUrl": "http://www.hertfordsmayfairapartments.co.uk/",
+   "error": "AbortError",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Old Etonian Hotel",
+   "url": "https://www.oldetonian.com/",
+   "alsoSlugs": [],
+   "status": 502,
+   "finalUrl": "https://www.oldetonian.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Gymkhana Fine Foods",
+   "url": "https://www.gymkhanafinefoods.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.gymkhanafinefoods.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "e-pellicci",
+   "name": "E Pellicci",
+   "url": "http://epellicci.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://epellicci.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "robins-pie-and-mash",
+   "name": "Robins Pie & Mash",
+   "url": "http://www.robinspienmash.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.robinspienmash.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "the-bull-and-last",
+   "name": "The Bull & Last",
+   "url": "http://www.thebullandlast.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.thebullandlast.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "gymkhana",
+   "name": "Gymkhana",
+   "url": "http://www.gymkhanarestaurants.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.gymkhanarestaurants.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "gujarati-rasoi",
+   "name": "Gujarati Rasoi",
+   "url": "http://gujaratirasoi.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://gujaratirasoi.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "the-lanesborough-tea",
+   "name": "The Lanesborough",
+   "url": "https://www.oetkerhotels.com/hotels/the-lanesborough/?utm_source=google&utm_medium=organic&utm_campaign=google_local_the_lanesborough",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.oetkerhotels.com/hotels/the-lanesborough/?utm_source=google&utm_medium=organic&utm_campaign=google_local_the_lanesborough",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "bun-house",
+   "name": "Bun House",
+   "url": "https://bun.house/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://bun.house/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "flavour-hubb",
+   "name": "Flavour Hubb",
+   "url": "https://flavourhubb.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://flavourhubb.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "richard-hawards-oysters",
+   "name": "Richard Haward's Oysters",
+   "url": "http://www.richardhawardsoysters.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.richardhawardsoysters.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "forza-wine",
+   "name": "Forza Wine",
+   "url": "https://www.forzawine.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.forzawine.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "berenjak",
+   "name": "Berenjak",
+   "url": "https://berenjak.com/locations/soho/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://berenjak.com/locations/soho/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "the-sea-the-sea",
+   "name": "The Sea, The Sea",
+   "url": "https://www.theseathesea.net/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.theseathesea.net/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "origin-coffee",
+   "name": "Origin Coffee Roasters",
+   "url": "https://www.origincoffee.co.uk/pages/origin-coffee-shoreditch",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.origincoffee.co.uk/pages/origin-coffee-shoreditch",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "the-attendant",
+   "name": "The Attendant",
+   "url": "https://www.the-attendant.com/pages/fitzrovia",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.the-attendant.com/pages/fitzrovia",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "rosslyn-coffee",
+   "name": "Rosslyn Coffee",
+   "url": "https://www.rosslyncoffee.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.rosslyncoffee.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "ozone-coffee",
+   "name": "Ozone Coffee Roasters",
+   "url": "http://www.ozonecoffee.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.ozonecoffee.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "redemption-roasters",
+   "name": "Redemption Roasters",
+   "url": "https://www.redemptionroasters.com/locations/bloomsbury/?utm_source=GMB&utm_medium=organic",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.redemptionroasters.com/locations/bloomsbury/?utm_source=GMB&utm_medium=organic",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "climpson-and-sons",
+   "name": "Climpson & Sons",
+   "url": "http://www.climpsonandsons.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.climpsonandsons.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "algerian-coffee-stores",
+   "name": "Algerian Coffee Stores",
+   "url": "http://www.algeriancoffeestores.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.algeriancoffeestores.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "catalyst-coffee",
+   "name": "Catalyst",
+   "url": "http://catalyst.cafe/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://catalyst.cafe/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "alhaji-suya",
+   "name": "Alhaji Suya",
+   "url": "http://alhajisuya.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://alhajisuya.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "wright-brothers-battersea",
+   "name": "Wright Brothers",
+   "url": "http://thewrightbrothers.co.uk/restaurant/battersea/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://thewrightbrothers.co.uk/restaurant/battersea/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "layla-bakery",
+   "name": "Layla",
+   "url": "https://www.laylabakery.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.laylabakery.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "pophams-bakery",
+   "name": "Pophams",
+   "url": "http://www.pophamsbakery.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.pophamsbakery.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "gelupo",
+   "name": "Gelupo",
+   "url": "http://gelupo.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://gelupo.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "fortitude-bakehouse",
+   "name": "Fortitude Bakehouse",
+   "url": "http://www.fortitudebakehouse.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.fortitudebakehouse.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "tayer-elementary",
+   "name": "Tayēr + Elementary",
+   "url": "https://tayer-elementary.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://tayer-elementary.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "beigel-bake",
+   "name": "Beigel Bake",
+   "url": "https://www.beigelbake.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.beigelbake.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "italian-bear-chocolate",
+   "name": "Italian Bear Chocolate",
+   "url": "https://www.italianbearchocolate.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.italianbearchocolate.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "dark-sugars-brick-lane",
+   "name": "Dark Sugars Cocoa House",
+   "url": "http://www.darksugars.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.darksugars.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "andreas-hot-chocolate",
+   "name": "Andrea's Hot Chocolate",
+   "url": "http://andreacacao.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://andreacacao.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "konditor-borough",
+   "name": "Konditor",
+   "url": "https://konditor.co.uk/pages/26-joiner-street",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://konditor.co.uk/pages/26-joiner-street",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "the-vault-milroys",
+   "name": "The Vault at Milroy's",
+   "url": "https://milroysofsoho.com/pages/the-vault",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://milroysofsoho.com/pages/the-vault",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": "happy-lemon-chinatown",
+   "name": "Happy Lemon",
+   "url": "http://www.happy-lemon.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.happy-lemon.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Erics's",
+   "url": "https://www.ericslondon.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.ericslondon.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Hot n Juicy Shrimp Ldn",
+   "url": "https://www.hotnjuicyshrimpldn.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.hotnjuicyshrimpldn.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Salad Project",
+   "url": "https://www.saladproject.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.saladproject.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Glass Coffee",
+   "url": "https://glasscoffee.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://glasscoffee.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Pop Bakery",
+   "url": "https://www.popbakery.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.popbakery.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Vanda's Kitchen",
+   "url": "https://www.vandaskitchen.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.vandaskitchen.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Whittard of Chelsea",
+   "url": "https://stores.whittard.co.uk/whittard-of-chelsea-portobello-road",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://stores.whittard.co.uk/whittard-of-chelsea-portobello-road",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Yumtea",
+   "url": "https://yumtea.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://yumtea.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "HONEY & CO",
+   "url": "https://www.hollandesquire.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.hollandesquire.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Vida Bakery",
+   "url": "https://vidabakery.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://vidabakery.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Konditor & Cook",
+   "url": "https://konditorandcook.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://konditorandcook.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "The Golden Ark",
+   "url": "https://thegoldenark.co.uk/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://thegoldenark.co.uk/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Konditor & Cook",
+   "url": "https://konditorandcook.com/our-stores/borough-market",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://konditorandcook.com/our-stores/borough-market",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Curators Coffee Studio",
+   "url": "https://www.curatorscoffee.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.bestcoffee.guide/pages/curatorscoffeecollection",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Morena",
+   "url": "https://morenalondon.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://morenalondon.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Dreamhouse Records",
+   "url": "https://dreamhouseldn.com/",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://dreamhouseldn.com/",
+   "pages": 0,
+   "hits": []
+  },
+  {
+   "source": "database",
+   "slug": null,
+   "name": "Chapter King's Cross",
+   "url": "https://www.chapter-living.com/properties/kings-cross",
+   "alsoSlugs": [],
+   "status": 429,
+   "finalUrl": "https://www.chapter-living.com/properties/kings-cross",
+   "pages": 0,
+   "hits": []
+  }
+ ]
+}

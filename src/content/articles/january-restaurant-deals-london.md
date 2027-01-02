@@ -5,7 +5,7 @@ description: "Where to eat and drink for less in London in January 2027: set lun
 heroImage: "../../assets/articles/january-restaurant-deals-london/the-gate.jpg"
 heroImageAlt: "Three crisp-fried golden cubes on a bed of quinoa with a green herb sauce and micro leaves, on a long white plate at The Gate"
 publishedAt: 2026-11-24
-updatedAt: 2027-01-01
+updatedAt: 2027-01-02
 reviewBy: 2027-01-06
 sites: [london]
 canonicalSite: london
@@ -29,7 +29,7 @@ January 2027 brings half-price food at pubs and chains, cheap set menus at expen
 
 > 💡 **The Short Version:** The biggest cuts are **50% off food at the Three Cheers pubs**, Monday to Wednesday from 4 to 27 January, **50% off mains at Carluccio's** all month, and **40% off food at Prezzo** from 4 January to 11 February. **Zizzi** gives you **a free main with another** on weekdays and Sunday evenings from 3 to 29 January. All four need a voucher or code from the restaurant's own site. For a smarter meal, **Hawksmoor** has **rump steak and a side for £19** until 30 January, **Gaucho** has **two courses for £10** at weekday lunch from 4 January, **Sexy Fish** in Mayfair has **two courses for £26** at weekday lunch from 4 January, and **Bluebird, Skylon and German Gymnasium** have **two courses and a glass of Champagne for £30** until 31 January. The cheapest all-year lunch is **£12.50 for a pizza and a soft drink at Franco Manca**. For **Dry January**, **The Lucky Saint** is a Marylebone pub run by an alcohol-free brewer, and **Prezzo** has 2-for-1 on alcohol-free drinks. For **Veganuary**, **Mildreds**, **Purezza** and **Temple of Seitan** are vegan all year. **The West End New Year Sale launches on Tuesday 5 January** with dining deals alongside the theatre seats.
 
-*Offers as at 1 January 2027.*
+*Offers as at 2 January 2027.*
 
 > 🧭 **Plan the rest of January:** [Things to do in London in January](/articles/things-to-do-in-london-in-january/) · [London deals this month](/articles/london-deals-this-month/) (theatre, museums and trains) · [Food deals by day of the week](/articles/food-deals-london/)
 
@@ -41,7 +41,7 @@ January 2027 brings half-price food at pubs and chains, cheap set menus at expen
 | Sat 2 Jan | Heartwood Inns' and Brasserie Blanc's discounts on mains start; Ayllu and Smith's in Paddington reopen with their January set menus |
 | Sun 3 Jan | Free mains start at Zizzi (from 5pm) and ASK Italian; Frankie & Benny's takes 40% off food for the day {until=2027-01-03} |
 | Mon 4 Jan | Prezzo's 40% off, half-price food at the first Three Cheers pubs, Gaucho's £10 lunch, BrewDog's £1 offer, Sexy Fish's £26 lunch and the Wetherspoon January sale start |
-| Tue 5 Jan | Official London Theatre's New Year Sale launches, with dining deals; £5 pasta starts at Bella Italia |
+| Tue 5 Jan | Official London Theatre's New Year Sale launches, with dining deals; £5 pasta starts at Bella Italia, and 33% off food in the Greene King app |
 | Thu 14 Jan | Last day of the Wetherspoon sale and of Big Easy's 2-for-1 lobster |
 | Sun 17 Jan | Last day of the £29 dinner at Ayllu and the £26 dinner at Smith's |
 | Sun 24 Jan | BrewDog's £1 offer ends |
@@ -50,6 +50,7 @@ January 2027 brings half-price food at pubs and chains, cheap set menus at expen
 | Fri 29 Jan | Last day of free mains at Zizzi |
 | Sat 30 Jan | Last day of Hawksmoor's £19 steak |
 | Sun 31 Jan | Dry January and Veganuary end, with most of the month's offers |
+| Sun 7 Feb | Last day of 30% off food at Tattu |
 | Thu 11 Feb | Last day of the discounts at Prezzo, Brasserie Blanc and Heartwood Inns |
 | Wed 31 Mar | Last day of The Waterway's Winter Club card |
 
@@ -66,6 +67,8 @@ January 2027 brings half-price food at pubs and chains, cheap set menus at expen
 | [ASK Italian](https://www.askitalian.co.uk/offers) | Buy one adult main, get another free | From 3 Jan, Sun–Fri | Code in the ASK Perks app |
 | [Bella Italia](https://www.bellaitalia.co.uk/5-pound-pasta-offer) | Any pasta for £5 | 5–28 Jan, daily | Code by email or in the app, for tables of up to ten. Premium pastas cost £2.49 more. Not at the Paddington branch |
 | [Brasserie Blanc](https://brasserieblanc.com/news/brighten-up-january-with-50-off-mains/), Chancery Lane, Southbank and Threadneedle Street | 25% off mains, 50% for existing members | 2 Jan–11 Feb, Mon–Fri all day, Sat to 5pm | Order two courses. Join Le Club or the mailing list for 25%; people who joined before 2027 get 50%. Fillet steak and chateaubriand are left out |
+| [Greene King pubs](https://www.greeneking.co.uk/order-and-pay-app) | 33% off food | 5–31 Jan, daily | Register for Rewards in the app and opt in. Spend at least £10 on food; meal deals don't count, and not every pub takes part |
+| [Tattu](https://tattu.co.uk/winter-sale/), Soho | 30% off food | 1 Jan–7 Feb, Sun–Thu all day, Fri to 4.45pm | Book through the Winter Sale link. Not on drinks, lunch menus, the Sunday roast, Wagyu or lobster |
 | [Crust Bros](https://www.crustbros.co.uk/blog/january-pizza-offer), Waterloo and Covent Garden | 30% off food | 4–31 Jan, daily | Sign up for an emailed voucher, used once. Eat in only, and not with set menus |
 | [OXO Tower Restaurant](https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/oxo-tower-restaurant-winter-offer), South Bank | 25% off food at lunch, dinner and afternoon tea | To 5 Feb, daily | Book through the link and write "Hot Dinners" in the special requests box. Up to 12 people; afternoon tea is 2pm to 4.40pm |
 | [Frankie & Benny's](https://www.frankieandbennys.com/offers), Covent Garden, The O2 and Wembley | 90 minutes of bottomless pizza, pasta and sides, £15 | 5–28 Jan, daily | One code for each person, and the whole table takes part. Drinks are extra |
@@ -125,7 +128,18 @@ Two restaurants in Paddington Central that serve their weekday lunch menus in th
 - **[Tampopo](https://tampopo.co.uk/news/16-january/)**, Fitzrovia and Wimbledon: a small plate, a large plate and a drink for **£16**, from 4 to 31 January. The menu isn't on display, so ask your server for it. Not after 5pm on Fridays and Saturdays.
 - **[Young's pubs](https://www.youngs.co.uk/set-menu)**: a winter set menu of two courses for **£19** or three for **£23**, on weekdays from 4 January to 26 February. Only some pubs serve it, and the dishes differ from pub to pub.
 - **[Babur](https://www.babur.info/offers)**, Forest Hill: two courses for **£24.95** at lunch or **£29.95** at dinner, Sunday to Thursday in January, if the whole table takes it.
+- **[Comptoir Libanais](https://www.comptoirlibanais.com/blog/winterspecials/)**: a wrap, lentil soup and fries or salad for **£11.45**, every day until 6pm from 5 January. Not at Westfield.
+- **[The Ivy Collection](https://ivycollection.com/the-ivy-menu/showtime-set-menu/)**: two courses for **£22.95** or three for **£30.95**, Sunday to Friday from 11.30am to 6.30pm, from 4 January to 2 March. Not on 12 to 14 February, and The Ivy West Street charges more.
+- **[Darwin Brasserie](https://skygarden.london/)**, Sky Garden: one course for **£20**, two for **£25** or three for **£30** in January.
+- **[Brasserie of Light](https://brasserie-of-light.co.uk/events-at-brasserie-of-light/the-feel-good-edit-set-menu/)**, Selfridges: two courses for **£26.95** or three for **£36.95**, Sunday to Friday from 11.30am to 6.30pm, from 4 January to 2 March.
 - **[Maxwell's](https://www.maxwells.co.uk/whats-on)**, Covent Garden: a smash burger for **£15**, every day in January.
+
+### More January set menus
+
+- **[Daphne's](https://daphnes-restaurant.co.uk/whats-on/)**, Chelsea: two Italian courses and a glass of Champagne for **£32**, Monday to Friday from 12pm to 4pm, from 4 January.
+- **[Duck & Waffle](https://duckandwaffle.com/london/whats-on/set-menu/)**, Bishopsgate: three courses for **£37.50**, Monday to Friday from 11.30am to 5pm.
+- **[Sam's Riverside](https://www.samsriverside.co.uk/)**, Hammersmith, and **[Sam's Waterside](https://www.samswaterside.co.uk)**, Brentford: three courses each and a bottle of wine, **£80 for two** in Hammersmith and **£70 for two** in Brentford. Served from 4 January at weekday lunch, and from 5pm to 6.30pm Monday to Thursday.
+- **[Petersham Nurseries](https://petershamnurseries.com/)**, Richmond: two courses for **£50** or three for **£60**, Wednesday to Friday in January.
 
 ## Set lunches that run through January
 
