@@ -473,6 +473,7 @@ Two rooftops show the Christmas films in winter 2026 to 2027. The £14 is Roofto
 
 ## More ways to spend a day
 
+- **Secret agents:** [spy London](/articles/spy-london/), with walks on James Bond, Slow Horses and real Cold War spies.
 If none of these suits, there are more guides to browse:
 
 - **Staged and immersive:** [immersive experiences in London](/articles/immersive-experiences-london/) for theatre you walk through, and [competitive socialising](/articles/competitive-socialising-london/) for darts, crazy golf, karaoke and the bigger games, and [board game cafés](/articles/board-game-cafes-london/) for a table and a library by the hour.

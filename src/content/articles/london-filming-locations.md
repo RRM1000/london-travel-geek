@@ -555,6 +555,7 @@ To be inside a production as a visitor, take free studio audience tickets instea
 
 ## Continue planning your London trip
 
+- 🕵️ **[Spy London](/articles/spy-london/)**
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎨 **[London's Street Art and Banksys](/articles/london-street-art/)**
 - 🎬 **[Michael Caine's London](/articles/michael-caine-london/)**

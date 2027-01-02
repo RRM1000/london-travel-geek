@@ -178,6 +178,7 @@ Imperial War Museum London, every memorial above, the City church ruins and towe
 
 ## Continue planning
 
+- 🕵️ **[Spy London](/articles/spy-london/)** — SOE, MI5 and MI6 addresses, plus Bond and Slow Horses.
 - 🎖️ **[Churchill War Rooms](/articles/churchill-war-rooms-guide/)** — tickets and what is in each room.
 - ⚓ **[HMS Belfast](/articles/hms-belfast-guide/)** — decks, ladders and discounts.
 - 🏛️ **[Imperial War Museum](/articles/imperial-war-museum-london-guide/)** — the galleries floor by floor.

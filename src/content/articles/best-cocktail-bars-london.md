@@ -638,6 +638,7 @@ The **Connaught Martini is £30**, mixed at your table from the trolley. **Night
 
 ## Continue planning your London trip
 
+- 🕵️ **[Spy London](/articles/spy-london/)** — Ian Fleming's haunts, Bond filming places and a spy walk that ends at Dukes
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)** — behind fridges, bookcases and unmarked doors
 - 🥃 **[Gin Distillery Tours in London](/articles/gin-distillery-tours-london/)** — Sipsmith, Hayman's and a make-your-own-gin class, with prices
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — gin distillery tours and a make-your-own-gin workshop

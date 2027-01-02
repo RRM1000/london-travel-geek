@@ -286,6 +286,8 @@ Meet under the **White Goat statue on Brushfield Street**, outside Old Spitalfie
 
 The same company's tour, followed by a **45-minute spray-painting workshop** where you make a piece of your own. Tripadvisor's Travellers' Choice 2026 ranked it **No. 14 among the world's once-in-a-lifetime experiences**.
 
+For the places behind Bond, *Slow Horses* and MI5, see our [spy London guide](/articles/spy-london/).
+
 ## Churchill and the Second World War
 
 ### Winston Churchill and London in WWII — Urban Saunters

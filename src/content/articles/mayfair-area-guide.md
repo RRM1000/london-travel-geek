@@ -224,6 +224,8 @@ Two other walks cross Mayfair. The [Christmas lights walk](/articles/christmas-l
 2. **Eating on Bond Street.** Walk to Shepherd Market or Mercato Mayfair instead.
 3. **Expecting evening life.** Soho is ten minutes east.
 
+Mayfair and neighbouring St James's have Ian Fleming's birthplace, MI5's old Curzon Street headquarters and Dukes Bar: see [spy London](/articles/spy-london/).
+
 ## Where to stay
 
 Landmark hotels at landmark prices, and quiet at night.

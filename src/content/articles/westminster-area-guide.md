@@ -258,6 +258,8 @@ The [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) finishes at G
 
 The Supreme Court on Parliament Square lets visitors sit in on hearings from Monday to Friday; see [how to watch a trial in London](/articles/watch-a-trial-london/).
 
+MI5, MI6 and several James Bond locations are within walking distance: see [spy London](/articles/spy-london/).
+
 ## Where to stay
 
 Convenient for sightseeing, quiet at night, and short on evening life — most of Westminster empties after office hours.

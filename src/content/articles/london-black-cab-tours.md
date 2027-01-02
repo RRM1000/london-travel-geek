@@ -106,6 +106,7 @@ For a family or a group of four to six, a cab costs about twice the bus and brin
 
 ## Continue planning your London trip
 
+- 🕵️ **[Spy London](/articles/spy-london/)** — the Bond, Slow Horses and MI5 places to ask a cabbie for.
 - 🚌 **[London tour buses compared](/articles/london-tour-buses-compared/)** — the hop-on hop-off buses, for one or two people.
 - 🌃 **[London night tours](/articles/london-night-tours/)** — evening buses, boats and the night cab tour.
 - 🔍 **[Sherlock Holmes in London](/articles/sherlock-holmes-london/)** — Baker Street and the Sherlock black cab tour.

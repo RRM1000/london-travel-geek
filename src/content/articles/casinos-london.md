@@ -546,6 +546,7 @@ If you want the decision taken out of your hands, **SENSE** is the industry's na
 
 ## Continue planning your London trip
 
+- 🕵️ **[Spy London](/articles/spy-london/)**: James Bond filming places, Fleming's bars and real MI6 addresses
 - 🎭 **[London Theatre: How to Choose a Show and Pay Less](/articles/london-theatre-guide/)**
 - 🎪 **[The Best Cabaret in London](/articles/best-cabaret-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
