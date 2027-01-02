@@ -2,9 +2,7 @@
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
   "updated": "2027-01-02",
-  "inProgress": [
-    "Four new guides: Second World War London, spy London, London to the cruise ports, and paddleboarding and kayaking. Each gets a separate fact-check, then Rob sees the previews before anything goes live."
-  ],
+  "inProgress": [],
   "nextUp": [
     "London, 21 January 2027: Akoko moves to 14 Wells Street; update its database row and run the facts-line sync on the West African guide. Before then: Café Spice Namasté stays out until it reopens.",
     {
@@ -116,6 +114,10 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2027-01-02",
+      "what": "Four new guides written, fact-checked and built: Second World War London, spy London (with Slow Horses and Black Doves), London to Southampton and the other cruise ports, and paddleboarding and kayaking. Not pushed: waiting for Rob to look at the previews."
+    },
     {
       "date": "2027-01-02",
       "what": "Tables with four or more columns now show as short rows on phones, with a button for the rest of a long table. Not pushed."
