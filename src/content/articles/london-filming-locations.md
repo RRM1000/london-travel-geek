@@ -193,7 +193,7 @@ The **Churchill War Rooms occupy the basement of the same block**, preserved as 
 
 The grubby door the slow horses trudge through in nearly every episode is **a real one**, on the corner of Aldersgate Street opposite the Barbican. The interiors — the damp, the piles of paper, Lamb's office — are a set built elsewhere.
 
-**Free to see from the pavement, at any time.** It is a doorway above an Italian restaurant on the corner of Aldersgate and Carthusian Street.
+**Free to see from the pavement, at any time.** It is a doorway in the row of shops by the corner of Carthusian Street. Our [spy London guide](/articles/spy-london/) has an hour's *Slow Horses* walk, and another for *Black Doves*.
 
 **126 Aldersgate Street EC1A 4JQ**, two minutes from Barbican station. Smithfield and the Farmiloe Building (further down this page) are within five minutes, and the Charterhouse is on the same corner.
 
