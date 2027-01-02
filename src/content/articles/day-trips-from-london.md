@@ -212,3 +212,4 @@ More worth the day:
 - 🎢 **[Disneyland Paris from London](/articles/disneyland-paris-from-london/)** — the two Eurostar routes to the gates, what each costs, and when a night beats a day.
 - 🇧🇪 **[Brussels by Eurostar](/articles/brussels-day-trip/)** — a shorter train than Paris, the Grand-Place, and the Atomium detour question.
 - 🍫 **[Bruges from London](/articles/bruges-day-trip/)** — the Eurostar to Brussels, the separate Belgian train onward, and the Belfry and canals waiting at the other end.
+- 🚢 **[London to Southampton cruise port](/articles/london-to-southampton-cruise-port/)** — for travellers with a sailing at the end of the trip.

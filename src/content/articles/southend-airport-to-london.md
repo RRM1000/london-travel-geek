@@ -94,6 +94,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
 * 💰 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * 🧳 [Luggage Storage in London](/articles/luggage-storage-london/) — why Southend itself has no left-luggage desk, and where the nearest one is
+* 🚢 [London to Southampton cruise port](/articles/london-to-southampton-cruise-port/) — for passengers joining a ship after a London stay
 
 ---
 

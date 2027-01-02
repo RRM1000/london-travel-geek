@@ -156,6 +156,7 @@ Gatwick has two terminals: **North** and **South**. The railway station is in th
 * 🚇 [How to Use the London Underground](/articles/how-to-use-the-london-underground/)
 * 💷 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * 🧳 [Luggage Storage in London](/articles/luggage-storage-london/) — Gatwick's North and South Terminal left-luggage desks, hours and price
+* 🚢 [London to Southampton cruise port](/articles/london-to-southampton-cruise-port/) — getting from Gatwick to the ship without going into London
 
 ---
 

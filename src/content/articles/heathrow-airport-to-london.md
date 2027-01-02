@@ -174,6 +174,7 @@ Heathrow operates four active passenger terminals: **Terminals 2, 3, 4, and 5**.
 * 💷 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * ✈️ [Heathrow Layover: Can You Leave the Airport and See London?](/articles/heathrow-layover-london/) — the ETA rule, the three-hour check-in and what each layover length buys
 * 🧳 [Luggage Storage in London](/articles/luggage-storage-london/) — left luggage at every terminal, and Heathrow's own hours and price
+* 🚢 [London to Southampton cruise port](/articles/london-to-southampton-cruise-port/) — flying in for a cruise, and going straight to the ship
 
 ---
 

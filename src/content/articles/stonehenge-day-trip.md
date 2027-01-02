@@ -266,3 +266,4 @@ Bags may be searched and there is no cloakroom or left luggage, so travel light 
 - 🏰 **[Windsor from London](/articles/windsor-day-trip/)** — the easiest big day out, and the two days a week it is closed.
 - ⚡ **[Harry Potter Studio Tour](/articles/harry-potter-studio-tour/)** — the day trip where you cannot buy on the door.
 - 🏛️ **[Historic houses in London](/articles/historic-houses-london/)** — grand interiors without leaving the city.
+- 🚢 **[London to Southampton cruise port](/articles/london-to-southampton-cruise-port/)** — transfers that stop at the stones on the way to a ship.

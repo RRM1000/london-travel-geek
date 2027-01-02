@@ -100,6 +100,7 @@ The **Luton DART** is an automated cable-hauled shuttle.
 * 💷 [London Tube and bus fares 2027](/articles/london-public-transport-costs-and-fares/)
 * 💰 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * 🧳 [Luggage Storage in London](/articles/luggage-storage-london/) — Luton's check-in-area left-luggage desk, hours and price
+* 🚢 [London to Southampton cruise port](/articles/london-to-southampton-cruise-port/) — for passengers joining a ship after a London stay
 
 ---
 

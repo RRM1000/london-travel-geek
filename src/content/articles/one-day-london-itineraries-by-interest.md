@@ -323,6 +323,7 @@ Three major museums within *five minutes of each other*, all **free**.
 - 🚇 **[Getting Around London](/articles/getting-around-london-transport-guide/)**
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🧳 **[Luggage Storage in London](/articles/luggage-storage-london/)** — for a day trip that starts before a hotel check-in
+- 🚢 **[London to Southampton cruise port](/articles/london-to-southampton-cruise-port/)** — for a day in London between ship and flight
 
 Staying longer? The [London travel guide](/articles/london-travel-guide/) covers the whole trip, from the ETA to day trips.
 

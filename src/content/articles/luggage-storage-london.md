@@ -145,5 +145,6 @@ If you are carrying a case, book a storage app near the attraction, not a desk a
 - 🏟️ **[Wembley Stadium Guide](/articles/wembley-stadium-arena-guide/)** and **[The O2 Travel Guide](/articles/the-o2-travel-guide/)** — full bag rules for an event day
 - 🎪 **[ExCeL London Guide](/articles/excel-london-guide/)** — free cloakrooms, but bag policy is set by each show's own organiser, not the venue
 - 🗓️ **[London Itineraries by Days and Interests](/articles/london-itineraries-by-days-and-interests/)** — planning what to see between a landing and a check-in
+- 🚢 **[London to Southampton cruise port](/articles/london-to-southampton-cruise-port/)** — where your cases go between a ship and a flight.
 
 *Storage prices, locations and opening hours change; check the operator's own site before you travel.*

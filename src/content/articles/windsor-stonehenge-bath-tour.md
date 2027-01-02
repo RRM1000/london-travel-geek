@@ -122,3 +122,4 @@ Most of the time is on the coach. Three stops in eleven hours leaves no slack fo
 - 🛁 **[Bath from London](/articles/bath-day-trip/)** — a whole day in the city by train.
 - 🎓 **[Oxford from London](/articles/oxford-day-trip/)** — colleges, museums and the Oxford Tube.
 - 🚗 **[Private day trips from London](/articles/private-day-trips-from-london/)** — the same three stops with your own driver.
+- 🚢 **[London to Southampton cruise port](/articles/london-to-southampton-cruise-port/)** — sailing from Southampton: trains, coaches and transfers.

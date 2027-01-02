@@ -147,4 +147,6 @@ A private layover tour does the planning for you, and suits a first visit with t
 
 **If you land at night.** Most of what you came to see is shut. Sleep, then use the morning.
 
+Heading for a ship instead of a second flight? See [London to Southampton cruise port](/articles/london-to-southampton-cruise-port/).
+
 Our [ETA guide](/articles/uk-eta-guide/) covers the permit, and the [Heathrow to London guide](/articles/heathrow-airport-to-london/) the transport in more detail. If London becomes the trip, not the gap, the [one-day itineraries by interest](/articles/one-day-london-itineraries-by-interest/) pick up where a layover leaves off.

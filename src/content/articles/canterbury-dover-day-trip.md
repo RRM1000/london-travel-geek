@@ -184,3 +184,4 @@ A **16-25 Railcard, Disabled Persons Railcard or Two Together Railcard** cuts a 
 - 🏰 **[Hever Castle from London](/articles/hever-castle-day-trip/)** — a Kent castle reached by Southern train from London Bridge, not the high-speed line.
 - 🦪 **[Whitstable day trip](/articles/whitstable-day-trip/)** — oysters and the harbour, 1 hour 15 minutes from St Pancras on the same high-speed line.
 - 🏰 **[Rye day trip](/articles/rye-day-trip/)** — a hilltop town in East Sussex, reached by changing at Ashford International.
+- 🚢 **[London to Southampton cruise port](/articles/london-to-southampton-cruise-port/)** — getting to Dover, Southampton and the other ports for a ship.

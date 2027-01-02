@@ -115,6 +115,7 @@ Stansted has **one main terminal building**.
 * 💳 [Oyster Card vs. Contactless Guide](/articles/oyster-card-guide-london/)
 * 💰 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * 🧳 [Luggage Storage in London](/articles/luggage-storage-london/) — Stansted's Arrivals Hall left-luggage desk, hours and price
+* 🚢 [London to Southampton cruise port](/articles/london-to-southampton-cruise-port/) — for passengers joining a ship after a London stay
 
 ---
 
