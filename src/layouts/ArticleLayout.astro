@@ -571,12 +571,18 @@ const cut = shortVersionAt < 0 ? 0 : bodyHtml.indexOf("</blockquote>", shortVers
           if (first && norm(first.textContent).indexOf(want) === 0) hit = el;
         });
         if (!hit) return;
+        // After the page's scripts have run, so the long-tables one can open a clipped table.
+        addEventListener("DOMContentLoaded", function () { hit.dispatchEvent(new Event("ltg:reveal", { bubbles: true })); });
         hit.style.background = "color-mix(in srgb, var(--accent, #d33) 14%, transparent)";
         hit.style.outline = "2px solid color-mix(in srgb, var(--accent, #d33) 55%, transparent)";
         hit.style.scrollMarginTop = "6rem";
-        setTimeout(function () { hit.scrollIntoView({ block: "center" }); }, 50);
+        addEventListener("DOMContentLoaded", function () { setTimeout(function () { hit.scrollIntoView({ block: "center" }); }, 50); });
       } catch (e) {}
     })();
+  </script>
+
+  <script>
+    import "../scripts/long-tables";
   </script>
 
   <script>
@@ -1684,6 +1690,32 @@ const cut = shortVersionAt < 0 ? 0 : bodyHtml.indexOf("</blockquote>", shortVers
     margin-block: 0;
   }
 
+  /* Parts of the phone layout for long lists, below. */
+  .article__body :global(.table-dated) {
+    display: none;
+    margin: 0 0 0.4rem;
+    color: var(--muted);
+    font-size: 0.86rem;
+  }
+
+  .article__body :global(.table-more) {
+    display: none;
+    width: 100%;
+    min-height: 2.9rem;
+    margin-top: 0.6rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .article__body :global(.table-more[hidden]) {
+    display: none !important;
+  }
+
   @media (max-width: 48rem) {
     .article__body :global(.table-scroll) {
       overflow-x: auto;
@@ -1705,21 +1737,17 @@ const cut = shortVersionAt < 0 ? 0 : bodyHtml.indexOf("</blockquote>", shortVers
       overflow-wrap: break-word;
     }
 
-    /* Four-or-more column tables: a list of labelled cards instead of a
-       table squeezed sideways. rehype-table-responsive.mjs adds this class
-       and the data-label attribute the ::before below prints. */
-    .article__body :global(.table--stack) {
+    /* Four-or-more column lists: each row becomes two or three short lines.
+       rehype-table-responsive.mjs adds these classes and decides which
+       column is the name, the price, a short fact or the long note. */
+    .article__body :global(.table--compact) {
       display: block;
       overflow: visible;
-      border: 0;
-      border-radius: 0;
-      background: transparent;
-      box-shadow: none;
     }
 
     /* Visually hidden, not display: none - a screen reader still announces
        the column headers inside the table, just not on screen. */
-    .article__body :global(.table--stack thead) {
+    .article__body :global(.table--compact thead) {
       position: absolute;
       width: 1px;
       height: 1px;
@@ -1730,78 +1758,161 @@ const cut = shortVersionAt < 0 ? 0 : bodyHtml.indexOf("</blockquote>", shortVers
       border: 0;
     }
 
-    .article__body :global(.table--stack tbody) {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .article__body :global(.table--stack tr) {
+    .article__body :global(.table--compact tbody) {
       display: block;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: var(--card-radius);
-      background: var(--surface);
-      box-shadow: none;
-    }
-
-    .article__body :global(.table--stack tbody tr:nth-child(even)),
-    .article__body :global(.table--stack tbody tr:hover) {
       background: var(--surface);
     }
 
-    /* :nth-child(n) matches every cell regardless of index - same trick as
-       .underground-comparison above, needed here so this reliably beats a
-       table that also carries a per-column width class (overground-comparison
-       gets its class from a client-side script, after this plugin has
-       already stacked it - there is no build-time signal to skip it by). */
-    .article__body :global(.table--stack td:nth-child(n)) {
-      display: block;
-      width: auto;
-      min-width: 0;
-      padding: 0.65rem 0.9rem;
-      border: 0;
+    .article__body :global(.table--compact tbody tr) {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      column-gap: 0.9rem;
+      padding: 0.7rem 0.9rem;
       border-bottom: 1px solid var(--line);
+      background: var(--surface);
+      /* Cuts off the separating dot of any fact that starts a line. */
+      clip-path: inset(0 0.6rem);
     }
 
-    .article__body :global(.table--stack td:last-child) {
+    .article__body :global(.table--compact tbody tr:last-child) {
       border-bottom: 0;
     }
 
-    .article__body :global(.table--stack td::before) {
-      display: block;
-      margin-bottom: 0.2rem;
-      color: var(--muted);
-      font-family: var(--display);
-      font-size: 0.86rem;
-      font-weight: 800;
-      content: attr(data-label);
+    /* Ends the first line, so a short fact never climbs up beside the name. */
+    .article__body :global(.table--compact tbody tr::before) {
+      order: 2;
+      flex: 0 0 100%;
+      height: 0;
+      content: "";
     }
 
-    /* The first column is the row's subject almost everywhere in these
-       tables - a name (Neighbourhood, Hostel, Venue...) or, in a
-       comparison matrix with a blank corner cell (pod-hotels-london), the
-       attribute the rest of the row is about. Styling it as the card's
-       title reads better than "label: value" for both shapes. */
-    .article__body :global(.table--stack td:first-child) {
-      padding-block: 0.75rem;
-      border-bottom-color: var(--line-strong);
-      background: color-mix(in srgb, var(--ink) 4%, #ffffff);
+    .article__body :global(.table--compact td:nth-child(n)) {
+      order: 3;
+      flex: 0 1 auto;
+      width: auto;
+      min-width: 0;
+      padding: 0;
+      border: 0;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
+    .article__body :global(.table--compact td.cell--kicker:nth-child(n)) {
+      order: 0;
+      flex-basis: 100%;
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .article__body :global(.table--compact td.cell--number:nth-child(n)) {
+      order: 1;
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-family: var(--display);
+      font-weight: 800;
+    }
+
+    .article__body :global(.table--compact td.cell--title:nth-child(n)) {
+      order: 1;
+      flex: 1 1 0;
+      min-width: 52%;
       color: var(--ink);
       font-family: var(--display);
       font-size: 1.02rem;
       font-weight: 800;
+      line-height: 1.3;
     }
 
-    /* strong inside .article__body is hard-coded to --ink (dark) so bold
-       body text stays readable; th strong two screens up already has to
-       undo that for the same reason this does - bold text on the --ink
-       title band below would otherwise be dark text on a dark band. */
-    .article__body :global(.table--stack td:first-child strong) {
-      color: inherit;
+    .article__body :global(.table--compact td.cell--price:nth-child(n)) {
+      order: 1;
+      max-width: 42%;
+      margin-left: auto;
+      font-weight: 700;
+      text-align: right;
     }
 
-    .article__body :global(.table--stack td:first-child::before) {
+    .article__body :global(.table--compact td.cell--note:nth-child(n)) {
+      order: 4;
+      flex-basis: 100%;
+      margin-top: 0.15rem;
+      color: var(--muted);
+    }
+
+    .article__body :global(.table--compact td.cell--empty:nth-child(n)) {
       display: none;
+    }
+
+    .article__body :global(.table--compact td.cell--meta) {
+      position: relative;
+    }
+
+    .article__body :global(.table--compact td.cell--meta::after) {
+      position: absolute;
+      top: 0;
+      left: -0.55rem;
+      width: 0.2rem;
+      color: var(--muted);
+      text-align: center;
+      content: "·";
+    }
+
+    .article__body :global(.table--compact td.cell--labelled::before) {
+      color: var(--muted);
+      font-weight: 400;
+      content: attr(data-label) ": ";
+    }
+
+    .article__body :global(.table--compact td.cell--from::before) {
+      font-weight: 400;
+      content: "From ";
+    }
+
+    .article__body :global(.table-dated) {
+      display: block;
+    }
+
+    @media (scripting: enabled) {
+      .article__body :global(.table--clip tbody tr:nth-child(n + 11)) {
+        display: none;
+      }
+
+      .article__body :global(.table-more) {
+        display: block;
+      }
+    }
+  }
+
+  /* Tables of figures: columns as wide as their contents, first one pinned. */
+  @media (max-width: 48rem) {
+    .article__body :global(.table--grid) {
+      width: max-content;
+      min-width: 100%;
+    }
+
+    .article__body :global(.table--grid th),
+    .article__body :global(.table--grid td) {
+      max-width: 11rem;
+      padding-inline: 0.7rem;
+    }
+
+    .article__body :global(.table--grid td.cell--wide) {
+      min-width: 16rem;
+      max-width: 16rem;
+    }
+
+    .article__body :global(.table--grid th:first-child),
+    .article__body :global(.table--grid td:first-child) {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      max-width: 8.5rem;
+      box-shadow: 1px 0 0 var(--line);
+    }
+
+    .article__body :global(.table--grid td:first-child) {
+      background: var(--surface);
     }
   }
 
