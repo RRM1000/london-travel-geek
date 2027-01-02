@@ -1,8 +1,10 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2027-01-01",
-  "inProgress": [],
+  "updated": "2027-01-02",
+  "inProgress": [
+    "Four new guides: Second World War London, spy London, London to the cruise ports, and paddleboarding and kayaking. Each gets a separate fact-check, then Rob sees the previews before anything goes live."
+  ],
   "nextUp": [
     "London, 21 January 2027: Akoko moves to 14 Wells Street; update its database row and run the facts-line sync on the West African guide. Before then: Café Spice Namasté stays out until it reopens.",
     {
@@ -49,6 +51,8 @@
     }
   ],
   "waitingOnRob": [
+    "Phone tables, 2 January: Rob to say whether the new layout is right. Then a push for everything below that is marked not pushed.",
+    "Replies to Exitmania and Rembrandt van Wine are in Gmail drafts.",
     "Supabase: over the free plan's 5 GB (8 GB by 29 December); restrictions from 25 January 2027. Cause found: Theatre Geek's local test copy. Fix is on branch supabase-usage (cbc0cfd); the backup part goes live with the next Theatre Geek push. Check usage after the reset around 11 January before paying for Pro (about $35 a month).",
     "Museum details whose sites we can't read: London Museum hours, bag rules and tickets after 31 December; Postal Museum prices and opening days; Wallace Collection hours and 2027 exhibition prices.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
@@ -112,6 +116,18 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2027-01-02",
+      "what": "Tables with four or more columns now show as short rows on phones, with a button for the rest of a long table. Not pushed."
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Links to a heading now land in the right place when adverts load late. Not pushed."
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Exitmania's outdoor escape game added to the escape room, stag do and hen do guides. Not pushed."
+    },
     {
       "date": "2027-01-01",
       "what": "London pushed live (commit 1fd66691): pool, arcades, modern art, VR and Winter Lights guides, the January check, seasonal guides that come off by date, the page-freeze fix, and search titles for Harrods and Selfridges that start with opening times. Attractions loaded to the database."
