@@ -526,7 +526,7 @@ There is no Tube: take the train from London Bridge to Forest Hill, about 20 min
 * **National Army Museum**, Chelsea — free.
 * **RAF Museum**, Colindale — free, over a hundred aircraft in hangars on the old Hendon aerodrome.
 * **Fashion and Textile Museum**, Bermondsey — founded by Zandra Rhodes in a building she painted hot pink and orange.
-* **Moco Museum**, Marble Arch — Banksy, Basquiat, Warhol and digital art in a private museum, from £16.90 with under-4s free (<a href="https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&amp;cmp=best-museums-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
+* **Moco Museum**, Marble Arch — Banksy, Basquiat, Warhol and digital art in a private museum, from £16.90 with under-7s free (<a href="https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&amp;cmp=best-museums-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
 * **The Cartoon Museum**, Fitzrovia — three hundred years of British cartooning, with drawing tables.
 * **The Musical Museum**, Brentford — self-playing pianos and a Wurlitzer, actually demonstrated rather than displayed.
 

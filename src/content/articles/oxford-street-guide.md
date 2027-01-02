@@ -237,7 +237,7 @@ Both run north from the east end of Oxford Street. Rathbone Place is where Fitzr
 
 ### Somewhere to go inside
 
-- **Moco Museum**, at the Marble Arch end: Banksy, Basquiat and Warhol, from £16.90 with under-4s free (<a href="https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&amp;cmp=oxford-street-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
+- **Moco Museum**, at the Marble Arch end: Banksy, Basquiat and Warhol, from £16.90 with under-7s free (<a href="https://www.getyourguide.com/activity/-t661307?partner_id=WWP7I0R&amp;cmp=oxford-street-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
 - **Twist Museum**, 248 Oxford Street: more than 80 illusions beside Oxford Circus, from £24.50 plus a £2.50 fee (<a href="https://www.getyourguide.com/activity/-t901656?partner_id=WWP7I0R&amp;cmp=oxford-street-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
 - **Museum of Illusions**, at the east end on Tottenham Court Road: more than 70 exhibits, from £29, children £24 (<a href="https://www.getyourguide.com/activity/-t1314890?partner_id=WWP7I0R&amp;cmp=oxford-street-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates</a>).
 
