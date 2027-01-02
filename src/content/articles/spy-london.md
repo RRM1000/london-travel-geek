@@ -71,7 +71,7 @@ A private [black cab tour](/articles/london-black-cab-tours/) is the other way t
 
 **SIS building, 85 Albert Embankment** (Vauxhall). MI6's real headquarters plays itself from *GoldenEye* onwards, including *The World Is Not Enough*, *Skyfall* and *Spectre*. A working office: photograph it from across the river.
 
-**Old War Office, Whitehall** (Charing Cross). The building provided M's office in five films, from *Octopussy* to *Spectre*. It is now [Raffles at The OWO](hotel:raffles-london-owo), so the inside is open to hotel, bar and restaurant customers.
+**Old War Office, Whitehall** (Charing Cross). The building has provided M's office in films from *Octopussy* to *Spectre*. It is now [Raffles at The OWO](hotel:raffles-london-owo), so the inside is open to hotel, bar and restaurant customers.
 
 ![The long stone front of the Old War Office on Whitehall with domed corner turrets](../../assets/articles/spy-london/old-war-office-whitehall.jpg)
 *The old War Office. Photo: [Robert Cutts](https://commons.wikimedia.org/wiki/File:The_Old_War_Office_Building,_Whitehall.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
