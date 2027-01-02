@@ -123,12 +123,12 @@ Two operators sell a covered boat at Canary Wharf, so the water is open in any w
 ```venue-card
 What you do: Paddle the canals or the tidal Thames
 Price: From £15 for a guided Regent's Canal tour
-Ages: 8 and over at family sessions
+Ages: 7 and over at family sessions
 Where: Ladbroke Grove and Kew Bridge
 Button: Book with Active 360 | https://active360.co.uk/locations/
 ```
 
-**Active 360** runs from a private basin off the Grand Union Canal at Ladbroke Grove, a 35-minute paddle from Little Venice, and rents stand-up paddleboards, sit-on-top kayaks and canoes. It runs family sessions there for children aged 8 and over, and lessons and tidal Thames trips from its base under Kew Bridge. For a guided route on the Regent's Canal, GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t1307800?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided kayaking tour</a> with a PaddleUK-qualified coach, 1.5 hours from £15 (November 2026). **The deciding fact is the tide:** the Thames trips are timed to low or high tide, and the canal is the calmer start.
+**Active 360** runs from a private basin off the Grand Union Canal at Ladbroke Grove, a 35-minute paddle from Little Venice, and rents stand-up paddleboards, sit-on-top kayaks and canoes. It runs family sessions for children aged 7 and over, with under-11s on the canal at its Brentford Lock base only, and lessons and tidal Thames trips from its base under Kew Bridge. For a guided route on the Regent's Canal, GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t1307800?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided kayaking tour</a> with a PaddleUK-qualified coach, 1.5 hours from £15 (November 2026). **The deciding fact is the tide:** the Thames trips are timed to low or high tide, and the canal is the calmer start. For more launch points and the licence your own board needs, see [paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/).
 
 ### Guided mudlarking on the Thames foreshore
 

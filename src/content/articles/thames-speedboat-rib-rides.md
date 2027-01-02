@@ -126,6 +126,7 @@ The same trips are sold on GetYourGuide, with prices that can differ from the op
 
 ## Continue planning your trip
 
+- 🛶 **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)** — the river and canals under your own power.
 - 🚤 **[Thames river cruises](/articles/thames-river-cruises-london/)** — narrated boats, lunch and dinner cruises compared by price.
 - ⚓ **[How to use London's river boats](/articles/how-to-use-london-river-boats/)** — the piers, tickets and the Uber Boat.
 - 🎡 **[London Eye guide](/articles/london-eye-guide/)** — the ticket that sits beside the Thames Rockets pier.

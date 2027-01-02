@@ -97,6 +97,8 @@ The first tour here pairs the Guard with entry to the State Rooms; the other two
 
 Somerset House also holds courtyard gigs, from 16 to 26 July in 2026. The rest are in [music festivals 2027](/articles/london-music-festivals-2027/).
 
+**On the water:** see [paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/) for evening and weekend sessions.
+
 ## The Proms
 
 **The BBC Proms start at the Royal Albert Hall in mid-July** and run for eight weeks. The 2026 season began on Friday 17 July. The cheap way in is Promming: standing tickets, £8 in 2026, released at 9.30am on the day of each concert. How it works is in our [Proms tickets guide](/articles/last-night-of-the-proms-tickets/).

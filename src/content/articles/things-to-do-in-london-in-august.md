@@ -80,7 +80,7 @@ August is the one month London's schools are out from start to finish. That mean
 - **London Fields Lido** in Hackney, heated to 24°C.
 - **Tooting Bec Lido**, 91 metres, with a paddling pool for small children.
 
-Prices and hours are in [outdoor swimming](/articles/outdoor-swimming-london/). For children who just want to get wet, the **Granary Square fountains** at King's Cross are free.
+Prices and hours are in [outdoor swimming](/articles/outdoor-swimming-london/). To be on the water instead of in it, see [paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/). For children who just want to get wet, the **Granary Square fountains** at King's Cross are free.
 
 ![Children playing in the ground fountains at Granary Square on a sunny day](../../assets/articles/london-with-children/granary-square-fountains.jpg)
 

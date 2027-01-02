@@ -749,6 +749,7 @@ There are more in [free things to do in London](/articles/free-things-to-do-lond
 
 ## Continue planning your birthday in London
 
+- 🛶 **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)**: private group sessions on the canals
 - 🎂 **[Birthday freebies in London](/articles/birthday-freebies-london/)**: free meals, desserts and drinks for signing up
 - 🥂 **[Hen do in London](/articles/hen-do-london/)** and 🍺 **[Stag do in London](/articles/stag-do-london/)**: group activities costed for twelve people
 - ✨ **[Immersive experiences in London](/articles/immersive-experiences-london/)**: every show, with how much joining in each one asks for

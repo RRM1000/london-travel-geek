@@ -490,6 +490,7 @@ Button: Read the guide | /articles/thorpe-park-day-trip/
 
 ## Continue planning your trip
 
+- 🛶 **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)**: where to paddle the canals and the Thames, with prices
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: self-drive boats, classes and other things to book
 - 🥽 **[The best VR experiences in London](/articles/best-vr-experiences-london/)**: Everest, zombies and space in a headset
 - 🎂 **[Birthday ideas in London](/articles/birthday-ideas-london/)**: group plans by age, with prices a head

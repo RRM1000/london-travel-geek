@@ -165,6 +165,7 @@ Behind the hill, and at 2,500 acres the largest of London's Royal Parks, so arri
 
 ## Go deeper
 
+- **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)** — beginner sessions at Kew Bridge, Richmond and Teddington.
 - **[The best parks and gardens in London](/articles/best-parks-gardens-london/)** — Richmond Park against the rest, and the other places to find deer and old oaks.
 - **[Seeing the deer in Richmond Park and Bushy Park](/articles/richmond-park-deer/)** — the rut, the birthing season, the 50-metre rule and the gate times.
 - **[Best bike tours in London](/articles/best-bike-tours-london/)** — including the e-bike ride from Battersea to Richmond Park.

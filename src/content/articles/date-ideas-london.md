@@ -595,6 +595,7 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 
 ## Continue planning your London trip
 
+- 🛶 **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)** — a two-seat canoe or kayak on the canal
 - 🍣 **[The Best Omakase in London](/articles/best-omakase-london/)** — two seats side by side at a counter, from a £51.80 lunch
 - 🎭 **[Dinner and a show](/articles/dinner-and-a-show-london/)** — jazz suppers, cabaret dinners and restaurants with live music
 - 🎨 **[Modern art in London](/articles/modern-art-london/)** — late openings for an evening looking at pictures

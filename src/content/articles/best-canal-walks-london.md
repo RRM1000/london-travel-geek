@@ -229,6 +229,7 @@ There is a third, **Eyre's Tunnel**, at just 53 yards near Lisson Grove — shor
 
 ## Continue planning your London trip
 
+- 🛶 **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)**
 - 🚶 **[King's Cross to Camden: the Canal Walk in Ten Stops](/articles/kings-cross-camden-canal-walk/)**
 - 🚶 **[London Walks Along the Thames](/articles/london-walks-along-the-thames/)**
 - 🌳 **[Best Parks and Gardens in London](/articles/best-parks-gardens-london/)**

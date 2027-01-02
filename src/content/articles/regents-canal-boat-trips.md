@@ -112,6 +112,7 @@ From Little Venice the canal runs east past the moored houseboats of Maida Vale,
 
 ## Continue planning your London trip
 
+- 🛶 **[Paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/)** — the same canal by kayak or paddleboard.
 - 🛍️ **[Camden area guide](/articles/camden-area-guide/)** and **[Camden Market guide](/articles/camden-market-guide/)** — where the boats land.
 - 🚉 **[Paddington area guide](/articles/paddington-area-guide/)** — Little Venice and where to eat before you board.
 - 🦁 **[London Zoo guide](/articles/london-zoo-guide/)** — tickets, and the walk from Camden.

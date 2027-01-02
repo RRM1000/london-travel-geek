@@ -79,6 +79,7 @@ June has the longest days of the year: the sun is up from before 5am until after
 - **A rooftop.** Frank's Cafe, on top of a car park in Peckham, opens from May to September, Wednesday to Sunday, and takes no bookings. The others are in [rooftop bars](/articles/best-rooftop-bars-london/).
 - **A film outside.** Everyman's free canal-side screen at King's Cross ran from 29 June in 2026; [outdoor cinema](/articles/outdoor-cinema-london/) has the rest.
 - **A swim.** The Serpentine Lido is open every day from June. See [outdoor swimming](/articles/outdoor-swimming-london/).
+- **A paddle.** Canoes, kayaks and boards go out on the canals and the Thames; see [paddleboarding and kayaking in London](/articles/paddleboarding-kayaking-london/).
 - **A pub garden.** [Best beer gardens](/articles/best-beer-gardens-london/) has the ones on the river and the Heath.
 
 ![Beds of pink and red roses in Queen Mary's Gardens, with climbing plants on ropes and trees behind](../../assets/articles/things-to-do-in-london-in-june/queen-marys-gardens-roses.jpg)
