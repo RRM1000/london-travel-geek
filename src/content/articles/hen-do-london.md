@@ -117,6 +117,8 @@ For a flying trapeze class, a roof climb or indoor skydiving, see [adrenaline ac
 
 **An escape room works for a hen do of three to six per room**, and several operators let a larger party book more than one room and race. Mission: Breakout is from £28 a head, and our [escape rooms in London guide](/articles/escape-rooms-london/) compares it with clueQuest, AIM, Escape London and others on price, group size and age rules, including the horror rooms that suit a Friday night.
 
+**For one that fits everybody, [Exitmania](https://exitmania.com/en/gb/london/escape-game) runs an outdoor escape game at €12.90 a head.** You split into teams of up to 10 and solve puzzles on your phones at ten stops around Trafalgar Square and the West End. It takes about two hours, and you can start when you like and stop for drinks on the way.
+
 **The Crystal Maze LIVE Experience at Piccadilly Circus is from £47** for about 75 minutes on your feet, in teams of up to eight — so a twelve splits into two teams. It also prohibits participation at any stage of pregnancy, and enforces a minimum age of nine.
 
 **[Alcotraz](/articles/immersive-experiences-london/#alcotraz-shoreditch-and-moonshine-saloon-aldgate) in Shoreditch is from £51** for an hour and three quarters in a prison-themed cocktail bar. You wear an orange jumpsuit, smuggle in your own spirits, and the cast turn them into four cocktails. It runs Tuesday to Sunday, and everybody needs ID to show they are 18 (<a href="https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&amp;cmp=hen-do-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).

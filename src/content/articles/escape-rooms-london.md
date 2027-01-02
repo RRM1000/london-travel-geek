@@ -287,6 +287,8 @@ The two games are from the King's Cross escape room company. **Mission Seven Dia
 
 **Escape Hunt's City Hunts** from Oxford Street are the alternative. They cost **£20 a player** for teams of two to six, and an iPad and a case of props set you off on a 90-minute to two-hour walk of about 2 km, with **Return to Wonderland**, **Time Cops** and **Vampire Hunters** to choose from. Under-8s play free with two paying players and under-16s need an adult on the team. The games run in rain, and ponchos are provided.
 
+**[Exitmania](https://exitmania.com/en/gb/london/escape-game)'s London game suits bigger groups.** It costs **€12.90 a player** on your own phone, with no guide and nothing to install. Ten stops around Trafalgar Square and the West End, including the Edith Cavell Memorial and the Harold Pinter Theatre, can be played in any order over about two hours. Teams are 2 to 10 people, up to 50 can play at once in separate teams, and under-13s need older players with them. There's no slot to book, so you can start at any hour and stop for a drink.
+
 ---
 
 ## Choosing a room

@@ -117,6 +117,8 @@ For faster karts, a bungee jump or indoor skydiving, our guide to [adrenaline ac
 
 **Race Across The World: The Experience is £35 an adult with no booking fee**, teams of two to eight playing privately across the Square Mile over WhatsApp — three checkpoints, a virtual budget, **no public transport allowed**, five kilometres on foot.
 
+**[Exitmania](https://exitmania.com/en/gb/london/escape-game)'s outdoor escape game is €12.90 a head**, and a whole stag can play at once. Teams of up to 10 solve puzzles on their own phones at ten stops around Trafalgar Square and the West End, and up to 50 people can play in separate teams. It takes about two hours with no start time to keep, so you can pause it in a pub.
+
 **The Crystal Maze LIVE Experience at Piccadilly Circus is from £47** for about 75 minutes on your feet, in teams of up to eight, so twelve splits into two teams.
 
 **[Alcotraz](/articles/immersive-experiences-london/#alcotraz-shoreditch-and-moonshine-saloon-aldgate) in Shoreditch is from £51**: a cocktail bar staged as a prison, where you hide your own spirits from the Warden and the cast mix them into four cocktails. It takes an hour and three quarters, runs Tuesday to Sunday, and is 18 and over with ID (<a href="https://www.getyourguide.com/activity/-t528908?partner_id=WWP7I0R&amp;cmp=stag-do-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">check dates on GetYourGuide</a>).
