@@ -226,6 +226,7 @@ St Paul's Cathedral, St Paul's Churchyard, London EC4M 8AD.
 
 ## What is nearby
 
+- **[WW2 sites in London](/articles/ww2-london/)** include the Cathedral's fire watch, the Firefighters Memorial and the bombed City churches.
 - **[One New Change roof terrace](/articles/best-views-london/)** looks straight at the dome and is free.
 - **The Millennium Bridge** runs from below the Cathedral to Tate Modern and the South Bank, which our [South Bank walk](/articles/south-bank-walk/) and [South Bank area guide](/articles/south-bank-area-guide/) cover. For what is on once you cross, see our [Tate Modern guide](/articles/tate-modern-guide/). The [Bankside and Borough walk](/articles/bankside-borough-walk/) finishes at the south end of the bridge, after Shakespeare's Globe and Tate Modern.
 - **The [London Museum](/articles/london-museum-guide/)**, ten minutes north at Smithfield, is free and tells the City's story from the Romans on.

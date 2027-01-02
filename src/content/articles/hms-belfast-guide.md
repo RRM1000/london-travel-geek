@@ -235,6 +235,7 @@ HMS Belfast is on The Queen's Walk, London SE1 2JH.
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)** — the other places to pair with the ship, from bunkers to bombed churches.
 - 🏰 **[Tower of London](/articles/tower-of-london-guide/)** — the Crown Jewels and the Yeoman Warder tour across Tower Bridge.
 - 🌉 **[Tower Bridge](/articles/tower-bridge-guide/)** — the glass floor and Victorian engine rooms, a few minutes east.
 - 🚶 **[South Bank Walk](/articles/south-bank-walk/)** — Westminster to Tower Bridge, with HMS Belfast at stop ten.

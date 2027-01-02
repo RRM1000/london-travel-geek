@@ -561,6 +561,7 @@ The Cinema Museum, a Victorian operating theatre and a museum of hand fans are a
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)**: the war museums with the bunkers, shelters and memorials around them
 - 🆕 **[New Attractions in London 2027](/articles/new-attractions-london-2027/)**: the Horniman's Nature Gallery, the London Museum's Vaults and what else opens, with dates
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🎨 **[The Best Galleries in London](/articles/best-galleries-london/)**

@@ -522,6 +522,7 @@ Guides from the Thames Explorer Trust help you spot clay pipes, pottery and nail
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)**: wartime walks, shelters and Blitz damage
 - 🚶 **[Best walking tours in London](/articles/best-walking-tours-london/)**: the popular themes, compared
 - 🔪 **[Jack the Ripper and ghost tours](/articles/jack-the-ripper-ghost-tours-london/)**: which one to book
 - 🌙 **[Unusual nights out in London](/articles/unusual-nights-out-london/)**: supper on the Tube, ceilidhs, ghost talks and candlelit houses

@@ -134,6 +134,7 @@ The red poppy is the symbol of Remembrance in Britain, worn in the weeks before 
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)**: the other war memorials, shelters and museums.
 - 🚶 **[Westminster walk](/articles/westminster-walk/)**: Parliament, the Cenotaph, Downing Street and Horse Guards on one route.
 - ⛪ **[Westminster Abbey guide](/articles/westminster-abbey-guide/)**: tickets, hours and the Grave of the Unknown Warrior.
 - 🗺️ **[Westminster area guide](/articles/westminster-area-guide/)**: what else is near Whitehall, and where to eat.

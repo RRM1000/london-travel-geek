@@ -178,6 +178,7 @@ IWM says the quietest time is the afternoon, after 3pm, though school and tour g
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)** — Blitz-damaged churches, deep shelters, memorials and a one-day route.
 - 🏛️ **[Westminster Area Guide](/articles/westminster-area-guide/)** — Westminster Abbey, the Houses of Parliament, and historic pubs in SW1.
 - 🏛️ **[Houses of Parliament Tours and Big Ben](/articles/houses-of-parliament-tour-guide/)** — paid tours on Saturdays and in recess, the Big Ben climb and free debates, across Parliament Square.
 - 🚶 **[Westminster Walking Tour](/articles/westminster-walk/)** — step-by-step 4km route connecting the War Rooms with St James's Park and Whitehall.

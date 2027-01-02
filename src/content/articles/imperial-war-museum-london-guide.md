@@ -186,6 +186,7 @@ IWM London is at **Lambeth Road, SE1 6HZ**, inside Geraldine Mary Harmsworth Par
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)** — what else to see after the galleries: shelters, memorials and Blitz damage.
 - 🖼️ **[Best Museums in London](/articles/best-museums-london/)** — the other national museums, most of them free.
 - 🎖️ **[Churchill War Rooms Guide](/articles/churchill-war-rooms-guide/)** — tickets and what to see in the Cabinet bunker.
 - 🏙️ **[South Bank Area Guide](/articles/south-bank-area-guide/)** — the river walk, the markets and where to eat nearby.

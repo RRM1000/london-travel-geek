@@ -300,6 +300,8 @@ It starts at the **Battle of Britain monument** on the Embankment and walks West
 
 A half-day combining the Westminster sights, from Green Park and Buckingham Palace (with the Changing of the Guard on ceremony days) to Downing Street, with a visit to the **Churchill War Rooms**, the underground bunker the war cabinet worked from.
 
+For the places these walks pass, and the shelters and museums, see [WW2 sites in London](/articles/ww2-london/).
+
 ## Hidden London and social history
 
 ### Secret Old London — Fun London Tours

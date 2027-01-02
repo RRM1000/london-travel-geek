@@ -120,6 +120,7 @@ Admission covers immersive films, interactive displays, museum collections and r
 
 ## Continue planning your day out
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)** — the wartime places in the city itself.
 - 🔬 **[Science events in London](/articles/science-events-london/)** — more on Bletchley Park, Colossus and the booking rules.
 - 🎟️ **[National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/)** — the train-ticket offer that gets two people in for one.
 - 🎖️ **[Churchill War Rooms](/articles/churchill-war-rooms-guide/)** — the London end of the wartime story.

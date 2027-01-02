@@ -265,6 +265,7 @@ The route is **step-free on pavements throughout** and never more than five minu
 
 ## What to do with the rest of the day
 
+- **[WW2 sites in London](/articles/ww2-london/)** — more Blitz damage near the route, and the shelters and memorials elsewhere.
 - **[The City of London area guide](/articles/city-of-london-area-guide/)** — St Paul's, Smithfield, the Roman amphitheatre under the Guildhall, and where to stay.
 - **[Sky Garden guide](/articles/sky-garden-guide/)** — how to get a free ticket for the glasshouse on the Walkie-Talkie, and the ways in without one.
 - **[Free things to do in London](/articles/free-things-to-do-london/)** — nine of these eleven stops cost nothing.

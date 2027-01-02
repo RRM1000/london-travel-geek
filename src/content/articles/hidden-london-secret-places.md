@@ -417,6 +417,7 @@ Postman's Park, St Dunstan in the East, Leadenhall Market, Colville Place, Neal'
 
 ## Continue planning your London trip
 
+- 🎖️ **[WW2 sites in London](/articles/ww2-london/)**
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🔦 **[Unusual Walking Tours in London](/articles/unusual-walking-tours-london/)** — guided walks on spies, cemeteries, coffeehouses and closed Tube stations
 - 🌙 **[Unusual Nights Out in London](/articles/unusual-nights-out-london/)** — dinner inside a prison, a graveyard vigil and a house seen by candlelight
