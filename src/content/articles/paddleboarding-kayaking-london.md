@@ -164,6 +164,8 @@ The club is on **Trowlock Island, TW11 9QY**, above Teddington Lock, near Hampto
 - **Feet:** neoprene shoes or old trainers. No flip-flops.
 - **Cold months:** thermals, a woolly hat and a wetsuit. Active360 lends wetsuits on its sessions.
 - **Bring:** a towel and a full change of clothes.
+- **Swimming:** Royal Canoe Club asks for 25 metres in light clothing, and Secret Adventures asks that you can swim. Active360 wants adults comfortable falling in while wearing a buoyancy aid, and children able to swim. The Pirate Castle takes non-swimmers.
+- **Falling in:** expect to on a first paddleboard lesson, and shower soon afterwards.
 
 ## Your own board or kayak: licences
 
